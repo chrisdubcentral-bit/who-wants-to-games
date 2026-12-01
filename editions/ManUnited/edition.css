@@ -1,0 +1,84 @@
+/* Manchester United edition only: the "Theatre of Dreams" extras that colours alone can't do.
+   Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win. Colours come from theme.css. */
+
+/* ================= Floodlights ================= */
+/* Red glow over the pitch from above, gold floodlight haze at the two corners below */
+body {
+  background-image:
+    radial-gradient(ellipse 60% 55% at 50% -12%, rgba(218, 41, 28, 0.28), transparent 70%),
+    radial-gradient(ellipse 38% 48% at 8% 105%, rgba(242, 194, 48, 0.12), transparent 70%),
+    radial-gradient(ellipse 38% 48% at 92% 105%, rgba(242, 194, 48, 0.12), transparent 70%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+/* Film grain over the backdrop (behind the content) */
+html::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ================= Lettering ================= */
+.title-main, .stage-title h1, .page-head h1, .results-hero h1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+.title-main { line-height: 0.95; font-size: clamp(1.6rem, 8vw, 4.4rem); }
+.brand-title, .title-main, .stage-title h1, .page-head h1, .results-hero h1,
+.results.is-won .results-hero h1, .results.is-eliminated .results-hero h1 {
+  background: none;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  color: #ffffff;
+}
+/* "The Club World Cup" in trophy gold */
+.title-main .accent {
+  background: linear-gradient(180deg, #fff3c4 0%, #f2c230 45%, #b88a10 55%, #f7d867 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* ================= Round buttons: red discs ================= */
+.answer .letter, .how-card .icon { background: #da291c; color: #ffffff; }
+
+/* ================= Front page: the golden globe trophy ================= */
+/* The image is set by images.home in data/edition.json. */
+.home { align-content: start; padding-top: clamp(14px, 3vh, 32px); }
+.home-trophy {
+  width: clamp(170px, 24vw, 250px); height: auto;
+  margin-bottom: clamp(24px, 5vh, 48px);
+  filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 34px rgba(242, 194, 48, 0.25));
+}
+@media (max-width: 640px) {
+  .home { padding-top: 32px; }
+  .home-trophy { width: min(52vw, 200px); margin-bottom: 26px; }
+}
+
+/* ================= Squarer corners ================= */
+.btn, .answer, .rung, .recent li { border-radius: var(--radius); }
+
+/* ================= Question: a white match-programme page with a red stripe ================= */
+.question-panel {
+  --strip: 46px;
+  border-radius: var(--radius-lg);
+  padding-left: calc(var(--strip) + clamp(16px, 4vw, 40px));
+  background: var(--question-plate) padding-box, var(--question-plate) border-box;
+  box-shadow: inset 0 -30px 60px rgba(0, 0, 0, 0.05);
+}
+/* The strip: "Theatre of Dreams" running up the side on a red band with a black and gold edge */
+.question-panel::before {
+  display: flex; align-items: center; justify-content: center;
+  content: "Theatre of Dreams";
+  left: 0; top: 0; bottom: 0; right: auto;
+  width: var(--strip); height: auto;
+  background: linear-gradient(90deg, #da291c 0 80%, #120a0b 80% 88%, #f2c230 88% 100%);
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+.question-panel .eyebrow { color: #7a4a45; }
+.question-text { color: #1a0d0d; }
+
+@media (max-width: 640px) {
+  .question-panel { --strip: 36px; border-radius: var(--radius); }
+  .question-panel::before { font-size: 0.75rem; letter-spacing: 0.16em; }
+}

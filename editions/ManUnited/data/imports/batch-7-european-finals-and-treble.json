@@ -1,0 +1,3420 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which stadium did United win the 1999 Champions League final?",
+    "options": [
+      "Santiago Bernabéu",
+      "Wembley",
+      "San Siro",
+      "Camp Nou"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Camp Nou"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Who scored United's injury-time winner in the 1999 Champions League final?",
+    "options": [
+      "Teddy Sheringham",
+      "Ole Gunnar Solskjær",
+      "Dwight Yorke",
+      "Andy Cole"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Ole Gunnar Solskjær"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Who scored United's injury-time equaliser in the 1999 Champions League final?",
+    "options": [
+      "Teddy Sheringham",
+      "Ole Gunnar Solskjær",
+      "Ryan Giggs",
+      "David Beckham"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "Teddy Sheringham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Who scored United's goal in the 2008 Champions League final?",
+    "options": [
+      "Wayne Rooney",
+      "Ryan Giggs",
+      "Cristiano Ronaldo",
+      "Carlos Tevez"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Champions League final",
+      "Cristiano Ronaldo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which Chelsea captain slipped and hit the post with a penalty in the 2008 Champions League final?",
+    "options": [
+      "Ashley Cole",
+      "John Terry",
+      "Didier Drogba",
+      "Frank Lampard"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Champions League final",
+      "John Terry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Who scored the winning goal in the 2008 Club World Cup final?",
+    "options": [
+      "Carlos Tevez",
+      "Cristiano Ronaldo",
+      "Ryan Giggs",
+      "Wayne Rooney"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Club World Cup",
+      "Wayne Rooney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which United striker scored in the 2011 Champions League final against Barcelona?",
+    "options": [
+      "Javier Hernández",
+      "Wayne Rooney",
+      "Dimitar Berbatov",
+      "Michael Owen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2011 Champions League final",
+      "Wayne Rooney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which Argentine star scored for Barcelona in both the 2009 and 2011 finals against United?",
+    "options": [
+      "Lionel Messi",
+      "Sergio Agüero",
+      "Javier Mascherano",
+      "Gabriel Milito"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lionel Messi",
+      "2009",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which stadium was the 2011 Champions League final against Barcelona played?",
+    "options": [
+      "Old Trafford",
+      "Wembley Stadium",
+      "Allianz Arena",
+      "Stadio Olimpico"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2011 Champions League final",
+      "Wembley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "fa-cup",
+    "difficulty": 1,
+    "question": "Which club did United beat 2–0 in the 1999 FA Cup final?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Middlesbrough",
+      "Newcastle United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup final",
+      "Newcastle United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Who scored both United goals in the 1991 Cup Winners' Cup final?",
+    "options": [
+      "Bryan Robson",
+      "Mark Hughes",
+      "Steve Bruce",
+      "Brian McClair"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "Mark Hughes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which French midfielder opened the scoring in the 2017 Europa League final?",
+    "options": [
+      "Anthony Martial",
+      "Paul Pogba",
+      "Morgan Schneiderlin",
+      "Patrice Evra"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2017 Europa League final",
+      "Paul Pogba"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which United captain scored the winner against Palmeiras in the 1999 Intercontinental Cup?",
+    "options": [
+      "Roy Keane",
+      "Gary Neville",
+      "Peter Schmeichel",
+      "Ryan Giggs"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Intercontinental Cup",
+      "Roy Keane"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Bayern Munich player's free kick put them ahead in the 1999 final?",
+    "options": [
+      "Carsten Jancker",
+      "Mario Basler",
+      "Lothar Matthäus",
+      "Stefan Effenberg"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Mario Basler"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Who captained United in the 1999 Champions League final, in his last game for the club?",
+    "options": [
+      "Gary Neville",
+      "Roy Keane",
+      "Denis Irwin",
+      "Peter Schmeichel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Peter Schmeichel",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which two United midfielders missed the 1999 Champions League final through suspension?",
+    "options": [
+      "Roy Keane and Nicky Butt",
+      "Roy Keane and Paul Scholes",
+      "Paul Scholes and David Beckham",
+      "Nicky Butt and Ryan Giggs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Roy Keane",
+      "Paul Scholes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Italian referee took charge of the 1999 Champions League final?",
+    "options": [
+      "Massimo Busacca",
+      "Pierluigi Collina",
+      "Nicola Rizzoli",
+      "Roberto Rosetti"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Pierluigi Collina"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "What did referee Collina say the noise of the crowd sounded like after the 1999 final?",
+    "options": [
+      "A lion's roar",
+      "A volcano",
+      "Thunder",
+      "A jet engine"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "lion's roar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Italian club did United beat in the 1999 Champions League quarter-final?",
+    "options": [
+      "Inter Milan",
+      "Juventus",
+      "AC Milan",
+      "Lazio"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League",
+      "Inter Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which aircraft did United fly on from Heathrow to Barcelona for the 1999 final?",
+    "options": [
+      "A private jet",
+      "A Boeing 747",
+      "An Airbus A380",
+      "Concorde"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Concorde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which United player was named man of the match in the 1999 Intercontinental Cup?",
+    "options": [
+      "Roy Keane",
+      "Jaap Stam",
+      "Ryan Giggs",
+      "David Beckham"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Intercontinental Cup",
+      "Ryan Giggs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Chelsea player equalised in the 2008 Champions League final?",
+    "options": [
+      "Didier Drogba",
+      "Michael Ballack",
+      "Michael Essien",
+      "Frank Lampard"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Champions League final",
+      "Frank Lampard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Chelsea striker was sent off in the 2008 Champions League final?",
+    "options": [
+      "Andriy Shevchenko",
+      "Salomon Kalou",
+      "Nicolas Anelka",
+      "Didier Drogba"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Champions League final",
+      "Didier Drogba"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Whose penalty did Edwin van der Sar save to win the 2008 Champions League final?",
+    "options": [
+      "Michael Ballack",
+      "Frank Lampard",
+      "Salomon Kalou",
+      "Nicolas Anelka"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Champions League final",
+      "Nicolas Anelka",
+      "Edwin van der Sar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which United player missed a penalty in the 2008 Champions League final shoot-out?",
+    "options": [
+      "Owen Hargreaves",
+      "Michael Carrick",
+      "Cristiano Ronaldo",
+      "Carlos Tevez"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Champions League final",
+      "Cristiano Ronaldo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which club beat United in the 2008 UEFA Super Cup?",
+    "options": [
+      "Shakhtar Donetsk",
+      "CSKA Moscow",
+      "Zenit Saint Petersburg",
+      "Sevilla"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Super Cup",
+      "Zenit Saint Petersburg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which country do LDU Quito, United's 2008 Club World Cup final opponents, come from?",
+    "options": [
+      "Peru",
+      "Colombia",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "LDU Quito",
+      "Ecuador"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which city was the 2008 Club World Cup final played?",
+    "options": [
+      "Dubai",
+      "Tokyo",
+      "Osaka",
+      "Yokohama"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Club World Cup",
+      "Yokohama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Cameroonian striker opened the scoring for Barcelona in the 2009 final?",
+    "options": [
+      "Thierry Henry",
+      "Samuel Eto'o",
+      "Bojan",
+      "Yaya Touré"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2009 Champions League final",
+      "Samuel Eto'o"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which stadium hosted the 2009 Champions League final?",
+    "options": [
+      "Wembley",
+      "Stadio Olimpico",
+      "San Siro",
+      "Camp Nou"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2009 Champions League final",
+      "Stadio Olimpico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which three Barcelona players scored in the 2011 final against United?",
+    "options": [
+      "Villa, Iniesta and Pedro",
+      "Messi, Alves and Piqué",
+      "Pedro, Messi and Villa",
+      "Messi, Xavi and Iniesta"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2011 Champions League final",
+      "Pedro",
+      "Lionel Messi",
+      "David Villa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which German club did United beat in the 2011 Champions League semi-final?",
+    "options": [
+      "Schalke 04",
+      "Borussia Dortmund",
+      "Bayer Leverkusen",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2011 Champions League",
+      "Schalke 04"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which country was the 2017 Europa League final played?",
+    "options": [
+      "Poland",
+      "Denmark",
+      "Norway",
+      "Sweden"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2017 Europa League final",
+      "Sweden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Armenian scored United's second goal in the 2017 Europa League final?",
+    "options": [
+      "Henrikh Mkhitaryan",
+      "Juan Mata",
+      "Jesse Lingard",
+      "Marcus Rashford"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2017 Europa League final",
+      "Henrikh Mkhitaryan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which United legend lifted the 2017 Europa League trophy in his final game for the club?",
+    "options": [
+      "Juan Mata",
+      "Antonio Valencia",
+      "Wayne Rooney",
+      "Michael Carrick"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2017 Europa League final",
+      "Wayne Rooney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which Polish city was the 2021 Europa League final played?",
+    "options": [
+      "Kraków",
+      "Gdańsk",
+      "Warsaw",
+      "Wrocław"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2021 Europa League final",
+      "Gdańsk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which United striker scored in the 2021 Europa League final?",
+    "options": [
+      "Marcus Rashford",
+      "Edinson Cavani",
+      "Mason Greenwood",
+      "Bruno Fernandes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2021 Europa League final",
+      "Edinson Cavani"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Whose penalty was saved to lose the 2021 Europa League final shoot-out 11–10?",
+    "options": [
+      "David de Gea",
+      "Bruno Fernandes",
+      "Harry Maguire",
+      "Luke Shaw"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2021 Europa League final",
+      "David de Gea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which Spanish city was the 2025 Europa League final played?",
+    "options": [
+      "Seville",
+      "Madrid",
+      "Bilbao",
+      "Valencia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2025 Europa League final",
+      "Bilbao"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Tottenham player scored the only goal of the 2025 Europa League final?",
+    "options": [
+      "Dominic Solanke",
+      "James Maddison",
+      "Brennan Johnson",
+      "Son Heung-min"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2025 Europa League final",
+      "Brennan Johnson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which stadium did United win the 1991 Cup Winners' Cup final?",
+    "options": [
+      "Heysel Stadium",
+      "Olympic Stadium Amsterdam",
+      "Philips Stadion",
+      "Feijenoord Stadion"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "Feijenoord Stadion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which Dutch defender scored Barcelona's goal in the 1991 Cup Winners' Cup final?",
+    "options": [
+      "Michael Laudrup",
+      "Ronald Koeman",
+      "Frank Rijkaard",
+      "Hristo Stoichkov"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "Ronald Koeman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club did United beat 2–1 on the final day to win the 1998–99 Premier League?",
+    "options": [
+      "Tottenham Hotspur",
+      "Blackburn Rovers",
+      "Middlesbrough",
+      "Arsenal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998–99",
+      "Tottenham Hotspur"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club finished second to United in 1998–99, beaten to the title on the last day?",
+    "options": [
+      "Liverpool",
+      "Chelsea",
+      "Leeds United",
+      "Arsenal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998–99",
+      "Arsenal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Who scored a stoppage-time winner against Liverpool in the 1999 FA Cup fourth round?",
+    "options": [
+      "Dwight Yorke",
+      "Ole Gunnar Solskjær",
+      "Teddy Sheringham",
+      "Andy Cole"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "Liverpool",
+      "1999 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Which two players scored in the 1999 FA Cup final?",
+    "options": [
+      "Andy Cole and Dwight Yorke",
+      "Ryan Giggs and David Beckham",
+      "Teddy Sheringham and Ole Gunnar Solskjær",
+      "Teddy Sheringham and Paul Scholes"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup final",
+      "Teddy Sheringham",
+      "Paul Scholes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Which United captain was sent off in the 1999 FA Cup semi-final replay against Arsenal?",
+    "options": [
+      "Jaap Stam",
+      "Roy Keane",
+      "Peter Schmeichel",
+      "Gary Neville"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Roy Keane"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Which Arsenal striker missed a penalty against Schmeichel in the 1999 FA Cup semi-final replay?",
+    "options": [
+      "Nicolas Anelka",
+      "Marc Overmars",
+      "Dennis Bergkamp",
+      "Ian Wright"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Dennis Bergkamp"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "By what score did United beat Nottingham Forest away in February 1999?",
+    "options": [
+      "8–1",
+      "7–0",
+      "6–1",
+      "5–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nottingham Forest",
+      "8–1",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which honour was Alex Ferguson awarded after winning the Treble?",
+    "options": [
+      "A knighthood",
+      "An MBE",
+      "The George Cross",
+      "A peerage"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Ferguson",
+      "knighthood",
+      "Treble"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which club matched United's Treble in 2022–23?",
+    "options": [
+      "Liverpool",
+      "Manchester City",
+      "Chelsea",
+      "Arsenal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Treble",
+      "Manchester City",
+      "2022–23"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "On what date was the 1999 Champions League final played?",
+    "options": [
+      "29 May 1999",
+      "19 May 1999",
+      "26 May 1999",
+      "21 May 1999"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which club did Bayern Munich beat in the 1999 Champions League semi-final?",
+    "options": [
+      "Dynamo Kyiv",
+      "Real Madrid",
+      "Kaiserslautern",
+      "Juventus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League",
+      "Dynamo Kyiv"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who managed Bayern Munich in the 1999 Champions League final?",
+    "options": [
+      "Giovanni Trapattoni",
+      "Ottmar Hitzfeld",
+      "Franz Beckenbauer",
+      "Felix Magath"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Ottmar Hitzfeld"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who captained Bayern Munich in the 1999 Champions League final?",
+    "options": [
+      "Stefan Effenberg",
+      "Oliver Kahn",
+      "Thomas Helmer",
+      "Lothar Matthäus"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Oliver Kahn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who did Alex Ferguson pick to play in central midfield in the 1999 final with Nicky Butt?",
+    "options": [
+      "David Beckham",
+      "Ryan Giggs",
+      "Jesper Blomqvist",
+      "Ronny Johnsen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "David Beckham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who played on the left wing for United in the 1999 Champions League final?",
+    "options": [
+      "Jordi Cruyff",
+      "David Beckham",
+      "Jesper Blomqvist",
+      "Ryan Giggs"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Jesper Blomqvist"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Norwegian played centre-back alongside Jaap Stam in the 1999 final?",
+    "options": [
+      "Henning Berg",
+      "Ole Gunnar Solskjær",
+      "Ronny Johnsen",
+      "Erik Nevland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Ronny Johnsen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which player did Teddy Sheringham replace in the 1999 Champions League final?",
+    "options": [
+      "Nicky Butt",
+      "Dwight Yorke",
+      "Andy Cole",
+      "Jesper Blomqvist"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Teddy Sheringham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which player did Ole Gunnar Solskjær replace in the 1999 Champions League final?",
+    "options": [
+      "Ryan Giggs",
+      "Andy Cole",
+      "Dwight Yorke",
+      "Jesper Blomqvist"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Ole Gunnar Solskjær"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who took the corners that led to both United goals in the 1999 Champions League final?",
+    "options": [
+      "David Beckham",
+      "Ryan Giggs",
+      "Denis Irwin",
+      "Gary Neville"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "David Beckham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "How many minutes of injury time were shown in the 1999 Champions League final?",
+    "options": [
+      "Two",
+      "Five",
+      "Three",
+      "Four"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Bayern player's overhead kick hit the crossbar late in the 1999 final?",
+    "options": [
+      "Carsten Jancker",
+      "Mehmet Scholl",
+      "Alexander Zickler",
+      "Mario Basler"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "Carsten Jancker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Bayern substitute's chip hit the post in the 1999 final?",
+    "options": [
+      "Mario Basler",
+      "Mehmet Scholl",
+      "Stefan Effenberg",
+      "Markus Babbel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Mehmet Scholl"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which town near Barcelona did United stay before the 1999 final?",
+    "options": [
+      "Castelldefels",
+      "Sitges",
+      "Tarragona",
+      "Girona"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Sitges"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which club beat Bayern on penalties in the 1999 German Cup final, days after the Champions League final?",
+    "options": [
+      "Bayer Leverkusen",
+      "Schalke 04",
+      "Hertha Berlin",
+      "Werder Bremen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bayern Munich",
+      "Werder Bremen",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which group stage group were United and Bayern Munich drawn together in 1998–99?",
+    "options": [
+      "Group A",
+      "Group B",
+      "Group D",
+      "Group F"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1998–99 Champions League",
+      "Group D"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Palmeiras goalkeeper's mistake let Roy Keane score in the 1999 Intercontinental Cup?",
+    "options": [
+      "Dida",
+      "Marcos",
+      "Sérgio",
+      "Velloso"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Intercontinental Cup",
+      "Marcos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "What was the attendance at the 1999 Intercontinental Cup in Tokyo?",
+    "options": [
+      "72,000",
+      "53,372",
+      "45,500",
+      "67,310"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Intercontinental Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who provided the cross for Cristiano Ronaldo's header in the 2008 Champions League final?",
+    "options": [
+      "Patrice Evra",
+      "Wes Brown",
+      "Paul Scholes",
+      "Wayne Rooney"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Champions League final",
+      "Wes Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which United defender did Didier Drogba slap, earning a red card in the 2008 final?",
+    "options": [
+      "Nemanja Vidić",
+      "Patrice Evra",
+      "Wes Brown",
+      "Rio Ferdinand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2008 Champions League final",
+      "Didier Drogba",
+      "Nemanja Vidić"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "The 2008 Champions League final marked the 50th anniversary of which event?",
+    "options": [
+      "The 1958 FA Cup final",
+      "United's first league title",
+      "The first European Cup",
+      "The Munich air disaster"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Champions League final",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "The 2008 Champions League final was the first European Cup final held in which country?",
+    "options": [
+      "Ukraine",
+      "Greece",
+      "Turkey",
+      "Russia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Champions League final",
+      "Russia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "What prize money did United receive for winning the 2008 Champions League final?",
+    "options": [
+      "€15 million",
+      "€4 million",
+      "€7 million",
+      "€10 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Champions League final",
+      "prize money"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which minute did Wayne Rooney score the winner in the 2008 Club World Cup final?",
+    "options": [
+      "88th",
+      "73rd",
+      "52nd",
+      "61st"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Club World Cup",
+      "Wayne Rooney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which minute did Samuel Eto'o score in the 2009 Champions League final?",
+    "options": [
+      "25th",
+      "10th",
+      "40th",
+      "3rd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2009 Champions League final",
+      "Samuel Eto'o"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Swiss referee took charge of the 2009 Champions League final?",
+    "options": [
+      "Urs Meier",
+      "Viktor Kassai",
+      "Pierluigi Collina",
+      "Massimo Busacca"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2009 Champions League final",
+      "Massimo Busacca"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Hungarian referee took charge of the 2011 Champions League final?",
+    "options": [
+      "Viktor Kassai",
+      "Sándor Puhl",
+      "Massimo Busacca",
+      "Howard Webb"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2011 Champions League final",
+      "Viktor Kassai"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which three clubs did United beat in the 2010–11 Champions League knockout rounds?",
+    "options": [
+      "Inter, Chelsea and Schalke 04",
+      "Marseille, Chelsea and Schalke 04",
+      "Marseille, Arsenal and Bayern",
+      "Lyon, Chelsea and Real Madrid"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2010–11 Champions League",
+      "Marseille",
+      "Chelsea",
+      "Schalke 04"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which stadium was the 2017 Europa League final played?",
+    "options": [
+      "Friends Arena",
+      "Ullevi",
+      "Tele2 Arena",
+      "Parken"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2017 Europa League final",
+      "Friends Arena"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which club did United play in the 2017 UEFA Super Cup?",
+    "options": [
+      "Barcelona",
+      "Atlético Madrid",
+      "Real Madrid",
+      "Sevilla"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2017 Super Cup",
+      "Real Madrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Villarreal player opened the scoring in the 2021 Europa League final?",
+    "options": [
+      "Paco Alcácer",
+      "Dani Parejo",
+      "Gerard Moreno",
+      "Samuel Chukwueze"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2021 Europa League final",
+      "Gerard Moreno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which goalkeeper scored and then saved a penalty to win the 2021 Europa League final for Villarreal?",
+    "options": [
+      "Sergio Asenjo",
+      "Pepe Reina",
+      "Gerónimo Rulli",
+      "Yassine Bounou"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2021 Europa League final",
+      "Gerónimo Rulli"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "What was the attendance at the 2021 Europa League final, limited by COVID-19 rules?",
+    "options": [
+      "9,412",
+      "15,600",
+      "25,000",
+      "4,500"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2021 Europa League final",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which stadium was the 2025 Europa League final played?",
+    "options": [
+      "Mestalla",
+      "Wanda Metropolitano",
+      "La Cartuja",
+      "San Mamés"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2025 Europa League final",
+      "San Mamés"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which United goalkeeper conceded the goal in the 2025 Europa League final?",
+    "options": [
+      "Tom Heaton",
+      "Altay Bayındır",
+      "David de Gea",
+      "André Onana"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2025 Europa League final",
+      "André Onana"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Where did Tottenham finish in the Premier League in the season they beat United in the 2025 Europa League final?",
+    "options": [
+      "10th",
+      "12th",
+      "15th",
+      "17th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2025 Europa League final",
+      "Tottenham Hotspur"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Tottenham defender made an acrobatic clearance off the line in the 2025 Europa League final?",
+    "options": [
+      "Destiny Udogie",
+      "Pedro Porro",
+      "Micky van de Ven",
+      "Cristian Romero"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2025 Europa League final",
+      "Micky van de Ven"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who took the free kick for Steve Bruce's header before United's first goal in the 1991 Cup Winners' Cup final?",
+    "options": [
+      "Paul Ince",
+      "Bryan Robson",
+      "Neil Webb",
+      "Denis Irwin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "Bryan Robson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which United striker scored in every round of the 1990–91 Cup Winners' Cup except the final?",
+    "options": [
+      "Brian McClair",
+      "Mark Robins",
+      "Lee Sharpe",
+      "Mark Hughes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1990–91 Cup Winners' Cup",
+      "Brian McClair"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "On what date was the 1991 Cup Winners' Cup final played?",
+    "options": [
+      "29 May 1991",
+      "22 May 1991",
+      "8 May 1991",
+      "15 May 1991"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1991 Cup Winners' Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which United goalkeeper played in the 1991 Cup Winners' Cup final?",
+    "options": [
+      "Gary Walsh",
+      "Les Sealey",
+      "Jim Leighton",
+      "Peter Schmeichel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "Les Sealey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club, managed by Brian Kidd, were relegated after a 0–0 draw with United in 1999?",
+    "options": [
+      "Charlton Athletic",
+      "Nottingham Forest",
+      "Blackburn Rovers",
+      "Southampton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Blackburn Rovers",
+      "Brian Kidd",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which former United midfielder scored a late equaliser for Liverpool against United at Anfield in May 1999?",
+    "options": [
+      "Jamie Redknapp",
+      "Paul Ince",
+      "Patrik Berger",
+      "Steve McManaman"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Ince",
+      "Liverpool",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which United defender was sent off at Anfield in May 1999 after scoring a penalty?",
+    "options": [
+      "Jaap Stam",
+      "Gary Neville",
+      "Denis Irwin",
+      "Ronny Johnsen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Denis Irwin",
+      "Liverpool",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Who scored the only goal at Middlesbrough in May 1999 to put United back top?",
+    "options": [
+      "Andy Cole",
+      "Teddy Sheringham",
+      "Ole Gunnar Solskjær",
+      "Dwight Yorke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dwight Yorke",
+      "Middlesbrough",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which two players scored as United beat Tottenham on the final day of 1998–99?",
+    "options": [
+      "Ryan Giggs and Paul Scholes",
+      "Teddy Sheringham and David Beckham",
+      "Dwight Yorke and Andy Cole",
+      "David Beckham and Andy Cole"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998–99",
+      "Tottenham Hotspur",
+      "David Beckham",
+      "Andy Cole"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which Tottenham striker gave Spurs the lead at Old Trafford on the last day of 1998–99?",
+    "options": [
+      "Les Ferdinand",
+      "David Ginola",
+      "Chris Armstrong",
+      "Steffen Iversen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998–99",
+      "Les Ferdinand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Which Liverpool striker scored early in the 1999 FA Cup fourth round at Old Trafford?",
+    "options": [
+      "Michael Owen",
+      "Karl-Heinz Riedle",
+      "Robbie Fowler",
+      "Steve McManaman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Michael Owen",
+      "1999 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Which Second Division club did United beat 1–0 in the 1999 FA Cup fifth round?",
+    "options": [
+      "Stoke City",
+      "Wigan Athletic",
+      "Fulham",
+      "Reading"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fulham",
+      "1999 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Who scored twice in the 1999 FA Cup quarter-final replay at Chelsea?",
+    "options": [
+      "Ryan Giggs",
+      "Teddy Sheringham",
+      "Dwight Yorke",
+      "Andy Cole"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dwight Yorke",
+      "Chelsea",
+      "1999 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "At which ground was the 1999 FA Cup semi-final against Arsenal played?",
+    "options": [
+      "Wembley",
+      "Hillsborough",
+      "Old Trafford",
+      "Villa Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Villa Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Who scored United's first goal in the 1999 FA Cup semi-final replay against Arsenal?",
+    "options": [
+      "Ryan Giggs",
+      "David Beckham",
+      "Dwight Yorke",
+      "Paul Scholes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "David Beckham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Which Arsenal goalkeeper did Ryan Giggs beat with his 1999 semi-final wonder goal?",
+    "options": [
+      "Alex Manninger",
+      "David Seaman",
+      "John Lukic",
+      "Jens Lehmann"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ryan Giggs",
+      "David Seaman",
+      "1999 FA Cup semi-final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 3,
+    "question": "Which United captain was injured in the first 10 minutes of the 1999 FA Cup final?",
+    "options": [
+      "Roy Keane",
+      "Gary Neville",
+      "Peter Schmeichel",
+      "Jaap Stam"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 FA Cup final",
+      "Roy Keane"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which award did David Beckham win for 1998–99?",
+    "options": [
+      "FIFA World Player of the Year",
+      "Ballon d'Or",
+      "UEFA Club Footballer of the Year",
+      "PFA Players' Player of the Year"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "David Beckham",
+      "UEFA Club Footballer of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Who beat David Beckham to the 1999 Ballon d'Or?",
+    "options": [
+      "Andriy Shevchenko",
+      "Luís Figo",
+      "Zinedine Zidane",
+      "Rivaldo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ballon d'Or",
+      "Rivaldo",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "The freedom of which city was Alex Ferguson given after the Treble?",
+    "options": [
+      "Edinburgh",
+      "Aberdeen",
+      "Glasgow",
+      "Manchester"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alex Ferguson",
+      "Freedom of Glasgow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "At what time into injury time did Teddy Sheringham score in the 1999 final?",
+    "options": [
+      "10 seconds",
+      "1 minute 20 seconds",
+      "2 minutes 17 seconds",
+      "36 seconds"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Teddy Sheringham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Bayern defender deflected Solskjær's cross for the corner that led to the 1999 winner?",
+    "options": [
+      "Thomas Linke",
+      "Markus Babbel",
+      "Michael Tarnat",
+      "Samuel Kuffour"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Samuel Kuffour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Bayern player deflected Gary Neville's cross for the corner that led to the 1999 equaliser?",
+    "options": [
+      "Jens Jeremies",
+      "Thorsten Fink",
+      "Stefan Effenberg",
+      "Lothar Matthäus"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Stefan Effenberg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Bayern sweeper had been substituted with 10 minutes left of the 1999 final?",
+    "options": [
+      "Thomas Helmer",
+      "Thomas Linke",
+      "Markus Babbel",
+      "Lothar Matthäus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Lothar Matthäus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Bayern midfielder was given the job of man-marking David Beckham in the 1999 final?",
+    "options": [
+      "Thorsten Fink",
+      "Stefan Effenberg",
+      "Mehmet Scholl",
+      "Jens Jeremies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Jens Jeremies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which two Bayern players missed the 1999 final with knee injuries?",
+    "options": [
+      "Thomas Strunz and Élber",
+      "Bixente Lizarazu and Élber",
+      "Bixente Lizarazu and Mehmet Scholl",
+      "Oliver Kahn and Élber"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Bixente Lizarazu",
+      "Élber"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "How many Englishmen were in United's starting team for the 1999 Champions League final?",
+    "options": [
+      "Six",
+      "Five",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which hotel did United stay in Sitges before the 1999 final?",
+    "options": [
+      "Hotel Majestic",
+      "Le Méridien",
+      "Meliá Gran",
+      "Hotel Arts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Sitges"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Norwegian defender missed the 1999 Champions League final through injury?",
+    "options": [
+      "Stig Inge Bjørnebye",
+      "Henning Berg",
+      "Erik Nevland",
+      "Ronny Johnsen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1999 Champions League final",
+      "Henning Berg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which United midfielder was an unused substitute in the 1999 Champions League final?",
+    "options": [
+      "Jordi Cruyff",
+      "Ben Thornley",
+      "Jonathan Greening",
+      "Nicky Butt"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Jonathan Greening"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which German club did Bayern beat in the 1999 Champions League quarter-final?",
+    "options": [
+      "Bayer Leverkusen",
+      "Hertha Berlin",
+      "Borussia Dortmund",
+      "Kaiserslautern"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League",
+      "Kaiserslautern"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 1999 Intercontinental Cup played?",
+    "options": [
+      "30 November 1999",
+      "14 December 1999",
+      "1 December 1999",
+      "28 November 1999"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Intercontinental Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 2008 Champions League final played?",
+    "options": [
+      "21 May 2008",
+      "14 May 2008",
+      "28 May 2008",
+      "24 May 2008"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2008 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which minute did Cristiano Ronaldo score in the 2008 Champions League final?",
+    "options": [
+      "39th",
+      "26th",
+      "12th",
+      "44th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Champions League final",
+      "Cristiano Ronaldo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which kick of the shoot-out did Edwin van der Sar save from Nicolas Anelka in 2008?",
+    "options": [
+      "Chelsea's fifth",
+      "Chelsea's sixth",
+      "Chelsea's seventh",
+      "Chelsea's eighth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Champions League final",
+      "Nicolas Anelka"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 2008 Club World Cup final played?",
+    "options": [
+      "21 December 2008",
+      "18 December 2008",
+      "14 December 2008",
+      "28 December 2008"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2008 Club World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which stadium was the 2008 Club World Cup final played?",
+    "options": [
+      "Toyota Stadium",
+      "Nagai Stadium",
+      "National Stadium Tokyo",
+      "International Stadium Yokohama"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Club World Cup",
+      "Yokohama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "What happened to United early in the second half of the 2008 Club World Cup final?",
+    "options": [
+      "They conceded a penalty",
+      "Their goalkeeper was injured",
+      "The floodlights failed",
+      "They went down to ten men"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2008 Club World Cup",
+      "red card"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "What prize money did United receive as runners-up in the 2009 Champions League final?",
+    "options": [
+      "€7 million",
+      "€4 million",
+      "€9 million",
+      "€2 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2009 Champions League final",
+      "prize money"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 2011 Champions League final played?",
+    "options": [
+      "1 June 2011",
+      "28 May 2011",
+      "21 May 2011",
+      "25 May 2011"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2011 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 2017 Europa League final played?",
+    "options": [
+      "31 May 2017",
+      "17 May 2017",
+      "27 May 2017",
+      "24 May 2017"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2017 Europa League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Ajax defender deflected Paul Pogba's shot in the 2017 Europa League final?",
+    "options": [
+      "Matthijs de Ligt",
+      "Nick Viergever",
+      "Davinson Sánchez",
+      "Joël Veltman"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2017 Europa League final",
+      "Davinson Sánchez"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which United defender knocked the ball down for Mkhitaryan's goal in the 2017 Europa League final?",
+    "options": [
+      "Eric Bailly",
+      "Chris Smalling",
+      "Daley Blind",
+      "Marcos Rojo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2017 Europa League final",
+      "Chris Smalling"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which city was originally due to host the 2021 Europa League final?",
+    "options": [
+      "Seville",
+      "Cologne",
+      "Baku",
+      "Budapest"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2021 Europa League final",
+      "Seville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which player's shot deflected to Edinson Cavani for his goal in the 2021 Europa League final?",
+    "options": [
+      "Bruno Fernandes",
+      "Paul Pogba",
+      "Mason Greenwood",
+      "Marcus Rashford"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2021 Europa League final",
+      "Marcus Rashford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "On what date was the 2025 Europa League final played?",
+    "options": [
+      "14 May 2025",
+      "28 May 2025",
+      "21 May 2025",
+      "31 May 2025"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2025 Europa League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which Tottenham goalkeeper kept a clean sheet against United in the 2025 Europa League final?",
+    "options": [
+      "Fraser Forster",
+      "Antonín Kinský",
+      "Hugo Lloris",
+      "Guglielmo Vicario"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2025 Europa League final",
+      "Guglielmo Vicario"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which minute did Tottenham score in the 2025 Europa League final?",
+    "options": [
+      "29th",
+      "67th",
+      "15th",
+      "42nd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2025 Europa League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club did Mark Hughes go on loan to while at Barcelona?",
+    "options": [
+      "Chelsea",
+      "Real Madrid",
+      "Bayern Munich",
+      "Everton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark Hughes",
+      "Bayern Munich"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which round were holders United knocked out of the 1991–92 Cup Winners' Cup?",
+    "options": [
+      "First round",
+      "Semi-final",
+      "Second round",
+      "Quarter-final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1991–92 Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which club did United beat on 26 December 1998 to start a 33-game unbeaten run?",
+    "options": [
+      "Chelsea",
+      "Middlesbrough",
+      "Leicester City",
+      "Nottingham Forest"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Treble",
+      "unbeaten run",
+      "Nottingham Forest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Who scored Wimbledon's goal in a 1–1 draw with United in April 1999?",
+    "options": [
+      "Carl Cort",
+      "Marcus Gayle",
+      "Jason Euell",
+      "Efan Ekoku"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wimbledon",
+      "Jason Euell",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Against which club did Arsenal score six in April 1999 to go top of the table?",
+    "options": [
+      "Sheffield Wednesday",
+      "Southampton",
+      "Wimbledon",
+      "Middlesbrough"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998–99",
+      "Arsenal",
+      "Middlesbrough"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Whose late winner for Leeds against Arsenal in May 1999 helped United win the title?",
+    "options": [
+      "Alan Smith",
+      "Harry Kewell",
+      "Jimmy Floyd Hasselbaink",
+      "Lee Bowyer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1998–99",
+      "Jimmy Floyd Hasselbaink"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Who scored for Middlesbrough in the 1999 FA Cup third round against United?",
+    "options": [
+      "Andy Townsend",
+      "Hamilton Ricard",
+      "Brian Deane",
+      "Paul Gascoigne"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 FA Cup",
+      "Andy Townsend"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Which two players were sent off in the 1999 FA Cup quarter-final at Old Trafford?",
+    "options": [
+      "Jaap Stam and Gianfranco Zola",
+      "Roy Keane and Dennis Wise",
+      "Paul Scholes and Dennis Wise",
+      "Paul Scholes and Roberto Di Matteo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup",
+      "Paul Scholes",
+      "Roberto Di Matteo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Which Arsenal player was sent off in the first 1999 FA Cup semi-final, a 0–0 draw?",
+    "options": [
+      "Martin Keown",
+      "Patrick Vieira",
+      "Emmanuel Petit",
+      "Nelson Vivas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Nelson Vivas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Which Arsenal player had a goal ruled out for offside in the 1999 FA Cup semi-final replay?",
+    "options": [
+      "Marc Overmars",
+      "Freddie Ljungberg",
+      "Nicolas Anelka",
+      "Dennis Bergkamp"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Nicolas Anelka"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Who conceded the late penalty in the 1999 FA Cup semi-final replay, fouling Ray Parlour?",
+    "options": [
+      "Phil Neville",
+      "Gary Neville",
+      "Jaap Stam",
+      "Denis Irwin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 FA Cup semi-final",
+      "Phil Neville",
+      "Ray Parlour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "fa-cup",
+    "difficulty": 4,
+    "question": "Whose loose pass did Ryan Giggs pick up before his 1999 FA Cup semi-final wonder goal?",
+    "options": [
+      "Ray Parlour",
+      "Patrick Vieira",
+      "Lee Dixon",
+      "Emmanuel Petit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ryan Giggs",
+      "Patrick Vieira",
+      "1999 FA Cup semi-final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "ownership",
+    "difficulty": 4,
+    "question": "Which body blocked BSkyB's takeover of United in March 1999?",
+    "options": [
+      "The Monopolies and Mergers Commission",
+      "The Premier League",
+      "The Football Association",
+      "The European Commission"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "BSkyB",
+      "Monopolies and Mergers Commission"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Bayern Munich defender started on the left flank in the 1999 final in place of Lizarazu?",
+    "options": [
+      "Markus Babbel",
+      "Thomas Linke",
+      "Michael Tarnat",
+      "Thomas Strunz"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Michael Tarnat"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Bayern club captain had to settle for a place on the bench in the 1999 final?",
+    "options": [
+      "Lothar Matthäus",
+      "Oliver Kahn",
+      "Thomas Helmer",
+      "Thomas Strunz"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1999 Champions League final",
+      "Thomas Helmer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Ghana international was the only non-German in Bayern's 1999 final team?",
+    "options": [
+      "Tony Yeboah",
+      "Otto Addo",
+      "Hans Sarpei",
+      "Samuel Kuffour"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 Champions League final",
+      "Samuel Kuffour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "With how many seconds of injury time left did Solskjær score the 1999 winner?",
+    "options": [
+      "43",
+      "70",
+      "15",
+      "90"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final",
+      "Ole Gunnar Solskjær"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "In which European Cup final had Lothar Matthäus lost to two late Porto goals?",
+    "options": [
+      "1983",
+      "1987",
+      "1982",
+      "1991"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lothar Matthäus",
+      "1987 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "How many UK and Ireland TV viewers watched the 2008 Champions League final?",
+    "options": [
+      "More than 25 million",
+      "About 12 million",
+      "More than 17.5 million",
+      "About 9 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2008 Champions League final",
+      "TV audience"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which other Champions League finals before 2008 had two clubs from the same country?",
+    "options": [
+      "2000 and 2005",
+      "2000 and 2003",
+      "1998 and 2001",
+      "1996 and 2003"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Champions League final",
+      "all-English final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "The 2008 Champions League final marked the centenary of which United achievement?",
+    "options": [
+      "Their first league title",
+      "Their first FA Cup",
+      "Their move to Old Trafford",
+      "Their name change"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2008 Champions League final",
+      "1908"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which club were the last title holders before United in 2009 to reach the following final?",
+    "options": [
+      "AC Milan",
+      "Bayern Munich",
+      "Ajax",
+      "Juventus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2009 Champions League final",
+      "Juventus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "In which three earlier years had Rome's Stadio Olimpico hosted a European Cup final before 2009?",
+    "options": [
+      "1977, 1984 and 1996",
+      "1977, 1987 and 1996",
+      "1984, 1990 and 2001",
+      "1980, 1990 and 1996"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stadio Olimpico",
+      "2009 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "At what time did the 2011 Champions League final kick off?",
+    "options": [
+      "20:45 BST",
+      "20:00 BST",
+      "19:30 BST",
+      "19:45 BST"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2011 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Villarreal midfielder took the free kick for Gerard Moreno's goal in the 2021 Europa League final?",
+    "options": [
+      "Moi Gómez",
+      "Dani Parejo",
+      "Manu Trigueros",
+      "Étienne Capoue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2021 Europa League final",
+      "Dani Parejo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "What was the capacity of the Stadion Gdańsk for the 2021 Europa League final?",
+    "options": [
+      "48,500",
+      "41,620",
+      "33,000",
+      "55,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2021 Europa League final",
+      "Stadion Gdańsk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Tottenham player crossed for Brennan Johnson's goal in the 2025 Europa League final?",
+    "options": [
+      "Richarlison",
+      "Lucas Bergvall",
+      "Pape Matar Sarr",
+      "Dejan Kulusevski"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2025 Europa League final",
+      "Pape Matar Sarr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "What did a Spanish newspaper say United came dressed as in the 1991 Cup Winners' Cup final?",
+    "options": [
+      "In black, like undertakers",
+      "In blue, like sailors",
+      "In white, like angels",
+      "In red, like devils"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1991 Cup Winners' Cup final",
+      "kit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "league",
+    "difficulty": 5,
+    "question": "Which two clubs did United play in the league in March 1999, winning both?",
+    "options": [
+      "Newcastle and Everton",
+      "Leeds and Sheffield Wednesday",
+      "Everton and Coventry",
+      "Newcastle and Wimbledon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998–99",
+      "Newcastle United",
+      "Everton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "league",
+    "difficulty": 5,
+    "question": "Whose challenge on Jesper Blomqvist gave United a penalty at Anfield in May 1999?",
+    "options": [
+      "Dominic Matteo",
+      "Steve Harkness",
+      "Paul Ince",
+      "Jamie Carragher"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jamie Carragher",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "league",
+    "difficulty": 5,
+    "question": "Which Liverpool player scored a controversial penalty at Anfield in May 1999 against United?",
+    "options": [
+      "Patrik Berger",
+      "Jamie Redknapp",
+      "Michael Owen",
+      "Robbie Fowler"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jamie Redknapp",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "fa-cup",
+    "difficulty": 5,
+    "question": "Which goalkeeper did Solskjær beat at his near post for the 1999 FA Cup winner against Liverpool?",
+    "options": [
+      "David James",
+      "Sander Westerveld",
+      "Jörg Stielike",
+      "Brad Friedel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "David James",
+      "1999 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "fa-cup",
+    "difficulty": 5,
+    "question": "On what date was the first 1999 FA Cup semi-final against Arsenal played?",
+    "options": [
+      "4 April 1999",
+      "14 April 1999",
+      "18 April 1999",
+      "11 April 1999"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1999 FA Cup semi-final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "fa-cup",
+    "difficulty": 5,
+    "question": "Whose goal was United's 100th of the 1998–99 season?",
+    "options": [
+      "Ole Gunnar Solskjær's",
+      "Andy Cole's",
+      "Teddy Sheringham's",
+      "Dwight Yorke's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dwight Yorke",
+      "1998–99"
+    ],
+    "source": "manual"
+  }
+]

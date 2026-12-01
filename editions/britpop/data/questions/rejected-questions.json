@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-11-29T23:59:49.642Z",
+  "questions": [
+    {
+      "id": "q_000007",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "cool-britannia",
+      "difficulty": 1,
+      "question": "Which flag became a prominent symbol of the Britpop movement?",
+      "options": [
+        "The Union Jack",
+        "The Saltire",
+        "The Red Ensign",
+        "The St George's Cross"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Union Jack",
+        "Britpop imagery"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:55:27.458Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:55:27.458Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Don't like the Union Jack"
+      }
+    }
+  ]
+}

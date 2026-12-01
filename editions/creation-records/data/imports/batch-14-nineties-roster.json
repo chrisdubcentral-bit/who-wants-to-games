@@ -1,0 +1,2200 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "creation-bands",
+    "difficulty": 1,
+    "question": "Which former Hüsker Dü frontman led Sugar, released on Creation in the UK?",
+    "options": [
+      "Frank Black",
+      "Bob Mould",
+      "Grant Hart",
+      "J Mascis"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sugar",
+      "Bob Mould"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which Sugar album was NME's Album of the Year in 1992?",
+    "options": [
+      "File Under: Easy Listening",
+      "Workbook",
+      "Copper Blue",
+      "Beaster"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Copper Blue",
+      "NME",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which band did Gem Archer front before joining Oasis?",
+    "options": [
+      "Hurricane No. 1",
+      "Heavy Stereo",
+      "18 Wheeler",
+      "Arnold"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gem Archer",
+      "Heavy Stereo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which band did Andy Bell form on Creation after Ride?",
+    "options": [
+      "Arnold",
+      "Heavy Stereo",
+      "Hurricane No. 1",
+      "Adorable"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Bell",
+      "Hurricane No. 1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which Scottish band were headlining King Tut's the night Oasis were discovered?",
+    "options": [
+      "Astrid",
+      "Teenage Fanclub",
+      "18 Wheeler",
+      "BMX Bandits"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "18 Wheeler",
+      "King Tut's",
+      "1993"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "McGee called which band the second best band in Britain, after Oasis?",
+    "options": [
+      "Adorable",
+      "Arnold",
+      "3 Colours Red",
+      "Heavy Stereo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "3 Colours Red",
+      "Alan McGee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Kurt Cobain said if he could be in any other band, it would be which Scottish band?",
+    "options": [
+      "Teenage Fanclub",
+      "BMX Bandits",
+      "The Pastels",
+      "The Vaselines"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "BMX Bandits",
+      "Kurt Cobain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which Dexys Midnight Runners frontman released the covers album My Beauty in 1999?",
+    "options": [
+      "Terry Hall",
+      "Pete Wylie",
+      "Kevin Rowland",
+      "Paul Weller"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kevin Rowland",
+      "My Beauty",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "myths-stories",
+    "difficulty": 2,
+    "question": "What was Kevin Rowland wearing on the cover of My Beauty?",
+    "options": [
+      "A full suit of armour",
+      "A dress and lingerie",
+      "Nothing at all",
+      "A sailor suit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kevin Rowland",
+      "My Beauty",
+      "cover"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "creation-bands",
+    "difficulty": 2,
+    "question": "Which Swedish singer, married to Andy Bell, made two albums for Creation?",
+    "options": [
+      "Nina Persson",
+      "Idha",
+      "Lykke Li",
+      "Robyn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Idha",
+      "Andy Bell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "In which US city did Sugar form and play their first gig?",
+    "options": [
+      "Minneapolis",
+      "Seattle",
+      "Athens, Georgia",
+      "Chicago"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sugar",
+      "Athens"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Where did Sugar get their name?",
+    "options": [
+      "From a Rolling Stones song",
+      "From a sugar packet in a Waffle House",
+      "From a sweet shop sign",
+      "From a film title"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sugar",
+      "name",
+      "Waffle House"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which US label released Sugar's records while Creation handled the UK?",
+    "options": [
+      "Rykodisc",
+      "SST",
+      "Matador",
+      "Sub Pop"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sugar",
+      "Rykodisc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Heavy Stereo's only album, released in 1996?",
+    "options": [
+      "The Barn Tapes",
+      "Déjà Voodoo",
+      "Hillside",
+      "Pure"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heavy Stereo",
+      "Déjà Voodoo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Heavy Stereo were mainly influenced by which 1970s style?",
+    "options": [
+      "Punk",
+      "Glam rock",
+      "Prog rock",
+      "Disco"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heavy Stereo",
+      "glam rock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Hurricane No. 1 single reached No. 19 in a Paul Oakenfold remix?",
+    "options": [
+      "Only the Strongest Will Survive",
+      "Chain Reaction",
+      "Just Another Illusion",
+      "Step into My World"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hurricane No. 1",
+      "Step into My World"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Hurricane No. 1's second album, from 1999?",
+    "options": [
+      "Step into My World",
+      "Melody Inn",
+      "Hillside",
+      "Only the Strongest Will Survive"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hurricane No. 1",
+      "Only the Strongest Will Survive"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "In which city were Adorable formed in 1990?",
+    "options": [
+      "Coventry",
+      "Birmingham",
+      "Leicester",
+      "Nottingham"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Adorable",
+      "Coventry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Adorable debut single was NME Single of the Week and topped the indie chart?",
+    "options": [
+      "Sunshine Smile",
+      "Sistine Chapel Ceiling",
+      "I'll Be Your Saint",
+      "Homeboy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Adorable",
+      "Sunshine Smile"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Adorable's 1993 debut album?",
+    "options": [
+      "Sunshine Smile",
+      "Melody Inn",
+      "Against Perfection",
+      "Fake"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Adorable",
+      "Against Perfection",
+      "1993"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "What was Adorable's album Against Perfection originally going to be called?",
+    "options": [
+      "Against Everything",
+      "Against Sony",
+      "Against Creation",
+      "Against McGee"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Adorable",
+      "Against Creation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Medicine were the first band from which country to sign to Creation?",
+    "options": [
+      "Australia",
+      "Canada",
+      "The United States",
+      "Japan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Medicine",
+      "first American band"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "In which 1994 film did Medicine make a cameo, playing Time Baby II?",
+    "options": [
+      "Natural Born Killers",
+      "The Crow",
+      "Reality Bites",
+      "Pulp Fiction"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Medicine",
+      "The Crow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Velvet Crush came from which US state?",
+    "options": [
+      "California",
+      "New York",
+      "Rhode Island",
+      "Ohio"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Velvet Crush",
+      "Providence",
+      "Rhode Island"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Teenage Fanclub song did Velvet Crush cover?",
+    "options": [
+      "The Concept",
+      "Radio",
+      "Star Sign",
+      "Everything Flows"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Velvet Crush",
+      "Everything Flows"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Who produced Velvet Crush's debut In the Presence of Greatness?",
+    "options": [
+      "Mitch Easter",
+      "Don Fleming",
+      "Bob Mould",
+      "Matthew Sweet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Velvet Crush",
+      "Matthew Sweet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Eugenius were led by Eugene Kelly, formerly of which band?",
+    "options": [
+      "BMX Bandits",
+      "The Vaselines",
+      "The Pastels",
+      "Teenage Fanclub"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Eugenius",
+      "Eugene Kelly",
+      "The Vaselines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What were Eugenius called before changing their name?",
+    "options": [
+      "The Vaselines",
+      "Superman",
+      "Eugene Kelly Band",
+      "Captain America"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Eugenius",
+      "Captain America"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which band invited Eugenius to open for them on their 1991 European tour?",
+    "options": [
+      "Mudhoney",
+      "Pearl Jam",
+      "Nirvana",
+      "Sonic Youth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Eugenius",
+      "Nirvana",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "In which Lanarkshire town were BMX Bandits formed in 1985?",
+    "options": [
+      "Wishaw",
+      "Bellshill",
+      "Motherwell",
+      "Hamilton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "BMX Bandits",
+      "Bellshill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Who is the songwriter and lead singer of BMX Bandits?",
+    "options": [
+      "Sean Dickson",
+      "Duglas T. Stewart",
+      "Eugene Kelly",
+      "Norman Blake"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "BMX Bandits",
+      "Duglas T. Stewart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Oasis played their first UK tour dates supporting which band, as a favour to McGee?",
+    "options": [
+      "Teenage Fanclub",
+      "Ride",
+      "BMX Bandits",
+      "18 Wheeler"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "BMX Bandits",
+      "Oasis",
+      "first tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was 18 Wheeler's first album on Creation, from 1994?",
+    "options": [
+      "Hillside",
+      "Twin Action",
+      "Formanka",
+      "Year Zero"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "18 Wheeler",
+      "Twin Action",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which 18 Wheeler single gave them their only UK top 75 hit?",
+    "options": [
+      "Stay",
+      "Crabs",
+      "Steel Guitar",
+      "Kum Back"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "18 Wheeler",
+      "Stay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "On what date did McGee discover Oasis at King Tut's, according to the 18 Wheeler article?",
+    "options": [
+      "14 August 1993",
+      "1 April 1993",
+      "31 December 1992",
+      "31 May 1993"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "King Tut's",
+      "31 May 1993"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "How did 3 Colours Red choose their name?",
+    "options": [
+      "Asking their mums",
+      "Rolling dice",
+      "Sticking a pin in Time Out magazine",
+      "From a football chant"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "3 Colours Red",
+      "name",
+      "Time Out"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was 3 Colours Red's first album on Creation, in 1997?",
+    "options": [
+      "Pure",
+      "The Barn Tapes",
+      "Hillside",
+      "Revolt"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "3 Colours Red",
+      "Pure",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Creation band were named after their bassist's dog?",
+    "options": [
+      "Medicine",
+      "Ruby",
+      "Arnold",
+      "Shampoo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Arnold",
+      "dog"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Arnold's first album, recorded in a barn in Kent?",
+    "options": [
+      "Hillside",
+      "Bahama",
+      "The Barn Tapes",
+      "Déjà Voodoo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Arnold",
+      "The Barn Tapes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What were Idha's two albums on Creation?",
+    "options": [
+      "Hillside and Bahama",
+      "Twin Action and Formanka",
+      "Melody Inn and Troublemaker",
+      "Pure and Revolt"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Idha",
+      "Melody Inn",
+      "Troublemaker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which band did Ed Ball revive on Creation in 1992, twelve years after they last recorded?",
+    "options": [
+      "The Times",
+      "Teenage Filmstars",
+      "'O' Level",
+      "Love Corporation"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Teenage Filmstars",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was The Lilac Time's only release on Creation, in 1990?",
+    "options": [
+      "Paradise Circus",
+      "Astronauts",
+      "And Love for All",
+      "Lilac6"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Lilac Time",
+      "Astronauts",
+      "1990"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Nick Drake song gave The Lilac Time their name?",
+    "options": [
+      "Northern Sky",
+      "Fruit Tree",
+      "Pink Moon",
+      "River Man"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Lilac Time",
+      "River Man",
+      "Nick Drake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which Creation synthpop band featured Kate Holmes, McGee's wife?",
+    "options": [
+      "Technique",
+      "Shampoo",
+      "Client",
+      "Saint Etienne"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Technique",
+      "Kate Holmes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which New Order album gave the band Technique its name?",
+    "options": [
+      "Brotherhood",
+      "Technique",
+      "Low-Life",
+      "Power, Corruption & Lies"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Technique",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "What happened to Technique's album Pop Philosophy when McGee closed Creation?",
+    "options": [
+      "It came out on Sony",
+      "It was never officially released",
+      "It went to number one",
+      "It was released free"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Technique",
+      "Pop Philosophy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Fluke's first album, released on Creation?",
+    "options": [
+      "Risotto",
+      "Oto",
+      "The Techno Rose of Blighty",
+      "Six Wheels on My Wagon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fluke",
+      "The Techno Rose of Blighty"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Dreadzone were formed by an ex-drummer of which band?",
+    "options": [
+      "Big Audio Dynamite",
+      "Public Image Ltd",
+      "The Stranglers",
+      "The Clash"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dreadzone",
+      "Big Audio Dynamite"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which festival stage did Dreadzone open in June 1994?",
+    "options": [
+      "The NME Stage at Glastonbury",
+      "The Pyramid Stage at Glastonbury",
+      "T in the Park main stage",
+      "The main stage at Reading"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dreadzone",
+      "Glastonbury",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Dreadzone's first album, released on Creation?",
+    "options": [
+      "Sound",
+      "360°",
+      "Second Light",
+      "Biological Radio"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dreadzone",
+      "360"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which song by The Creation was one of the first rock songs played with a bowed guitar?",
+    "options": [
+      "Biff Bang Pow",
+      "How Does It Feel to Feel",
+      "Making Time",
+      "Painter Man"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Creation",
+      "Making Time",
+      "bowed guitar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which disco group took The Creation's Painter Man to No. 10 in 1979?",
+    "options": [
+      "Boney M",
+      "The Village People",
+      "Odyssey",
+      "Chic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Painter Man",
+      "Boney M"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "In which year were The Creation, the band who gave the label its name, formed?",
+    "options": [
+      "1966",
+      "1962",
+      "1970",
+      "1974"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Creation",
+      "1966"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which singer-songwriter's demo reached McGee via her then boyfriend Pete Astor?",
+    "options": [
+      "Denise Johnson",
+      "Heidi Berry",
+      "Idha",
+      "Brenda Kahn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heidi Berry",
+      "Pete Astor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "What was Heidi Berry's 1987 mini-album on Creation?",
+    "options": [
+      "Below the Waves",
+      "Love",
+      "Firefly",
+      "Miracle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heidi Berry",
+      "Firefly",
+      "1987"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "Which label did Heidi Berry move to after Creation?",
+    "options": [
+      "Factory",
+      "Rough Trade",
+      "Mute",
+      "4AD"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Heidi Berry",
+      "4AD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 3,
+    "question": "In which city were Blow-Up formed in 1986?",
+    "options": [
+      "Bristol",
+      "Leeds",
+      "Oxford",
+      "Brighton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Blow-Up",
+      "Brighton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Who were the bassist and drummer in Sugar with Bob Mould?",
+    "options": [
+      "David Barbe and Malcolm Travis",
+      "Grant Hart and Greg Norton",
+      "Lou Barlow and Murph",
+      "Mike Watt and George Hurley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sugar",
+      "David Barbe",
+      "Malcolm Travis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which two Copper Blue singles got heavy MTV airplay?",
+    "options": [
+      "Changes and Hoover Dam",
+      "A Good Idea and The Act We Act",
+      "Your Favorite Thing and Believe What You're Saying",
+      "If I Can't Change Your Mind and Helpless"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Copper Blue",
+      "If I Can't Change Your Mind"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "In which year did Sugar reform after thirty years?",
+    "options": [
+      "2020",
+      "2015",
+      "2010",
+      "2025"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sugar",
+      "reunion",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Where did Heavy Stereo's Déjà Voodoo peak in the UK chart?",
+    "options": [
+      "46",
+      "76",
+      "26",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Déjà Voodoo",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Jam song did Heavy Stereo cover for the tribute album Fire & Skill?",
+    "options": [
+      "The Gift",
+      "Going Underground",
+      "Start!",
+      "In the City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Heavy Stereo",
+      "The Gift",
+      "The Jam"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Hurricane No. 1 single first reached No. 29 in 1997?",
+    "options": [
+      "Rising Sign",
+      "Chain Reaction",
+      "Step into My World",
+      "Just Another Illusion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hurricane No. 1",
+      "Step into My World",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which band did Adorable support on tour before releasing Sunshine Smile?",
+    "options": [
+      "Ride",
+      "Slowdive",
+      "Lush",
+      "Curve"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Adorable",
+      "Curve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "What was Adorable's second album?",
+    "options": [
+      "Fake",
+      "Kangaroo Court",
+      "Vendetta",
+      "Against Perfection"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Adorable",
+      "Fake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Where were Adorable told they'd been dropped by Creation, before a gig in 1994?",
+    "options": [
+      "Colchester",
+      "Cambridge",
+      "Brussels",
+      "Coventry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Adorable",
+      "Colchester",
+      "dropped"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "What was Adorable called before changing their name in 1990?",
+    "options": [
+      "The Coventry Kids",
+      "Polak",
+      "The Candy Thieves",
+      "The Sweet Things"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Adorable",
+      "The Candy Thieves"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Cocteau Twins singer featured on Medicine's Time Baby III?",
+    "options": [
+      "Bilinda Butcher",
+      "Hope Sandoval",
+      "Elizabeth Fraser",
+      "Harriet Wheeler"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Medicine",
+      "Time Baby III",
+      "Elizabeth Fraser"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Who formed Medicine in Los Angeles in 1990?",
+    "options": [
+      "Annette Zilinskas",
+      "Beth Thompson",
+      "Brad Laner",
+      "Jim Goodall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Medicine",
+      "Brad Laner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Velvet Crush album, produced by Mitch Easter, came out on Creation in 1994?",
+    "options": [
+      "Teenage Symphonies to God",
+      "In the Presence of Greatness",
+      "Heavy Changes",
+      "Free Expression"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Velvet Crush",
+      "Teenage Symphonies to God"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Eugenius album came out on Creation in 1994?",
+    "options": [
+      "Oomalama",
+      "Mary Queen of Scots",
+      "Caesar's Vein",
+      "Easter Bunny"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Eugenius",
+      "Mary Queen of Scots"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "What was the 2011 documentary about BMX Bandits called?",
+    "options": [
+      "Bellshill Bound",
+      "Totally Groovy",
+      "Serious Drugs",
+      "Disco Girl"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "BMX Bandits",
+      "Serious Drugs",
+      "documentary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Creation sub-label released Earl Brutus singles?",
+    "options": [
+      "Ball Product",
+      "August Records",
+      "Infonet",
+      "Icerink"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Earl Brutus",
+      "Icerink"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "What was 18 Wheeler's third album, more experimental and sample-based?",
+    "options": [
+      "Year Zero",
+      "Stay",
+      "Twin Action",
+      "Formanka"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "18 Wheeler",
+      "Year Zero",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which 3 Colours Red single caused controversy over lyrics about ecstasy?",
+    "options": [
+      "This Is My Hollywood",
+      "Sixty Mile Smile",
+      "Pure",
+      "Beautiful Day"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "3 Colours Red",
+      "Sixty Mile Smile"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which label released 3 Colours Red's first single, This Is My Hollywood?",
+    "options": [
+      "Heavenly",
+      "Wichita",
+      "Creation",
+      "Fierce Panda"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "3 Colours Red",
+      "Fierce Panda"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which former Small Faces keyboard player played on Idha's Melody Inn?",
+    "options": [
+      "Steve Marriott",
+      "Kenney Jones",
+      "Ronnie Lane",
+      "Ian McLagan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Idha",
+      "Melody Inn",
+      "Ian McLagan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "What was Arnold's second album, much praised by critics, released in July 1998?",
+    "options": [
+      "Hillside",
+      "The Barn Tapes",
+      "Bahama",
+      "Dog Gone"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Arnold",
+      "Hillside",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which label did Arnold sign to after Creation closed?",
+    "options": [
+      "Poptones",
+      "Sour Mash",
+      "Big Brother",
+      "Heavenly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Arnold",
+      "Poptones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which experimental band, led by David Callahan, released their debut EP First on Creation?",
+    "options": [
+      "Laika",
+      "Stereolab",
+      "The Wolfhounds",
+      "Moonshake"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Moonshake",
+      "First EP"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which band was David Callahan in before Moonshake?",
+    "options": [
+      "The Telescopes",
+      "The Wolfhounds",
+      "The Pastels",
+      "The Membranes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Callahan",
+      "The Wolfhounds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Teenage Filmstars album, also known as Star, came out on Creation in 1992?",
+    "options": [
+      "Beat Torture",
+      "Rocket Charms",
+      "Buy Our Record, Support Our Sickness",
+      "Lift Off mit der Teenage Filmstars"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Teenage Filmstars",
+      "Star",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Who founded The Lilac Time with his brother Nick?",
+    "options": [
+      "Martin Duffy",
+      "Stephen Duffy",
+      "Lawrence",
+      "Michael Weston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Lilac Time",
+      "Stephen Duffy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which San Francisco band had their album Sometimes That's All We Have released by Creation?",
+    "options": [
+      "Medicine",
+      "Further",
+      "The Sneetches",
+      "Velvet Crush"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Sneetches",
+      "San Francisco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which two Technique singles came out on Creation in 1999?",
+    "options": [
+      "Sixty Mile Smile and Copper Girl",
+      "Pop Philosophy and Technique",
+      "Sun Is Shining and You & Me",
+      "Trouble and Delicious"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Technique",
+      "Sun Is Shining",
+      "You & Me"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which label did Fluke leave Creation for?",
+    "options": [
+      "Circa Records",
+      "Virgin",
+      "One Little Indian",
+      "Ninja Tune"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Fluke",
+      "Circa Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Dreadzone single gave them their first UK top 40 hit in 1996?",
+    "options": [
+      "Maximum",
+      "Captain Dread",
+      "Little Britain",
+      "Zion Youth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dreadzone",
+      "Little Britain",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which LA band's UK release of Grip Tape came out on Ed Ball's sub-label?",
+    "options": [
+      "The Sneetches",
+      "Further",
+      "Velvet Crush",
+      "Medicine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Further",
+      "Ball Product",
+      "Grip Tape"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which manager suggested the name change that gave The Creation their name?",
+    "options": [
+      "Andrew Loog Oldham",
+      "Shel Talmy",
+      "Kit Lambert",
+      "Tony Stratton Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Creation",
+      "Tony Stratton Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which member named The Creation after a reference in a book of Russian poetry?",
+    "options": [
+      "Kenny Pickett",
+      "Eddie Phillips",
+      "Bob Garner",
+      "Jack Jones"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Creation",
+      "Kenny Pickett",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Creation sub-label released Bandulu's first two albums?",
+    "options": [
+      "Infonet",
+      "Eruption",
+      "August Records",
+      "Icerink"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bandulu",
+      "Infonet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "How did Blow-Up come to sign to Creation?",
+    "options": [
+      "Bobby Gillespie recommended them",
+      "McGee signed them at their first gig",
+      "They won a competition",
+      "They sent a demo to the NME"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Blow-Up",
+      "Alan McGee",
+      "first gig"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "creation-bands",
+    "difficulty": 4,
+    "question": "Which Blow-Up single was named after Brighton's bus station?",
+    "options": [
+      "Seaside Town",
+      "Brighton Rock",
+      "Good for Me",
+      "Pool Valley"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Blow-Up",
+      "Pool Valley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Where did Sugar play their first concert in February 1992?",
+    "options": [
+      "The 40 Watt Club",
+      "CBGB",
+      "The 9:30 Club",
+      "First Avenue"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sugar",
+      "40 Watt Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which Hurricane No. 1 singer fronted the band's 2014 return?",
+    "options": [
+      "Alex Lowe",
+      "Andy Bell",
+      "Gareth Farmer",
+      "Will Pepper"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hurricane No. 1",
+      "Alex Lowe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "At which Coventry club did Adorable play their first gig, the night the Gulf War began?",
+    "options": [
+      "The Colosseum",
+      "The Tin Angel",
+      "The General Wolfe",
+      "The Tic Toc club"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Adorable",
+      "Tic Toc club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which band did Adorable's Pete Fijalkowski form afterwards, on One Little Indian?",
+    "options": [
+      "Beachbuggy",
+      "Polak",
+      "Pete Fij",
+      "The Zephyrs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Adorable",
+      "Polak"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which original Bangles member was briefly Medicine's singer?",
+    "options": [
+      "Michael Steele",
+      "Susanna Hoffs",
+      "Debbi Peterson",
+      "Annette Zilinskas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Medicine",
+      "Annette Zilinskas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "On what date was 18 Wheeler's Twin Action released?",
+    "options": [
+      "25 July 1994",
+      "22 May 1995",
+      "31 May 1993",
+      "10 March 1997"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "18 Wheeler",
+      "Twin Action"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which label did 18 Wheeler's Alan Hake co-found after the band?",
+    "options": [
+      "Rock Action",
+      "Chemikal Underground",
+      "Must Destroy",
+      "Fierce Panda"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alan Hake",
+      "Must Destroy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which band was 3 Colours Red's Ben Harding a founder member of?",
+    "options": [
+      "The Wildhearts",
+      "Diamond Head",
+      "Senseless Things",
+      "Skyclad"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "3 Colours Red",
+      "Ben Harding",
+      "Senseless Things"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "What job has Idha done since 2009, after retiring from music?",
+    "options": [
+      "Structural engineer",
+      "Primary teacher",
+      "Radio presenter",
+      "Architect's model maker"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Idha",
+      "structural engineer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "What was Arnold's band called before their singer died?",
+    "options": [
+      "Porch",
+      "The Barn",
+      "Little Massive",
+      "Patio"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Arnold",
+      "Patio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which Arnold song from Bahama was used in When Brendan Met Trudy?",
+    "options": [
+      "Tiny Car",
+      "Hillside",
+      "Twist",
+      "Fleas Don't Fly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Arnold",
+      "Tiny Car"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which Fluke white label from 1990 sampled Joni Mitchell?",
+    "options": [
+      "Thumper!",
+      "Island Life",
+      "The Bells",
+      "Joni/Taxi"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fluke",
+      "Joni/Taxi"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "What chart position did Technique's You & Me reach in August 1999?",
+    "options": [
+      "96",
+      "6",
+      "16",
+      "56"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Technique",
+      "You & Me"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which producer, a former Killing Joke member, owned the studio where Technique's members met?",
+    "options": [
+      "Geordie Walker",
+      "Youth",
+      "Jaz Coleman",
+      "Paul Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Technique",
+      "Youth",
+      "Butterfly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "creation-bands",
+    "difficulty": 5,
+    "question": "Which Creation-era Heidi Berry album came out in 1989?",
+    "options": [
+      "Firefly",
+      "Below the Waves",
+      "Love",
+      "Miracle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heidi Berry",
+      "Below the Waves",
+      "1989"
+    ],
+    "source": "manual"
+  }
+]

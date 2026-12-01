@@ -1,0 +1,1462 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club ended Celtic's run of nine titles in a row by winning the league in 1974–75?",
+    "options": [
+      "Aberdeen",
+      "Rangers",
+      "Hibernian",
+      "Dundee United"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "1974–75"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club regained the league title in 2021–22, a year after Rangers ended their run?",
+    "options": [
+      "Aberdeen",
+      "Celtic",
+      "Hibernian",
+      "Hearts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "2021–22"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In which season did Rangers win Scotland's first ever domestic treble?",
+    "options": [
+      "1948–49",
+      "1975–76",
+      "1963–64",
+      "1966–67"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "treble",
+      "1948–49"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club won the first league title after the Second World War, in 1946–47?",
+    "options": [
+      "Celtic",
+      "Hibernian",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "1946–47"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club won the league in 1986–87, Graeme Souness's first season as manager?",
+    "options": [
+      "Dundee United",
+      "Celtic",
+      "Aberdeen",
+      "Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "1986–87",
+      "Graeme Souness"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club won the league in 2011–12, the season Rangers went into administration?",
+    "options": [
+      "Hearts",
+      "Motherwell",
+      "Aberdeen",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "2011–12"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "How many league titles in a row did Rangers win from 2008–09 to 2010–11?",
+    "options": [
+      "Two",
+      "Five",
+      "Three",
+      "Four"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "2009–2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "How many league titles in a row did Celtic win from 2005–06 to 2007–08?",
+    "options": [
+      "Two",
+      "Five",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "2006–2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "How many league titles in a row did Celtic win from 1913–14 to 1916–17?",
+    "options": [
+      "Four",
+      "Six",
+      "Five",
+      "Three"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "1914–1917"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "How many league titles in a row did Rangers win from 1910–11 to 1912–13?",
+    "options": [
+      "Five",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "1911–1913"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which club won the league in 1953–54, completing a double?",
+    "options": [
+      "Hearts",
+      "Rangers",
+      "Celtic",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "1953–54"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which club won the league in 1938–39, the last full season before the war?",
+    "options": [
+      "Aberdeen",
+      "Hearts",
+      "Celtic",
+      "Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "1938–39"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which club won the league in 1935–36, breaking a Rangers run?",
+    "options": [
+      "Motherwell",
+      "Hearts",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "1935–36"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which club finished runners-up to Rangers in 1955–56?",
+    "options": [
+      "Hearts",
+      "Aberdeen",
+      "Hibernian",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Aberdeen",
+      "1955–56"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground were the 1892 and 1893 Scottish Cup Finals played?",
+    "options": [
+      "Cathkin Park",
+      "The first Ibrox Park",
+      "Celtic Park",
+      "Hampden Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1892",
+      "1893",
+      "Ibrox Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground were the 1903 Scottish Cup Final and its two replays played?",
+    "options": [
+      "Celtic Park",
+      "Cathkin Park",
+      "Ibrox Park",
+      "Hampden Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1903",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground were the 1910 Scottish Cup Final and its two replays played?",
+    "options": [
+      "Celtic Park",
+      "Ibrox Park",
+      "Dens Park",
+      "Hampden Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1910",
+      "Ibrox Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground did Falkirk beat Raith Rovers in the 1913 Scottish Cup Final?",
+    "options": [
+      "Celtic Park",
+      "Ibrox Park",
+      "Hampden Park",
+      "Tynecastle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1913",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground did Partick Thistle beat Rangers in the 1921 Scottish Cup Final?",
+    "options": [
+      "Hampden Park",
+      "Firhill",
+      "Celtic Park",
+      "Ibrox Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1921",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "At which ground did Airdrieonians beat Hibernian in the 1924 Scottish Cup Final?",
+    "options": [
+      "Tynecastle",
+      "Celtic Park",
+      "Ibrox Park",
+      "Hampden Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1924",
+      "Ibrox Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was the crowd for the 1928 Scottish Cup Final, Rangers 4–0 Celtic?",
+    "options": [
+      "118,115",
+      "78,115",
+      "138,115",
+      "98,115"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1928",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which club came north in 1989 to mark Buckie Thistle's centenary with a friendly?",
+    "options": [
+      "Inverness CT",
+      "Rangers",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buckie Thistle",
+      "Celtic",
+      "centenary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Pollok were formed in 1908 as an offshoot of which club?",
+    "options": [
+      "Queen's Park",
+      "Poloc Cricket Club",
+      "Third Lanark",
+      "Pollokshields Athletic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Pollok",
+      "Poloc Cricket Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which landowner gave Pollok their first ground, Haggs Park?",
+    "options": [
+      "Lord Inverclyde",
+      "Sir John Stirling Maxwell",
+      "William Weir",
+      "Sir Thomas Lipton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Pollok",
+      "Sir John Stirling Maxwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "A Christmas Eve 2019 fire at Clachnacuddin, which postponed a game, was caused by what?",
+    "options": [
+      "A floodlight",
+      "A tumble drier",
+      "A Christmas tree",
+      "Fireworks"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Clachnacuddin",
+      "fire",
+      "tumble drier"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was the record crowd at Clachnacuddin's Grant Street Park, for a 1948 Scottish Cup tie?",
+    "options": [
+      "About 25,000",
+      "About 3,000",
+      "About 15,000",
+      "About 9,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Clachnacuddin",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "What happened to Clachnacuddin's wooden grandstand in May 1988?",
+    "options": [
+      "It blew down",
+      "It collapsed",
+      "It was sold",
+      "It was destroyed by fire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Clachnacuddin",
+      "fire",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "At Wick Academy's first Scottish Qualifying Cup tie in 1911, who were admitted free?",
+    "options": [
+      "Fishermen",
+      "Boys",
+      "Soldiers",
+      "Ladies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wick Academy",
+      "1911"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Wick Academy's first Qualifying Cup tie in 1911 was a 4–0 win over which club?",
+    "options": [
+      "Clachnacuddin",
+      "Inverness Thistle",
+      "Elgin City",
+      "Caledonian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wick Academy",
+      "Inverness Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "Darvel lost the 1976 Scottish Junior Cup Final 3–0 to which club?",
+    "options": [
+      "Linlithgow Rose",
+      "Pollok",
+      "Auchinleck Talbot",
+      "Bo'ness United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Darvel",
+      "Bo'ness United",
+      "1976"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "How many times have Formartine United finished runners-up in the Highland League?",
+    "options": [
+      "Five",
+      "Never",
+      "Once",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Formartine United",
+      "runners-up"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Brora Rangers won their first Highland League title in 2013–14 with a 3–0 win against which club?",
+    "options": [
+      "Keith",
+      "Nairn County",
+      "Huntly",
+      "Turriff United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Brora Rangers",
+      "Keith",
+      "2013–14"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Fraserburgh's first ever match was a 3–1 win over which rivals?",
+    "options": [
+      "Peterhead",
+      "Buckie Thistle",
+      "Huntly",
+      "Keith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Fraserburgh",
+      "Peterhead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Cove Rangers reached the fourth round of the Scottish Cup for the first time in 2008, losing to which club?",
+    "options": [
+      "Inverness CT",
+      "St Johnstone",
+      "Aberdeen",
+      "Ross County"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cove Rangers",
+      "Ross County",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "How many times did Gala Fairydean win the Scottish Qualifying Cup (South)?",
+    "options": [
+      "11",
+      "3",
+      "15",
+      "7"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gala Fairydean",
+      "Qualifying Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What were Civil Service Strollers called when founded in 1908?",
+    "options": [
+      "Civil Service United",
+      "Edinburgh Strollers",
+      "Lothian Civil Service",
+      "Edinburgh Civil Service FC"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Civil Service Strollers",
+      "1908"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "From which Scottish island was Andy Gray's mother?",
+    "options": [
+      "Islay",
+      "Arran",
+      "Lewis",
+      "Skye"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Gray",
+      "Isle of Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Asa Hartford is one of the few footballers to have made how many competitive appearances?",
+    "options": [
+      "Over 1,000",
+      "Over 1,500",
+      "Over 500",
+      "Over 750"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Asa Hartford",
+      "appearances"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Hughie Ferguson's winner in the 1927 FA Cup Final made Cardiff the only non-English club to win it. Who did they beat?",
+    "options": [
+      "Arsenal",
+      "Newcastle United",
+      "Bolton Wanderers",
+      "Aston Villa"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hughie Ferguson",
+      "1927 FA Cup Final",
+      "Arsenal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Despite his goalscoring, how many Scotland caps did Hughie Ferguson win?",
+    "options": [
+      "Five",
+      "None",
+      "One",
+      "Ten"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hughie Ferguson",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many goals did Rangers' Jimmy Smith score in an 8–0 win over Clyde in 1930–31?",
+    "options": [
+      "Four",
+      "Six",
+      "Five",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Smith",
+      "Clyde",
+      "8–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which wartime gallantry medal did Rangers' Willie Thornton receive?",
+    "options": [
+      "The Military Medal",
+      "The George Cross",
+      "The Victoria Cross",
+      "The Distinguished Flying Cross"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Willie Thornton",
+      "Military Medal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "John Robertson scored Scotland's goal against which team at the 1982 World Cup?",
+    "options": [
+      "Brazil",
+      "Soviet Union",
+      "New Zealand",
+      "Peru"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Robertson",
+      "New Zealand",
+      "1982"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Aberdeen hero John Hewitt later managed which Irish club?",
+    "options": [
+      "Dundalk",
+      "Bohemians",
+      "Shamrock Rovers",
+      "Derry City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Hewitt",
+      "Dundalk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Eric Black's family moved from Glasgow to which Highland village for the oil industry?",
+    "options": [
+      "Tain",
+      "Dornoch",
+      "Nigg",
+      "Invergordon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Eric Black",
+      "Nigg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "What was Steve Archibald training to be when Clyde spotted him?",
+    "options": [
+      "A plumber",
+      "An electrician",
+      "A joiner",
+      "A car mechanic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steve Archibald",
+      "car mechanic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How much did Tottenham pay Aberdeen for Steve Archibald in 1980?",
+    "options": [
+      "£200,000",
+      "£1.5 million",
+      "£450,000",
+      "£800,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steve Archibald",
+      "transfer fee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which two Scottish clubs did Steve Archibald later manage?",
+    "options": [
+      "St Mirren and Hamilton",
+      "East Fife and Airdrieonians",
+      "Partick Thistle and Dundee",
+      "Clyde and Morton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steve Archibald",
+      "East Fife",
+      "Airdrieonians"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "In which city was Manchester United defender Martin Buchan born?",
+    "options": [
+      "Aberdeen",
+      "Edinburgh",
+      "Dundee",
+      "Glasgow"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin Buchan",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Joe Harper score in five games for Scotland?",
+    "options": [
+      "Seven",
+      "Five",
+      "Ten",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joe Harper",
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "In which league did Joe Harper finish his playing career?",
+    "options": [
+      "The Junior leagues",
+      "The NASL",
+      "The Irish League",
+      "The Highland League"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Joe Harper",
+      "Highland League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Joe Harper opened the scoring from the penalty spot in which final, against favourites Celtic?",
+    "options": [
+      "The 1979 League Cup Final",
+      "The 1976 League Cup Final",
+      "The 1970 Scottish Cup Final",
+      "The 1967 Scottish Cup Final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Joe Harper",
+      "Scottish Cup Final 1970"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which English club did Joe Harper play for besides Huddersfield Town?",
+    "options": [
+      "Everton",
+      "Leeds United",
+      "Sunderland",
+      "Burnley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joe Harper",
+      "Everton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Highland League club are based in Pitmedden, 14 miles north of Aberdeen?",
+    "options": [
+      "Inverurie Loco Works",
+      "Turriff United",
+      "Formartine United",
+      "Banks o' Dee"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Formartine United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is the name of Formartine United's ground?",
+    "options": [
+      "North Lodge Park",
+      "Spain Park",
+      "Christie Park",
+      "Haughton Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Formartine United",
+      "North Lodge Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is the name of Buckie Thistle's ground?",
+    "options": [
+      "Kynoch Park",
+      "Mosset Park",
+      "Victoria Park",
+      "Bellslea Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buckie Thistle",
+      "Victoria Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What is Buckie Thistle's nickname?",
+    "options": [
+      "The Lilywhites",
+      "The Jags",
+      "The Broch",
+      "The Cattachs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Buckie Thistle",
+      "Jags"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "How many Highland League titles have Brora Rangers won?",
+    "options": [
+      "Six",
+      "Ten",
+      "One",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Brora Rangers",
+      "Highland League titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Cove Rangers applied for the 2008 league vacancy, but which club won it?",
+    "options": [
+      "Spartans",
+      "Edinburgh City",
+      "Annan Athletic",
+      "Preston Athletic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cove Rangers",
+      "Annan Athletic",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Gala Fairydean merged with which club in 2013 to form Gala Fairydean Rovers?",
+    "options": [
+      "Hawick Royal Albert",
+      "Vale of Leithen",
+      "Gala Thistle",
+      "Gala Rovers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gala Fairydean Rovers",
+      "merger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Rangers' Jimmy Smith scored for them in which Scottish Cup Final, a 5–0 win?",
+    "options": [
+      "1934, against St Mirren",
+      "1935, against Hamilton",
+      "1936, against Third Lanark",
+      "1928, against Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy Smith",
+      "Scottish Cup Final 1934"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which striker played for Morton, Newcastle, Aberdeen, Hamburg and Celtic?",
+    "options": [
+      "Frank McAvennie",
+      "Joe Harper",
+      "Eric Black",
+      "Mark McGhee"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mark McGhee",
+      "clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Asa Hartford helped which club win the 1976 League Cup Final in England?",
+    "options": [
+      "Norwich City",
+      "Everton",
+      "West Bromwich Albion",
+      "Manchester City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Asa Hartford",
+      "Manchester City",
+      "1976"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "At which club did Asa Hartford begin his professional career in 1967?",
+    "options": [
+      "Everton",
+      "Leeds United",
+      "West Bromwich Albion",
+      "Manchester City"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Asa Hartford",
+      "West Brom"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Andy Gray worked as assistant manager to which manager at Aston Villa?",
+    "options": [
+      "Graham Taylor",
+      "John Gregory",
+      "Ron Atkinson",
+      "Brian Little"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Gray",
+      "Ron Atkinson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Andy Gray and Richard Keys moved to which Qatar-based broadcaster?",
+    "options": [
+      "Sky Sports Arabia",
+      "beIN Sports",
+      "OSN",
+      "Al Jazeera English"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Gray",
+      "beIN Sports"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "At which ground did Fraserburgh beat Dundee in their famous 1959 Scottish Cup shock?",
+    "options": [
+      "Bellslea Park",
+      "Kynoch Park",
+      "Balmoor",
+      "Pittodrie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Fraserburgh",
+      "Dundee",
+      "Bellslea Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Peterhead's record attendance at Balmoor was set in 2013 against which club?",
+    "options": [
+      "Rangers",
+      "Celtic",
+      "Aberdeen",
+      "Inverness CT"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peterhead",
+      "Balmoor",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Which club beat Peterhead 4–0 in the 2016 Challenge Cup Final at Hampden?",
+    "options": [
+      "Dundee United",
+      "Raith Rovers",
+      "Hibernian",
+      "Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peterhead",
+      "Rangers",
+      "Challenge Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league",
+    "difficulty": 5,
+    "question": "Peterhead clinched the 2013–14 League Two title by beating which club at Broadwood?",
+    "options": [
+      "Stirling Albion",
+      "Clyde",
+      "Annan Athletic",
+      "Berwick Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peterhead",
+      "Clyde",
+      "2014"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "In which year were Cove Rangers accepted into the Highland League?",
+    "options": [
+      "1966",
+      "1986",
+      "2001",
+      "1922"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cove Rangers",
+      "Highland League",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Who scored the late penalty that won Edinburgh City promotion to the SPFL in 2016?",
+    "options": [
+      "Gary Jardine",
+      "Ross Allum",
+      "Craig Beattie",
+      "Dougie Gair"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Edinburgh City",
+      "Dougie Gair",
+      "2016"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-12-01T18:56:39.515Z",
+  "questions": [
+    {
+      "id": "q_001986",
+      "schemaVersion": 1,
+      "club": "scottish-football",
+      "stage": "round-1",
+      "category": "national-team",
+      "difficulty": 1,
+      "question": "What tartan-themed name do Scotland fans go by?",
+      "options": [
+        "The Tartan Army",
+        "The Plaid Patrol",
+        "The Kilted Brigade",
+        "The Tartan Legion"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Tartan Army"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-27T19:38:27.190Z",
+      "updatedAt": "2026-12-01T18:47:44.211Z",
+      "review": {
+        "reviewedAt": "2026-12-01T18:47:44.211Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001183",
+      "schemaVersion": 1,
+      "club": "scottish-football",
+      "stage": "round-1",
+      "category": "derbies",
+      "difficulty": 1,
+      "question": "In which city are both Old Firm clubs based?",
+      "options": [
+        "Edinburgh",
+        "Glasgow",
+        "Dundee",
+        "Paisley"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Old Firm",
+        "Glasgow"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-27T19:22:41.426Z",
+      "updatedAt": "2026-12-01T18:10:43.930Z",
+      "review": {
+        "reviewedAt": "2026-12-01T18:10:43.930Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000692",
+      "schemaVersion": 1,
+      "club": "scottish-football",
+      "stage": "round-1",
+      "category": "derbies",
+      "difficulty": 1,
+      "question": "What are Rangers and Celtic collectively known as?",
+      "options": [
+        "The Big Two",
+        "The Old Firm",
+        "The Glasgow Giants",
+        "The Auld Firm"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Old Firm"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-27T19:15:01.256Z",
+      "updatedAt": "2026-12-01T18:06:19.681Z",
+      "review": {
+        "reviewedAt": "2026-12-01T18:06:19.681Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    }
+  ]
+}

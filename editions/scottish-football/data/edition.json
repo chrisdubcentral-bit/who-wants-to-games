@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "scottish-football",
+  "vars": {
+    "team": "Your Team",
+    "prize": "Scottish Cup",
+    "prizes": "Scottish Cups",
+    "champion": "Cup Winner",
+    "start": "Kick Off",
+    "game": "cup run",
+    "games": "cup runs",
+    "season": "Season"
+  },
+  "seasons": {
+    "restartStage": "round-4"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/scottish-cup.svg",
+    "home": "assets/img/scottish-cup.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Win",
+      "titleAccent": "The {prize}",
+      "edition": "Scottish Football Edition",
+      "tagline": "Eight rounds to Hampden. One wrong answer and you're out of the Cup."
+    },
+    "how": {
+      "eyebrow": "Team Talk",
+      "roadTitle": "The Road to Hampden",
+      "road": "Each round of the {game} is one question: {stages}. Get it right and you're in the hat for the next round.",
+      "knockoutTitle": "Cup Football",
+      "knockout": "No replays, no second legs. One wrong answer and you're out. Win the Final at Hampden and you're a {champion}.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you play on into a new season.",
+      "seasonsTitle": "Defend the Cup",
+      "seasons": "Win the Final and you can start a new season as holders, going straight into the {restart}. Keep winning to add more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest round reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the Hampden Roar when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "Road to Hampden",
+      "ladderLabel": "Cup rounds",
+      "bye": "a bye for the holders",
+      "won": "{count} won",
+      "correct": "Correct! You're through to the next round."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "The Terracing Times",
+      "special": "Cup Special",
+      "sub": "Through from the {won} · Next up: the {next}",
+      "headline": "Cup Dream Lives On",
+      "helped": "Holders Scrape Through",
+      "stages": {
+        "round-2": "Early Banana Skin Avoided",
+        "round-3": "No Upset Here as Cup Run Rolls On",
+        "round-4": "Giant-Killers in the Making",
+        "round-5": "Last Sixteen and Dreaming",
+        "quarter-final": "Hampden Beckons",
+        "semi-final": "Ninety Minutes from Glory"
+      }
+    },
+    "results": {
+      "edition": "Scottish Football Edition",
+      "champion": "Cup Winners",
+      "wonOnce": "You Have Won The {prize}",
+      "wonMany": "You Have Won The {prize} {n} Times",
+      "prizeAlt": "The {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonNote": "Carry on as holders from the {restart} and try to win it again. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "outEyebrow": "Full Time",
+      "out": "Knocked Out Of The Cup",
+      "outIn": "Knocked out in the {stage}",
+      "leftIn": "Left during the {stage}",
+      "retired": "Cup Run Over",
+      "retiredSub": "Retired as holders with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Cups",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest round reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Win The {prize} (Scottish Football Edition)",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached the {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Win",
+      "cardTitle": "The {prize}",
+      "cardEdition": "Scottish Football Edition",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your Cup Record",
+      "won": "Won the Final",
+      "outIn": "Out in the {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Cup Runs",
+      "barsLabel": "Number of {games} ending at each round"
+    },
+    "boot": {
+      "notReadyEyebrow": "Team Selection",
+      "notReady": "Squad Not Ready",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Kick-off delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You were in the {stage}. If you don't resume, the {game} ends and counts as being knocked out.",
+      "end": "End Cup Run"
+    },
+    "admin": {
+      "eyebrow": "Scottish Football Edition · Admin"
+    }
+  }
+}

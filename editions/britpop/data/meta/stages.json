@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    { "order": 1, "key": "camden-pub",    "label": "Camden Pub Gig",     "short": "PUB",   "difficulty": [1, 1] },
+    { "order": 2, "key": "debut-single",  "label": "Debut Single",       "short": "7IN",   "difficulty": [1, 2] },
+    { "order": 3, "key": "radio-session", "label": "Radio Session",      "short": "RADIO", "difficulty": [2, 2] },
+    { "order": 4, "key": "press-cover",   "label": "Music Press Cover",  "short": "PRESS", "difficulty": [2, 3] },
+    { "order": 5, "key": "totp",          "label": "Top of the Pops",    "short": "TOTP",  "difficulty": [3, 3] },
+    { "order": 6, "key": "festival",      "label": "Festival Headliner", "short": "FEST",  "difficulty": [3, 4] },
+    { "order": 7, "key": "stadium",       "label": "Stadium Show",       "short": "STAD",  "difficulty": [4, 5] },
+    { "order": 8, "key": "number-one",    "label": "Number One Album",   "short": "NO.1",  "difficulty": [5, 5] }
+  ]
+}

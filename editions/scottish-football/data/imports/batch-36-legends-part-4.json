@@ -1,0 +1,1284 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "humour",
+    "difficulty": 1,
+    "question": "Which comedian released \"Ally's Tartan Army\" for the 1978 World Cup?",
+    "options": [
+      "Billy Connolly",
+      "Rikki Fulton",
+      "Andy Cameron",
+      "Stanley Baxter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally's Tartan Army",
+      "Andy Cameron"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "\"Ally's Tartan Army\" was named after which Scotland manager?",
+    "options": [
+      "Alex McLeish",
+      "Ally MacLeod",
+      "Ally McCoist",
+      "Alex Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ally's Tartan Army",
+      "Ally MacLeod"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which Australian manager won the league with Celtic in 2021–22 and 2022–23?",
+    "options": [
+      "Ange Postecoglou",
+      "Brendan Rodgers",
+      "Ronny Deila",
+      "Neil Lennon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ange Postecoglou",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which Northern Irish manager returned to Celtic as interim boss in October 2025?",
+    "options": [
+      "Neil Lennon",
+      "Michael O'Neill",
+      "Brendan Rodgers",
+      "Martin O'Neill"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Martin O'Neill",
+      "Celtic",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Celtic captain succeeded Scott Brown in 2021?",
+    "options": [
+      "Kyogo Furuhashi",
+      "Kieran Tierney",
+      "Callum McGregor",
+      "James Forrest"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Callum McGregor",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Rangers captain led them to all nine of their successive titles from 1989 to 1997?",
+    "options": [
+      "Ally McCoist",
+      "Richard Gough",
+      "John Brown",
+      "Terry Butcher"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Richard Gough",
+      "nine-in-a-row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Which Celtic goalkeeper died after an accidental collision at Ibrox in 1931?",
+    "options": [
+      "Willie Miller",
+      "Joe Kennaway",
+      "John Thomson",
+      "Charlie Shaw"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Thomson",
+      "1931"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "With which Rangers player did John Thomson collide in 1931?",
+    "options": [
+      "Davie Meiklejohn",
+      "Alan Morton",
+      "Bob McPhail",
+      "Sam English"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Thomson",
+      "Sam English"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "On what date did John Thomson suffer his fatal injury at Ibrox?",
+    "options": [
+      "1 January 1932",
+      "25 April 1931",
+      "5 September 1931",
+      "2 January 1931"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Thomson",
+      "1931"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Rangers captain gestured to calm the crowd as John Thomson lay injured in 1931?",
+    "options": [
+      "Tommy Muirhead",
+      "Bob McPhail",
+      "Alan Morton",
+      "Davie Meiklejohn"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Davie Meiklejohn",
+      "John Thomson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "In which Fife mining village did Celtic goalkeeper John Thomson grow up?",
+    "options": [
+      "Kelty",
+      "Cardenden",
+      "Bowhill",
+      "Lochgelly"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Thomson",
+      "Cardenden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "For how much did Celtic sign John Thomson in 1926?",
+    "options": [
+      "£10",
+      "£50",
+      "£1,000",
+      "£100"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Thomson",
+      "transfer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "Celtic signed John Thomson after scouting a goalkeeper from which club he was playing against?",
+    "options": [
+      "Bowhill Rovers",
+      "Wellesley Juniors",
+      "Denbeath Star",
+      "Lochgelly Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Thomson",
+      "Denbeath Star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "\"Ally's Tartan Army\" reached which position in the UK charts?",
+    "options": [
+      "1",
+      "34",
+      "6",
+      "20"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally's Tartan Army",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "The chorus of \"Ally's Tartan Army\" is based on which American Civil War song?",
+    "options": [
+      "Tramp! Tramp! Tramp!",
+      "When Johnny Comes Marching Home",
+      "Dixie",
+      "Battle Hymn of the Republic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ally's Tartan Army",
+      "Tramp! Tramp! Tramp!"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "What was the B-side of \"Ally's Tartan Army\"?",
+    "options": [
+      "Scotland the Brave",
+      "Flower of Scotland",
+      "We're on the March",
+      "Ah Want Tae Be a Punk Rocker"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ally's Tartan Army",
+      "B-side"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "How many copies did \"Ally's Tartan Army\" sell?",
+    "options": [
+      "About 100,000",
+      "About 36,000",
+      "Over 1 million",
+      "Over 360,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ally's Tartan Army",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "In 1975 Andy Cameron came second on which TV talent show?",
+    "options": [
+      "New Faces",
+      "Star Search",
+      "The Big Time",
+      "Opportunity Knocks"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Cameron",
+      "New Faces"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Davie Meiklejohn scored a penalty in which famous Scottish Cup Final win, ending a 25-year wait?",
+    "options": [
+      "Rangers 2–1 Celtic, 1894",
+      "Rangers 5–0 St Mirren, 1934",
+      "Rangers 3–0 Kilmarnock, 1932",
+      "Rangers 4–0 Celtic, 1928"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Davie Meiklejohn",
+      "1928"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Davie Meiklejohn later managed which club for 12 years?",
+    "options": [
+      "Partick Thistle",
+      "Clyde",
+      "Third Lanark",
+      "Queen's Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Davie Meiklejohn",
+      "Partick Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Sandy Jardine twice won which award, retiring with over 1,000 career appearances?",
+    "options": [
+      "Young Player of the Year",
+      "PFA Players' Player of the Year",
+      "SFWA Footballer of the Year",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sandy Jardine",
+      "SFWA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Sandy Jardine was co-manager of Hearts with which player-manager?",
+    "options": [
+      "Tommy McLean",
+      "Joe Jordan",
+      "Alex MacDonald",
+      "Jim Jefferies"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sandy Jardine",
+      "Alex MacDonald",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Rangers player was uniquely picked in defence, midfield and attack for Scotland?",
+    "options": [
+      "Derek Johnstone",
+      "Sandy Jardine",
+      "John Greig",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Derek Johnstone",
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Derek Johnstone had a spell at which London club?",
+    "options": [
+      "West Ham",
+      "Chelsea",
+      "Fulham",
+      "Arsenal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Derek Johnstone",
+      "Chelsea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Lisbon Lion later managed Middlesbrough?",
+    "options": [
+      "Bertie Auld",
+      "Bobby Lennox",
+      "Tommy Gemmell",
+      "Bobby Murdoch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bobby Murdoch",
+      "Middlesbrough"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which manager moved Bobby Murdoch to right half, transforming his career?",
+    "options": [
+      "Sean Fallon",
+      "Jock Stein",
+      "Jimmy McGrory",
+      "Billy McNeill"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bobby Murdoch",
+      "Jock Stein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Bertie Auld won the 1963 League Cup with which English club?",
+    "options": [
+      "Leeds United",
+      "Birmingham City",
+      "Aston Villa",
+      "Nottingham Forest"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bertie Auld",
+      "Birmingham City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Bertie Auld spent six years managing which club, entering their hall of fame?",
+    "options": [
+      "Partick Thistle",
+      "Hamilton",
+      "Dumbarton",
+      "Hibernian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bertie Auld",
+      "Partick Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Ronnie Simpson won the FA Cup twice with which club before joining Celtic?",
+    "options": [
+      "Newcastle United",
+      "Sunderland",
+      "Manchester City",
+      "Arsenal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ronnie Simpson",
+      "Newcastle United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Ronnie Simpson's long-awaited Scotland debut came in which famous match?",
+    "options": [
+      "The 1961 9–3 defeat",
+      "The 1974 World Cup",
+      "The 3–2 win over England at Wembley in 1967",
+      "The 1967 European Cup Final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ronnie Simpson",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Ronnie Simpson represented Great Britain at which Olympics?",
+    "options": [
+      "1960 Rome",
+      "1956 Melbourne",
+      "1952 Helsinki",
+      "1948 London"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ronnie Simpson",
+      "1948 Olympics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Stevie Chalmers score for Celtic, fifth in the club's history?",
+    "options": [
+      "301",
+      "236",
+      "136",
+      "189"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stevie Chalmers",
+      "goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Stevie Chalmers was born in which Glasgow district?",
+    "options": [
+      "Govan",
+      "Parkhead",
+      "Gorbals",
+      "Garngad"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stevie Chalmers",
+      "Garngad"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "What was Celtic's Roy Aitken nicknamed by fans?",
+    "options": [
+      "The Tank",
+      "The Bear",
+      "Big Roy",
+      "The Rock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Roy Aitken",
+      "The Bear"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Roy Aitken managed which club to the 1995 League Cup?",
+    "options": [
+      "Hibernian",
+      "Aberdeen",
+      "St Mirren",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Roy Aitken",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Celtic goalkeeper Packie Bonner won 80 caps for which country?",
+    "options": [
+      "Northern Ireland",
+      "Republic of Ireland",
+      "Scotland",
+      "Wales"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Packie Bonner",
+      "Republic of Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Gaelic sport did Packie Bonner play for Donegal?",
+    "options": [
+      "Handball",
+      "Hurling",
+      "Gaelic football",
+      "Camogie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Packie Bonner",
+      "Gaelic football"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Alan Rough won 53 Scotland caps mainly while at which club?",
+    "options": [
+      "Celtic",
+      "Aberdeen",
+      "Partick Thistle",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alan Rough",
+      "Partick Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "What was Dundee United's Paul Sturrock nicknamed, from the Scots word for ears?",
+    "options": [
+      "Lugs",
+      "Dumbo",
+      "Luggy",
+      "Wingnut"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paul Sturrock",
+      "Luggy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Paul Sturrock won two promotions as manager of which English club?",
+    "options": [
+      "Swindon Town",
+      "Plymouth Argyle",
+      "Southampton",
+      "Sheffield Wednesday"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Sturrock",
+      "Plymouth Argyle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Maurice Malpas won how many Scotland caps, all as a Dundee United player?",
+    "options": [
+      "55",
+      "35",
+      "20",
+      "72"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Maurice Malpas",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "After 21 years at Dundee United, David Narey won the 1994–95 League Cup with which club?",
+    "options": [
+      "Raith Rovers",
+      "Aberdeen",
+      "Celtic",
+      "St Johnstone"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "David Narey",
+      "Raith Rovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "How many major trophies did Bill Struth win as Rangers manager?",
+    "options": [
+      "30",
+      "18",
+      "45",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bill Struth",
+      "trophies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Bill Struth took over at Rangers in 1920 after William Wilton died how?",
+    "options": [
+      "In the war",
+      "In a boating accident",
+      "In a car crash",
+      "Of influenza"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bill Struth",
+      "William Wilton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Before football, Bill Struth worked as a stonemason and competed as what?",
+    "options": [
+      "A cyclist",
+      "A boxer",
+      "A wrestler",
+      "A professional runner"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bill Struth",
+      "runner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "How many years in a row was Willie Maley Celtic manager?",
+    "options": [
+      "25",
+      "43",
+      "52",
+      "34"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Maley",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Where was Celtic's first manager Willie Maley born?",
+    "options": [
+      "Dublin",
+      "Newry, County Down",
+      "Belfast",
+      "Glasgow"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Maley",
+      "Newry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Willie Waddell won the league as manager of which club before managing Rangers?",
+    "options": [
+      "Kilmarnock",
+      "Dundee",
+      "Motherwell",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Willie Waddell",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Jock Wallace is the only player to play in which three national cups in one season?",
+    "options": [
+      "The FA Cup, League Cup and Scottish Cup",
+      "The Scottish, Irish and Welsh Cups",
+      "The Scottish Cup, League Cup and Challenge Cup",
+      "The English, Welsh and Scottish Cups"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jock Wallace",
+      "three cups"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Where did Jock Wallace serve during National Service?",
+    "options": [
+      "Cyprus",
+      "Aden",
+      "Korea",
+      "The jungles of Malaya"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jock Wallace",
+      "Malaya"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Besides football, which sport did Rangers manager Scot Symon play for Scotland?",
+    "options": [
+      "Rugby",
+      "Curling",
+      "Golf",
+      "Cricket"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scot Symon",
+      "cricket"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Neil Lennon won 40 caps for which country?",
+    "options": [
+      "Scotland",
+      "Wales",
+      "Northern Ireland",
+      "Republic of Ireland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Neil Lennon",
+      "Northern Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which English club did Neil Lennon manage between his Celtic and Hibernian spells?",
+    "options": [
+      "Bolton Wanderers",
+      "Crewe Alexandra",
+      "Leicester City",
+      "Wycombe Wanderers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Lennon",
+      "Bolton Wanderers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "With which club did Ange Postecoglou win the J1 League in 2019 before joining Celtic?",
+    "options": [
+      "Kawasaki Frontale",
+      "Kashima Antlers",
+      "Urawa Reds",
+      "Yokohama F. Marinos"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Yokohama F. Marinos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Ange Postecoglou won which tournament with Australia in 2015?",
+    "options": [
+      "Confederations Cup",
+      "OFC Nations Cup",
+      "Olympic gold",
+      "AFC Asian Cup"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Asian Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Martin O'Neill won two European Cups as a player with which club?",
+    "options": [
+      "Liverpool",
+      "Leeds United",
+      "Nottingham Forest",
+      "Aston Villa"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin O'Neill",
+      "Nottingham Forest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which English club did Martin O'Neill leave to manage Celtic in 2000?",
+    "options": [
+      "Leicester City",
+      "Norwich City",
+      "Aston Villa",
+      "Wycombe Wanderers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin O'Neill",
+      "Leicester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Dutch striker, a free-kick specialist, scored for Celtic and later inspired Feyenoord?",
+    "options": [
+      "Henrik Larsson",
+      "Ronald de Boer",
+      "Regi Blinker",
+      "Pierre van Hooijdonk"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pierre van Hooijdonk",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Rangers midfielder was injured for over two years by a tackle from Aberdeen's Neil Simpson in 1988?",
+    "options": [
+      "Ian Ferguson",
+      "Derek Ferguson",
+      "Ian Durrant",
+      "John Brown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ian Durrant",
+      "Neil Simpson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Richard Gough captained which English club in the 1987 FA Cup Final?",
+    "options": [
+      "Everton",
+      "Coventry City",
+      "Tottenham Hotspur",
+      "Nottingham Forest"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Richard Gough",
+      "Tottenham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Terry Butcher captained which country's national team?",
+    "options": [
+      "England",
+      "Scotland",
+      "Northern Ireland",
+      "Wales"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Terry Butcher",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Terry Butcher is one of the players Diego Maradona dribbled past in which famous goal?",
+    "options": [
+      "The \"Goal of the Century\" in 1986",
+      "The \"Hand of God\"",
+      "His Napoli debut goal",
+      "His 1990 winner"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Terry Butcher",
+      "Maradona"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Callum McGregor spent a season on loan at which English club?",
+    "options": [
+      "Doncaster Rovers",
+      "Bury",
+      "Burton Albion",
+      "Notts County"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Callum McGregor",
+      "Notts County"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many times has Callum McGregor won the Scottish domestic treble?",
+    "options": [
+      "Three",
+      "Five",
+      "Four",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Callum McGregor",
+      "treble"
+    ],
+    "source": "manual"
+  }
+]

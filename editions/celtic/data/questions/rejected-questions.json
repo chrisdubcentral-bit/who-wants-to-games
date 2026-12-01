@@ -1,8 +1,500 @@
 {
   "schemaVersion": 1,
   "collection": "rejected",
-  "updatedAt": "2026-11-27T10:27:06.867Z",
+  "updatedAt": "2026-11-30T13:17:58.179Z",
   "questions": [
+    {
+      "id": "q_002245",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "What was the score when Celtic beat Rangers in the 1988-89 Scottish Cup final?",
+      "options": [
+        "2-0",
+        "3-0",
+        "3-1",
+        "1-0"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Scottish Cup final",
+        "1988-89",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T23:48:47.628Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:48:47.628Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002244",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "qualifier-2",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Celtic beat which club 1-0 in the 1988-89 Scottish Cup final?",
+      "options": [
+        "Kilmarnock",
+        "Aberdeen",
+        "Rangers",
+        "Hibernian"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Scottish Cup final",
+        "1988-89",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T23:48:47.628Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:48:47.628Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002227",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "What was the score when Celtic beat Hibernian in the 1971-72 Scottish Cup final?",
+      "options": [
+        "7-1",
+        "6-1",
+        "6-0",
+        "5-1"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1971-72",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T21:22:15.383Z",
+      "review": {
+        "reviewedAt": "2026-11-29T21:22:15.383Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002226",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Celtic beat which club 6-1 in the 1971-72 Scottish Cup final?",
+      "options": [
+        "Hibernian",
+        "Dunfermline Athletic",
+        "Falkirk",
+        "Kilmarnock"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scottish Cup final",
+        "1971-72",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T21:22:15.383Z",
+      "review": {
+        "reviewedAt": "2026-11-29T21:22:15.383Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002217",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "Roughly how many people watched the 1966-67 Scottish Cup final between Celtic and Aberdeen?",
+      "options": [
+        "140,000",
+        "114,000",
+        "101,000",
+        "126,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Scottish Cup final",
+        "1966-67",
+        "Aberdeen",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:53.982Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:53.982Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002201",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1950-51 Scottish Cup final between Celtic and Motherwell?",
+      "options": [
+        "107,000",
+        "132,000",
+        "146,000",
+        "120,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1950-51",
+        "Motherwell",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:51.863Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:51.863Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002285",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Roughly how many people watched the 1970-71 League Cup final between Celtic and Rangers?",
+      "options": [
+        "81,000",
+        "120,000",
+        "106,000",
+        "94,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "League Cup final",
+        "1970-71",
+        "Rangers",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:49.529Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:49.529Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002231",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Roughly how many people watched the 1972-73 Scottish Cup final between Celtic and Rangers?",
+      "options": [
+        "111,000",
+        "137,000",
+        "123,000",
+        "98,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Scottish Cup final",
+        "1972-73",
+        "Rangers",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:47.116Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:47.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002228",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "Roughly how many people watched the 1971-72 Scottish Cup final between Celtic and Hibernian?",
+      "options": [
+        "106,000",
+        "120,000",
+        "81,000",
+        "94,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scottish Cup final",
+        "1971-72",
+        "Hibernian",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:44.344Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:44.344Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002223",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "Roughly how many people watched the 1969-70 Scottish Cup final between Celtic and Aberdeen?",
+      "options": [
+        "96,000",
+        "108,000",
+        "83,000",
+        "122,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1969-70",
+        "Aberdeen",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:40.619Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:40.619Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002220",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Roughly how many people watched the 1968-69 Scottish Cup final between Celtic and Rangers?",
+      "options": [
+        "121,000",
+        "147,000",
+        "108,000",
+        "133,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Scottish Cup final",
+        "1968-69",
+        "Rangers",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:37.731Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:37.731Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002213",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1964-65 Scottish Cup final between Celtic and Dunfermline Athletic?",
+      "options": [
+        "109,000",
+        "97,000",
+        "84,000",
+        "123,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scottish Cup final",
+        "1964-65",
+        "Dunfermline Athletic",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:28.346Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:28.346Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002207",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1955-56 Scottish Cup final between Celtic and Hearts?",
+      "options": [
+        "121,000",
+        "147,000",
+        "133,000",
+        "108,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Scottish Cup final",
+        "1955-56",
+        "Hearts",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:25.639Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:25.639Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002203",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1953-54 Scottish Cup final between Celtic and Aberdeen?",
+      "options": [
+        "130,000",
+        "144,000",
+        "118,000",
+        "105,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scottish Cup final",
+        "1953-54",
+        "Aberdeen",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:22.068Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:22.068Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002198",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1932-33 Scottish Cup final between Celtic and Motherwell?",
+      "options": [
+        "77,000",
+        "90,000",
+        "116,000",
+        "102,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Scottish Cup final",
+        "1932-33",
+        "Motherwell",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:17.375Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:17.375Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002188",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "final",
+      "category": "cup-finals",
+      "difficulty": 5,
+      "question": "Roughly how many people watched the 1925-26 Scottish Cup final between Celtic and St Mirren?",
+      "options": [
+        "86,000",
+        "98,000",
+        "73,000",
+        "112,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1925-26",
+        "St Mirren",
+        "attendance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-11-29T17:44:14.629Z",
+      "review": {
+        "reviewedAt": "2026-11-29T17:44:14.629Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
     {
       "id": "q_001867",
       "schemaVersion": 1,

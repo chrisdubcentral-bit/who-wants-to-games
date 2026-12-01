@@ -1,0 +1,11 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   Midnight navy with red and blue lights, white Anton lettering and the mod target, as on the game's home screen. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+.front.britpop .bg { background: radial-gradient(ellipse 45% 55% at 20% -5%, rgba(215,38,46,.38), transparent 70%), radial-gradient(ellipse 45% 55% at 80% 105%, rgba(47,98,214,.34), transparent 70%), #0a1230; }
+.front.britpop .prize { width: 42cqi; height: 42cqi; }
+.front.britpop .top { font: 400 9.6cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #ffffff; }
+.front.britpop .accent { font: 400 14cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; background: linear-gradient(180deg, #ff6a6f 0%, #d7262e 45%, #ffffff 50%, #6f96f0 55%, #2f62d6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.front.britpop .edition { padding-top: 3cqi; border-top: 1px solid rgba(239,74,80,.6); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .4em; color: #ef4a50; }
+.front.britpop .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #dfe5f2; }
+.front.britpop .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #ffffff; background: linear-gradient(180deg, #ef4a50 0%, #d7262e 50%, #ad1820 100%); }

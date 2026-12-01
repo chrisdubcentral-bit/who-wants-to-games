@@ -1,0 +1,6490 @@
+{
+  "schemaVersion": 1,
+  "collection": "approved",
+  "updatedAt": "2026-11-29T01:11:42.769Z",
+  "questions": [
+    {
+      "id": "q_000220",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "Promo copies of Morning Glory were withdrawn over a song like whose \"Uptight\"?",
+      "options": [
+        "Stevie Wonder",
+        "Otis Redding",
+        "Smokey Robinson",
+        "Marvin Gaye"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Step Out",
+        "Stevie Wonder",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000219",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "britpop",
+      "difficulty": 2,
+      "question": "Which band were Oasis most heavily influenced by?",
+      "options": [
+        "The Beatles",
+        "The Rolling Stones",
+        "The Kinks",
+        "The Who"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "The Beatles",
+        "influences"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000218",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "britpop",
+      "difficulty": 2,
+      "question": "Oasis are seen as spearheads of which 1990s British music movement?",
+      "options": [
+        "Britpop",
+        "Shoegaze",
+        "Madchester",
+        "Grunge"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Britpop"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000217",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "reunion",
+      "difficulty": 4,
+      "question": "How many dates were announced for the Oasis Live '27 tour?",
+      "options": [
+        "38",
+        "50",
+        "113",
+        "20"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Oasis Live '27",
+        "2026"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000216",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "Who wrote the 2026 documentary Oasis: Don't Look Back in Anger?",
+      "options": [
+        "Steven Knight",
+        "Danny Boyle",
+        "Shane Meadows",
+        "Baillie Walsh"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Steven Knight",
+        "Don't Look Back in Anger",
+        "2026"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000215",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "What is the 2026 documentary about Oasis's reunion tour called?",
+      "options": [
+        "Oasis: Don't Look Back in Anger",
+        "Lord Don't Slow Me Down",
+        "Oasis: Supersonic",
+        "Oasis: Live Forever"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Don't Look Back in Anger",
+        "documentary",
+        "2026"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000214",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "records",
+      "difficulty": 4,
+      "question": "In which city was Oasis's 2026 Rock and Roll Hall of Fame induction held?",
+      "options": [
+        "Los Angeles",
+        "New York",
+        "Cleveland",
+        "Nashville"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Rock and Roll Hall of Fame",
+        "Los Angeles",
+        "2026"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000213",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "records",
+      "difficulty": 4,
+      "question": "In which year were Oasis inducted into the Rock and Roll Hall of Fame?",
+      "options": [
+        "2023",
+        "2024",
+        "2026",
+        "2025"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Rock and Roll Hall of Fame",
+        "2026"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000212",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "What did Big Brother Recordings release on 22 August 2025?",
+      "options": [
+        "A Stop the Clocks reissue",
+        "Complete Studio Album Collection box set",
+        "A Time Flies reissue",
+        "A Knebworth 1996 live album"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Complete Studio Album Collection",
+        "Big Brother Recordings",
+        "2025"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000211",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "Oasis paid tribute on their 2025 tour to which late Stone Roses bassist?",
+      "options": [
+        "Paul Ryder",
+        "Gary \"Mani\" Mounfield",
+        "Peter Hook",
+        "Andy Rourke"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Mani",
+        "Gary Mounfield",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000210",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "reunion",
+      "difficulty": 4,
+      "question": "Who supported Oasis on the final leg of the 2025 tour?",
+      "options": [
+        "Richard Ashcroft",
+        "Kasabian",
+        "Bloc Party",
+        "Paul Weller"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Richard Ashcroft",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000209",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "At which stadium did Oasis's 2025 reunion tour end?",
+      "options": [
+        "Estádio da Luz",
+        "Maracanã",
+        "Estádio do Morumbi",
+        "La Bombonera"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Estádio do Morumbi",
+        "São Paulo",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000208",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "In which city did Oasis's 2025 reunion tour end?",
+      "options": [
+        "Tokyo",
+        "Sydney",
+        "São Paulo",
+        "Buenos Aires"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "São Paulo",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000207",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "reunion",
+      "difficulty": 4,
+      "question": "Who stood in for Bonehead on the Asian and Australian legs of the 2025 tour?",
+      "options": [
+        "Mike Moore",
+        "Jay Darlington",
+        "Scott McLeod",
+        "David Potts"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Mike Moore",
+        "Bonehead",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000206",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "Why did Bonehead miss the Asian and Australian dates of the 2025 tour?",
+      "options": [
+        "A family wedding",
+        "A row with Noel",
+        "Prostate cancer treatment",
+        "A broken wrist"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000205",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "Which instrument did Steve Hamilton play on Oasis's 2025 tour?",
+      "options": [
+        "Keyboards",
+        "Saxophone",
+        "Trombone",
+        "Trumpet"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Steve Hamilton",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000204",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "Who played keyboards on Oasis's 2025 reunion tour?",
+      "options": [
+        "Steve Hamilton",
+        "Christian Madden",
+        "Mike Moore",
+        "Jay Darlington"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Christian Madden",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000203",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "reunion",
+      "difficulty": 4,
+      "question": "Who played drums for Oasis on the 2025 reunion tour?",
+      "options": [
+        "Zak Starkey",
+        "Chris Sharrock",
+        "Joey Waronker",
+        "Alan White"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Joey Waronker",
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000202",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "Which three former members rejoined the Gallaghers for the 2025 tour?",
+      "options": [
+        "Gem Archer, Andy Bell and Zak Starkey",
+        "Bonehead, Gem Archer and Andy Bell",
+        "Bonehead, Guigsy and Alan White",
+        "Guigsy, Alan White and Tony McCarroll"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Oasis Live '25",
+        "Bonehead",
+        "Gem Archer",
+        "Andy Bell"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000201",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "How many years had passed since Oasis's last show when they played Cardiff in 2025?",
+      "options": [
+        "12",
+        "10",
+        "16",
+        "20"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Principality Stadium",
+        "Cardiff",
+        "2025"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000200",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "reunion",
+      "difficulty": 2,
+      "question": "Which stadium hosted Oasis's first reunion gig on 4 July 2025?",
+      "options": [
+        "Etihad Stadium",
+        "Wembley Stadium",
+        "Principality Stadium, Cardiff",
+        "Croke Park"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Principality Stadium",
+        "Cardiff",
+        "2025"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000199",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "reunion",
+      "difficulty": 1,
+      "question": "What was Oasis's 2025 reunion tour called?",
+      "options": [
+        "Supersonic 2025",
+        "Definitely Maybe Tour",
+        "Oasis Forever",
+        "Oasis Live '25"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Oasis Live '25"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000198",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "Which sportswear brand launched an \"Original Forever\" range with Oasis in 2025?",
+      "options": [
+        "Puma",
+        "Umbro",
+        "Nike",
+        "Adidas"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Adidas",
+        "Original Forever",
+        "2025"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000197",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "reunion",
+      "difficulty": 5,
+      "question": "Where did Heathen Chemistry chart in the UK in September 2024?",
+      "options": [
+        "42",
+        "3",
+        "97",
+        "41"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Heathen Chemistry",
+        "2024",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000196",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "Where did \"Live Forever\" reach on the UK singles chart in 2024?",
+      "options": [
+        "1",
+        "8",
+        "10",
+        "31"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Live Forever",
+        "2024",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000195",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "reunion",
+      "difficulty": 2,
+      "question": "Which Oasis album got a 30th anniversary edition in August 2024?",
+      "options": [
+        "Be Here Now",
+        "Definitely Maybe",
+        "(What's the Story) Morning Glory?",
+        "Heathen Chemistry"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Definitely Maybe",
+        "30th anniversary",
+        "2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000194",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "reunion",
+      "difficulty": 2,
+      "question": "\"The guns have fallen silent. The stars have aligned.\" What did this announce in 2024?",
+      "options": [
+        "A Knebworth film",
+        "Liam's solo tour",
+        "A Beady Eye reunion",
+        "The Oasis reunion"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "reunion 2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000193",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "reunion",
+      "difficulty": 4,
+      "question": "What did Liam reserve for Noel at every gig of his 2024 tour?",
+      "options": [
+        "A seat",
+        "A dressing room",
+        "A microphone",
+        "A guitar"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Liam Gallagher",
+        "reunion 2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000192",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "reunion",
+      "difficulty": 3,
+      "question": "On what date did Oasis announce their reunion?",
+      "options": [
+        "1 January 2024",
+        "14 August 2024",
+        "27 August 2024",
+        "4 July 2024"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "reunion 2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000191",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "reunion",
+      "difficulty": 1,
+      "question": "In which year did Oasis announce they were reforming?",
+      "options": [
+        "2023",
+        "2024",
+        "2025",
+        "2022"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "reunion 2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000190",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "Where did \"Don't Stop...\" reach on the UK Singles Chart in 2020?",
+      "options": [
+        "31",
+        "80",
+        "8",
+        "52"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Don't Stop",
+        "2020",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000189",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "singles",
+      "difficulty": 5,
+      "question": "Which rediscovered Oasis song was released during the COVID-19 pandemic in 2020?",
+      "options": [
+        "Half the World Away",
+        "Don't Stop...",
+        "Let's All Make Believe",
+        "Lord Don't Slow Me Down"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Don't Stop",
+        "2020"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000188",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "after-oasis",
+      "difficulty": 3,
+      "question": "What was the 2016 documentary about Oasis's early years called?",
+      "options": [
+        "...There and Then",
+        "Oasis: Don't Look Back in Anger",
+        "Oasis: Supersonic",
+        "Lord Don't Slow Me Down"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Supersonic",
+        "documentary",
+        "2016"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000187",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "albums",
+      "difficulty": 4,
+      "question": "What was the 2010 Oasis singles compilation called?",
+      "options": [
+        "The Masterplan",
+        "Stop the Clocks",
+        "Familiar to Millions",
+        "Time Flies... 1994-2009"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Time Flies",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000186",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "What did Liam throw into the crowd after collecting a Brit Award in 2010?",
+      "options": [
+        "His sunglasses",
+        "His parka",
+        "His microphone and the award",
+        "His tambourine"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Brit Awards",
+        "Liam Gallagher",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000185",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "records",
+      "difficulty": 3,
+      "question": "Which Oasis album won Best British Album of the Last 30 Years at the 2010 Brits?",
+      "options": [
+        "Don't Believe the Truth",
+        "Definitely Maybe",
+        "(What's the Story) Morning Glory?",
+        "Be Here Now"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Brit Awards",
+        "Morning Glory",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000184",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "after-oasis",
+      "difficulty": 4,
+      "question": "Which band did Andy Bell rejoin after Oasis split?",
+      "options": [
+        "The Verve",
+        "Hurricane #1",
+        "Ride",
+        "Heavy Stereo"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Andy Bell",
+        "Ride"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000183",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "after-oasis",
+      "difficulty": 3,
+      "question": "How many studio albums did Beady Eye release?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Beady Eye"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000182",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "after-oasis",
+      "difficulty": 3,
+      "question": "In which year did Beady Eye split?",
+      "options": [
+        "2011",
+        "2016",
+        "2014",
+        "2019"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Beady Eye",
+        "2014"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000181",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "after-oasis",
+      "difficulty": 1,
+      "question": "What is the name of Noel's post-Oasis band?",
+      "options": [
+        "Noel and the Supernovas",
+        "Noel Gallagher's High Flying Birds",
+        "Beady Eye",
+        "The Chief's Men"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "High Flying Birds",
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000180",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "after-oasis",
+      "difficulty": 1,
+      "question": "What was the band Liam formed with the rest of Oasis after the 2009 split?",
+      "options": [
+        "Beady Eye",
+        "Ride",
+        "High Flying Birds",
+        "The Rain"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Beady Eye",
+        "Liam Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000179",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "fallouts",
+      "difficulty": 2,
+      "question": "In which year did Noel quit Oasis?",
+      "options": [
+        "2010",
+        "2007",
+        "2009",
+        "2005"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Noel Gallagher",
+        "split 2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000178",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "fallouts",
+      "difficulty": 1,
+      "question": "Which member quit Oasis in 2009, ending the band?",
+      "options": [
+        "Noel Gallagher",
+        "Gem Archer",
+        "Liam Gallagher",
+        "Andy Bell"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Noel Gallagher",
+        "split 2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000177",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "Which band's singer told the Rock en Seine crowd that Oasis would not perform?",
+      "options": [
+        "The Enemy",
+        "Bloc Party",
+        "Kasabian",
+        "Arctic Monkeys"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Bloc Party",
+        "Kele Okereke",
+        "Rock en Seine"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000176",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "fallouts",
+      "difficulty": 3,
+      "question": "At which festival did Noel quit Oasis in 2009?",
+      "options": [
+        "Main Square",
+        "Rock Werchter",
+        "Les Eurockéennes",
+        "Rock en Seine"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Rock en Seine",
+        "split 2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000175",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "fallouts",
+      "difficulty": 2,
+      "question": "Near which city did Oasis split in August 2009?",
+      "options": [
+        "Paris",
+        "London",
+        "Manchester",
+        "Berlin"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Paris",
+        "split 2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000174",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "In 2011, Noel claimed the Chelmsford gig was really cancelled because Liam had what?",
+      "options": [
+        "A hangover",
+        "Flu",
+        "A football injury",
+        "Jet lag"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Chelmsford",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000173",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "In 2009, Oasis's show in which town was cancelled because Liam had laryngitis?",
+      "options": [
+        "Chelmsford",
+        "Colchester",
+        "Brighton",
+        "Ipswich"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Chelmsford",
+        "laryngitis",
+        "2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000172",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "Where did Oasis play their last completed show before the 2009 split?",
+      "options": [
+        "Heaton Park",
+        "Wembley Stadium",
+        "Rock en Seine, Paris",
+        "V Festival, Weston Park"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "V Festival",
+        "Weston Park",
+        "2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000171",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 4,
+      "question": "What forced Oasis off stage twice at their first Heaton Park gig in 2009?",
+      "options": [
+        "Torrential rain",
+        "A crowd surge",
+        "Generator failure",
+        "Liam losing his voice"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Heaton Park",
+        "2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T01:11:35.425Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:11:35.425Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000170",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "live",
+      "difficulty": 3,
+      "question": "In which Manchester park did Oasis play three gigs in June 2009?",
+      "options": [
+        "Platt Fields",
+        "Wythenshawe Park",
+        "Heaton Park",
+        "Philips Park"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Heaton Park",
+        "2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000169",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "What was Noel's blog, Best Blog at the 2009 NME Awards, called?",
+      "options": [
+        "Tales from the Middle of Nowhere",
+        "Mad for It",
+        "The Chief's Diary",
+        "Notes from the Road"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "NME Awards",
+        "Noel Gallagher",
+        "2009"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000168",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "What injury did Noel suffer when a fan attacked him on stage in 2008?",
+      "options": [
+        "A broken arm",
+        "Concussion",
+        "A broken nose",
+        "Three broken ribs"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Toronto",
+        "Noel Gallagher",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000167",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "In which city was Noel attacked on stage by a fan in September 2008?",
+      "options": [
+        "Montreal",
+        "New York",
+        "Toronto",
+        "Chicago"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Toronto",
+        "Noel Gallagher",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000166",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "In which year did Oasis re-sign with Sony BMG for a three-album deal?",
+      "options": [
+        "2005",
+        "2002",
+        "2010",
+        "2008"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Sony BMG",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000165",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Which band supported Oasis with Kasabian and Twisted Wheel on the Dig Out Your Soul tour?",
+      "options": [
+        "The Enemy",
+        "Bloc Party",
+        "The Coral",
+        "The Libertines"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "The Enemy",
+        "Dig Out Your Soul Tour"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000164",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "band-members",
+      "difficulty": 5,
+      "question": "Chris Sharrock had played in the Icicle Works and which other band?",
+      "options": [
+        "Cast",
+        "Ride",
+        "The Verve",
+        "The La's"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Chris Sharrock",
+        "The La's"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000163",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "band-members",
+      "difficulty": 4,
+      "question": "Which drummer replaced Zak Starkey on tour in 2008?",
+      "options": [
+        "Joey Waronker",
+        "Alan White",
+        "Steve White",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Chris Sharrock",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000162",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "Why did recording of Dig Out Your Soul pause for two months in 2007?",
+      "options": [
+        "A tour of Japan",
+        "The birth of Noel's son",
+        "A flooded studio",
+        "Liam's wedding"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Dig Out Your Soul",
+        "Noel Gallagher",
+        "2007"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000161",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "What was the lead single from Dig Out Your Soul?",
+      "options": [
+        "Lyla",
+        "Falling Down",
+        "The Shock of the Lightning",
+        "I'm Outta Time"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Shock of the Lightning",
+        "Dig Out Your Soul"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.407Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000160",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "albums",
+      "difficulty": 3,
+      "question": "In which year was Dig Out Your Soul released?",
+      "options": [
+        "2008",
+        "2009",
+        "2005",
+        "2006"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Dig Out Your Soul",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:53:13.407Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:53:13.406Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000159",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "What was Oasis's seventh and last studio album?",
+      "options": [
+        "Heathen Chemistry",
+        "Dig Out Your Soul",
+        "Be Here Now",
+        "Don't Believe the Truth"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Dig Out Your Soul",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:52:22.053Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:52:22.053Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000158",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "records",
+      "difficulty": 4,
+      "question": "Which Oasis album came first in a 2008 Q and HMV poll of great British albums?",
+      "options": [
+        "Don't Believe the Truth",
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "Definitely Maybe"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Definitely Maybe",
+        "Q",
+        "HMV",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:52:22.053Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:52:22.053Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000157",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "singles",
+      "difficulty": 4,
+      "question": "Which song was Oasis's first digital-only release, in 2007?",
+      "options": [
+        "Lord Don't Slow Me Down",
+        "The Shock of the Lightning",
+        "Lyla",
+        "Falling Down"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Lord Don't Slow Me Down",
+        "2007"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:52:22.053Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:52:22.053Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000156",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "records",
+      "difficulty": 3,
+      "question": "Which Brit Award did Oasis receive in February 2007?",
+      "options": [
+        "Best British Album",
+        "Outstanding Contribution to Music",
+        "Best Live Act",
+        "Best British Single"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Brit Awards",
+        "2007"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:52:22.053Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:52:22.053Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000155",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "albums",
+      "difficulty": 4,
+      "question": "What was the 2006 double compilation of Oasis's \"definitive\" songs called?",
+      "options": [
+        "Time Flies... 1994-2009",
+        "The Masterplan",
+        "Familiar to Millions",
+        "Stop the Clocks"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Stop the Clocks",
+        "2006"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:52:22.053Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:52:22.053Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000154",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "after-oasis",
+      "difficulty": 4,
+      "question": "Who directed the 2007 Oasis rockumentary Lord Don't Slow Me Down?",
+      "options": [
+        "Steven Knight",
+        "Baillie Walsh",
+        "Dylan Southern",
+        "Mat Whitecross"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Lord Don't Slow Me Down",
+        "Baillie Walsh",
+        "2007"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000153",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "live",
+      "difficulty": 3,
+      "question": "Which New York arena did Oasis sell out on their 2005-06 tour?",
+      "options": [
+        "Yankee Stadium",
+        "Barclays Center",
+        "Shea Stadium",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Madison Square Garden",
+        "2005"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000152",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 5,
+      "question": "About how many people saw Oasis on the 2005-06 world tour?",
+      "options": [
+        "5.5 million",
+        "800,000",
+        "1.2 million",
+        "3.2 million"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Don't Believe the Truth Tour",
+        "2005"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000151",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "How many shows did Oasis headline on the 2005-06 world tour?",
+      "options": [
+        "152",
+        "113",
+        "26",
+        "68"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Don't Believe the Truth Tour",
+        "2005"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000150",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "In which city did Oasis's 2005-06 world tour end?",
+      "options": [
+        "Mexico City",
+        "Tokyo",
+        "Los Angeles",
+        "Buenos Aires"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Mexico City",
+        "2006"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000149",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 4,
+      "question": "At which London venue did Oasis's 2005-06 world tour begin?",
+      "options": [
+        "Hammersmith Apollo",
+        "London Astoria",
+        "Brixton Academy",
+        "Wembley Arena"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "London Astoria",
+        "2005"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000148",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "singles",
+      "difficulty": 4,
+      "question": "Which single from Don't Believe the Truth entered the UK chart at number 2?",
+      "options": [
+        "The Importance of Being Idle",
+        "Let There Be Love",
+        "Little by Little",
+        "Lyla"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Let There Be Love",
+        "Don't Believe the Truth"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-29T00:51:38.454Z",
+      "review": {
+        "reviewedAt": "2026-11-29T00:51:38.454Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000147",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "\"Lyla\" and which other song were UK number ones from Don't Believe the Truth?",
+      "options": [
+        "The Importance of Being Idle",
+        "Stop Crying Your Heart Out",
+        "Let There Be Love",
+        "Songbird"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Lyla",
+        "The Importance of Being Idle",
+        "Don't Believe the Truth"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000146",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Oasis album came out in May 2005?",
+      "options": [
+        "Heathen Chemistry",
+        "Stop the Clocks",
+        "Dig Out Your Soul",
+        "Don't Believe the Truth"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Don't Believe the Truth",
+        "2005"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000145",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "in-the-studio",
+      "difficulty": 4,
+      "question": "At which Los Angeles studio was Don't Believe the Truth recorded?",
+      "options": [
+        "Capitol Studios",
+        "Sound City",
+        "Sunset Sound",
+        "Henson Studios"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Capitol Studios",
+        "Don't Believe the Truth",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000144",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "in-the-studio",
+      "difficulty": 4,
+      "question": "Who took over from Noel as lead producer for Don't Believe the Truth?",
+      "options": [
+        "Dave Sardy",
+        "Mark Stent",
+        "Johnny Marr",
+        "Owen Morris"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Dave Sardy",
+        "Don't Believe the Truth"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000143",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Which new Liam song did Oasis play at Glastonbury in 2004?",
+      "options": [
+        "The Meaning of Soul",
+        "Born on a Different Cloud",
+        "Songbird",
+        "Little James"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "The Meaning of Soul",
+        "Glastonbury",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000142",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "live",
+      "difficulty": 3,
+      "question": "Which festival did Oasis headline in 2004, in a set NME called a \"disaster\"?",
+      "options": [
+        "Glastonbury",
+        "Reading",
+        "V Festival",
+        "T in the Park"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Glastonbury",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000141",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Where did Zak Starkey first play publicly with Oasis?",
+      "options": [
+        "Wembley Arena",
+        "Glastonbury",
+        "Poole Lighthouse",
+        "Brixton Academy"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Zak Starkey",
+        "Poole Lighthouse",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000140",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "In which county is Sawmills Studios, where Oasis recorded in 2004?",
+      "options": [
+        "Surrey",
+        "Devon",
+        "Kent",
+        "Cornwall"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Sawmills Studios",
+        "Cornwall",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000139",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "Which producers did Oasis start their sixth album with at Sawmills Studios in 2004?",
+      "options": [
+        "Death in Vegas",
+        "Massive Attack",
+        "The Chemical Brothers",
+        "UNKLE"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Death in Vegas",
+        "Sawmills Studios",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000138",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "band-members",
+      "difficulty": 4,
+      "question": "On what date was Alan White fired from Oasis?",
+      "options": [
+        "28 August 2004",
+        "1 May 2003",
+        "21 December 2003",
+        "16 January 2003"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Alan White",
+        "2003"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000137",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Zak Starkey was also the drummer in which band?",
+      "options": [
+        "The Kinks",
+        "The Who",
+        "Blur",
+        "The Rolling Stones"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Zak Starkey",
+        "The Who"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000136",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "band-members",
+      "difficulty": 2,
+      "question": "Oasis drummer Zak Starkey is the son of which Beatle?",
+      "options": [
+        "George Harrison",
+        "Paul McCartney",
+        "John Lennon",
+        "Ringo Starr"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Zak Starkey",
+        "Ringo Starr"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000135",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Who replaced Alan White on drums in 2004?",
+      "options": [
+        "Joey Waronker",
+        "Tony McCarroll",
+        "Zak Starkey",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Zak Starkey",
+        "Alan White",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000134",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "What injury did Liam suffer in the 2002 Munich nightclub brawl?",
+      "options": [
+        "He broke his wrist",
+        "He broke his nose",
+        "He lost two front teeth",
+        "He broke three ribs"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Munich",
+        "Liam Gallagher",
+        "2002"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000133",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "Roughly how much was Liam fined over the 2002 Munich nightclub brawl?",
+      "options": [
+        "£100,000",
+        "£400,000",
+        "£4,000",
+        "£40,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Munich",
+        "Liam Gallagher",
+        "2002"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000132",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "In which city were Liam and Alan White arrested after a nightclub brawl in 2002?",
+      "options": [
+        "Munich",
+        "Hamburg",
+        "Vienna",
+        "Berlin"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Munich",
+        "Liam Gallagher",
+        "2002"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000131",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "In which US city were Noel, Andy Bell and Jay Darlington in a car crash in 2002?",
+      "options": [
+        "Cleveland",
+        "Indianapolis",
+        "Phoenix",
+        "Detroit"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Indianapolis",
+        "car accident",
+        "2002"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000130",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Which star did Oasis support at a show in Paris in 2001?",
+      "options": [
+        "David Bowie",
+        "Bob Dylan",
+        "Paul McCartney",
+        "Neil Young"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Neil Young",
+        "Paris",
+        "2001"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000129",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Which band, along with Spacehog, joined Oasis on the 2001 Tour of Brotherly Love?",
+      "options": [
+        "The Black Crowes",
+        "Pearl Jam",
+        "The Verve",
+        "Kasabian"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Tour of Brotherly Love",
+        "The Black Crowes",
+        "2001"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000128",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "in-the-studio",
+      "difficulty": 4,
+      "question": "Which band member was the only one not to write songs for Heathen Chemistry?",
+      "options": [
+        "Alan White",
+        "Andy Bell",
+        "Gem Archer",
+        "Liam Gallagher"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Alan White",
+        "Heathen Chemistry"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000127",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "in-the-studio",
+      "difficulty": 3,
+      "question": "Which former Smiths guitarist played on a couple of Heathen Chemistry songs?",
+      "options": [
+        "Bernard Butler",
+        "Johnny Marr",
+        "John Squire",
+        "Graham Coxon"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Johnny Marr",
+        "Heathen Chemistry"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000126",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "singles",
+      "difficulty": 2,
+      "question": "Who wrote \"Songbird\", the first Oasis single not written by Noel?",
+      "options": [
+        "Gem Archer",
+        "Liam Gallagher",
+        "Andy Bell",
+        "Alan White"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Songbird",
+        "Liam Gallagher",
+        "Heathen Chemistry"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000125",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Oasis album was released in July 2002?",
+      "options": [
+        "Dig Out Your Soul",
+        "Don't Believe the Truth",
+        "Heathen Chemistry",
+        "Standing on the Shoulder of Giants"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Heathen Chemistry",
+        "2002"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.600Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000124",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "live",
+      "difficulty": 3,
+      "question": "Which live album captured Oasis's first Wembley Stadium show of 2000?",
+      "options": [
+        "Familiar to Millions",
+        "Time Flies",
+        "...There and Then",
+        "Stop the Clocks"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Familiar to Millions",
+        "Wembley Stadium",
+        "2000"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000123",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "Why was an Oasis gig in Barcelona cancelled in 2000?",
+      "options": [
+        "Liam lost his voice",
+        "Noel broke a rib",
+        "Tendinitis locked Alan White's arm",
+        "The stage collapsed"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Barcelona",
+        "Alan White",
+        "2000"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000122",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "Where did Standing on the Shoulder of Giants peak on the US Billboard chart?",
+      "options": [
+        "24",
+        "5",
+        "12",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Standing on the Shoulder of Giants",
+        "USA",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000121",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "albums",
+      "difficulty": 3,
+      "question": "What was the first Liam Gallagher song on an Oasis release?",
+      "options": [
+        "Little James",
+        "The Meaning of Soul",
+        "Songbird",
+        "Born on a Different Cloud"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Little James",
+        "Liam Gallagher",
+        "Standing on the Shoulder of Giants"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000120",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "albums",
+      "difficulty": 3,
+      "question": "Who designed the new Oasis logo on Standing on the Shoulder of Giants?",
+      "options": [
+        "Noel Gallagher",
+        "Gem Archer",
+        "Andy Bell",
+        "Liam Gallagher"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Gem Archer",
+        "logo",
+        "Standing on the Shoulder of Giants"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000119",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "singles",
+      "difficulty": 4,
+      "question": "In the video for \"Go Let It Out\", which instrument did Noel play?",
+      "options": [
+        "Piano",
+        "Drums",
+        "Lead guitar",
+        "Bass"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Go Let It Out",
+        "Noel Gallagher",
+        "2000"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000118",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Oasis album was released in February 2000?",
+      "options": [
+        "Standing on the Shoulder of Giants",
+        "Heathen Chemistry",
+        "Don't Believe the Truth",
+        "Be Here Now"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Standing on the Shoulder of Giants",
+        "2000"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000117",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "people",
+      "difficulty": 4,
+      "question": "Which record label did Oasis form after Creation Records folded?",
+      "options": [
+        "Sour Mash",
+        "Acid Jazz",
+        "Big Brother Recordings",
+        "Heavenly Recordings"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Big Brother Recordings",
+        "Creation Records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000116",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "band-members",
+      "difficulty": 5,
+      "question": "Which bassist rehearsed with Oasis in 1999 but quickly resigned?",
+      "options": [
+        "Jay Darlington",
+        "David Potts",
+        "Mike Moore",
+        "Scott McLeod"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "David Potts",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000115",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Which instrument had Andy Bell never played before he joined Oasis?",
+      "options": [
+        "Piano",
+        "Bass",
+        "Drums",
+        "Guitar"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Andy Bell",
+        "bass",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000114",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "band-members",
+      "difficulty": 2,
+      "question": "Andy Bell had found fame before Oasis in which band?",
+      "options": [
+        "Inspiral Carpets",
+        "The Verve",
+        "Heavy Stereo",
+        "Ride"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Andy Bell",
+        "Ride"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000113",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Gem Archer joined Oasis from which band?",
+      "options": [
+        "Starclub",
+        "Heavy Stereo",
+        "Ride",
+        "The Ya Ya's"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Gem Archer",
+        "Heavy Stereo"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000112",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "band-members",
+      "difficulty": 2,
+      "question": "Who replaced Bonehead on guitar in 1999?",
+      "options": [
+        "Scott McLeod",
+        "Gem Archer",
+        "Andy Bell",
+        "Johnny Marr"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Gem Archer",
+        "Bonehead",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000111",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "Which of Noel's rules did he later say Bonehead had broken before leaving?",
+      "options": [
+        "No drink or drugs",
+        "No football on tour",
+        "No interviews",
+        "No girlfriends on tour"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000110",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Which member's departure was announced two weeks after Bonehead's in 1999?",
+      "options": [
+        "Noel Gallagher",
+        "Guigsy",
+        "Liam Gallagher",
+        "Alan White"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Paul McGuigan",
+        "Guigsy",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000109",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "band-members",
+      "difficulty": 2,
+      "question": "Which original member's \"shock departure\" was announced in August 1999?",
+      "options": [
+        "Bonehead",
+        "Alan White",
+        "Tony McCarroll",
+        "Guigsy"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead",
+        "1999"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000108",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "in-the-studio",
+      "difficulty": 4,
+      "question": "Who was announced as co-producer of Oasis's fourth album in February 1999?",
+      "options": [
+        "Owen Morris",
+        "Death in Vegas",
+        "Dave Sardy",
+        "Mark Stent"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Mark Stent",
+        "Standing on the Shoulder of Giants"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000107",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "albums",
+      "difficulty": 4,
+      "question": "How many B-sides were on The Masterplan?",
+      "options": [
+        "Twenty",
+        "Ten",
+        "Eighteen",
+        "Fourteen"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Masterplan",
+        "B-sides"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000106",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "What was the 1998 Oasis compilation of B-sides called?",
+      "options": [
+        "The Masterplan",
+        "Time Flies",
+        "Familiar to Millions",
+        "Stop the Clocks"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "The Masterplan",
+        "1998",
+        "B-sides"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000105",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "Noel wrote most of Be Here Now on holiday with Kate Moss, Mick Jagger and whom?",
+      "options": [
+        "Jude Law",
+        "Johnny Depp",
+        "Ronnie Wood",
+        "Keith Richards"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Be Here Now",
+        "Noel Gallagher",
+        "Johnny Depp"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000104",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "people",
+      "difficulty": 5,
+      "question": "Which newsreader repeated Oasis's phrase \"mad for it\" on ITV's News at Ten in 1997?",
+      "options": [
+        "Michael Buerk",
+        "Alastair Stewart",
+        "Trevor McDonald",
+        "Jon Snow"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Trevor McDonald",
+        "News at Ten",
+        "Be Here Now"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000103",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "Where did Be Here Now debut on the US Billboard 200?",
+      "options": [
+        "Number 24",
+        "Number five",
+        "Number two",
+        "Number one"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Be Here Now",
+        "USA",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000102",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "records",
+      "difficulty": 4,
+      "question": "Whose album 25 took Be Here Now's record as the UK's fastest-selling album?",
+      "options": [
+        "Robbie Williams",
+        "Ed Sheeran",
+        "Adele",
+        "Coldplay"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Be Here Now",
+        "Adele",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-28T00:06:27.202Z",
+      "review": {
+        "reviewedAt": "2026-11-28T00:06:27.202Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000101",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "How many copies of Be Here Now were sold by the end of its first day?",
+      "options": [
+        "424,000",
+        "125,000",
+        "216,000",
+        "696,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Be Here Now",
+        "records",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000100",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "records",
+      "difficulty": 4,
+      "question": "How many copies did Be Here Now sell in its first week in the UK?",
+      "options": [
+        "696,000",
+        "152,000",
+        "274,000",
+        "424,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Be Here Now",
+        "records",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000099",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "Which number-one single came out ahead of Be Here Now in 1997?",
+      "options": [
+        "D'You Know What I Mean?",
+        "All Around the World",
+        "Don't Go Away",
+        "Stand by Me"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "D'You Know What I Mean?",
+        "Be Here Now",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000098",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "albums",
+      "difficulty": 1,
+      "question": "What was Oasis's third album, released in 1997?",
+      "options": [
+        "Standing on the Shoulder of Giants",
+        "Be Here Now",
+        "Dig Out Your Soul",
+        "Heathen Chemistry"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Be Here Now",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000097",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "in-the-studio",
+      "difficulty": 5,
+      "question": "Be Here Now was also recorded at which studio in Surrey?",
+      "options": [
+        "Sawmills Studios",
+        "Ridge Farm Studios",
+        "Real World Studios",
+        "Rockfield Studios"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Ridge Farm Studios",
+        "Be Here Now"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000096",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "in-the-studio",
+      "difficulty": 4,
+      "question": "At which London studio did Oasis record Be Here Now?",
+      "options": [
+        "Olympic Studios",
+        "Abbey Road Studios",
+        "Air Studios",
+        "Townhouse Studios"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Abbey Road Studios",
+        "Be Here Now"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000095",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "At which New York venue were the 1996 MTV Video Music Awards held?",
+      "options": [
+        "Carnegie Hall",
+        "Radio City Music Hall",
+        "Beacon Theatre",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Radio City Music Hall",
+        "MTV Video Music Awards",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000094",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "Which song did Oasis perform at the 1996 MTV Video Music Awards?",
+      "options": [
+        "Wonderwall",
+        "Morning Glory",
+        "Don't Look Back in Anger",
+        "Champagne Supernova"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Champagne Supernova",
+        "MTV Video Music Awards",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000093",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "Who sang lead when Liam refused to go on Oasis's 1996 US arena tour?",
+      "options": [
+        "Noel Gallagher",
+        "Paul Weller",
+        "Bonehead",
+        "Guigsy"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Noel Gallagher",
+        "USA",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000092",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "fallouts",
+      "difficulty": 3,
+      "question": "What reason did Liam give for pulling out of Oasis's MTV Unplugged in 1996?",
+      "options": [
+        "A family wedding",
+        "A broken wrist",
+        "A sore throat",
+        "Jet lag"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "MTV Unplugged",
+        "Liam Gallagher",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000091",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "Where were Oasis due to record MTV Unplugged in 1996?",
+      "options": [
+        "Shepherd's Bush Empire",
+        "Abbey Road Studios",
+        "Royal Albert Hall",
+        "Royal Festival Hall"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "MTV Unplugged",
+        "Royal Festival Hall",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000090",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "people",
+      "difficulty": 5,
+      "question": "Which New York Times writer said in 1996 that Oasis \"reigns unchallenged\" in Britain?",
+      "options": [
+        "Jon Pareles",
+        "Neil McCormick",
+        "Dorian Lynskey",
+        "Neil Strauss"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Neil Strauss",
+        "New York Times",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000089",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "records",
+      "difficulty": 4,
+      "question": "Demand for Knebworth 1996 tickets could have filled how many sold-out nights?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "50"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Knebworth",
+        "1996",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000088",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "records",
+      "difficulty": 3,
+      "question": "Roughly how many people applied for tickets to Oasis at Knebworth in 1996?",
+      "options": [
+        "500,000",
+        "2.5 million",
+        "250,000",
+        "10 million"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Knebworth",
+        "1996",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000087",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "live",
+      "difficulty": 2,
+      "question": "How many people attended each of Oasis's two Knebworth nights in 1996?",
+      "options": [
+        "125,000",
+        "80,000",
+        "50,000",
+        "200,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Knebworth",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000086",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "live",
+      "difficulty": 1,
+      "question": "Where did Oasis play two record-breaking outdoor concerts in August 1996?",
+      "options": [
+        "Reading",
+        "Knebworth",
+        "Hyde Park",
+        "Glastonbury"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Knebworth",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000085",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "live",
+      "difficulty": 3,
+      "question": "Balloch Country Park, where Oasis played in August 1996, sits beside which loch?",
+      "options": [
+        "Loch Tay",
+        "Loch Long",
+        "Loch Lomond",
+        "Loch Ness"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Balloch",
+        "Loch Lomond",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000084",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "How many people saw Oasis over two nights at Balloch Country Park in 1996?",
+      "options": [
+        "250,000",
+        "125,000",
+        "40,000",
+        "80,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Balloch",
+        "Loch Lomond",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000083",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "What was the 1996 Oasis video featuring Maine Road and Earls Court footage?",
+      "options": [
+        "Familiar to Millions",
+        "Lord Don't Slow Me Down",
+        "...There and Then",
+        "Supersonic"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "There and Then",
+        "Maine Road",
+        "Earls Court",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000082",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "live",
+      "difficulty": 2,
+      "question": "At which ground did Oasis play their first outdoor headline gigs, in April 1996?",
+      "options": [
+        "Old Trafford",
+        "Maine Road",
+        "Boundary Park",
+        "Edgeley Park"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Maine Road",
+        "Manchester City",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000081",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "Which football club have the Gallagher brothers supported since childhood?",
+      "options": [
+        "Manchester City",
+        "Everton",
+        "Manchester United",
+        "Liverpool"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Manchester City",
+        "Liam Gallagher",
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000080",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "people",
+      "difficulty": 4,
+      "question": "Noel's Union Jack Epiphone Sheraton guitar went on sale under what name?",
+      "options": [
+        "Knebworth",
+        "Wonderwall",
+        "Supernova",
+        "Britannia"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Noel Gallagher",
+        "Epiphone",
+        "Union Jack guitar"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000079",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "At which London venue did Oasis play Europe's biggest indoor gigs in November 1995?",
+      "options": [
+        "Brixton Academy",
+        "Earls Court",
+        "Wembley Arena",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Earls Court",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000078",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "records",
+      "difficulty": 5,
+      "question": "\"Champagne Supernova\" reached number one on which US chart?",
+      "options": [
+        "Dance Club Songs",
+        "Modern Rock Tracks",
+        "Billboard Hot 100",
+        "Adult Contemporary"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Champagne Supernova",
+        "USA",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000077",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "in-the-studio",
+      "difficulty": 3,
+      "question": "Who guested on guitar and backing vocals on \"Champagne Supernova\"?",
+      "options": [
+        "Johnny Marr",
+        "John Squire",
+        "Richard Ashcroft",
+        "Paul Weller"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Champagne Supernova",
+        "Paul Weller"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000076",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "records",
+      "difficulty": 3,
+      "question": "Morning Glory is the highest-selling what in UK history?",
+      "options": [
+        "Double album",
+        "Live album",
+        "Debut album",
+        "Studio album"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Morning Glory",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000075",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "records",
+      "difficulty": 4,
+      "question": "Up to how many copies had Morning Glory sold worldwide by 2008?",
+      "options": [
+        "12 million",
+        "35 million",
+        "8 million",
+        "22 million"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Morning Glory",
+        "sales"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000074",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "records",
+      "difficulty": 1,
+      "question": "Which Oasis album is the UK's best-selling album of the 1990s?",
+      "options": [
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "The Masterplan",
+        "Definitely Maybe"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Morning Glory",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000073",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "albums",
+      "difficulty": 3,
+      "question": "How many weeks did Morning Glory spend at number one in the UK?",
+      "options": [
+        "Ten",
+        "Four",
+        "Fourteen",
+        "Six"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Morning Glory",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000072",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "\"Champagne Supernova\" closes which Oasis album?",
+      "options": [
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "Standing on the Shoulder of Giants",
+        "Definitely Maybe"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Champagne Supernova",
+        "Morning Glory"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000071",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "albums",
+      "difficulty": 1,
+      "question": "On which Oasis album did \"Wonderwall\" first appear?",
+      "options": [
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "Definitely Maybe",
+        "The Masterplan"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Wonderwall",
+        "Morning Glory"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000070",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "In which year was (What's the Story) Morning Glory? released?",
+      "options": [
+        "1997",
+        "1995",
+        "1996",
+        "1994"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Morning Glory",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000069",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "albums",
+      "difficulty": 1,
+      "question": "What was Oasis's second album?",
+      "options": [
+        "(What's the Story) Morning Glory?",
+        "Definitely Maybe",
+        "Heathen Chemistry",
+        "Be Here Now"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Morning Glory",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000068",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "Who played bass when Oasis appeared on David Letterman's show as a four-piece in 1995?",
+      "options": [
+        "Bonehead",
+        "Alan White",
+        "Liam Gallagher",
+        "Noel Gallagher"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead",
+        "Letterman",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000067",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "band-members",
+      "difficulty": 5,
+      "question": "Scott McLeod had previously played in which band?",
+      "options": [
+        "The Ya Ya's",
+        "Hurricane #1",
+        "Heavy Stereo",
+        "Starclub"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scott McLeod",
+        "The Ya Ya's"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000066",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "band-members",
+      "difficulty": 5,
+      "question": "Who stood in for Guigsy on bass in late 1995?",
+      "options": [
+        "Scott McLeod",
+        "David Potts",
+        "Jay Darlington",
+        "Andy Bell"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scott McLeod",
+        "Guigsy",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000065",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "band-members",
+      "difficulty": 4,
+      "question": "Why did Guigsy briefly leave Oasis in September 1995?",
+      "options": [
+        "A broken arm",
+        "A row with Liam",
+        "A family bereavement",
+        "Nervous exhaustion"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Paul McGuigan",
+        "Guigsy",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000064",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "Which newspaper printed Noel's notorious 1995 remark about Blur?",
+      "options": [
+        "Daily Mirror",
+        "The Times",
+        "The Sun",
+        "The Observer"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Observer",
+        "Blur",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000063",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "britpop",
+      "difficulty": 4,
+      "question": "Which 1995 BBC programme, introduced by Damon Albarn, did not invite Oasis?",
+      "options": [
+        "Britpop Now",
+        "The White Room",
+        "Top of the Pops",
+        "The Word"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Britpop Now",
+        "Damon Albarn",
+        "BBC"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000062",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "britpop",
+      "difficulty": 5,
+      "question": "What problem did Creation say stopped some \"Roll with It\" sales being counted?",
+      "options": [
+        "A pressing plant strike",
+        "A barcode problem",
+        "A misprinted sleeve",
+        "Late deliveries to shops"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Roll with It",
+        "Creation Records",
+        "Battle of Britpop"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000061",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "britpop",
+      "difficulty": 3,
+      "question": "What did \"Roll with It\" cost, against £1.99 for Blur's \"Country House\"?",
+      "options": [
+        "£4.99",
+        "£2.49",
+        "£2.99",
+        "£3.99"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Roll with It",
+        "Country House",
+        "Battle of Britpop"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:43:22.400Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:43:22.400Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000060",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "britpop",
+      "difficulty": 4,
+      "question": "How many copies did \"Roll with It\" sell in its first week, against Blur's 274,000?",
+      "options": [
+        "424,000",
+        "216,000",
+        "274,000",
+        "152,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Roll with It",
+        "Battle of Britpop"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000059",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "britpop",
+      "difficulty": 3,
+      "question": "On what date did Blur and Oasis release their singles head to head?",
+      "options": [
+        "1 May 1995",
+        "14 August 1995",
+        "30 October 1995",
+        "4 December 1995"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Battle of Britpop",
+        "Roll with It",
+        "Country House"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000058",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "britpop",
+      "difficulty": 2,
+      "question": "Which Oasis single went head to head with Blur's \"Country House\"?",
+      "options": [
+        "Some Might Say",
+        "Morning Glory",
+        "Wonderwall",
+        "Roll with It"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Roll with It",
+        "Country House",
+        "Battle of Britpop"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000057",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "britpop",
+      "difficulty": 1,
+      "question": "Damon Albarn was the singer in which band, Oasis's big Britpop rivals?",
+      "options": [
+        "Pulp",
+        "Suede",
+        "Blur",
+        "Supergrass"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Blur",
+        "Damon Albarn"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000056",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "britpop",
+      "difficulty": 1,
+      "question": "Which band did Oasis fight the \"Battle of Britpop\" with in 1995?",
+      "options": [
+        "Pulp",
+        "Blur",
+        "Suede",
+        "Elastica"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Blur",
+        "Battle of Britpop",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000055",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "in-the-studio",
+      "difficulty": 2,
+      "question": "At which studio near Monmouth did Oasis start recording their second album in 1995?",
+      "options": [
+        "Rockfield Studios",
+        "Ridge Farm Studios",
+        "Sawmills Studios",
+        "Abbey Road Studios"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Rockfield Studios",
+        "Morning Glory",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000054",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "fallouts",
+      "difficulty": 3,
+      "question": "Noel said Tony McCarroll wouldn't have been able to do what?",
+      "options": [
+        "Drum the new songs",
+        "Play in a studio",
+        "Sing backing vocals",
+        "Cope with touring"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Tony McCarroll",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000053",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "live",
+      "difficulty": 4,
+      "question": "On which TV show did Alan White make his Oasis debut?",
+      "options": [
+        "TFI Friday",
+        "Top of the Pops",
+        "Later... with Jools Holland",
+        "The White Room"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Alan White",
+        "Top of the Pops",
+        "Some Might Say"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000052",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "band-members",
+      "difficulty": 5,
+      "question": "Which band had Alan White played in before joining Oasis?",
+      "options": [
+        "The Ya Ya's",
+        "Heavy Stereo",
+        "Ride",
+        "Starclub"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Alan White",
+        "Starclub"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000051",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "band-members",
+      "difficulty": 4,
+      "question": "Oasis drummer Alan White is the brother of which other drummer?",
+      "options": [
+        "Zak Starkey",
+        "Steve White",
+        "Mike Joyce",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Alan White",
+        "Steve White"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000050",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "people",
+      "difficulty": 4,
+      "question": "Who recommended drummer Alan White to Noel?",
+      "options": [
+        "Johnny Marr",
+        "Ian Brown",
+        "Alan McGee",
+        "Paul Weller"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Alan White",
+        "Paul Weller"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000049",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "band-members",
+      "difficulty": 3,
+      "question": "Who replaced Tony McCarroll as Oasis's drummer in 1995?",
+      "options": [
+        "Zak Starkey",
+        "Alan White",
+        "Joey Waronker",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Alan White",
+        "Tony McCarroll",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000048",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "In which year did \"Some Might Say\" reach number one?",
+      "options": [
+        "1997",
+        "1995",
+        "1996",
+        "1994"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Some Might Say",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000047",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "singles",
+      "difficulty": 2,
+      "question": "Which single gave Oasis their first UK number one?",
+      "options": [
+        "Some Might Say",
+        "Roll with It",
+        "Wonderwall",
+        "Live Forever"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Some Might Say",
+        "1995",
+        "number one"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000046",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "fallouts",
+      "difficulty": 5,
+      "question": "Neil Innes said \"Whatever\" borrowed from which of his songs?",
+      "options": [
+        "How Sweet to Be an Idiot",
+        "I Must Be in Love",
+        "Ouch!",
+        "Cheese and Onions"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Whatever",
+        "Neil Innes",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000045",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "Which musician was awarded royalties and a co-writing credit on \"Whatever\"?",
+      "options": [
+        "Paul Weller",
+        "Neil Innes",
+        "Ray Davies",
+        "Ian Brown"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Whatever",
+        "Neil Innes",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000044",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "singles",
+      "difficulty": 4,
+      "question": "Where did \"Whatever\" enter the British charts in December 1994?",
+      "options": [
+        "Number two",
+        "Number one",
+        "Number three",
+        "Number eleven"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Whatever",
+        "1994",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000043",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "What was Oasis's Christmas single of 1994?",
+      "options": [
+        "Roll with It",
+        "Whatever",
+        "Wonderwall",
+        "Live Forever"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Whatever",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000042",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "live",
+      "difficulty": 5,
+      "question": "In which city did Oasis's 1994 US tour resume after Noel came back?",
+      "options": [
+        "Minneapolis",
+        "Boston",
+        "Chicago",
+        "Denver"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Minneapolis",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000041",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "people",
+      "difficulty": 5,
+      "question": "Which Creation Records man tracked Noel down after he quit the 1994 US tour?",
+      "options": [
+        "Alan McGee",
+        "Johnny Hopkins",
+        "Tim Abbot",
+        "Marcus Russell"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Tim Abbot",
+        "Creation Records",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000040",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "singles",
+      "difficulty": 5,
+      "question": "Which song did Noel write about the 1994 tambourine incident and his walkout?",
+      "options": [
+        "Half the World Away",
+        "Slide Away",
+        "Talk Tonight",
+        "Acquiesce"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Talk Tonight",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000039",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "Where did Noel fly after he walked out of the 1994 US tour?",
+      "options": [
+        "Manchester",
+        "San Francisco",
+        "Dublin",
+        "London"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "San Francisco",
+        "1994",
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000038",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "In which city did Liam hit Noel with a tambourine at a gig in September 1994?",
+      "options": [
+        "Los Angeles",
+        "Chicago",
+        "Seattle",
+        "New York"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Los Angeles",
+        "1994",
+        "tambourine"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000037",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "What was the fourth single from Definitely Maybe?",
+      "options": [
+        "Rock 'n' Roll Star",
+        "Cigarettes & Alcohol",
+        "Columbia",
+        "Slide Away"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Cigarettes & Alcohol",
+        "Definitely Maybe"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000036",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "records",
+      "difficulty": 2,
+      "question": "What record did Definitely Maybe set within a week of its release?",
+      "options": [
+        "First debut album to top the US chart",
+        "Fastest-selling debut album in the UK",
+        "Fastest-selling album of all time in the UK",
+        "Most expensive debut album ever made"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Definitely Maybe",
+        "records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000035",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "albums",
+      "difficulty": 3,
+      "question": "Where did Definitely Maybe enter the UK Albums Chart?",
+      "options": [
+        "Number five",
+        "Number ten",
+        "Number two",
+        "Number one"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Definitely Maybe",
+        "1994",
+        "charts"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000034",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "singles",
+      "difficulty": 2,
+      "question": "\"Live Forever\" was a single from which Oasis album?",
+      "options": [
+        "Be Here Now",
+        "Definitely Maybe",
+        "Heathen Chemistry",
+        "The Masterplan"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Live Forever",
+        "Definitely Maybe"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000033",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "In which year was Definitely Maybe released?",
+      "options": [
+        "1993",
+        "1995",
+        "1996",
+        "1994"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Definitely Maybe",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000032",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "albums",
+      "difficulty": 1,
+      "question": "What was Oasis's debut album?",
+      "options": [
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "Definitely Maybe",
+        "The Masterplan"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Definitely Maybe"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000031",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "singles",
+      "difficulty": 2,
+      "question": "Which single gave Oasis their first UK top-ten hit?",
+      "options": [
+        "Live Forever",
+        "Shakermaker",
+        "Whatever",
+        "Supersonic"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Live Forever",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000030",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "fallouts",
+      "difficulty": 4,
+      "question": "Which drinks company sued Oasis over \"Shakermaker\"?",
+      "options": [
+        "Pepsi",
+        "Tango",
+        "Coca-Cola",
+        "Schweppes"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Shakermaker",
+        "Coca-Cola",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000029",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "fallouts",
+      "difficulty": 3,
+      "question": "\"Shakermaker\" was said to borrow from which New Seekers song?",
+      "options": [
+        "Beg, Steal or Borrow",
+        "You Won't Find Another Fool Like Me",
+        "Never Ending Song of Love",
+        "I'd Like to Teach the World to Sing"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Shakermaker",
+        "New Seekers",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000028",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "fallouts",
+      "difficulty": 3,
+      "question": "How much did Oasis pay in damages over the single \"Shakermaker\"?",
+      "options": [
+        "$250,000",
+        "$1 million",
+        "$500,000",
+        "$50,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Shakermaker",
+        "plagiarism"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000027",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "live",
+      "difficulty": 4,
+      "question": "Which venue on the 1994 Supersonic tour was described as \"a converted public toilet\"?",
+      "options": [
+        "Sheffield Leadmill",
+        "Wedgewood Rooms",
+        "Tunbridge Wells Forum",
+        "Duchess of York, Leeds"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Tunbridge Wells Forum",
+        "Supersonic",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000026",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "singles",
+      "difficulty": 3,
+      "question": "What chart position did \"Supersonic\" reach in 1994?",
+      "options": [
+        "31",
+        "52",
+        "11",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Supersonic",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000025",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "singles",
+      "difficulty": 1,
+      "question": "What was Oasis's first single?",
+      "options": [
+        "Cigarettes & Alcohol",
+        "Supersonic",
+        "Live Forever",
+        "Shakermaker"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Supersonic",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000024",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "early-years",
+      "difficulty": 4,
+      "question": "Which company signed Oasis worldwide and licensed them to Creation in the UK?",
+      "options": [
+        "EMI",
+        "Polydor",
+        "Warner",
+        "Sony"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Sony",
+        "Creation Records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000023",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "people",
+      "difficulty": 5,
+      "question": "Which Sister Lovers member was a close friend of Alan McGee from his Haçienda days?",
+      "options": [
+        "Karen Stewart",
+        "Debbie Turner",
+        "Ruth Owen",
+        "Jill Bryson"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Debbie Turner",
+        "Sister Lovers",
+        "Alan McGee"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000022",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "early-years",
+      "difficulty": 4,
+      "question": "Which band had Alan McGee gone to King Tut's to see on the night he found Oasis?",
+      "options": [
+        "18 Wheeler",
+        "Primal Scream",
+        "Sister Lovers",
+        "Teenage Fanclub"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "18 Wheeler",
+        "King Tut's Wah Wah Hut",
+        "Alan McGee"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000021",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "early-years",
+      "difficulty": 4,
+      "question": "Which band invited Oasis to play King Tut's Wah Wah Hut in 1993?",
+      "options": [
+        "18 Wheeler",
+        "The Catchmen",
+        "Sweet Jesus",
+        "Sister Lovers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Sister Lovers",
+        "King Tut's Wah Wah Hut"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000020",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "early-years",
+      "difficulty": 2,
+      "question": "At which Glasgow venue did Alan McGee first see Oasis play?",
+      "options": [
+        "King Tut's Wah Wah Hut",
+        "Barrowland Ballroom",
+        "The Garage",
+        "Glasgow Apollo"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "King Tut's Wah Wah Hut",
+        "Glasgow",
+        "Alan McGee"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000019",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "people",
+      "difficulty": 1,
+      "question": "Which Creation Records co-owner spotted Oasis in 1993?",
+      "options": [
+        "Geoff Travis",
+        "Martin Mills",
+        "Tony Wilson",
+        "Alan McGee"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Alan McGee",
+        "Creation Records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000018",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "early-years",
+      "difficulty": 3,
+      "question": "What was the name of Oasis's May 1993 demo tape?",
+      "options": [
+        "Live Demonstration",
+        "Columbia Demos",
+        "Manchester Sessions",
+        "Boardwalk Tapes"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Live Demonstration",
+        "demo 1993"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000017",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "early-years",
+      "difficulty": 2,
+      "question": "According to Bonehead, how many tunes did the band play before Noel joined?",
+      "options": [
+        "Eight",
+        "Twelve",
+        "Two",
+        "Four"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead",
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000016",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "Who was Oasis's original drummer?",
+      "options": [
+        "Alan White",
+        "Tony McCarroll",
+        "Zak Starkey",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Tony McCarroll",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000015",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "What was guitarist Paul Arthurs's nickname?",
+      "options": [
+        "Gem",
+        "Bonehead",
+        "Guigsy",
+        "Whitey"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Paul Arthurs",
+        "Bonehead"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000014",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "band-members",
+      "difficulty": 2,
+      "question": "Who played bass in Oasis's original line-up?",
+      "options": [
+        "Paul \"Bonehead\" Arthurs",
+        "Andy Bell",
+        "Scott McLeod",
+        "Paul \"Guigsy\" McGuigan"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Paul McGuigan",
+        "Guigsy",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000013",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "maine-road",
+      "category": "early-years",
+      "difficulty": 3,
+      "question": "Noel joined Oasis on condition that he was the band's leader and what else?",
+      "options": [
+        "Manager",
+        "Producer",
+        "Sole songwriter",
+        "Lead singer"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Noel Gallagher",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000012",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "early-years",
+      "difficulty": 2,
+      "question": "What job was Noel doing for Inspiral Carpets before he joined Oasis?",
+      "options": [
+        "Sound engineer",
+        "Manager",
+        "Drummer",
+        "Roadie"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Noel Gallagher",
+        "Inspiral Carpets"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000011",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "early-years",
+      "difficulty": 4,
+      "question": "Who was the Rain's singer before Liam Gallagher joined?",
+      "options": [
+        "Tim Abbot",
+        "David Potts",
+        "Scott McLeod",
+        "Chris Hutton"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Chris Hutton",
+        "The Rain"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:38:25.354Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:38:25.354Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000010",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "wembley",
+      "category": "early-years",
+      "difficulty": 5,
+      "question": "Which two bands were above Oasis on the bill at their first gig?",
+      "options": [
+        "Sweet Jesus and 18 Wheeler",
+        "18 Wheeler and the Ya Ya's",
+        "The Catchmen and Sweet Jesus",
+        "The Catchmen and Sister Lovers"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Boardwalk",
+        "first gig 1991"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000009",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "loch-lomond",
+      "category": "early-years",
+      "difficulty": 4,
+      "question": "On what date did Oasis play their first gig?",
+      "options": [
+        "6 December 1991",
+        "1 May 1991",
+        "14 August 1991",
+        "31 October 1991"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Boardwalk",
+        "first gig 1991"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000008",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "early-years",
+      "difficulty": 2,
+      "question": "At which Manchester club did Oasis play their first gig?",
+      "options": [
+        "Band on the Wall",
+        "The Boardwalk",
+        "The Ritz",
+        "The Haçienda"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Boardwalk",
+        "first gig 1991"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000007",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "earls-court",
+      "category": "early-years",
+      "difficulty": 3,
+      "question": "The Oasis on that Inspiral Carpets poster was a leisure centre in which town?",
+      "options": [
+        "Stockport",
+        "Swindon",
+        "Reading",
+        "Warrington"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Oasis Leisure Centre",
+        "Swindon",
+        "band name"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000006",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "rockfield",
+      "category": "early-years",
+      "difficulty": 2,
+      "question": "The name Oasis came from a tour poster for which band?",
+      "options": [
+        "James",
+        "Inspiral Carpets",
+        "Happy Mondays",
+        "The Stone Roses"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Inspiral Carpets",
+        "band name"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000005",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "king-tuts",
+      "category": "early-years",
+      "difficulty": 1,
+      "question": "What was the band called before Liam Gallagher renamed them Oasis?",
+      "options": [
+        "The Storm",
+        "The Rain",
+        "The Thunder",
+        "The Clouds"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Rain",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000004",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "Who was Oasis's lead guitarist and songwriter on their first four albums?",
+      "options": [
+        "Andy Bell",
+        "Liam Gallagher",
+        "Noel Gallagher",
+        "Paul Arthurs"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000003",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "What relation are Liam and Noel Gallagher to each other?",
+      "options": [
+        "Uncle and nephew",
+        "Brothers",
+        "Father and son",
+        "Cousins"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Liam Gallagher",
+        "Noel Gallagher"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000002",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "band-members",
+      "difficulty": 1,
+      "question": "Who sang lead vocals in Oasis's original 1991 line-up?",
+      "options": [
+        "Noel Gallagher",
+        "Liam Gallagher",
+        "Gem Archer",
+        "Paul Arthurs"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Liam Gallagher",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000001",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "boardwalk",
+      "category": "early-years",
+      "difficulty": 1,
+      "question": "In which city were Oasis formed in 1991?",
+      "options": [
+        "Leeds",
+        "Manchester",
+        "Sheffield",
+        "Liverpool"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Manchester",
+        "formation"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:04:05.191Z",
+      "updatedAt": "2026-11-27T16:27:22.554Z",
+      "review": {
+        "reviewedAt": "2026-11-27T16:27:22.554Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    }
+  ]
+}

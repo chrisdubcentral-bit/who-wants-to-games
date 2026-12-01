@@ -1,0 +1,1697 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "How many studio albums did Oasis release?",
+    "options": [
+      "Six",
+      "Five",
+      "Nine",
+      "Seven"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "discography",
+      "studio albums"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "records",
+    "difficulty": 2,
+    "question": "How many consecutive UK top-ten hits did Oasis have between 1994 and 2008?",
+    "options": [
+      "30",
+      "10",
+      "15",
+      "22"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "discography",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Which Oasis studio album came out in 2002?",
+    "options": [
+      "Standing on the Shoulder of Giants",
+      "Dig Out Your Soul",
+      "Heathen Chemistry",
+      "Don't Believe the Truth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Which Oasis studio album came out in 1997?",
+    "options": [
+      "Be Here Now",
+      "Standing on the Shoulder of Giants",
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Be Here Now",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "In which year was Standing on the Shoulder of Giants released?",
+    "options": [
+      "2000",
+      "1999",
+      "2001",
+      "2002"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Standing on the Shoulder of Giants",
+      "2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "In which year was Heathen Chemistry released?",
+    "options": [
+      "2000",
+      "2002",
+      "2005",
+      "2003"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heathen Chemistry",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "How many Oasis studio albums reached number one in the UK?",
+    "options": [
+      "Five",
+      "Six",
+      "Three",
+      "All seven"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "discography",
+      "number one"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "On which label did Oasis release their albums from 2000 onwards?",
+    "options": [
+      "Creation Records",
+      "Sour Mash",
+      "Big Brother Recordings",
+      "Warner Records"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Big Brother Recordings"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many copies has Definitely Maybe sold worldwide, per the discography?",
+    "options": [
+      "16 million",
+      "26 million",
+      "6 million",
+      "1.6 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Definitely Maybe",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many copies has Be Here Now sold worldwide, per the discography?",
+    "options": [
+      "5 million",
+      "1 million",
+      "10 million",
+      "22 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Be Here Now",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many copies has Heathen Chemistry sold worldwide, per the discography?",
+    "options": [
+      "6 million",
+      "1 million",
+      "12 million",
+      "600,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Heathen Chemistry",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many copies has Don't Believe the Truth sold worldwide, per the discography?",
+    "options": [
+      "700,000",
+      "17 million",
+      "7 million",
+      "2 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Don't Believe the Truth",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Where did Don't Believe the Truth peak on the US Billboard 200, per the discography?",
+    "options": [
+      "2",
+      "51",
+      "12",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Don't Believe the Truth",
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Oasis studio album reached number two in the US, their highest?",
+    "options": [
+      "Dig Out Your Soul",
+      "Be Here Now",
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Be Here Now",
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Where did \"Shakermaker\" peak in the UK?",
+    "options": [
+      "31",
+      "1",
+      "11",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Shakermaker",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Where did \"Cigarettes & Alcohol\" peak in the UK, per the discography?",
+    "options": [
+      "1",
+      "7",
+      "31",
+      "11"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cigarettes & Alcohol",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Where did \"Lord Don't Slow Me Down\" peak in the UK?",
+    "options": [
+      "1",
+      "3",
+      "31",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many times platinum is \"Wonderwall\" in the UK?",
+    "options": [
+      "Six",
+      "Nine",
+      "Twelve",
+      "Four"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wonderwall",
+      "certification"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was the first Oasis live album?",
+    "options": [
+      "Live by the Sea",
+      "...There and Then",
+      "Familiar to Millions",
+      "Knebworth 1996"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Familiar to Millions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which stadium is Familiar to Millions recorded at?",
+    "options": [
+      "Earls Court",
+      "Wembley",
+      "Maine Road",
+      "Knebworth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Familiar to Millions",
+      "Wembley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Where did Familiar to Millions peak in the UK?",
+    "options": [
+      "2",
+      "1",
+      "15",
+      "5"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Familiar to Millions",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "On how many formats was Familiar to Millions released at the same time?",
+    "options": [
+      "Ten",
+      "Three",
+      "Two",
+      "Six"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Familiar to Millions",
+      "formats"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Neil Young song did Oasis cover on Familiar to Millions?",
+    "options": [
+      "Hey Hey, My My",
+      "Heart of Gold",
+      "Rockin' in the Free World",
+      "Harvest Moon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Familiar to Millions",
+      "Neil Young"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Beatles song closes Familiar to Millions, with Noel singing lead?",
+    "options": [
+      "Come Together",
+      "I Am the Walrus",
+      "Revolution",
+      "Helter Skelter"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Familiar to Millions",
+      "Helter Skelter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Where were the overdubs for the Familiar to Millions audio recorded?",
+    "options": [
+      "Wembley",
+      "Yokohama Arena",
+      "Wheeler End",
+      "Abbey Road"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Familiar to Millions",
+      "Yokohama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Who directed the Familiar to Millions documentary?",
+    "options": [
+      "Dick Carruthers",
+      "Mat Whitecross",
+      "Baillie Walsh",
+      "Jake Scott"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Familiar to Millions",
+      "Dick Carruthers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which famous artist designed the Stop the Clocks cover?",
+    "options": [
+      "David Hockney",
+      "Banksy",
+      "Damien Hirst",
+      "Sir Peter Blake"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "Peter Blake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many tracks are on Stop the Clocks?",
+    "options": [
+      "27",
+      "18",
+      "12",
+      "20"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stop the Clocks",
+      "track listing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Westlife album kept Stop the Clocks off number one?",
+    "options": [
+      "Unbreakable",
+      "The Love Album",
+      "Coast to Coast",
+      "Face to Face"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stop the Clocks",
+      "Westlife"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How many copies of Stop the Clocks sold in its first UK week?",
+    "options": [
+      "216,000",
+      "500,000",
+      "1 million",
+      "21,600"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stop the Clocks",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Stop the Clocks went to number one on which country's Oricon chart?",
+    "options": [
+      "Taiwan",
+      "Japan",
+      "South Korea",
+      "China"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stop the Clocks",
+      "Japan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which song did Noel say was meant for Stop the Clocks until its length upset the flow?",
+    "options": [
+      "All Around the World",
+      "Champagne Supernova",
+      "Whatever",
+      "D'You Know What I Mean?"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "D'You Know What I Mean?"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Stop the Clocks was the working title for which earlier recordings?",
+    "options": [
+      "The Mustique demos",
+      "The Be Here Now demos",
+      "The Don't Believe the Truth sessions",
+      "The Masterplan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stop the Clocks",
+      "Don't Believe the Truth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which song opens disc two of Stop the Clocks?",
+    "options": [
+      "Acquiesce",
+      "Live Forever",
+      "Wonderwall",
+      "Champagne Supernova"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stop the Clocks",
+      "Live Forever"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which song opens disc one of Stop the Clocks?",
+    "options": [
+      "Supersonic",
+      "Live Forever",
+      "Some Might Say",
+      "Rock 'n' Roll Star"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "Rock 'n' Roll Star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What is the 40-minute documentary on the Stop the Clocks DVD called?",
+    "options": [
+      "Lock the Box",
+      "Time Flies",
+      "Stop the Clocks",
+      "Mad for It"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stop the Clocks",
+      "Lock the Box"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many times platinum is Stop the Clocks in the UK?",
+    "options": [
+      "Eight",
+      "Ten",
+      "Two",
+      "Five"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "certification"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "How many UK singles are on Time Flies... 1994–2009?",
+    "options": [
+      "All 27",
+      "18",
+      "30",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Time Flies",
+      "singles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Time Flies was which number album ever to top the UK Albums Chart?",
+    "options": [
+      "900th",
+      "750th",
+      "500th",
+      "1,000th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Time Flies",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How many copies did Time Flies sell in its first UK week?",
+    "options": [
+      "10,129",
+      "50,000",
+      "300,000",
+      "101,297"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Time Flies",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which two singles first appeared on an Oasis album on Time Flies?",
+    "options": [
+      "Whatever and Lord Don't Slow Me Down",
+      "Falling Down and Shakermaker",
+      "Lyla and Songbird",
+      "Some Might Say and Roll with It"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Time Flies",
+      "Whatever",
+      "Lord Don't Slow Me Down"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many times platinum is Time Flies in the UK?",
+    "options": [
+      "Four",
+      "Two",
+      "Twelve",
+      "Eight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Time Flies",
+      "certification"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Time Flies is Oasis's third best-selling UK album, after Morning Glory and what?",
+    "options": [
+      "Definitely Maybe",
+      "The Masterplan",
+      "Be Here Now",
+      "Stop the Clocks"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Time Flies",
+      "Definitely Maybe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "At which London venue was the \"iTunes Live: London Festival\" disc on Time Flies recorded in 2009?",
+    "options": [
+      "Brixton Academy",
+      "The O2",
+      "The Roundhouse",
+      "Shepherd's Bush Empire"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Time Flies",
+      "Roundhouse"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which song is hidden two minutes after \"Falling Down\" on Time Flies?",
+    "options": [
+      "Go Let It Out",
+      "Sunday Morning Call",
+      "Who Feels Love?",
+      "Little by Little"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Time Flies",
+      "Sunday Morning Call"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "In which year was the Oasis live album Knebworth 1996 released?",
+    "options": [
+      "2016",
+      "2006",
+      "1996",
+      "2021"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Knebworth 1996",
+      "2021"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Where did the Knebworth 1996 live album chart in the UK?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Knebworth 1996",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which festival is the photo on the Knebworth 1996 album cover from?",
+    "options": [
+      "T in the Park 1994",
+      "Reading 1995",
+      "Knebworth 1996",
+      "Glastonbury 1995"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Knebworth 1996",
+      "cover",
+      "Glastonbury"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Who took the cover photo for the Knebworth 1996 album?",
+    "options": [
+      "Jill Furmanovsky",
+      "Michael Spencer Jones",
+      "Simon Emmett",
+      "Kevin Cummins"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Knebworth 1996",
+      "Jill Furmanovsky"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which song opens the Knebworth 1996 album?",
+    "options": [
+      "Acquiesce",
+      "Hello",
+      "Supersonic",
+      "Columbia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Knebworth 1996",
+      "Columbia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which Beatles cover closes the Knebworth 1996 album?",
+    "options": [
+      "Revolution",
+      "Day Tripper",
+      "Helter Skelter",
+      "I Am the Walrus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Knebworth 1996",
+      "I Am the Walrus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which harmonica player is credited on Knebworth 1996?",
+    "options": [
+      "Bob Dylan",
+      "Mick Jagger",
+      "Mark Feltham",
+      "Paul Weller"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Knebworth 1996",
+      "Mark Feltham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "The Oasis Knebworth 1996 film was the UK's highest-grossing what in the week after release?",
+    "options": [
+      "Documentary of 2021",
+      "Film of all time",
+      "Concert film ever",
+      "Music biopic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Knebworth 1996",
+      "film"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "after-oasis",
+    "difficulty": 2,
+    "question": "In which year was the documentary Oasis: Supersonic released?",
+    "options": [
+      "2006",
+      "2011",
+      "2021",
+      "2016"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Supersonic",
+      "2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "Which Oscar-winning filmmaker produced Oasis: Supersonic?",
+    "options": [
+      "Shane Meadows",
+      "Danny Boyle",
+      "Asif Kapadia",
+      "Michael Winterbottom"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supersonic",
+      "Asif Kapadia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "For which documentary had Asif Kapadia won an Oscar before Supersonic?",
+    "options": [
+      "Senna",
+      "Diego Maradona",
+      "Searching for Sugar Man",
+      "Amy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Asif Kapadia",
+      "Amy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which company distributed Oasis: Supersonic in the US?",
+    "options": [
+      "Netflix",
+      "Focus Features",
+      "A24",
+      "Neon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supersonic",
+      "A24"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "How long is Oasis: Supersonic?",
+    "options": [
+      "150 minutes",
+      "122 minutes",
+      "90 minutes",
+      "75 minutes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Supersonic",
+      "running time"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "Which period does Oasis: Supersonic mainly cover?",
+    "options": [
+      "2000 to 2009",
+      "Their solo careers",
+      "The early years to 1996",
+      "The 2025 reunion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supersonic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Where did Lord Don't Slow Me Down have its world premiere in 2006?",
+    "options": [
+      "Manchester Apollo",
+      "Directors Guild Theater, New York",
+      "Odeon Leicester Square",
+      "Cannes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "premiere"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "On which channel was Lord Don't Slow Me Down first shown on UK TV?",
+    "options": [
+      "Channel 4",
+      "Sky One",
+      "BBC One",
+      "ITV"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "Channel 4"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which footballer appears in the \"Lord Don't Slow Me Down\" video, signing a shirt for Noel?",
+    "options": [
+      "Alessandro Del Piero",
+      "Paolo Maldini",
+      "Roberto Baggio",
+      "Francesco Totti"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "Del Piero"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which tour does Lord Don't Slow Me Down follow?",
+    "options": [
+      "Don't Believe the Truth tour",
+      "Heathen Chemistry tour",
+      "Be Here Now tour",
+      "Dig Out Your Soul tour"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which concert is on disc two of the Lord Don't Slow Me Down DVD?",
+    "options": [
+      "Heaton Park 2009",
+      "Wembley 2000",
+      "Knebworth 1996",
+      "City of Manchester Stadium, July 2005"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "Manchester 2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was the 1995 Oasis concert video from Southend called?",
+    "options": [
+      "...There and Then",
+      "Live by the Sea",
+      "Lord Don't Slow Me Down",
+      "Familiar to Millions"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Live by the Sea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which Oasis video reached number one on the UK Video Chart in 1996?",
+    "options": [
+      "Definitely Maybe",
+      "Live by the Sea",
+      "Familiar to Millions",
+      "...There and Then"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "There and Then",
+      "video"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How many times platinum is the video ...There and Then in the UK?",
+    "options": [
+      "Twelve",
+      "Eight",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "There and Then",
+      "certification"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was released by Big Brother on 22 August 2025, peaking at 39 in the UK?",
+    "options": [
+      "Complete Studio Album Collection",
+      "Knebworth 1996",
+      "Time Flies",
+      "The Masterplan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Complete Studio Album Collection"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "When was the Stop the Clocks EP released?",
+    "options": [
+      "20 November 2006",
+      "13 November 2006",
+      "14 June 2010",
+      "1 January 2007"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stop the Clocks EP"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What were Familiar to Millions' approximate UK sales, per its article?",
+    "options": [
+      "1 million",
+      "378,000",
+      "3.7 million",
+      "37,800"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Familiar to Millions",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which song opens disc two of Familiar to Millions?",
+    "options": [
+      "Rock 'n' Roll Star",
+      "Live Forever",
+      "Champagne Supernova",
+      "Wonderwall"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Familiar to Millions",
+      "Wonderwall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which tape intro opens Familiar to Millions?",
+    "options": [
+      "The Masterplan",
+      "Fuckin' in the Bushes",
+      "Swamp Song",
+      "Gas Panic!"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Familiar to Millions",
+      "Fuckin' in the Bushes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What score did Pitchfork give Familiar to Millions?",
+    "options": [
+      "8.8",
+      "1.2",
+      "7.9",
+      "3.5"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Familiar to Millions",
+      "Pitchfork"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which two songs were Japanese bonus tracks on Stop the Clocks?",
+    "options": [
+      "Whatever and Little by Little",
+      "Columbia and Cast No Shadow",
+      "Acquiesce and Talk Tonight",
+      "Roll with It and Let There Be Love"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "Japan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which two live songs from Knebworth were iTunes bonus tracks on Stop the Clocks?",
+    "options": [
+      "Slide Away and Morning Glory",
+      "Wonderwall and Live Forever",
+      "Cast No Shadow and Columbia",
+      "Champagne Supernova and Acquiesce"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stop the Clocks",
+      "iTunes",
+      "Knebworth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Where did Stop the Clocks rank in NME's 2019 list of the 28 greatest \"Best Of\" albums?",
+    "options": [
+      "1",
+      "15",
+      "7",
+      "28"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stop the Clocks",
+      "NME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many studio albums are in Oasis's Complete Studio Album Collection, plus The Masterplan?",
+    "options": [
+      "Five",
+      "Six",
+      "Nine",
+      "Seven"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Complete Studio Album Collection"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Which compilation contains every Oasis UK single from 1994 to 2009?",
+    "options": [
+      "Familiar to Millions",
+      "Time Flies... 1994–2009",
+      "The Masterplan",
+      "Stop the Clocks"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Time Flies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "On which date was Time Flies... 1994–2009 released?",
+    "options": [
+      "14 June 2010",
+      "13 November 2000",
+      "2 November 1998",
+      "20 November 2006"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Time Flies",
+      "release"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Where did Time Flies finish in the UK year-end album chart for 2025?",
+    "options": [
+      "11",
+      "1",
+      "38",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Time Flies",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "On which date was The Masterplan released?",
+    "options": [
+      "2 November 1998",
+      "20 November 2006",
+      "21 August 1997",
+      "28 February 2000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Masterplan",
+      "release"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Where did Stop the Clocks peak on the US Billboard 200?",
+    "options": [
+      "89",
+      "2",
+      "182",
+      "24"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stop the Clocks",
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Where did Familiar to Millions peak on the US Billboard 200?",
+    "options": [
+      "5",
+      "182",
+      "89",
+      "51"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Familiar to Millions",
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many promo singles did Oasis release, per the discography?",
+    "options": [
+      "19",
+      "36",
+      "27",
+      "5"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "discography",
+      "promo singles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many singles did Oasis release, per the discography?",
+    "options": [
+      "22",
+      "19",
+      "36",
+      "27"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "discography",
+      "singles"
+    ],
+    "source": "manual"
+  }
+]

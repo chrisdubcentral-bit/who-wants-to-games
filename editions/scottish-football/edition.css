@@ -1,0 +1,140 @@
+/* Scottish Football edition only: the "Hampden Roar" extras that colours alone can't do.
+   Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win.
+   Colours come from theme.css. */
+
+/* ================= Lettering ================= */
+/* Tall condensed headline type, like an old matchday programme cover */
+.title-main, .stage-title h1, .page-head h1, .results-hero h1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+.title-main { line-height: 0.95; font-size: clamp(1.6rem, 8vw, 4.4rem); }
+.brand-title, .title-main, .stage-title h1, .page-head h1, .results-hero h1,
+.results.is-won .results-hero h1, .results.is-eliminated .results-hero h1 {
+  background: none;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  color: #ffffff;
+}
+/* "The Scottish Cup" in lion-rampant yellow */
+.title-main .accent {
+  background: linear-gradient(180deg, #fff3b8 0%, #f5c518 55%, #d9a400 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* ================= Round buttons: yellow discs ================= */
+.answer .letter, .how-card .icon { background: #f5c518; color: #0a1430; }
+
+/* ================= Front page: Hampden under the lights ================= */
+/* Every screen shows the stadium photo. Its navy-and-saltire-blue two-tone is baked into the JPEG
+   (made from the user's own Hampden photo). The engine's spotlight beams (body::before and ::after)
+   become the photo and a film-grain layer. Chosen from mockups/scottish-football (design B2). */
+body::before {
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background:
+    radial-gradient(ellipse 22% 16% at 18% 6%, rgba(255, 246, 210, 0.3), transparent 70%),
+    radial-gradient(ellipse 22% 16% at 82% 6%, rgba(255, 246, 210, 0.28), transparent 70%),
+    radial-gradient(ellipse 46% 54% at 50% 56%, rgba(3, 8, 24, 0.82) 0%, rgba(3, 8, 24, 0.45) 60%, transparent 100%),
+    linear-gradient(180deg, transparent 55%, rgba(3, 8, 24, 0.85) 100%),
+    url("assets/img/hampden-under-the-lights.jpg") 50% 62% / cover no-repeat,
+    #050d26;
+  box-shadow: inset 0 0 220px 70px #000;
+}
+body::after {
+  display: block;
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1.4 -0.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.26; mix-blend-mode: overlay;
+}
+
+/* No cup: the stadium is the picture, and the title does the talking */
+.home { align-content: start; padding-top: 16vh; }
+.home-trophy { display: none; }
+.home .title-main {
+  font-size: clamp(2.2rem, 10vw, 6.2rem);
+  text-shadow: 0 0 30px rgba(120, 180, 255, 0.45), 0 6px 0 rgba(0, 0, 0, 0.6);
+}
+/* (no text-shadow here: it would show through the see-through yellow lettering) */
+.home .title-main .accent { text-shadow: none; filter: drop-shadow(0 0 22px rgba(245, 197, 24, 0.55)) drop-shadow(0 5px 0 rgba(0, 0, 0, 0.7)); }
+.home .title-edition { color: #ffffff; text-shadow: 0 2px 8px #000; }
+.home .title-edition.gold-rule::before { background: linear-gradient(90deg, transparent, #f5c518); }
+.home .title-edition.gold-rule::after { background: linear-gradient(90deg, #f5c518, transparent); }
+.home-tagline { color: #f1f4fa; text-shadow: 0 2px 10px #000; font-weight: 500; }
+/* The buttons on a frosted strip with a yellow top edge */
+.home-actions {
+  padding: 18px; border-radius: 6px;
+  background: rgba(5, 13, 38, 0.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12); border-top: 3px solid #f5c518;
+}
+.home-actions .row .btn { padding: 0 6px; }
+.home-links { text-shadow: 0 1px 4px #000; }
+
+@media (max-width: 640px) {
+  .home { padding-top: 14vh; }
+  .home .title-edition { letter-spacing: 0.2em; font-size: 0.72rem; white-space: nowrap; }
+  body::before {
+    background:
+      linear-gradient(180deg, rgba(3, 8, 24, 0.2) 0%, rgba(3, 8, 24, 0.55) 25%, rgba(3, 8, 24, 0.7) 60%, rgba(3, 8, 24, 0.35) 85%, rgba(3, 8, 24, 0.75) 100%),
+      url("assets/img/hampden-under-the-lights.jpg") 50% 70% / cover no-repeat,
+      #050d26;
+    box-shadow: inset 0 0 120px 30px #000;
+  }
+}
+
+/* ================= Squarer corners ================= */
+.btn, .answer, .rung, .recent li { border-radius: var(--radius); }
+.ladder { border-radius: var(--radius-lg); }
+
+/* ================= Question: a Hampden cup-tie ticket ================= */
+/* Built like the Beatles edition's ticket: a stub on the left, a dashed tear line, half-circle notches */
+.question-panel {
+  --stub: 46px;
+  --notch: 11px;
+  border-radius: var(--radius-lg);
+  padding-left: calc(var(--stub) + clamp(16px, 4vw, 40px));
+  background:
+    repeating-linear-gradient(135deg, rgba(0, 101, 189, 0.035) 0 2px, transparent 2px 9px) padding-box,
+    var(--question-plate) padding-box,
+    var(--question-plate) border-box;
+  box-shadow: inset 0 -30px 60px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  /* Half-circle notches at each end of the tear line */
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at var(--stub) 0, transparent 97%, #000 100%),
+    radial-gradient(circle var(--notch) at var(--stub) 100%, transparent 97%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask:
+    radial-gradient(circle var(--notch) at var(--stub) 0, transparent 97%, #000 100%),
+    radial-gradient(circle var(--notch) at var(--stub) 100%, transparent 97%, #000 100%);
+  mask-composite: intersect;
+}
+/* The stub: "Admit One" running up the side in yellow on saltire blue, torn off along a dashed line */
+.question-panel::before {
+  display: flex; align-items: center; justify-content: center;
+  content: "Admit One";
+  left: 0; top: 0; bottom: 0; right: auto;
+  width: var(--stub); height: auto;
+  background: #0065bd;
+  border-left: 2px dashed #0a1430; /* the tear line (the stub is turned round, so this edge faces the ticket) */
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #f5c518;
+}
+.question-panel .eyebrow { color: #0f3d78; }
+.question-text { color: #0a1430; }
+
+@media (max-width: 640px) {
+  .question-panel { --stub: 36px; --notch: 9px; border-radius: var(--radius); }
+  .question-panel::before { font-size: 0.75rem; letter-spacing: 0.16em; }
+}
+
+/* ================= Newspaper: a black-and-white press photo of Hampden instead of the cup ================= */
+.paper-photo {
+  background:
+    radial-gradient(circle, rgba(0, 0, 0, 0.35) 0.8px, transparent 1.3px) 0 0 / 3px 3px,
+    url("assets/img/hampden-under-the-lights.jpg") 50% 60% / cover no-repeat;
+  filter: grayscale(1) contrast(1.35) brightness(1.15);
+}
+.paper-photo img { display: none; }
+/* The "Through from … Next up …" line in navy, not the engine's default green */
+.paper-sub { color: #0a1430; }

@@ -1,0 +1,1849 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Bandwagonesque?",
+    "options": [
+      "Teenage Fanclub",
+      "Ride",
+      "Primal Scream",
+      "Slowdive"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bandwagonesque",
+      "Teenage Fanclub"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released the album Nowhere in 1990?",
+    "options": [
+      "Swervedriver",
+      "Slowdive",
+      "Ride",
+      "The House of Love"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nowhere",
+      "Ride"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Souvlaki?",
+    "options": [
+      "Lush",
+      "Ride",
+      "My Bloody Valentine",
+      "Slowdive"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Souvlaki",
+      "Slowdive"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Radiator and Guerrilla?",
+    "options": [
+      "Catatonia",
+      "Super Furry Animals",
+      "Stereophonics",
+      "Manic Street Preachers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Super Furry Animals",
+      "Radiator",
+      "Guerrilla"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Wake Up! in 1995?",
+    "options": [
+      "Ride",
+      "Shed Seven",
+      "The Boo Radleys",
+      "Teenage Fanclub"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wake Up!",
+      "The Boo Radleys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Copper Blue?",
+    "options": [
+      "Sugar",
+      "Hüsker Dü",
+      "Pixies",
+      "Dinosaur Jr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Copper Blue",
+      "Sugar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "In which month and year was Bandwagonesque released?",
+    "options": [
+      "March 1993",
+      "November 1991",
+      "June 1989",
+      "May 1995"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bandwagonesque",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Bandwagonesque single was Teenage Fanclub's biggest US hit?",
+    "options": [
+      "What You Do to Me",
+      "Star Sign",
+      "December",
+      "The Concept"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Star Sign",
+      "US"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Big Star song was Teenage Fanclub's album Thirteen commonly thought to be named after?",
+    "options": [
+      "Thirteen",
+      "The Ballad of El Goodo",
+      "September Gurls",
+      "In the Street"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Thirteen",
+      "Big Star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "What appears on the cover of Teenage Fanclub's Grand Prix?",
+    "options": [
+      "A racing bike",
+      "A go-kart",
+      "A motorbike",
+      "A Formula One car"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Grand Prix",
+      "cover"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Songs from Northern Britain's title refers to which country?",
+    "options": [
+      "England",
+      "Wales",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Songs from Northern Britain",
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Ride single was the first Creation single to reach the UK top ten?",
+    "options": [
+      "Vapour Trail",
+      "Leave Them All Behind",
+      "Twisterella",
+      "Taste"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leave Them All Behind",
+      "first top ten"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "How long is Ride's Leave Them All Behind?",
+    "options": [
+      "Under three minutes",
+      "Over eight minutes",
+      "About four minutes",
+      "About fifteen minutes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leave Them All Behind",
+      "length"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Carnival of Light is named after a lost song by which band?",
+    "options": [
+      "The Kinks",
+      "The Beatles",
+      "Pink Floyd",
+      "The Rolling Stones"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Carnival of Light",
+      "The Beatles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Mazzy Star singer appears on The Jesus and Mary Chain's Munki?",
+    "options": [
+      "Hope Sandoval",
+      "Bilinda Butcher",
+      "Kim Deal",
+      "Liz Fraser"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munki",
+      "Hope Sandoval"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Super Furry Animals album was sung entirely in Welsh?",
+    "options": [
+      "Fuzzy Logic",
+      "Mwng",
+      "Guerrilla",
+      "Radiator"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mwng",
+      "Welsh language"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "What does the Welsh album title Mwng mean in English?",
+    "options": [
+      "Mountain",
+      "Mane",
+      "Music",
+      "Moon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mwng",
+      "Mane"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Super Furry Animals album was their last on Creation?",
+    "options": [
+      "Guerrilla",
+      "Mwng",
+      "Radiator",
+      "Rings Around the World"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Guerrilla",
+      "last Creation album"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Bandwagonesque peak in the UK chart?",
+    "options": [
+      "52",
+      "2",
+      "12",
+      "22"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bandwagonesque",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Star Sign peak on the Billboard Modern Rock Tracks chart?",
+    "options": [
+      "4",
+      "14",
+      "1",
+      "40"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Star Sign",
+      "Billboard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which two albums did Bandwagonesque beat to Spin's 1991 album of the year?",
+    "options": [
+      "Achtung Baby and Ten",
+      "Loveless and Screamadelica",
+      "Out of Time and Nevermind",
+      "Gish and Blue Lines"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bandwagonesque",
+      "Spin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which Liverpool studio was Bandwagonesque recorded?",
+    "options": [
+      "The Picket",
+      "Parr Street",
+      "Amazon Studios",
+      "The Pink Museum"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bandwagonesque",
+      "Amazon Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Thirteen peak on the UK chart?",
+    "options": [
+      "4",
+      "14",
+      "24",
+      "1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Thirteen",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which month and year was Grand Prix released?",
+    "options": [
+      "March 1993",
+      "July 1997",
+      "November 1991",
+      "May 1995"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Grand Prix",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Formula One team provided the car on the cover of Grand Prix?",
+    "options": [
+      "Tyrrell",
+      "Pacific",
+      "Jordan",
+      "Simtek"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Grand Prix",
+      "Simtek"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Songs from Northern Britain peak on the UK chart?",
+    "options": [
+      "30",
+      "3",
+      "1",
+      "13"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Songs from Northern Britain",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Ain't That Enough peak on the UK singles chart?",
+    "options": [
+      "17",
+      "1",
+      "7",
+      "31"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ain't That Enough",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which band did Teenage Fanclub tour the US with in support of Songs from Northern Britain?",
+    "options": [
+      "Oasis",
+      "Pavement",
+      "R.E.M.",
+      "Radiohead"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Songs from Northern Britain",
+      "Radiohead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Nowhere released?",
+    "options": [
+      "15 October 1990",
+      "4 November 1991",
+      "9 March 1992",
+      "2 September 1991"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nowhere",
+      "1990"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who mixed the final version of Ride's Nowhere?",
+    "options": [
+      "John Leckie",
+      "Stephen Street",
+      "Alan Moulder",
+      "Marc Waterman"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nowhere",
+      "Alan Moulder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "How old were Ride while recording Nowhere?",
+    "options": [
+      "Between 25 and 28",
+      "Between 15 and 17",
+      "Over 30",
+      "Between 18 and 20"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nowhere",
+      "age"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Going Blank Again released?",
+    "options": [
+      "3 February 1992",
+      "1 June 1993",
+      "9 March 1992",
+      "15 October 1990"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Going Blank Again",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who produced Going Blank Again?",
+    "options": [
+      "John Leckie",
+      "Alan Moulder",
+      "Marc Waterman",
+      "Nigel Godrich"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Going Blank Again",
+      "Alan Moulder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which 1963 film inspired the title of Ride's single Twisterella?",
+    "options": [
+      "The L-Shaped Room",
+      "A Taste of Honey",
+      "This Sporting Life",
+      "Billy Liar"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Twisterella",
+      "Billy Liar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "How did McGee react when he first heard Leave Them All Behind, according to Ride?",
+    "options": [
+      "Burst into tears",
+      "Jumped around like a demented gibbon",
+      "Fell asleep",
+      "Walked out"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leave Them All Behind",
+      "Alan McGee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Just for a Day released?",
+    "options": [
+      "2 September 1991",
+      "1 June 1993",
+      "4 November 1991",
+      "15 October 1990"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Just for a Day",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Just for a Day peak on the UK chart?",
+    "options": [
+      "32",
+      "3",
+      "12",
+      "52"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Just for a Day",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Souvlaki released?",
+    "options": [
+      "9 March 1992",
+      "15 May 2000",
+      "1 June 1993",
+      "2 September 1991"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Souvlaki",
+      "1993"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Souvlaki peak on the UK chart?",
+    "options": [
+      "51",
+      "1",
+      "31",
+      "11"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Souvlaki",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Which American comedy duo's prank call inspired the title Souvlaki?",
+    "options": [
+      "The Smothers Brothers",
+      "Tenacious D",
+      "The Jerky Boys",
+      "Cheech and Chong"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Souvlaki",
+      "The Jerky Boys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which two Slowdive singers had ended their relationship before Souvlaki?",
+    "options": [
+      "Rachel Goswell and Neil Halstead",
+      "Bilinda Butcher and Kevin Shields",
+      "Christian Savill and Rachel Goswell",
+      "Neil Halstead and Nick Chaplin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Souvlaki",
+      "Rachel Goswell",
+      "Neil Halstead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which month was Radiator released in 1997?",
+    "options": [
+      "August",
+      "May",
+      "January",
+      "November"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Radiator",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who produced Radiator for Super Furry Animals?",
+    "options": [
+      "Gorwel Owen",
+      "Pete Fowler",
+      "Brendan Lynch",
+      "Owen Morris"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Radiator",
+      "Gorwel Owen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Guerrilla released?",
+    "options": [
+      "1 June 1993",
+      "31 January 2000",
+      "15 May 2000",
+      "14 June 1999"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Guerrilla",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Guerrilla's title is a pun on what?",
+    "options": [
+      "Their record label",
+      "The band's name",
+      "A Welsh word",
+      "Their producer"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Guerrilla",
+      "title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which Wiltshire studio was Guerrilla recorded?",
+    "options": [
+      "Rockfield",
+      "Ridge Farm",
+      "Real World Studios",
+      "Monnow Valley"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Guerrilla",
+      "Real World Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On which label was Mwng released after Creation's demise?",
+    "options": [
+      "Rough Trade",
+      "Ankst",
+      "Placid Casual",
+      "Epic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mwng",
+      "Placid Casual"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Mwng reach on the UK Albums Chart, the first Welsh-language album in the top 20?",
+    "options": [
+      "11",
+      "3",
+      "1",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mwng",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where was Mwng mentioned, by Elfyn Llwyd?",
+    "options": [
+      "The Welsh Assembly",
+      "The European Parliament",
+      "The House of Commons",
+      "The House of Lords"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mwng",
+      "House of Commons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which studio in Wales did The Boo Radleys record Wake Up! at?",
+    "options": [
+      "Monnow Valley",
+      "Loco Studios",
+      "Rockfield Studios",
+      "Real World"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wake Up!",
+      "Rockfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which festival did The Boo Radleys tour the US with in 1994?",
+    "options": [
+      "Coachella",
+      "Warped Tour",
+      "Lollapalooza",
+      "Lilith Fair"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Boo Radleys",
+      "Lollapalooza",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who co-produced Copper Blue with Bob Mould?",
+    "options": [
+      "Butch Vig",
+      "Don Fleming",
+      "Lou Giordano",
+      "Steve Albini"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Copper Blue",
+      "Lou Giordano"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Whose 1991 album did Bob Mould credit with making people receptive to Copper Blue?",
+    "options": [
+      "Pixies' Trompe le Monde",
+      "Pearl Jam's Ten",
+      "R.E.M.'s Out of Time",
+      "Nirvana's Nevermind"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Copper Blue",
+      "Nevermind"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Where did Munki peak, The Jesus and Mary Chain's first studio album to miss the top 40?",
+    "options": [
+      "77",
+      "14",
+      "47",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munki",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Munki single shares its title with a famous Joan Jett hit?",
+    "options": [
+      "I Hate Rock 'n' Roll",
+      "I Love Rock 'n' Roll",
+      "Moe Tucker",
+      "Cracking Up"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munki",
+      "I Love Rock 'n' Roll"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "According to Jim Reid, who suggested the title Munki?",
+    "options": [
+      "Hope Sandoval",
+      "Alan McGee",
+      "Their dad",
+      "Their sister Linda"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munki",
+      "title",
+      "Linda Reid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Bandwagonesque peak on the US Billboard 200?",
+    "options": [
+      "13",
+      "137",
+      "1",
+      "37"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bandwagonesque",
+      "Billboard 200"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Teenage Fanclub meet producer Don Fleming in March 1991?",
+    "options": [
+      "The Garage",
+      "The Whisky a Go Go",
+      "King Tut's",
+      "CBGB in New York"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bandwagonesque",
+      "Don Fleming",
+      "CBGB"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Who designed the Bandwagonesque cover?",
+    "options": [
+      "Peter Saville",
+      "Pete Fowler",
+      "Sharon Fitzgerald",
+      "Paul Cannell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bandwagonesque",
+      "Sharon Fitzgerald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "In which Glasgow studio did Teenage Fanclub begin recording Thirteen?",
+    "options": [
+      "Chem19",
+      "Riverside Studios",
+      "Ca Va Sound Workshops",
+      "Castle of Doom"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Thirteen",
+      "Ca Va"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Thirteen song titles were kept from working titles?",
+    "options": [
+      "The Cabbage and Ret Liv Dead",
+      "120 Mins and Escher",
+      "Hang On and Radio",
+      "Commercial Alternative and Norman 3"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Thirteen",
+      "working titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Q place Grand Prix in its 2018 100 Greatest British Albums Ever?",
+    "options": [
+      "7",
+      "72",
+      "22",
+      "100"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Grand Prix",
+      "Q"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "On what date was Songs from Northern Britain released?",
+    "options": [
+      "14 June 1999",
+      "2 October 1995",
+      "29 July 1997",
+      "21 August 1997"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Songs from Northern Britain",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "At which London studio was Songs from Northern Britain completed?",
+    "options": [
+      "RAK",
+      "Olympic",
+      "AIR Studios",
+      "Abbey Road"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Songs from Northern Britain",
+      "AIR Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Who took the Songs from Northern Britain cover photos in the Highlands?",
+    "options": [
+      "Donald Milne",
+      "Jill Furmanovsky",
+      "Pennie Smith",
+      "Kevin Cummins"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Songs from Northern Britain",
+      "Donald Milne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which multi-effects unit did Bell and Gardener use on Nowhere?",
+    "options": [
+      "Line 6 POD",
+      "Boss GT-5",
+      "Roland GP-16",
+      "Yamaha SPX90"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nowhere",
+      "Roland GP-16"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which producer backed out of the Nowhere sessions?",
+    "options": [
+      "John Leckie",
+      "George Drakoulias",
+      "Marc Waterman",
+      "Alan Moulder"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nowhere",
+      "Marc Waterman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "In which year was Going Blank Again certified gold?",
+    "options": [
+      "2009",
+      "1999",
+      "1992",
+      "2019"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Going Blank Again",
+      "gold"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Who created the cover art for Going Blank Again?",
+    "options": [
+      "Pete Fowler",
+      "Peter Saville",
+      "Christopher Gunson",
+      "Paul Cannell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Going Blank Again",
+      "Christopher Gunson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "How many tracks did Ride record for Going Blank Again before choosing ten?",
+    "options": [
+      "Fifteen",
+      "Fifty",
+      "Twenty-five",
+      "Twelve"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Going Blank Again",
+      "tracks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "On what date was Leave Them All Behind released?",
+    "options": [
+      "13 April 1992",
+      "9 March 1992",
+      "3 February 1992",
+      "15 October 1990"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Leave Them All Behind",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Carnival of Light track featured a cathedral school choir?",
+    "options": [
+      "Birdman",
+      "Only Now",
+      "Moonlight Medicine",
+      "I Don't Know Where It Comes From"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Carnival of Light",
+      "choir"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "In which Thames Valley town was Just for a Day recorded?",
+    "options": [
+      "Didcot",
+      "Henley",
+      "Wantage",
+      "Abingdon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Just for a Day",
+      "Abingdon",
+      "Courtyard Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which two acts did Halstead say influenced Slowdive's early Souvlaki songs?",
+    "options": [
+      "Pink Floyd and Can",
+      "Cocteau Twins and Dead Can Dance",
+      "The Beatles and The Byrds",
+      "Joy Division and David Bowie's Berlin trilogy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Souvlaki",
+      "Joy Division",
+      "David Bowie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which US label released Radiator?",
+    "options": [
+      "Flydaddy Records",
+      "Sub Pop",
+      "Sire",
+      "Epic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Radiator",
+      "Flydaddy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Q place Radiator in its 2000 100 Greatest British Albums Ever?",
+    "options": [
+      "33",
+      "73",
+      "100",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Radiator",
+      "Q"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Guerrilla peak on the UK Albums Chart?",
+    "options": [
+      "10",
+      "8",
+      "1",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Guerrilla",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which single came from Mwng?",
+    "options": [
+      "Northern Lites",
+      "Ysbeidiau Heulog",
+      "Hometown Unicorn",
+      "Fire in My Heart"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mwng",
+      "Ysbeidiau Heulog"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "After Guerrilla's singles missed the top 10, Super Furry Animals declared what kind of strike?",
+    "options": [
+      "Rent strike",
+      "Hunger strike",
+      "Studio strike",
+      "Pop strike"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Super Furry Animals",
+      "pop strike"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which 1993 Boo Radleys single reached number 75?",
+    "options": [
+      "Barney and Me",
+      "Lazarus",
+      "Wake Up Boo!",
+      "I Wish I Was Skinny"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Boo Radleys",
+      "I Wish I Was Skinny"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Wake Up! song evokes the sound of Crosby, Stills, Nash & Young?",
+    "options": [
+      "It's Lulu",
+      "Find the Answer Within",
+      "Fairfax Scene",
+      "Joel"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wake Up!",
+      "Fairfax Scene"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Who played bass in The Boo Radleys?",
+    "options": [
+      "Tim Brown",
+      "Rob Cieka",
+      "Martin Carr",
+      "Sice Rowbottom"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Boo Radleys",
+      "Tim Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "What label released Munki in the US?",
+    "options": [
+      "Sire",
+      "Geffen",
+      "Matador",
+      "Sub Pop"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munki",
+      "Sub Pop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain member said Munki was misspelled on purpose?",
+    "options": [
+      "Douglas Hart",
+      "William Reid",
+      "Ben Lurie",
+      "Jim Reid"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munki",
+      "Ben Lurie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which studio near Manchester did Teenage Fanclub decamp to for Thirteen?",
+    "options": [
+      "Airtight",
+      "Revolution Studios",
+      "Strawberry Studios",
+      "Blueprint"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Thirteen",
+      "Revolution Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Where did Colin Larkin's 2018 All Time Top 1000 Albums place Grand Prix?",
+    "options": [
+      "24",
+      "624",
+      "124",
+      "924"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Grand Prix",
+      "Colin Larkin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "On what date was Twisterella released?",
+    "options": [
+      "9 March 1992",
+      "15 October 1990",
+      "13 April 1992",
+      "3 February 1992"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Twisterella",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which band's Won't Get Fooled Again did Ride's Hammond intro on Leave Them All Behind try to emulate?",
+    "options": [
+      "The Who",
+      "The Doors",
+      "The Kinks",
+      "The Rolling Stones"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Leave Them All Behind",
+      "The Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "What was Just for a Day's recording studio formerly called?",
+    "options": [
+      "Chipping Norton",
+      "Courtyard Studios",
+      "The Manor",
+      "Georgetown Studios"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Just for a Day",
+      "Georgetown Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which label reissued Just for a Day in 2005?",
+    "options": [
+      "Castle Music",
+      "Cherry Red",
+      "Creation",
+      "Dead Oceans"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Just for a Day",
+      "Castle Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Who mixed Wake Up! at The Church Studios?",
+    "options": [
+      "Andy Wilkinson",
+      "Al Clay",
+      "Matt Sime",
+      "Paul Read"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wake Up!",
+      "Al Clay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Where did Pitchfork place Radiator in its 2017 50 Best Britpop Albums?",
+    "options": [
+      "9",
+      "49",
+      "39",
+      "19"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Radiator",
+      "Pitchfork"
+    ],
+    "source": "manual"
+  }
+]

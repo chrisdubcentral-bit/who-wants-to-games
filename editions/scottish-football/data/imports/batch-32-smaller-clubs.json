@@ -1,0 +1,963 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club is the oldest surviving football club in Fife?",
+    "options": [
+      "Raith Rovers",
+      "East Fife",
+      "Cowdenbeath",
+      "Dunfermline Athletic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cowdenbeath",
+      "oldest in Fife"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which club was nicknamed \"the Yo-Yos\" because they kept going up and down?",
+    "options": [
+      "Dunfermline",
+      "Morton",
+      "Stirling Albion",
+      "St Johnstone"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stirling Albion",
+      "Yo-Yos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In 1966, which club became the first British team to play in Japan?",
+    "options": [
+      "Stirling Albion",
+      "Rangers",
+      "Celtic",
+      "Dundee United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stirling Albion",
+      "Japan",
+      "1966"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Brechin City's Glebe Park is famous for what alongside one side of the pitch?",
+    "options": [
+      "A graveyard",
+      "A river",
+      "A hedge",
+      "A railway line"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brechin City",
+      "Glebe Park",
+      "hedge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Clydebank's shirts were sponsored in 1993 by which local pop group?",
+    "options": [
+      "Simple Minds",
+      "Deacon Blue",
+      "Texas",
+      "Wet Wet Wet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Clydebank",
+      "Wet Wet Wet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Which Cowdenbeath striker scored 54 league goals in 1938–39, second only to Jimmy Smith's 66?",
+    "options": [
+      "Jim Paterson",
+      "Willie Devlin",
+      "Hughie Gallacher",
+      "Rab Walls"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cowdenbeath",
+      "Rab Walls"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which former Scotland defender began his playing career at Cowdenbeath and managed them from 1997?",
+    "options": [
+      "Alex McLeish",
+      "Colin Hendry",
+      "Gordon Durie",
+      "Craig Levein"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cowdenbeath",
+      "Craig Levein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which player-manager led Cowdenbeath to the 2005–06 Third Division title, their first title in 67 years?",
+    "options": [
+      "Andy Matthew",
+      "Mixu Paatelainen",
+      "Danny Lennon",
+      "Craig Levein"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cowdenbeath",
+      "Mixu Paatelainen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "How many league games in a row did Cowdenbeath go without a home win in the 1990s?",
+    "options": [
+      "18",
+      "50",
+      "25",
+      "38"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cowdenbeath",
+      "Central Park",
+      "winless run"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Cowdenbeath recorded a famous 1949 League Cup win over which club at Ibrox?",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "Hearts",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cowdenbeath",
+      "Rangers",
+      "1949"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Forfar Athletic began in 1885 as the second team of which older Forfar club?",
+    "options": [
+      "Angus",
+      "Lochee United",
+      "Forfar Thistle",
+      "Strathmore"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Forfar Athletic",
+      "Angus FC"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was Forfar Athletic's record win, against Lindertis in 1888?",
+    "options": [
+      "17–0",
+      "10–0",
+      "14–1",
+      "12–2"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Forfar Athletic",
+      "Lindertis",
+      "14–1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Forfar Athletic took which club to a replay in the 1982 Scottish Cup semi-final?",
+    "options": [
+      "Aberdeen",
+      "Dundee United",
+      "Celtic",
+      "Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Forfar Athletic",
+      "Rangers",
+      "1982"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "In 1987 Forfar came within seconds of knocking which club, fresh from beating Barcelona, out of the Scottish Cup?",
+    "options": [
+      "Celtic",
+      "Dundee United",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Forfar Athletic",
+      "Dundee United",
+      "1987"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Under which manager did Forfar win the Second Division in 1983–84?",
+    "options": [
+      "Jim Leishman",
+      "Doug Houston",
+      "Paul Hegarty",
+      "Archie Knox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Forfar Athletic",
+      "Doug Houston"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "In 1937–38, Brechin City lost 10–0 to Cowdenbeath, Albion Rovers and which other club?",
+    "options": [
+      "Montrose",
+      "East Stirlingshire",
+      "Forfar Athletic",
+      "Airdrieonians"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brechin City",
+      "10–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "In which year did Brechin City and Montrose join the Scottish League, in the new Third Division?",
+    "options": [
+      "1946",
+      "1923",
+      "1955",
+      "1903"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brechin City",
+      "Montrose",
+      "1923"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which future Spurs double winner came from Alloa Athletic?",
+    "options": [
+      "Alan Gilzean",
+      "Dave Mackay",
+      "John White",
+      "Bill Brown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alloa Athletic",
+      "John White"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "By what score did Alloa beat their local rivals Stirling Albion in 1998–99?",
+    "options": [
+      "4–1",
+      "7–0",
+      "5–0",
+      "6–2"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alloa Athletic",
+      "Stirling Albion",
+      "7–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league-cup",
+    "difficulty": 5,
+    "question": "Under which manager did Alloa win the Challenge Cup in 1999?",
+    "options": [
+      "Tom Hendrie",
+      "Hugh Wilson",
+      "Alex Totten",
+      "Terry Christie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alloa Athletic",
+      "Terry Christie",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Stirling Albion's predecessor King's Park lost its Forthbank ground in 1940 to what?",
+    "options": [
+      "A fire",
+      "Flooding",
+      "A railway line",
+      "A German bomb"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "King's Park",
+      "Forthbank",
+      "bomb"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which coal magnate founded Stirling Albion in 1945?",
+    "options": [
+      "James Neilson",
+      "Andrew Carnegie",
+      "Thomas Fergusson",
+      "William Baird"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stirling Albion",
+      "Thomas Fergusson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Where did Stirling Albion play from 1945 until the early 1990s?",
+    "options": [
+      "Ochilview",
+      "Forthbank",
+      "Recreation Park",
+      "Annfield"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stirling Albion",
+      "Annfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Why was Stirling Albion named \"Albion\"?",
+    "options": [
+      "It's an old word for Great Britain",
+      "After a make of coal truck",
+      "After a local church",
+      "After an English club"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stirling Albion",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which future Aberdeen co-manager managed Stirling Albion from 1974?",
+    "options": [
+      "Craig Brown",
+      "Alex Ferguson",
+      "Jim McLean",
+      "Alex Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stirling Albion",
+      "Alex Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What was Annan Athletic's original name when founded in 1942?",
+    "options": [
+      "Annan Thistle",
+      "Annan Wanderers",
+      "Annan Air Training Corps",
+      "Annan Royal Albert"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Annan Athletic",
+      "Air Training Corps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "For about 25 years, Annan Athletic played in which English district league?",
+    "options": [
+      "The Carlisle and District League",
+      "The Northern League",
+      "The Lancashire Combination",
+      "The Northumberland League"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Annan Athletic",
+      "Carlisle and District League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Annan Athletic were chosen to replace which club in the Third Division in 2008?",
+    "options": [
+      "Gretna",
+      "Clydebank",
+      "Airdrieonians",
+      "Berwick Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Annan Athletic",
+      "Gretna",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Annan's first professional league match, in 2008, was a 4–1 win over which club?",
+    "options": [
+      "Stranraer",
+      "Cowdenbeath",
+      "Elgin City",
+      "Montrose"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Annan Athletic",
+      "Cowdenbeath"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Stranraer won their only national trophy, the 1996 Challenge Cup, by beating which club?",
+    "options": [
+      "Hamilton",
+      "St Johnstone",
+      "Ayr United",
+      "Dundee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stranraer",
+      "St Johnstone",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Who was Stranraer's legendary manager when they won their first promotion in 1993–94?",
+    "options": [
+      "Campbell Money",
+      "Neil Watt",
+      "Alex McAnespie",
+      "Billy McLaren"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stranraer",
+      "Alex McAnespie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "Stranraer lost 8–2 in 2009 to which club, during a financial crisis?",
+    "options": [
+      "Forfar Athletic",
+      "Albion Rovers",
+      "Peterhead",
+      "Stirling Albion"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stranraer",
+      "Stirling Albion",
+      "8–2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which SPL club beat Stranraer 4–0 in the 2003 Scottish Cup quarter-finals?",
+    "options": [
+      "Partick Thistle",
+      "Motherwell",
+      "Dunfermline",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stranraer",
+      "Motherwell",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which brothers, owners of East Stirlingshire, founded the 1965 Clydebank club?",
+    "options": [
+      "Eddie and Stephen Thompson",
+      "Peter and James Marr",
+      "Tommy and Jim McLean",
+      "Jack and Charlie Steedman"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Clydebank",
+      "Steedman brothers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "In 1964 East Stirlingshire merged with Clydebank Juniors under what name?",
+    "options": [
+      "Clydebank Shire",
+      "Kilbowie United",
+      "Falkirk Clydebank",
+      "East Stirlingshire Clydebank"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "East Stirlingshire Clydebank",
+      "1964"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "In 1990, which First Division club reached the Scottish Cup semi-finals?",
+    "options": [
+      "Morton",
+      "Clydebank",
+      "Airdrieonians",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Clydebank",
+      "1990"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Clydebank were the first club to play in all three divisions after which event?",
+    "options": [
+      "The 1975 league reconstruction",
+      "The Second World War",
+      "The SPL breakaway",
+      "The 1994 reorganisation"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clydebank",
+      "1975 reconstruction"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "East Fife won how many League Cups between 1947 and 1954?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "East Fife",
+      "League Cup",
+      "Golden Period"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "East Fife spent ten seasons in the top flight, being relegated in which year?",
+    "options": [
+      "1966",
+      "1948",
+      "1958",
+      "1975"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "East Fife",
+      "relegation",
+      "1958"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which club beat East Fife 7–2 on aggregate in the first Third Division play-off final in 2007?",
+    "options": [
+      "Elgin City",
+      "Stranraer",
+      "Queen's Park",
+      "Montrose"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "East Fife",
+      "Queen's Park",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which future Hearts manager led Berwick Rangers to a club-record 21-game unbeaten run in 1988?",
+    "options": [
+      "John Robertson",
+      "Paul Smith",
+      "Craig Levein",
+      "Jim Jefferies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Berwick Rangers",
+      "Jim Jefferies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who managed Berwick Rangers to the 2007 Third Division title, their first in 28 years?",
+    "options": [
+      "Allan McGonigal",
+      "Paul Smith",
+      "John Coughlin",
+      "Jimmy Crease"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Berwick Rangers",
+      "John Coughlin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many goals did Berwick Rangers concede in a dismal 2007–08 season?",
+    "options": [
+      "101",
+      "71",
+      "120",
+      "89"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Berwick Rangers",
+      "2007–08"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Montrose won the 1921 Scottish Qualifying Cup in a replay at which ground?",
+    "options": [
+      "Pittodrie",
+      "Hampden",
+      "Celtic Park",
+      "Ibrox"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Montrose",
+      "Qualifying Cup",
+      "1921"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Montrose knocked which Scottish Cup holders out 2–1 in the first round of 1938–39?",
+    "options": [
+      "Clyde",
+      "Rangers",
+      "Celtic",
+      "East Fife"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Montrose",
+      "East Fife",
+      "1939"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which player-manager took Montrose to third in the old First Division in the mid-1970s?",
+    "options": [
+      "Ally MacLeod",
+      "Doug Houston",
+      "Alex Stuart",
+      "Bobby Clark"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Montrose",
+      "Alex Stuart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Montrose reached the semi-finals of which cup in 1975–76, their best run in it?",
+    "options": [
+      "Scottish Cup",
+      "League Cup",
+      "Challenge Cup",
+      "Texaco Cup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Montrose",
+      "League Cup",
+      "1975–76"
+    ],
+    "source": "manual"
+  }
+]

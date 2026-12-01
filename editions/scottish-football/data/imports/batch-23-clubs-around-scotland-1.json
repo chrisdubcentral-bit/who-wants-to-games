@@ -1,0 +1,1354 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "humour",
+    "difficulty": 1,
+    "question": "Which club is often joked to be the only British league club mentioned in the Bible?",
+    "options": [
+      "St Mirren",
+      "St Johnstone",
+      "Heart of Midlothian",
+      "Queen of the South"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Queen of the South",
+      "Bible"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "A BBC commentator once said fans would be \"dancing in the streets of\" where, though it isn't a town?",
+    "options": [
+      "Partick",
+      "Queen of the South",
+      "Raith",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Raith Rovers",
+      "dancing in the streets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "What is Queen of the South's mascot, a human-sized Border Collie, called?",
+    "options": [
+      "Queenie the Collie",
+      "Dougie Doonhamer",
+      "Sammy the Sheepdog",
+      "Buddy Burns"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Queen of the South",
+      "Dougie Doonhamer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which famous DJ and producer, who grew up in Dumfries, supports Queen of the South?",
+    "options": [
+      "Mylo",
+      "Jackmaster",
+      "Paul Oakenfold",
+      "Calvin Harris"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Queen of the South",
+      "Calvin Harris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which former member of The KLF supports Queen of the South?",
+    "options": [
+      "Bill Drummond",
+      "Martin Glover",
+      "Jimmy Cauty",
+      "Youth"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Queen of the South",
+      "Bill Drummond"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Who actually made the \"dancing in the streets of Raith\" blunder, often wrongly credited to David Coleman?",
+    "options": [
+      "Arthur Montford",
+      "Archie Macpherson",
+      "Kenneth Wolstenholme",
+      "Sam Leitch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Raith Rovers",
+      "Sam Leitch"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league-cup",
+    "difficulty": 2,
+    "question": "Which manager's Partick Thistle beat Celtic 4–1 in the 1971 League Cup Final?",
+    "options": [
+      "John Lambie",
+      "Jock Stein",
+      "Bertie Auld",
+      "Davie McParland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Partick Thistle",
+      "Davie McParland",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "At half-time in the 1971 League Cup Final, by what score did Partick Thistle lead Celtic?",
+    "options": [
+      "1–0",
+      "3–0",
+      "2–0",
+      "4–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Partick Thistle",
+      "Celtic",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Who scored Celtic's consolation in their 4–1 League Cup Final defeat by Partick Thistle in 1971?",
+    "options": [
+      "Harry Hood",
+      "Kenny Dalglish",
+      "Bobby Lennox",
+      "Lou Macari"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Partick Thistle",
+      "Kenny Dalglish",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Who scored Partick Thistle's winner in the 1921 Scottish Cup Final?",
+    "options": [
+      "Jimmy Kinloch",
+      "Johnny Blair",
+      "Joe Harris",
+      "Jimmy McMenemy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Partick Thistle",
+      "Johnny Blair",
+      "1921"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Chelsea chairman owned Partick Thistle from 1986 to 1989?",
+    "options": [
+      "Ken Bates",
+      "Matthew Harding",
+      "Roman Abramovich",
+      "Brian Mears"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Partick Thistle",
+      "Ken Bates"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In which year was the burgh of Partick absorbed into Glasgow?",
+    "options": [
+      "1912",
+      "1891",
+      "1936",
+      "1876"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Partick",
+      "1912"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Falkirk broke the world transfer record in 1922 by buying which West Ham striker?",
+    "options": [
+      "Syd Puddefoot",
+      "Charlie Buchan",
+      "Vic Watson",
+      "Billy Walker"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "Syd Puddefoot",
+      "world record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How much did Falkirk pay for Syd Puddefoot in 1922, a world record?",
+    "options": [
+      "£5,000",
+      "£50,000",
+      "£1,000",
+      "£500"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "Syd Puddefoot",
+      "transfer fee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which club narrowly rejected a merger with Falkirk in the early 1900s?",
+    "options": [
+      "Stenhousemuir",
+      "Alloa Athletic",
+      "Camelon",
+      "East Stirlingshire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Falkirk",
+      "East Stirlingshire",
+      "merger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which future Spurs star did Falkirk sign from Alloa in 1958 with money from selling Parker and O'Hara?",
+    "options": [
+      "Dave Mackay",
+      "John White",
+      "Alan Gilzean",
+      "Bill Brown"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Falkirk",
+      "John White"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many league goals did Falkirk score in winning the 1935–36 Second Division?",
+    "options": [
+      "142",
+      "99",
+      "132",
+      "115"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Falkirk",
+      "1935–36",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Raith Rovers' ground, their home since 1891?",
+    "options": [
+      "Central Park",
+      "Stark's Park",
+      "Bayview",
+      "East End Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Raith Rovers",
+      "Stark's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Raith Rovers were the first club from which county elected to the Scottish League?",
+    "options": [
+      "Perthshire",
+      "Stirlingshire",
+      "Angus",
+      "Fife"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Raith Rovers",
+      "Fife"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "What training innovation did Raith Rovers introduce in 1921 after a visit to England?",
+    "options": [
+      "Studying films",
+      "Using a ball in training",
+      "Weight training",
+      "Running on sand"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Raith Rovers",
+      "ball in training"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "What was Raith Rovers' highest top-flight finish, in 1921–22?",
+    "options": [
+      "Fifth",
+      "First",
+      "Third",
+      "Second"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Raith Rovers",
+      "1921–22"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Inverness Caledonian Thistle was formed in 1994 by merging Caledonian and which club?",
+    "options": [
+      "Inverness Citadel",
+      "Clachnacuddin",
+      "Inverness Thistle",
+      "Inverness Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness CT",
+      "merger",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Highland club joined the Scottish League in 1994 alongside Inverness Caledonian Thistle?",
+    "options": [
+      "Peterhead",
+      "Clachnacuddin",
+      "Elgin City",
+      "Ross County"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ross County",
+      "Inverness CT",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Who scored Caledonian Thistle's first ever league goal, in a 5–2 win over Arbroath in 1994?",
+    "options": [
+      "Alan Hercher",
+      "Dennis Wyness",
+      "Wilson Robertson",
+      "Iain Stewart"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inverness CT",
+      "Alan Hercher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "Whose goal beat Celtic 1–0 in Inverness in the 2003 Scottish Cup?",
+    "options": [
+      "Dennis Wyness",
+      "Paul Ritchie",
+      "Barry Wilson",
+      "Bobby Mann"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inverness CT",
+      "Dennis Wyness",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Where is the framed \"Super Caley Go Ballistic\" headline displayed?",
+    "options": [
+      "In the foyer of Caledonian Stadium",
+      "In Celtic Park's boardroom",
+      "At the Scottish Football Museum",
+      "At The Sun's offices"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Super Caley Go Ballistic",
+      "Caledonian Stadium"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which newspaper printed the \"Super Caley Go Ballistic, Celtic Are Atrocious\" headline?",
+    "options": [
+      "The Daily Record",
+      "The Sun",
+      "The Herald",
+      "The Press and Journal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Super Caley Go Ballistic",
+      "The Sun"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which junior club did Ross County grow out of in 1929?",
+    "options": [
+      "Dingwall Victoria United",
+      "Dingwall Thistle",
+      "Alness United",
+      "Strathpeffer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ross County",
+      "Dingwall Victoria United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which club did Ross County beat 4–0 away in the 1994 Scottish Cup, days before being elected to the league?",
+    "options": [
+      "Arbroath",
+      "Brechin City",
+      "Forfar Athletic",
+      "Montrose"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ross County",
+      "Forfar",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Ross County won which national trophy, their first, in 2006 on penalties?",
+    "options": [
+      "League Cup",
+      "Highland League Cup",
+      "Scottish Challenge Cup",
+      "Scottish Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ross County",
+      "Challenge Cup",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Ferranti Thistle were elected to the league in 1974 by a 21–16 vote over which club?",
+    "options": [
+      "Inverness Thistle",
+      "Hawick Royal Albert",
+      "Elgin City",
+      "Gateshead United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ferranti Thistle",
+      "Inverness Thistle",
+      "1974"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Where did Meadowbank Thistle play before the move to Livingston?",
+    "options": [
+      "Powderhall",
+      "City Park",
+      "Tynecastle",
+      "Meadowbank Stadium"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Meadowbank Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Why couldn't Ferranti Thistle keep their name on joining the league in 1974?",
+    "options": [
+      "The SFA said it was too long",
+      "It was offensive",
+      "It broke rules on team sponsorship",
+      "Another club had it"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ferranti Thistle",
+      "sponsorship rules"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Meadowbank Thistle finished runners-up in the First Division in 1987–88 but weren't promoted because of what?",
+    "options": [
+      "League reconstruction",
+      "A play-off defeat",
+      "A points deduction",
+      "Their stadium"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Meadowbank Thistle",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Who formed Hamilton Academical in 1874?",
+    "options": [
+      "The rector and pupils of Hamilton Academy",
+      "A local church",
+      "The Duke of Hamilton",
+      "Miners from Earnock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hamilton Academical",
+      "founding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Who scored Hamilton's goal in their 1935 Scottish Cup Final defeat by Rangers?",
+    "options": [
+      "David Wilson",
+      "Willie Moffat",
+      "Bertie Harrison",
+      "Jimmy Smith"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hamilton Academical",
+      "Bertie Harrison",
+      "1935"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "To which supermarket chain did Hamilton sell Douglas Park in 1994?",
+    "options": [
+      "Morrisons",
+      "Tesco",
+      "Asda",
+      "Sainsbury's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hamilton Academical",
+      "Douglas Park",
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Why were Hamilton docked 15 points in 1999–2000?",
+    "options": [
+      "Going into administration",
+      "Crowd trouble",
+      "Fielding an ineligible player",
+      "They couldn't fulfil a fixture after a players' strike"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hamilton Academical",
+      "points deduction",
+      "2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which two Hamilton midfielders moved to Wigan and went on to win international caps?",
+    "options": [
+      "James McFadden and Steven Pearson",
+      "Darren Fletcher and Scott Brown",
+      "Scott Brown and Kevin Thomson",
+      "James McCarthy and James McArthur"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hamilton Academical",
+      "James McCarthy",
+      "James McArthur"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "By what score did Hamilton beat Morton on the final day of the 2013–14 Championship?",
+    "options": [
+      "7–1",
+      "10–2",
+      "8–0",
+      "6–3"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hamilton Academical",
+      "Morton",
+      "10–2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Who scored Morton's winner, direct from a free kick, in the 1922 Scottish Cup Final?",
+    "options": [
+      "Allan McGraw",
+      "Jimmy White",
+      "Jimmy Gourlay",
+      "Jimmy Cowan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morton",
+      "Jimmy Gourlay",
+      "1922"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "Straight after winning the 1922 Scottish Cup, Morton boarded a train for a friendly against whom?",
+    "options": [
+      "Newcastle United",
+      "Sunderland",
+      "Hartlepool United",
+      "Carlisle United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morton",
+      "Hartlepool",
+      "1922"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "In the 1948 Scottish Cup Final replay, Morton's keeper was said to be blinded by what?",
+    "options": [
+      "The sun",
+      "A camera flash",
+      "Floodlights",
+      "Snow"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morton",
+      "Jimmy Cowan",
+      "1948"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which two English greats guested for Morton during the Second World War?",
+    "options": [
+      "Wilf Mannion and Nat Lofthouse",
+      "Dixie Dean and Raich Carter",
+      "Stanley Matthews and Tommy Lawton",
+      "Tom Finney and Stan Mortensen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morton",
+      "Stanley Matthews",
+      "Tommy Lawton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club knocked Morton out of their only European campaign, the 1968–69 Fairs Cup?",
+    "options": [
+      "Chelsea",
+      "Liverpool",
+      "Newcastle United",
+      "Leeds United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morton",
+      "Chelsea",
+      "Fairs Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Morton is thought to be named after what?",
+    "options": [
+      "A church",
+      "A local laird",
+      "A shipyard",
+      "A row of houses called Morton Terrace"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morton",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Ayr United striker scored a British record 66 league goals in 1927–28?",
+    "options": [
+      "Willie MacFadyen",
+      "Jimmy McGrory",
+      "Peter Price",
+      "Jimmy Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy Smith",
+      "Ayr United",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who is Ayr United's all-time top scorer, with 213 goals from 1955 to 1962?",
+    "options": [
+      "Jimmy Smith",
+      "Sam McMillan",
+      "Alex Ingram",
+      "Peter Price"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peter Price",
+      "Ayr United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Ayr United's shareholders rejected a 1988 bid from which businessman, who then bought Rangers?",
+    "options": [
+      "Fergus McCann",
+      "David Murray",
+      "Craig Whyte",
+      "Bill Barr"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ayr United",
+      "David Murray",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Who managed Ayr United to the 2002 League Cup Final, their only national cup final?",
+    "options": [
+      "Gordon Dalziel",
+      "Ally MacLeod",
+      "George Burley",
+      "Mark Shanks"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ayr United",
+      "Gordon Dalziel",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Ayr United are the only Scottish League club formed from a merger of what?",
+    "options": [
+      "Two junior clubs",
+      "Three local clubs",
+      "Two existing league clubs",
+      "A works team and a school team"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ayr United",
+      "merger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "How many times have Ayr United won the Ayrshire Cup?",
+    "options": [
+      "8",
+      "12",
+      "40",
+      "26"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ayr United",
+      "Ayrshire Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Danish club did Queen of the South play in the 2008 UEFA Cup?",
+    "options": [
+      "Copenhagen",
+      "Brøndby",
+      "Midtjylland",
+      "FC Nordsjælland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Queen of the South",
+      "Nordsjælland",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Clyde were one of three founders of the Glasgow FA in 1883 still in existence, with Queen's Park and which club?",
+    "options": [
+      "Partick Thistle",
+      "Rangers",
+      "Third Lanark",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Clyde",
+      "Glasgow FA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "By what score did Clyde beat Vale of Leven in their first ever league match in 1891?",
+    "options": [
+      "3–1",
+      "10–3",
+      "5–0",
+      "7–2"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Clyde",
+      "Vale of Leven",
+      "1891"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Where did Clyde play before moving to Shawfield in 1898?",
+    "options": [
+      "Hampden Park",
+      "Broadwood",
+      "Barrowfield Park",
+      "Cathkin Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Barrowfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Since which year have Clyde not played in the top division?",
+    "options": [
+      "1975",
+      "1955",
+      "1990",
+      "1998"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clyde",
+      "top flight"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What was Airdrieonians originally called when founded in 1878?",
+    "options": [
+      "Airdrie Rovers",
+      "Excelsior",
+      "Monkland Thistle",
+      "Clarkston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Airdrieonians",
+      "Excelsior"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which future Newcastle star did Airdrieonians sign from Queen of the South in 1921?",
+    "options": [
+      "Hughie Gallacher",
+      "Alex Jackson",
+      "Alex James",
+      "Bob McPhail"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Airdrieonians",
+      "Hughie Gallacher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Who scored both of Airdrieonians' goals in the 1924 Scottish Cup Final?",
+    "options": [
+      "Bob McPhail",
+      "Jimmy Reid",
+      "Hughie Gallacher",
+      "Willie Russell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Airdrieonians",
+      "Willie Russell",
+      "1924"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Airdrieonians were the first Scottish club involved in a penalty shoot-out, in which competition?",
+    "options": [
+      "The Scottish Cup",
+      "The League Cup",
+      "The Texaco Cup",
+      "The Fairs Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Airdrieonians",
+      "Texaco Cup",
+      "penalties"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Airdrieonians lost the 1972 Texaco Cup Final to which English club?",
+    "options": [
+      "Newcastle United",
+      "Wolves",
+      "Nottingham Forest",
+      "Derby County"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Airdrieonians",
+      "Derby County",
+      "Texaco Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Airdrieonians played in the 1992–93 Cup Winners' Cup, losing to which Czech club?",
+    "options": [
+      "Sparta Prague",
+      "Slavia Prague",
+      "Baník Ostrava",
+      "Dukla Prague"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Airdrieonians",
+      "Sparta Prague"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which manager took Airdrieonians to the 1992 and 1995 Scottish Cup Finals?",
+    "options": [
+      "Gordon Dalziel",
+      "Alex MacDonald",
+      "John Lambie",
+      "Jimmy Bone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Airdrieonians",
+      "Alex MacDonald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What was the name of Airdrieonians' ground?",
+    "options": [
+      "Excelsior Stadium",
+      "Broomfield",
+      "Rawyards",
+      "Cliftonhill"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Airdrieonians",
+      "Broomfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which competition, for lower-league clubs, did Airdrieonians win in 1976?",
+    "options": [
+      "The Spring Cup",
+      "The Drybrough Cup",
+      "The Texaco Cup",
+      "The Anglo-Scottish Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Airdrieonians",
+      "Spring Cup",
+      "1976"
+    ],
+    "source": "manual"
+  }
+]

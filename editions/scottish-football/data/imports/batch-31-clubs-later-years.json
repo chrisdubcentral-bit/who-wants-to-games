@@ -1,0 +1,824 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who managed Partick Thistle back to the top flight in 2013, winning the First Division?",
+    "options": [
+      "Ian McCall",
+      "Jackie McNamara",
+      "Dick Campbell",
+      "Alan Archibald"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Partick Thistle",
+      "Alan Archibald",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which manager left Partick Thistle for Dundee United in January 2013, with them second in the league?",
+    "options": [
+      "Ian McCall",
+      "Alan Archibald",
+      "Simon Donnelly",
+      "Jackie McNamara"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Partick Thistle",
+      "Jackie McNamara"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Falkirk were spared relegation in 2002 by the liquidation of which club?",
+    "options": [
+      "Gretna",
+      "Third Lanark",
+      "Airdrieonians",
+      "Clydebank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Falkirk",
+      "Airdrieonians",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "After an amazing comeback, which club beat Falkirk 4–3 in the 2013 Scottish Cup semi-final?",
+    "options": [
+      "Hibernian",
+      "Motherwell",
+      "Hearts",
+      "Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "Hibernian",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Falkirk beat which club 1–0 in 2012 to win a record fourth Challenge Cup?",
+    "options": [
+      "Queen of the South",
+      "Dundee",
+      "Hamilton Academical",
+      "Ayr United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Falkirk",
+      "Challenge Cup",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Who holds Raith Rovers' appearance record, with 657 games?",
+    "options": [
+      "Gordon Dalziel",
+      "Gordon Wallace",
+      "Willie McNaught",
+      "Jim Baxter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Raith Rovers",
+      "Willie McNaught"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which Raith Rovers striker was the first player outside the Old Firm voted SFWA Footballer of the Year?",
+    "options": [
+      "Willie McNaught",
+      "Gordon Wallace",
+      "Gordon Dalziel",
+      "Colin Cameron"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Raith Rovers",
+      "Gordon Wallace",
+      "SFWA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "How many goals did Raith Rovers concede in 34 games when finishing bottom in 1962–63?",
+    "options": [
+      "88",
+      "118",
+      "100",
+      "132"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Raith Rovers",
+      "1962–63"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Inverness Caledonian Thistle's ground was renamed after which local building firm that expanded it in 47 working days?",
+    "options": [
+      "Barratt",
+      "Stewart Milne",
+      "Tulloch",
+      "Morrison"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness CT",
+      "Tulloch Caledonian Stadium"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which Romanian international played for Inverness Caledonian Thistle at Euro 2008?",
+    "options": [
+      "Ciprian Marica",
+      "Marius Niculae",
+      "Adrian Mutu",
+      "Cosmin Contra"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Inverness CT",
+      "Marius Niculae"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Who was the first manager ever sacked by Inverness Caledonian Thistle, in 2009?",
+    "options": [
+      "John Robertson",
+      "Terry Butcher",
+      "Steve Paterson",
+      "Craig Brewster"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Inverness CT",
+      "Craig Brewster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Inverness Caledonian Thistle's biggest away win was 7–0 against which club in 2010?",
+    "options": [
+      "Morton",
+      "Dundee",
+      "Ayr United",
+      "Airdrie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness CT",
+      "Ayr United",
+      "7–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Ross County's nickname, the Staggies, comes from the stag's head on their badge. What is it called?",
+    "options": [
+      "A Monarch",
+      "A Royal",
+      "A Caberfeidh",
+      "A Ross Hart"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ross County",
+      "Caberfeidh",
+      "Staggies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many league games did Ross County go unbeaten in a run that ended against St Johnstone in 2012?",
+    "options": [
+      "40",
+      "20",
+      "52",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ross County",
+      "unbeaten run"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Ross County were relegated from the Premiership in 2025 after losing a play-off final to which club?",
+    "options": [
+      "Partick Thistle",
+      "Ayr United",
+      "Raith Rovers",
+      "Livingston"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ross County",
+      "Livingston",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "In 2026 Ross County became the first SPFL club to suffer what?",
+    "options": [
+      "Expulsion from the league",
+      "Relegation with a points record",
+      "Back-to-back relegations from the Premiership to League One",
+      "A 50-point deduction"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ross County",
+      "relegation",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "What did the Scottish Football League do to Livingston in August 2009 after their insolvency?",
+    "options": [
+      "Fined them £1 million",
+      "Docked 25 points",
+      "Demoted them to the Third Division",
+      "Expelled them"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Livingston",
+      "demotion",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which Italian businessman owned Livingston when they went into administration in 2009?",
+    "options": [
+      "Vladimir Romanov",
+      "Tommaso Bruno",
+      "Roberto Landi",
+      "Angelo Massone"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Livingston",
+      "Angelo Massone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Under which manager did Morton win League One in 2014–15 for their tenth league title?",
+    "options": [
+      "Allan Moore",
+      "Jim McInally",
+      "Kenny Shiels",
+      "Jim Duffy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morton",
+      "Jim Duffy",
+      "2014–15"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "By what score did Morton beat Forfar Athletic at Cappielow in 2007?",
+    "options": [
+      "7–0",
+      "8–3",
+      "6–2",
+      "9–1"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morton",
+      "Forfar Athletic",
+      "9–1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In the 1930s, Clyde leased Shawfield to which kind of racing promoters?",
+    "options": [
+      "Cycling",
+      "Horse racing",
+      "Speedway",
+      "Greyhound racing"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Clyde",
+      "Shawfield",
+      "greyhound racing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which Clyde centre-forward scored all four goals in a 4–1 Scottish Cup win at Ibrox in 1939?",
+    "options": [
+      "Archie Robertson",
+      "Tommy Ring",
+      "Willie Martin",
+      "Dougie Wallace"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Willie Martin",
+      "1939"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which Clyde player scored directly from a corner in the 1955 Scottish Cup Final against Celtic?",
+    "options": [
+      "Tommy Ring",
+      "Archie Robertson",
+      "Willie Martin",
+      "Harry Haddock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Clyde",
+      "Archie Robertson",
+      "1955"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Whose goal won the 1955 Scottish Cup Final replay for Clyde?",
+    "options": [
+      "Johnny Coyle",
+      "Archie Robertson",
+      "Tommy Ring",
+      "Willie Martin"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Tommy Ring",
+      "1955"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Which English great guested for Clyde in a 1953 benefit match against Everton?",
+    "options": [
+      "Billy Wright",
+      "Tom Finney",
+      "Stanley Matthews",
+      "Nat Lofthouse"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Stanley Matthews",
+      "1953"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which St Johnstone defender headed the winner in both the 2021 League Cup and Scottish Cup Finals?",
+    "options": [
+      "Shaun Rooney",
+      "Jamie McCart",
+      "Liam Gordon",
+      "Jason Kerr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "St Johnstone",
+      "Shaun Rooney",
+      "2021"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "McDiarmid Park's south stand is named after which manager?",
+    "options": [
+      "Callum Davidson",
+      "Willie Ormond",
+      "Alex Totten",
+      "Tommy Wright"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "McDiarmid Park",
+      "Ormond Stand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "St Johnstone beat which German giants in the 1971–72 UEFA Cup?",
+    "options": [
+      "Cologne",
+      "Schalke 04",
+      "Hamburger SV",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Johnstone",
+      "Hamburger SV",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which Yugoslav club knocked St Johnstone out of the 1971–72 UEFA Cup?",
+    "options": [
+      "Dinamo Zagreb",
+      "Partizan Belgrade",
+      "Red Star Belgrade",
+      "Željezničar Sarajevo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Johnstone",
+      "Željezničar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "St Johnstone lost the 1969 League Cup Final 1–0 to which club?",
+    "options": [
+      "Hibernian",
+      "Celtic",
+      "Dundee",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "Celtic",
+      "1969"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "St Johnstone set an unwanted record in 1984 and 1985 by suffering what?",
+    "options": [
+      "Two stadium fires",
+      "Two cup final defeats",
+      "Two points deductions",
+      "Two successive relegations"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Johnstone",
+      "relegation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which local businessman rescued St Johnstone from financial oblivion in the 1980s?",
+    "options": [
+      "Eddie Thompson",
+      "Steve Brown",
+      "Fergus McCann",
+      "Geoff Brown"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Johnstone",
+      "Geoff Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "To which supermarket did St Mirren sell Love Street, funding their new stadium?",
+    "options": [
+      "Sainsbury's",
+      "Asda",
+      "Morrisons",
+      "Tesco"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Mirren",
+      "Love Street",
+      "Tesco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "What was the record attendance at Love Street, against Celtic in 1949?",
+    "options": [
+      "37,000",
+      "47,438",
+      "57,438",
+      "27,438"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "Love Street",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "St Mirren's black and white stripes are said to represent which two rivers?",
+    "options": [
+      "The Leven and the Clyde",
+      "The Gryffe and the Cart",
+      "The Black and White Cart",
+      "The Clyde and the Cart"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Mirren",
+      "Black and White Cart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which former poker player co-owns Dunfermline after a 2025 takeover?",
+    "options": [
+      "James Bord",
+      "Daniel Negreanu",
+      "Phil Hellmuth",
+      "Doyle Brunson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dunfermline",
+      "James Bord"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which manager won League One with Dunfermline in 2022–23, losing only one league game?",
+    "options": [
+      "James McPake",
+      "John Hughes",
+      "Peter Grant",
+      "Stevie Crawford"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dunfermline",
+      "James McPake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which future Scotland manager was Willie McLean's assistant at Motherwell in 1975?",
+    "options": [
+      "Craig Brown",
+      "Andy Roxburgh",
+      "Tommy McLean",
+      "Walter Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Motherwell",
+      "Craig Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which midfielder's signing coincided with Motherwell's third and second place finishes in 1994 and 1995?",
+    "options": [
+      "Tom Boyd",
+      "Phil O'Donnell",
+      "Davie Cooper",
+      "Paul Lambert"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Motherwell",
+      "Paul Lambert"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which former Scotland goalkeeper did Motherwell sign at great expense in the late 1990s?",
+    "options": [
+      "Andy Goram",
+      "Alan Rough",
+      "Bryan Gunn",
+      "Jim Leighton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Motherwell",
+      "Andy Goram"
+    ],
+    "source": "manual"
+  }
+]

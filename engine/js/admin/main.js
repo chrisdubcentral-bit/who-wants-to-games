@@ -2,6 +2,7 @@
 
 import { loadMeta } from '../core/config.js';
 import { bus } from '../core/events.js';
+import { KEYS } from '../core/storage.js';
 import { mount, esc, on } from '../ui/dom.js';
 import { toast } from '../ui/components/toast.js';
 import { openModal, confirmModal } from '../ui/components/modal.js';
@@ -50,7 +51,9 @@ function drawPublishZone() {
   const c = store.counts();
   nav.querySelector('[data-section="review"] .n').textContent = c.pending ? ` (${c.pending})` : '';
   publishZone.innerHTML = store.dirty
-    ? `<span class="badge badge-gold dirty-badge">Unpublished changes</span>
+    ? `${store.backup === 'failed'
+        ? '<span class="badge badge-danger">Not backed up: publish now</span>'
+        : '<span class="badge badge-gold dirty-badge">Unpublished changes</span>'}
        ${store.canUndo ? `<button class="btn btn-ghost btn-sm" data-action="undo" title="${esc(store.undoLabel)}">Undo</button>` : ''}
        <button class="btn btn-ghost btn-sm" data-action="discard">Discard</button>
        <button class="btn btn-primary btn-sm" data-action="publish">Publish</button>`
@@ -113,6 +116,19 @@ async function doPublish() {
   }
 }
 
+/** Says so if the browser couldn't keep a copy of the latest changes. */
+function showBackupProblem() {
+  const { store } = ctx;
+  if (store.backup !== 'failed') return;
+  toast({
+    message: store.dirty
+      ? "Your latest changes are NOT backed up in this browser. Don't refresh or close this tab: click Publish now."
+      : "The browser couldn't update its old backup. If this page later says the question files changed on disk, check which version is newer before choosing.",
+    tone: 'danger',
+    duration: 15000,
+  });
+}
+
 async function boot() {
   try {
     ctx.meta = await loadMeta();
@@ -134,7 +150,9 @@ async function boot() {
   }
 
   bus.on('store:changed', drawPublishZone);
+  bus.on('store:backup', () => { drawPublishZone(); showBackupProblem(); });
   drawPublishZone();
+  showBackupProblem(); // loading can save too
 
   on(publishZone, 'click', '[data-action]', async (e, btn) => {
     const a = btn.dataset.action;
@@ -142,15 +160,28 @@ async function boot() {
     if (a === 'undo') { ctx.store.undo(); toast({ message: 'Undone' }); }
     if (a === 'discard') {
       const ok = await confirmModal('Discard unpublished changes?', 'This reloads the published question files and throws away every change you haven\'t published.', 'Discard', 'Cancel', true);
-      if (ok) { await ctx.store.discard(); renderRoute(); toast({ message: 'Changes discarded' }); }
+      if (!ok) return;
+      try {
+        await ctx.store.discard();
+        renderRoute();
+        toast({ message: 'Changes discarded' });
+      } catch (err) {
+        console.error(err);
+        toast({ message: `Couldn't discard your changes: ${err.message}`, tone: 'danger', duration: 10000 });
+      }
     }
   });
 
-  window.addEventListener('storage-full', () => toast({ message: 'Browser storage is full — publish or export your changes now.', tone: 'danger', duration: 10000 }));
+  // Questions aren't kept in localStorage (see local-overlay-source.js), but unsaved advert changes are.
+  window.addEventListener('storage-full', (e) => {
+    if (e.detail?.key !== KEYS.adminAdverts) return;
+    toast({ message: "Browser storage is full, so your advert changes are NOT backed up. Don't refresh or close this tab: click Save Adverts now.", tone: 'danger', duration: 15000 });
+  });
   window.addEventListener('hashchange', renderRoute);
   window.addEventListener('beforeunload', (e) => {
-    // Changes are kept in this browser, so this is only a gentle reminder.
-    if (ctx.store.dirty && !supportsDirectSave()) { e.preventDefault(); e.returnValue = ''; }
+    // Changes are normally kept in this browser, so this is only a gentle reminder. But if the latest
+    // ones haven't been saved there, leaving the page would lose them.
+    if (ctx.store.dirty && (ctx.store.backup !== 'saved' || !supportsDirectSave())) { e.preventDefault(); e.returnValue = ''; }
   });
   renderRoute();
 }

@@ -1,0 +1,3186 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1962-63 Inter-Cities Fairs Cup in the first round?",
+    "options": [
+      "Real Madrid",
+      "Valencia",
+      "Barcelona",
+      "Villarreal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Valencia",
+      "1962-63",
+      "Inter-Cities Fairs Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "european-campaigns",
+    "difficulty": 5,
+    "question": "Celtic beat which club 10-1 on aggregate in the preliminary round of the 1963-64 Cup Winners' Cup?",
+    "options": [
+      "Basel",
+      "Neuchâtel Xamax",
+      "Sion",
+      "Zürich"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Basel",
+      "1963-64",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-2 on aggregate in the first round of the 1963-64 Cup Winners' Cup?",
+    "options": [
+      "Lyon",
+      "Dinamo Zagreb",
+      "Young Boys",
+      "Waterford"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dinamo Zagreb",
+      "1963-64",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2-0 on aggregate in the quarter-finals of the 1963-64 Cup Winners' Cup?",
+    "options": [
+      "Košice",
+      "Artmedia Bratislava",
+      "Real Sociedad",
+      "Slovan Bratislava"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Slovan Bratislava",
+      "1963-64",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1963-64 Cup Winners' Cup in the semi-finals?",
+    "options": [
+      "MTK Budapest",
+      "Újpest",
+      "Shamrock Rovers",
+      "Ferencváros"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "MTK Budapest",
+      "1963-64",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-1 on aggregate in the first round of the 1964-65 Inter-Cities Fairs Cup?",
+    "options": [
+      "Leixões",
+      "Boavista",
+      "Vitória de Guimarães",
+      "Benfica"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Leixões",
+      "1964-65",
+      "Inter-Cities Fairs Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1964-65 Inter-Cities Fairs Cup in the second round?",
+    "options": [
+      "Barcelona",
+      "Celta Vigo",
+      "Real Madrid",
+      "Real Sociedad"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Barcelona",
+      "1964-65",
+      "Inter-Cities Fairs Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 7-0 on aggregate in the first round of the 1965-66 Cup Winners' Cup?",
+    "options": [
+      "Go Ahead Eagles",
+      "Utrecht",
+      "Ajax",
+      "AZ"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Go Ahead Eagles",
+      "1965-66",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-0 on aggregate in the second round of the 1965-66 Cup Winners' Cup?",
+    "options": [
+      "AGF Aarhus",
+      "AaB",
+      "Vejle",
+      "Midtjylland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "AGF Aarhus",
+      "1965-66",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-1 on aggregate in the quarter-finals of the 1965-66 Cup Winners' Cup?",
+    "options": [
+      "Dynamo Kyiv",
+      "Shakhtar Donetsk",
+      "B 1903",
+      "Gent"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dynamo Kyiv",
+      "1965-66",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-0 on aggregate in the first round of the 1966-67 European Cup?",
+    "options": [
+      "Young Boys",
+      "Sion",
+      "Basel",
+      "Zürich"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Zürich",
+      "1966-67",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-2 on aggregate in the first round of the 1968-69 European Cup?",
+    "options": [
+      "Rennes",
+      "Nantes",
+      "Saint-Étienne",
+      "Bordeaux"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Saint-Étienne",
+      "1968-69",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-2 on aggregate in the second round of the 1968-69 European Cup?",
+    "options": [
+      "Partizan",
+      "Olympiacos",
+      "Vojvodina",
+      "Red Star Belgrade"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Red Star Belgrade",
+      "1968-69",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1968-69 European Cup in the quarter-finals?",
+    "options": [
+      "Milan",
+      "Roma",
+      "Lazio",
+      "Atalanta"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Milan",
+      "1968-69",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2-0 on aggregate in the first round of the 1969-70 European Cup?",
+    "options": [
+      "Sion",
+      "Young Boys",
+      "Basel",
+      "Zürich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Basel",
+      "1969-70",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic knocked out which club in the second round of the 1969-70 European Cup?",
+    "options": [
+      "Benfica",
+      "Vitória de Guimarães",
+      "Sporting CP",
+      "Leixões"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Benfica",
+      "1969-70",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 14-0 on aggregate in the first round of the 1970-71 European Cup?",
+    "options": [
+      "KPV",
+      "Lincoln Red Imps",
+      "TPS",
+      "Dinamo Zagreb"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "KPV",
+      "1970-71",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 10-2 on aggregate in the second round of the 1970-71 European Cup?",
+    "options": [
+      "St Patrick's Athletic",
+      "Dundalk",
+      "Waterford",
+      "Shamrock Rovers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Waterford",
+      "1970-71",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-2 on aggregate in the first round of the 1971-72 European Cup?",
+    "options": [
+      "Braga",
+      "Diósgyőri VTK BFC",
+      "AGF Aarhus",
+      "B 1903"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "B 1903",
+      "1971-72",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-1 on aggregate in the second round of the 1971-72 European Cup?",
+    "options": [
+      "Sliema Wanderers",
+      "Aston Villa",
+      "Borussia Dortmund",
+      "KR"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sliema Wanderers",
+      "1971-72",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-2 on aggregate in the quarter-finals of the 1971-72 European Cup?",
+    "options": [
+      "MTK Budapest",
+      "Újpest",
+      "Malmö FF",
+      "Ferencváros"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Újpest",
+      "1971-72",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-2 on aggregate in the first round of the 1972-73 European Cup?",
+    "options": [
+      "Go Ahead Eagles",
+      "Rosenborg",
+      "Bodø/Glimt",
+      "Molde"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rosenborg",
+      "1972-73",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1972-73 European Cup in the second round?",
+    "options": [
+      "MTK Budapest",
+      "Újpest",
+      "Ferencváros",
+      "KR Reykjavík"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Újpest",
+      "1972-73",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 9-1 on aggregate in the first round of the 1973-74 European Cup?",
+    "options": [
+      "KPV",
+      "Budapest Honvéd",
+      "Marseille",
+      "TPS"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "TPS",
+      "1973-74",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the second round of the 1973-74 European Cup?",
+    "options": [
+      "AGF Aarhus",
+      "Vejle",
+      "Midtjylland",
+      "Copenhagen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Vejle",
+      "1973-74",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-5 on aggregate in the quarter-finals of the 1973-74 European Cup?",
+    "options": [
+      "Young Boys",
+      "Basel",
+      "Sion",
+      "Neuchâtel Xamax"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Basel",
+      "1973-74",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-1 on aggregate in the second round of the 1975-76 Cup Winners' Cup?",
+    "options": [
+      "Sporting CP",
+      "Braga",
+      "Vitória de Guimarães",
+      "Boavista"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Boavista",
+      "1975-76",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1976-77 UEFA Cup in the first round?",
+    "options": [
+      "Wisła Kraków",
+      "Malmö FF",
+      "Dynamo Kyiv",
+      "Legia Warsaw"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wisła Kraków",
+      "1976-77",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 11-1 on aggregate in the first round of the 1977-78 European Cup?",
+    "options": [
+      "Neuchâtel Xamax",
+      "Jeunesse Esch",
+      "Nantes",
+      "Omonia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jeunesse Esch",
+      "1977-78",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-2 on aggregate in the first round of the 1979-80 European Cup?",
+    "options": [
+      "Sarajevo",
+      "Partizani",
+      "Nottingham Forest",
+      "Hapoel Be'er Sheva"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Partizani",
+      "1979-80",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-2 on aggregate in the second round of the 1979-80 European Cup?",
+    "options": [
+      "Shamrock Rovers",
+      "Waterford",
+      "Dundalk",
+      "St Patrick's Athletic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dundalk",
+      "1979-80",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "european-campaigns",
+    "difficulty": 5,
+    "question": "Celtic beat which club 7-2 on aggregate in the preliminary round of the 1980-81 Cup Winners' Cup?",
+    "options": [
+      "Lincoln Red Imps",
+      "Diósgyőri VTK BFC",
+      "Partizani",
+      "Wacker Innsbruck"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Diósgyőri VTK BFC",
+      "1980-81",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 4-3 on aggregate in the first round of the 1982-83 European Cup?",
+    "options": [
+      "Feyenoord",
+      "AZ",
+      "Ajax",
+      "Utrecht"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ajax",
+      "1982-83",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-1 on aggregate in the first round of the 1983-84 UEFA Cup?",
+    "options": [
+      "AaB",
+      "Vejle",
+      "AGF Aarhus",
+      "Midtjylland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "AGF Aarhus",
+      "1983-84",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-2 on aggregate in the second round of the 1983-84 UEFA Cup?",
+    "options": [
+      "Sporting CP",
+      "Boavista",
+      "Vitória de Guimarães",
+      "Leixões"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sporting CP",
+      "1983-84",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-1 on aggregate in the first round of the 1984-85 Cup Winners' Cup?",
+    "options": [
+      "Club Brugge",
+      "Gent",
+      "Germinal Ekeren",
+      "Anderlecht"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gent",
+      "1984-85",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1984-85 Cup Winners' Cup in the second round?",
+    "options": [
+      "Wacker Innsbruck",
+      "Red Bull Salzburg",
+      "Rapid Wien",
+      "LASK"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rapid Wien",
+      "1984-85",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1985-86 Cup Winners' Cup in the first round?",
+    "options": [
+      "Atlético Madrid",
+      "Villarreal",
+      "Celta Vigo",
+      "Real Madrid"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Atlético Madrid",
+      "1985-86",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-0 on aggregate in the first round of the 1986-87 European Cup?",
+    "options": [
+      "Waterford",
+      "Dundalk",
+      "St Patrick's Athletic",
+      "Shamrock Rovers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Shamrock Rovers",
+      "1986-87",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1986-87 European Cup in the second round?",
+    "options": [
+      "AIK",
+      "Shakhtar Donetsk",
+      "Borussia Dortmund",
+      "Dynamo Kyiv"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dynamo Kyiv",
+      "1986-87",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-1 on aggregate in the first round of the 1988-89 European Cup?",
+    "options": [
+      "Legia Warsaw",
+      "Dinamo Zagreb",
+      "Hapoel Tel Aviv",
+      "Budapest Honvéd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Budapest Honvéd",
+      "1988-89",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1989-90 Cup Winners' Cup in the first round?",
+    "options": [
+      "Vojvodina",
+      "Red Star Belgrade",
+      "Bordeaux",
+      "Partizan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Partizan",
+      "1989-90",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-1 on aggregate in the first round of the 1991-92 UEFA Cup?",
+    "options": [
+      "Anderlecht",
+      "Club Brugge",
+      "Gent",
+      "Germinal Ekeren"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Germinal Ekeren",
+      "1991-92",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1991-92 UEFA Cup in the second round?",
+    "options": [
+      "Basel",
+      "Neuchâtel Xamax",
+      "Zürich",
+      "Young Boys"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Neuchâtel Xamax",
+      "1991-92",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-2 on aggregate in the first round of the 1992-93 UEFA Cup?",
+    "options": [
+      "1. FC Köln",
+      "Borussia Mönchengladbach",
+      "RB Leipzig",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1. FC Köln",
+      "1992-93",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the first round of the 1993-94 UEFA Cup?",
+    "options": [
+      "Rennes",
+      "Young Boys Bern",
+      "Rapid Wien",
+      "Aston Villa"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Young Boys Bern",
+      "1993-94",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 1993-94 UEFA Cup in the second round?",
+    "options": [
+      "Sporting CP",
+      "Porto",
+      "Boavista",
+      "Benfica"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sporting CP",
+      "1993-94",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 7-2 on aggregate in the first round of the 1995-96 Cup Winners' Cup?",
+    "options": [
+      "Shakhtar Donetsk",
+      "Dukla Prague",
+      "Dinamo Batumi",
+      "Midtjylland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dinamo Batumi",
+      "1995-96",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the qualifying round of the 1996-97 UEFA Cup?",
+    "options": [
+      "Košice",
+      "Artmedia Bratislava",
+      "Slovan Bratislava",
+      "Ferencváros"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Košice",
+      "1996-97",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1996-97 UEFA Cup in the first round?",
+    "options": [
+      "Hamburger SV",
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "RB Leipzig"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hamburger SV",
+      "1996-97",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 8-0 on aggregate in the first qualifying round of the 1997-98 UEFA Cup?",
+    "options": [
+      "Inter CableTel",
+      "Lyon",
+      "MTK Budapest",
+      "Cwmbrân Town"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inter CableTel",
+      "1997-98",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 7-5 on aggregate in the second qualifying round of the 1997-98 UEFA Cup?",
+    "options": [
+      "Boavista",
+      "Tirol Innsbruck",
+      "Spartak Moscow",
+      "Dukla Prague"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tirol Innsbruck",
+      "1997-98",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2-0 on aggregate in the first qualifying round of the 1998-99 Champions League?",
+    "options": [
+      "Waterford",
+      "St Patrick's Athletic",
+      "Shamrock Rovers",
+      "Dundalk"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Patrick's Athletic",
+      "1998-99",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 4-2 on aggregate in the first round of the 1998-99 UEFA Cup?",
+    "options": [
+      "Braga",
+      "Boavista",
+      "Porto",
+      "Vitória de Guimarães"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Vitória de Guimarães",
+      "1998-99",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1998-99 UEFA Cup in the second round?",
+    "options": [
+      "Neuchâtel Xamax",
+      "Sion",
+      "Zürich",
+      "Basel"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Zürich",
+      "1998-99",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 10-0 on aggregate in the qualifying round of the 1999-2000 UEFA Cup?",
+    "options": [
+      "Inter CableTel",
+      "Újpest",
+      "Blackburn Rovers",
+      "Cwmbrân Town"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cwmbrân Town",
+      "1999-2000",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3-0 on aggregate in the first round of the 1999-2000 UEFA Cup?",
+    "options": [
+      "Hapoel Be'er Sheva",
+      "Hapoel Tel Aviv",
+      "AEK Athens",
+      "Olympiacos"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hapoel Tel Aviv",
+      "1999-2000",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 1999-2000 UEFA Cup in the second round?",
+    "options": [
+      "Lille",
+      "Paris Saint-Germain",
+      "Lyon",
+      "Rennes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lyon",
+      "1999-2000",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 11-0 on aggregate in the qualifying round of the 2000-01 UEFA Cup?",
+    "options": [
+      "Legia Warsaw",
+      "Jeunesse Esch",
+      "Sarajevo",
+      "Budapest Honvéd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jeunesse Esch",
+      "2000-01",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3-2 on aggregate in the first round of the 2000-01 UEFA Cup?",
+    "options": [
+      "Astana",
+      "Malmö FF",
+      "HJK Helsinki",
+      "Stjarnan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "HJK Helsinki",
+      "2000-01",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 10-1 on aggregate in the first round of the 2002-03 UEFA Cup?",
+    "options": [
+      "Torreense",
+      "Legia Warsaw",
+      "Waterford",
+      "FK Sūduva"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FK Sūduva",
+      "2002-03",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-0 on aggregate in the second qualifying round of the 2003-04 Champions League?",
+    "options": [
+      "Partizan",
+      "Kaunas",
+      "Vejle",
+      "Torreense"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kaunas",
+      "2003-04",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-0 on aggregate in the third qualifying round of the 2003-04 Champions League?",
+    "options": [
+      "Young Boys Bern",
+      "Cwmbrân Town",
+      "Spartak Moscow",
+      "MTK Hungária"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "MTK Hungária",
+      "2003-04",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3-1 on aggregate in the third round of the 2003-04 UEFA Cup?",
+    "options": [
+      "Jablonec",
+      "Dukla Prague",
+      "Sparta Prague",
+      "Teplice"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Teplice",
+      "2003-04",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic beat which club 1-0 on aggregate in the fourth round of the 2003-04 UEFA Cup?",
+    "options": [
+      "Celta Vigo",
+      "Atlético Madrid",
+      "Real Sociedad",
+      "Barcelona"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Barcelona",
+      "2003-04",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Which club knocked Celtic out of the 2006-07 Champions League in the round of 16?",
+    "options": [
+      "Atalanta",
+      "Udinese",
+      "Milan",
+      "Fiorentina"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Milan",
+      "2006-07",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2-1 on aggregate in the third qualifying round of the 2009-10 Champions League?",
+    "options": [
+      "Dynamo Moscow",
+      "Spartak Moscow",
+      "Zenit Saint Petersburg",
+      "Dinamo Zagreb"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dynamo Moscow",
+      "2009-10",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-1 on aggregate in the third qualifying round of the 2012-13 Champions League?",
+    "options": [
+      "HJK Helsinki",
+      "Diósgyőri VTK BFC",
+      "Jablonec",
+      "Torreense"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "HJK Helsinki",
+      "2012-13",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-0 on aggregate in the second qualifying round of the 2013-14 Champions League?",
+    "options": [
+      "Linfield",
+      "Wisła Kraków",
+      "Jablonec",
+      "Cliftonville"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cliftonville",
+      "2013-14",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the third qualifying round of the 2013-14 Champions League?",
+    "options": [
+      "IF Elfsborg",
+      "Malmö FF",
+      "AIK",
+      "Helsingborgs IF"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "IF Elfsborg",
+      "2013-14",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-2 on aggregate in the play-off round of the 2013-14 Champions League?",
+    "options": [
+      "Shakhter Karagandy",
+      "Kairat",
+      "Utrecht",
+      "Astana"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Shakhter Karagandy",
+      "2013-14",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-0 on aggregate in the second qualifying round of the 2014-15 Champions League?",
+    "options": [
+      "KR Reykjavík",
+      "Stjarnan",
+      "Nottingham Forest",
+      "Valur"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "KR Reykjavík",
+      "2014-15",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-1 on aggregate in the second qualifying round of the 2015-16 Champions League?",
+    "options": [
+      "Valur",
+      "Cliftonville",
+      "KR Reykjavík",
+      "Stjarnan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stjarnan",
+      "2015-16",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the third qualifying round of the 2015-16 Champions League?",
+    "options": [
+      "Gent",
+      "Olympiacos",
+      "Qarabağ",
+      "Zenit Saint Petersburg"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Qarabağ",
+      "2015-16",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 2015-16 Champions League in the play-off round?",
+    "options": [
+      "IF Elfsborg",
+      "AIK",
+      "Helsingborgs IF",
+      "Malmö FF"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Malmö FF",
+      "2015-16",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-1 on aggregate in the second qualifying round of the 2016-17 Champions League?",
+    "options": [
+      "Shamrock Rovers",
+      "Lincoln Red Imps",
+      "Teplice",
+      "Politehnica Timișoara"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lincoln Red Imps",
+      "2016-17",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-4 on aggregate in the play-off round of the 2016-17 Champions League?",
+    "options": [
+      "FC Alashkert",
+      "Hapoel Tel Aviv",
+      "Hapoel Be'er Sheva",
+      "Celta Vigo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hapoel Be'er Sheva",
+      "2016-17",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-0 on aggregate in the second qualifying round of the 2017-18 Champions League?",
+    "options": [
+      "Linfield",
+      "Leixões",
+      "Cliftonville",
+      "Gent"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Linfield",
+      "2017-18",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1-0 on aggregate in the third qualifying round of the 2017-18 Champions League?",
+    "options": [
+      "Bodø/Glimt",
+      "TPS",
+      "Molde",
+      "Rosenborg"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rosenborg",
+      "2017-18",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Which club knocked Celtic out of the 2017-18 Europa League in the round of 32?",
+    "options": [
+      "Dynamo Moscow",
+      "Spartak Moscow",
+      "Zenit Saint Petersburg",
+      "Politehnica Timișoara"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Zenit Saint Petersburg",
+      "2017-18",
+      "Europa League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 6-0 on aggregate in the first qualifying round of the 2018-19 Champions League?",
+    "options": [
+      "Helsingborgs IF",
+      "Lille",
+      "AaB",
+      "FC Alashkert"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FC Alashkert",
+      "2018-19",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-1 on aggregate in the second qualifying round of the 2018-19 Champions League?",
+    "options": [
+      "Young Boys Bern",
+      "Rosenborg",
+      "Molde",
+      "Bodø/Glimt"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rosenborg",
+      "2018-19",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4-1 on aggregate in the play-off round of the 2018-19 Europa League?",
+    "options": [
+      "FK Sūduva",
+      "Astana",
+      "Utrecht",
+      "Molde"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "FK Sūduva",
+      "2018-19",
+      "Europa League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 5-2 on aggregate in the first qualifying round of the 2019-20 Champions League?",
+    "options": [
+      "Anderlecht",
+      "Sarajevo",
+      "Real Betis",
+      "Molde"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sarajevo",
+      "2019-20",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3-2 on aggregate in the play-off round of the 2021-22 Europa League?",
+    "options": [
+      "Utrecht",
+      "AZ",
+      "Ajax",
+      "Feyenoord"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "AZ",
+      "2021-22",
+      "Europa League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 2021-22 Conference League in the knockout round play-offs?",
+    "options": [
+      "Molde",
+      "Partizan",
+      "Bodø/Glimt",
+      "Rosenborg"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bodø/Glimt",
+      "2021-22",
+      "Conference League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 2025-26 Champions League in the play-off round?",
+    "options": [
+      "Shakhter Karagandy",
+      "Kairat",
+      "Villarreal",
+      "Astana"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kairat",
+      "2025-26",
+      "Champions League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the 2025-26 Europa League in the knockout phase play-offs?",
+    "options": [
+      "VfB Stuttgart",
+      "Werder Bremen",
+      "Borussia Mönchengladbach",
+      "1. FC Köln"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "VfB Stuttgart",
+      "2025-26",
+      "Europa League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2001-02 Champions League group, with Porto, Rosenborg and Juventus?",
+    "options": [
+      "3rd",
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2001-02",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 1-0 at Celtic Park in the 2001-02 Champions League group stage?",
+    "options": [
+      "Porto",
+      "Bayern Munich",
+      "Manchester United",
+      "Benfica"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Porto",
+      "2001-02",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2003-04 Champions League group included Lyon and Anderlecht. Which was the other club?",
+    "options": [
+      "Werder Bremen",
+      "Hamburger SV",
+      "Borussia Mönchengladbach",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2003-04",
+      "Champions League",
+      "Bayern Munich",
+      "Lyon",
+      "Anderlecht"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2003-04 Champions League group, with Lyon, Anderlecht and Bayern Munich?",
+    "options": [
+      "2nd",
+      "1st",
+      "4th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2003-04",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2004-05 Champions League group included Barcelona and Shakhtar Donetsk. Which was the other club?",
+    "options": [
+      "Bologna",
+      "Milan",
+      "Inter Milan",
+      "Roma"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2004-05",
+      "Champions League",
+      "Barcelona",
+      "Milan",
+      "Shakhtar Donetsk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2004-05 Champions League group, with Barcelona, Shakhtar Donetsk and Milan?",
+    "options": [
+      "3rd",
+      "4th",
+      "1st",
+      "2nd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2004-05",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2006-07 Champions League group included Copenhagen and Benfica. Which was the other club?",
+    "options": [
+      "Manchester City",
+      "Aston Villa",
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2006-07",
+      "Champions League",
+      "Manchester United",
+      "Copenhagen",
+      "Benfica"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2006-07 Champions League group, with Copenhagen, Benfica and Manchester United?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2006-07",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 1-0 at Celtic Park in the 2006-07 Champions League group stage?",
+    "options": [
+      "Arsenal",
+      "Manchester United",
+      "Liverpool",
+      "Leeds United"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United",
+      "2006-07",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 3-0 at Celtic Park in the 2006-07 Champions League group stage?",
+    "options": [
+      "Porto",
+      "Inter Milan",
+      "Benfica",
+      "Paris Saint-Germain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Benfica",
+      "2006-07",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2007-08 Champions League group included Shakhtar Donetsk and Milan. Which was the other club?",
+    "options": [
+      "Boavista",
+      "Sporting CP",
+      "Benfica",
+      "Porto"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2007-08",
+      "Champions League",
+      "Shakhtar Donetsk",
+      "Milan",
+      "Benfica"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2007-08 Champions League group, with Shakhtar Donetsk, Milan and Benfica?",
+    "options": [
+      "2nd",
+      "3rd",
+      "4th",
+      "1st"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2007-08",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 2-1 at Celtic Park in the 2007-08 Champions League group stage?",
+    "options": [
+      "Lazio",
+      "Milan",
+      "Inter Milan",
+      "Juventus"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Milan",
+      "2007-08",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 1-0 at Celtic Park in the 2007-08 Champions League group stage?",
+    "options": [
+      "Inter Milan",
+      "Porto",
+      "Real Madrid",
+      "Benfica"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Benfica",
+      "2007-08",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2008-09 Champions League group included AaB and Villarreal. Which was the other club?",
+    "options": [
+      "Blackburn Rovers",
+      "Manchester United",
+      "Leeds United",
+      "Aston Villa"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008-09",
+      "Champions League",
+      "AaB",
+      "Villarreal",
+      "Manchester United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2008-09 Champions League group, with AaB, Villarreal and Manchester United?",
+    "options": [
+      "1st",
+      "4th",
+      "3rd",
+      "2nd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008-09",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic's 2009-10 Europa League group included Hapoel Tel Aviv and Hamburger SV. Which was the other club?",
+    "options": [
+      "Rapid Wien",
+      "Sturm Graz",
+      "Red Bull Salzburg",
+      "Wacker Innsbruck"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2009-10",
+      "Europa League",
+      "Hapoel Tel Aviv",
+      "Rapid Wien",
+      "Hamburger SV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2009-10 Europa League group, with Hapoel Tel Aviv, Hamburger SV and Rapid Wien?",
+    "options": [
+      "4th",
+      "2nd",
+      "3rd",
+      "1st"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2009-10",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2011-12 Europa League group included Udinese and Rennes. Which was the other club?",
+    "options": [
+      "Celta Vigo",
+      "Atlético Madrid",
+      "Real Sociedad",
+      "Valencia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2011-12",
+      "Europa League",
+      "Atlético Madrid",
+      "Udinese",
+      "Rennes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2011-12 Europa League group, with Udinese, Rennes and Atlético Madrid?",
+    "options": [
+      "3rd",
+      "4th",
+      "1st",
+      "2nd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2011-12",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic's 2012-13 Champions League group included Benfica and Barcelona. Which was the other club?",
+    "options": [
+      "Zenit Saint Petersburg",
+      "Dinamo Batumi",
+      "Spartak Moscow",
+      "Dynamo Moscow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2012-13",
+      "Champions League",
+      "Benfica",
+      "Spartak Moscow",
+      "Barcelona"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2012-13 Champions League group, with Benfica, Barcelona and Spartak Moscow?",
+    "options": [
+      "1st",
+      "3rd",
+      "4th",
+      "2nd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2012-13",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2013-14 Champions League group included Barcelona and Milan. Which was the other club?",
+    "options": [
+      "Go Ahead Eagles",
+      "Ajax",
+      "Feyenoord",
+      "AZ"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2013-14",
+      "Champions League",
+      "Barcelona",
+      "Milan",
+      "Ajax"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2013-14 Champions League group, with Barcelona, Milan and Ajax?",
+    "options": [
+      "1st",
+      "4th",
+      "2nd",
+      "3rd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2013-14",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 2-1 at Celtic Park in the 2013-14 Champions League group stage?",
+    "options": [
+      "Atlético Madrid",
+      "Ajax",
+      "Paris Saint-Germain",
+      "Feyenoord"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ajax",
+      "2013-14",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic's 2014-15 Europa League group included Red Bull Salzburg and Astra Giurgiu. Which was the other club?",
+    "options": [
+      "Sliema Wanderers",
+      "Dundalk",
+      "Dinamo Zagreb",
+      "Hapoel Be'er Sheva"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2014-15",
+      "Europa League",
+      "Red Bull Salzburg",
+      "Dinamo Zagreb",
+      "Astra Giurgiu"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2014-15 Europa League group, with Red Bull Salzburg, Astra Giurgiu and Dinamo Zagreb?",
+    "options": [
+      "2nd",
+      "3rd",
+      "1st",
+      "4th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2014-15",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2015-16 Europa League group included Fenerbahçe and Molde. Which was the other club?",
+    "options": [
+      "Go Ahead Eagles",
+      "Ajax",
+      "AZ",
+      "Feyenoord"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2015-16",
+      "Europa League",
+      "Ajax",
+      "Fenerbahçe",
+      "Molde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2015-16 Europa League group, with Fenerbahçe, Molde and Ajax?",
+    "options": [
+      "3rd",
+      "4th",
+      "1st",
+      "2nd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2015-16",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2016-17 Champions League group, with Barcelona, Manchester City and Borussia Mönchengladbach?",
+    "options": [
+      "4th",
+      "1st",
+      "2nd",
+      "3rd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2016-17",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2017-18 Champions League group, with Paris Saint-Germain, Bayern Munich and Anderlecht?",
+    "options": [
+      "2nd",
+      "4th",
+      "3rd",
+      "1st"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2017-18",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Celtic's 2018-19 Europa League group included Red Bull Salzburg and Rosenborg. Which was the other club?",
+    "options": [
+      "Borussia Mönchengladbach",
+      "1. FC Köln",
+      "RB Leipzig",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2018-19",
+      "Europa League",
+      "Red Bull Salzburg",
+      "RB Leipzig",
+      "Rosenborg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2018-19 Europa League group, with Red Bull Salzburg, Rosenborg and RB Leipzig?",
+    "options": [
+      "3rd",
+      "2nd",
+      "4th",
+      "1st"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2018-19",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic's 2019-20 Europa League group included Lazio and CFR Cluj. Which was the other club?",
+    "options": [
+      "Lyon",
+      "Paris Saint-Germain",
+      "Rennes",
+      "Saint-Étienne"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2019-20",
+      "Europa League",
+      "Lazio",
+      "Rennes",
+      "CFR Cluj"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2019-20 Europa League group, with Lazio, CFR Cluj and Rennes?",
+    "options": [
+      "2nd",
+      "3rd",
+      "4th",
+      "1st"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2019-20",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-nights",
+    "difficulty": 2,
+    "question": "Celtic beat which club 2-1 at Celtic Park in the 2019-20 Europa League group stage?",
+    "options": [
+      "Milan",
+      "Juventus",
+      "Inter Milan",
+      "Lazio"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lazio",
+      "2019-20",
+      "Europa League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2020-21 Europa League group, with Milan, Lille and Sparta Prague?",
+    "options": [
+      "1st",
+      "4th",
+      "3rd",
+      "2nd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2020-21",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2021-22 Europa League group, with Bayer Leverkusen, Ferencváros and Real Betis?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2021-22",
+      "Europa League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic's 2022-23 Champions League group included RB Leipzig and Shakhtar Donetsk. Which was the other club?",
+    "options": [
+      "Real Sociedad",
+      "Barcelona",
+      "Real Madrid",
+      "Atlético Madrid"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2022-23",
+      "Champions League",
+      "Real Madrid",
+      "RB Leipzig",
+      "Shakhtar Donetsk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2022-23 Champions League group, with RB Leipzig, Shakhtar Donetsk and Real Madrid?",
+    "options": [
+      "3rd",
+      "4th",
+      "2nd",
+      "1st"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2022-23",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic's 2023-24 Champions League group included Lazio and Atlético Madrid. Which was the other club?",
+    "options": [
+      "AZ",
+      "Feyenoord",
+      "Utrecht",
+      "Go Ahead Eagles"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2023-24",
+      "Champions League",
+      "Feyenoord",
+      "Lazio",
+      "Atlético Madrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in their 2023-24 Champions League group, with Lazio, Atlético Madrid and Feyenoord?",
+    "options": [
+      "1st",
+      "3rd",
+      "2nd",
+      "4th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2023-24",
+      "Champions League",
+      "group stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-nights",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2-1 at Celtic Park in the 2023-24 Champions League group stage?",
+    "options": [
+      "Feyenoord",
+      "Ajax",
+      "Manchester United",
+      "Barcelona"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Feyenoord",
+      "2023-24",
+      "Champions League",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 5-1 at Celtic Park in the 2024-25 Champions League league phase?",
+    "options": [
+      "Basel",
+      "Artmedia Bratislava",
+      "Slovan Bratislava",
+      "Košice"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Slovan Bratislava",
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3-1 at Celtic Park in the 2024-25 Champions League league phase?",
+    "options": [
+      "Werder Bremen",
+      "1. FC Köln",
+      "VfB Stuttgart",
+      "RB Leipzig"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "RB Leipzig",
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic drew with which club 1-1 at Celtic Park in the 2024-25 Champions League league phase?",
+    "options": [
+      "Club Brugge",
+      "Germinal Ekeren",
+      "Anderlecht",
+      "Gent"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Club Brugge",
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 1-0 at Celtic Park in the 2024-25 Champions League league phase?",
+    "options": [
+      "Basel",
+      "Young Boys",
+      "Sion",
+      "Neuchâtel Xamax"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Young Boys",
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 4-2 away to which club in the 2024-25 Champions League league phase?",
+    "options": [
+      "Manchester City",
+      "Aston Villa",
+      "Blackburn Rovers",
+      "Leeds United"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Aston Villa",
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "european-campaigns",
+    "difficulty": 4,
+    "question": "In which position did Celtic finish in the 2024-25 Champions League league phase table?",
+    "options": [
+      "19th",
+      "17th",
+      "21st",
+      "24th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2024-25",
+      "Champions League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic drew 1-1 away to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "Diósgyőri VTK BFC",
+      "Vojvodina",
+      "Partizan",
+      "Red Star Belgrade"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Red Star Belgrade",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 2-0 at home to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "Leixões",
+      "Braga",
+      "Boavista",
+      "Benfica"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Braga",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2-1 at Celtic Park in the 2025-26 Europa League league phase?",
+    "options": [
+      "Sturm Graz",
+      "Wacker Innsbruck",
+      "LASK",
+      "Red Bull Salzburg"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sturm Graz",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 3-1 away to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "AGF Aarhus",
+      "Midtjylland",
+      "Vejle",
+      "AaB"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Midtjylland",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic won 3-1 away to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "Feyenoord",
+      "AZ",
+      "Ajax",
+      "Go Ahead Eagles"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Feyenoord",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 3-0 at home to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "Inter Milan",
+      "Fiorentina",
+      "Juventus",
+      "Roma"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Roma",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic drew 2-2 away to which club in the 2025-26 Europa League league phase?",
+    "options": [
+      "Bologna",
+      "Lazio",
+      "Udinese",
+      "Fiorentina"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bologna",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 4-2 at Celtic Park in the 2025-26 Europa League league phase?",
+    "options": [
+      "Go Ahead Eagles",
+      "Ajax",
+      "Utrecht",
+      "AZ"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Utrecht",
+      "2025-26",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 3-1 at home to which club in the 2026-27 Europa League league phase?",
+    "options": [
+      "Sporting CP",
+      "MTK Budapest",
+      "Újpest",
+      "Ferencváros"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ferencváros",
+      "2026-27",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "playoff",
+    "category": "european-campaigns",
+    "difficulty": 2,
+    "question": "Celtic lost 4-1 away to which club in the 2026-27 Europa League league phase?",
+    "options": [
+      "Boavista",
+      "Benfica",
+      "Braga",
+      "Sporting CP"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Benfica",
+      "2026-27",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic lost 2-1 at home to which club in the 2026-27 Europa League league phase?",
+    "options": [
+      "Atlético Madrid",
+      "Real Madrid",
+      "Villarreal",
+      "Celta Vigo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celta Vigo",
+      "2026-27",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "european-campaigns",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3-2 at Celtic Park in the 2026-27 Europa League league phase?",
+    "options": [
+      "Beşiktaş",
+      "Sparta Prague",
+      "Fenerbahçe",
+      "Utrecht"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Beşiktaş",
+      "2026-27",
+      "Europa League",
+      "league phase"
+    ],
+    "source": "manual"
+  }
+]

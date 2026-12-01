@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="A red, white and blue mod target roundel">
+  <defs>
+    <radialGradient id="shine" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.25"/>
+    </radialGradient>
+    <path id="arcTop" d="M 62 200 A 138 138 0 0 1 338 200"/>
+    <path id="arcBottom" d="M 52 200 A 148 148 0 0 0 348 200"/>
+  </defs>
+  <circle cx="200" cy="200" r="196" fill="#0a1230"/>
+  <circle cx="200" cy="200" r="186" fill="#2f62d6"/>
+  <circle cx="200" cy="200" r="122" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="70" fill="#d7262e"/>
+  <circle cx="200" cy="200" r="186" fill="url(#shine)"/>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="3"/>
+  <g font-family="Anton, Impact, 'Arial Narrow', sans-serif" fill="#ffffff" text-anchor="middle">
+    <text font-size="30" letter-spacing="6"><textPath href="#arcTop" startOffset="50%">WHO WANTS TO BE A</textPath></text>
+    <text font-size="30" letter-spacing="6"><textPath href="#arcBottom" startOffset="50%">BRITPOP STAR</textPath></text>
+  </g>
+</svg>

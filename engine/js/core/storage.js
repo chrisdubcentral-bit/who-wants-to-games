@@ -43,7 +43,8 @@ export const KEYS = {
   stats: 'stats',
   seen: 'seen',
   settings: 'settings',
-  adminWorking: 'admin:working',
+  adminWorking: 'admin:working',      // unpublished questions: the IndexedDB key (older copies are in localStorage)
+  adminHasWorking: 'admin:hasWorking', // set while there are unpublished questions for the game to preview
   adminAudit: 'admin:audit',
   adminReviewStatus: 'admin:reviewStatus',
   adminAdverts: 'admin:adverts',      // unsaved changes on the admin page's Adverts tab

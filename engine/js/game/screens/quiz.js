@@ -63,7 +63,7 @@ export function render(root, app) {
   /** An advert showing today after the stage just won (data/adverts.json) plays once the newspaper has gone.
       The time it holds the game is given back, so it doesn't count against the player's Top 100 time. */
   function advertAfter(state) {
-    const brk = breakAfter(state.stages[state.stageIndex - 1].key, advertRun(state));
+    const brk = breakAfter(state.stages[state.stageIndex - 1], advertRun(state));
     if (!brk) return null;
     return () => {
       advert = showAdvert(brk, preloaded);
@@ -185,7 +185,7 @@ export function render(root, app) {
           // An advert after this stage? Load it during the newspaper, so it plays without a pause. Waiting for a
           // correct answer means players knocked out here don't download a video they'll never see.
           const stageKey = state.stages[state.stageIndex].key;
-          const brk = breakAfter(stageKey, advertRun(state));
+          const brk = breakAfter(state.stages[state.stageIndex], advertRun(state));
           if (brk && preloaded?.dataset.after !== stageKey) { preloaded?.remove(); preloaded = preloadAdvert(brk); }
         }
         announce(state.lastCorrect ? t('quiz.correct') : `Wrong. The correct answer was ${LETTERS[q.correctAnswer]}: ${q.options[q.correctAnswer]}`);

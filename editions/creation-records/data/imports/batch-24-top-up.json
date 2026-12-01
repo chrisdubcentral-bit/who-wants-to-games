@@ -1,0 +1,286 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Which label did Jeff Barrett found, which released Saint Etienne's first album?",
+    "options": [
+      "Factory",
+      "Mute",
+      "Heavenly",
+      "Creation"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heavenly",
+      "Saint Etienne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "super-furry-animals",
+    "difficulty": 1,
+    "question": "Which Welsh city did Super Furry Animals call home when they formed?",
+    "options": [
+      "Wrexham",
+      "Cardiff",
+      "Newport",
+      "Swansea"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Super Furry Animals",
+      "Cardiff"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Heavenly is often named alongside Creation, Factory and Rough Trade as what?",
+    "options": [
+      "A film studio",
+      "A key British indie label",
+      "A classical label",
+      "A major label"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Heavenly",
+      "indie label"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which Glasgow-born label boss had previously run the venue The Communication Club?",
+    "options": [
+      "Stephen McRobbie",
+      "Alan Horne",
+      "Alan McGee",
+      "Stuart Clumpas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Communication Club",
+      "Alan McGee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "sub-labels",
+    "difficulty": 2,
+    "question": "Rev-Ola started as a subsidiary of which Creation arm?",
+    "options": [
+      "Infonet",
+      "Creation Songs",
+      "Creation Books",
+      "Elevation"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rev-Ola",
+      "Creation Songs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "after-creation",
+    "difficulty": 2,
+    "question": "Which Oasis album was the first on Reprise in North America via Big Brother?",
+    "options": [
+      "Don't Believe the Truth",
+      "Heathen Chemistry",
+      "Stop the Clocks",
+      "Dig Out Your Soul"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Big Brother",
+      "Reprise",
+      "Dig Out Your Soul"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "after-creation",
+    "difficulty": 2,
+    "question": "Which digital-only Oasis single came out on Big Brother in October 2007?",
+    "options": [
+      "Lord Don't Slow Me Down",
+      "Falling Down",
+      "Lyla",
+      "The Importance of Being Idle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Big Brother",
+      "Lord Don't Slow Me Down"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "teenage-fanclub",
+    "difficulty": 2,
+    "question": "In 2018 Teenage Fanclub reissued their five Creation albums, remastered at which studio?",
+    "options": [
+      "Olympic",
+      "AIR Studios",
+      "Abbey Road",
+      "Rockfield"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Teenage Fanclub",
+      "Abbey Road",
+      "2018"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "teenage-fanclub",
+    "difficulty": 2,
+    "question": "Which drummer joined Teenage Fanclub at the start and later rejoined for Howdy!?",
+    "options": [
+      "Francis MacDonald",
+      "Paul Quinn",
+      "Brendan O'Hare",
+      "Finlay MacDonald"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Francis MacDonald",
+      "Howdy!"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "teenage-fanclub",
+    "difficulty": 3,
+    "question": "In 2006 Teenage Fanclub played which album in full in London and Glasgow?",
+    "options": [
+      "Thirteen",
+      "Songs from Northern Britain",
+      "Grand Prix",
+      "Bandwagonesque"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Teenage Fanclub",
+      "Bandwagonesque",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "How much did My Bloody Valentine reportedly spend on equipment for their 2008 world tour?",
+    "options": [
+      "£20,000",
+      "£2,000",
+      "£200,000",
+      "£2 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "My Bloody Valentine",
+      "2008 tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Which Dublin punk band was an early influence on Kevin Shields?",
+    "options": [
+      "Virgin Prunes",
+      "DC Nien",
+      "The Boomtown Rats",
+      "The Radiators from Space"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kevin Shields",
+      "DC Nien"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "alan-mcgee",
+    "difficulty": 3,
+    "question": "Which Scottish newspaper did McGee tell in 2010 he had lost interest in music?",
+    "options": [
+      "The Daily Record",
+      "The Sunday Post",
+      "The Scotsman",
+      "The Herald"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alan McGee",
+      "Daily Record",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "alan-mcgee",
+    "difficulty": 3,
+    "question": "Which acts were managed by the relaunched Creation Management, besides the Mary Chain?",
+    "options": [
+      "Primal Scream, Felt and The Loft",
+      "Happy Mondays, Cast and Glasvegas",
+      "Oasis, Blur and Pulp",
+      "Ride, Slowdive and Lush"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Creation Management",
+      "roster"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Scotland manager took charge of more games than anyone, 81 in seven years?",
+    "options": [
+      "Willie Ormond",
+      "Andy Roxburgh",
+      "Craig Brown",
+      "Steve Clarke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steve Clarke",
+      "Scotland manager",
+      "record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which three men have had two spells as Scotland manager?",
+    "options": [
+      "Jock Stein, Ally MacLeod and Andy Roxburgh",
+      "Craig Brown, Walter Smith and Alex McLeish",
+      "Andy Beattie, Bobby Brown and Craig Levein",
+      "Andy Beattie, Jock Stein and Alex McLeish"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scotland manager",
+      "two spells"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who is the only Scotland manager never to have played football professionally?",
+    "options": [
+      "Andy Roxburgh",
+      "Craig Brown",
+      "Dawson Walker",
+      "Ally MacLeod"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland manager",
+      "Dawson Walker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which two Scotland managers won 50 or more caps as players?",
+    "options": [
+      "Alex McLeish and Gordon Strachan",
+      "Craig Brown and Walter Smith",
+      "Kenny Dalglish and Graeme Souness",
+      "Steve Clarke and Craig Levein"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland manager",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "How many caps did Berti Vogts win for West Germany?",
+    "options": [
+      "96",
+      "112",
+      "72",
+      "46"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Berti Vogts",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "George Burley brought in which former Ipswich teammate as his Scotland assistant in 2008?",
+    "options": [
+      "Terry Butcher",
+      "Paul Mariner",
+      "John Wark",
+      "Mick Mills"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George Burley",
+      "Terry Butcher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which four Scotland managers had also captained Scotland as players?",
+    "options": [
+      "Docherty, Stein, McLeish and Brown",
+      "Strachan, Smith, Burley and Levein",
+      "Docherty, McLeish, Levein and Strachan",
+      "Bremner, Souness, McLeish and Strachan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland manager",
+      "captains"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "In which season was the first competitive Dundee derby played?",
+    "options": [
+      "1923–24",
+      "1917–18",
+      "1909–10",
+      "1893–94"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee derby",
+      "1917–18"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Which Dundee United striker holds the record of 14 Dundee derby goals?",
+    "options": [
+      "Paul Sturrock",
+      "Davie Dodds",
+      "Ralph Milne",
+      "Eamonn Bannon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee derby",
+      "Paul Sturrock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "What is the highest-scoring Dundee derby, at Dens Park in 1971?",
+    "options": [
+      "Dundee United 5–4 Dundee",
+      "Dundee 6–4 Dundee United",
+      "Dundee 5–3 Dundee United",
+      "Dundee United 7–2 Dundee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee derby",
+      "6–4",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What is the Dundee derby's record crowd, at Dens Park in May 1983?",
+    "options": [
+      "39,106",
+      "24,000",
+      "29,106",
+      "19,106"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dundee derby",
+      "attendance",
+      "1983"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Dundee United were formed in 1909 after the demise of which club, founded by Irish immigrants?",
+    "options": [
+      "Dundee Celtic",
+      "Dundee Shamrock",
+      "Dundee Erin",
+      "Dundee Harp"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee derby",
+      "Dundee Harp"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "derbies",
+    "difficulty": 5,
+    "question": "What was the joint hooligan \"firm\" of Dundee and Dundee United fans called?",
+    "options": [
+      "The City Boys",
+      "The Jute Mob",
+      "The Tayside Crew",
+      "The Dundee Utility"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee derby",
+      "Dundee Utility"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "How many major trophies have Dundee and Dundee United each won?",
+    "options": [
+      "Five",
+      "Seven",
+      "Three",
+      "Ten"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee derby",
+      "major trophies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Spartans were founded in 1951 by former players of which university?",
+    "options": [
+      "St Andrews",
+      "Glasgow",
+      "Edinburgh",
+      "Heriot-Watt"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spartans",
+      "Edinburgh University"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Spartans won the first Lowland League title in which season?",
+    "options": [
+      "2013–14",
+      "2015–16",
+      "2019–20",
+      "2017–18"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Spartans",
+      "Lowland League",
+      "2013–14"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Spartans won promotion to League Two in 2023 by beating which club?",
+    "options": [
+      "Brechin City",
+      "Cowdenbeath",
+      "Elgin City",
+      "Albion Rovers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spartans",
+      "Albion Rovers",
+      "2023"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Spartans moved to Ainslie Park in 2008 from which nearby ground?",
+    "options": [
+      "Meadowbank",
+      "Powderhall",
+      "Pilrig Park",
+      "City Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spartans",
+      "City Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Renton's 6–1 win over Cambuslang in 1888 is a joint record for what?",
+    "options": [
+      "The most goals in a league game",
+      "The biggest win over a league club",
+      "The biggest win in a Scottish Cup Final",
+      "The biggest away win"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Renton",
+      "Cambuslang",
+      "record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Renton were formed in 1872 by employees of which kind of factory?",
+    "options": [
+      "A distillery",
+      "A paper mill",
+      "A shipyard",
+      "A dye works"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Renton",
+      "dye works"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which club knocked Renton out of the 1890–91 Scottish Cup, then called the biggest shock in cup history?",
+    "options": [
+      "Vale of Leven",
+      "Clydebank",
+      "Kilsyth Wanderers",
+      "Cambuslang"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Renton",
+      "Kilsyth Wanderers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scandal",
+    "difficulty": 5,
+    "question": "Under what thin disguise did suspended St Bernard's play Renton in 1890?",
+    "options": [
+      "Leith Wanderers",
+      "Lothian Rovers",
+      "Capital United",
+      "Edinburgh Saints"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Renton",
+      "St Bernard's",
+      "Edinburgh Saints"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "How many internationalists did Renton produce in 11 years?",
+    "options": [
+      "20",
+      "31",
+      "5",
+      "13"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Renton",
+      "internationalists"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Paul Le Guen won three French league titles in a row with which club before joining Rangers?",
+    "options": [
+      "Marseille",
+      "Lyon",
+      "Paris Saint-Germain",
+      "Rennes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Le Guen",
+      "Lyon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Paul Le Guen became the first Catholic to manage which club?",
+    "options": [
+      "Aberdeen",
+      "Rangers",
+      "Celtic",
+      "Hearts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Le Guen",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which First Division club knocked Paul Le Guen's Rangers out of the 2006 League Cup at Ibrox?",
+    "options": [
+      "St Johnstone",
+      "Dundee",
+      "Gretna",
+      "Queen of the South"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Le Guen",
+      "St Johnstone",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which club did Paul Le Guen manage straight after leaving Rangers in 2007?",
+    "options": [
+      "Paris Saint-Germain",
+      "Rennes",
+      "Lyon",
+      "Cameroon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Le Guen",
+      "PSG"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Rangers forward later managed Newcastle United to the 1932 FA Cup?",
+    "options": [
+      "Alan Morton",
+      "Bob McPhail",
+      "Andy Cunningham",
+      "Tommy Cairns"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Cunningham",
+      "Newcastle United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Andy Cunningham became the oldest Football League debutant at what age, with Newcastle?",
+    "options": [
+      "41",
+      "38",
+      "36",
+      "34"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Cunningham",
+      "oldest debutant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which club did Andy Cunningham play for before joining Rangers in 1915?",
+    "options": [
+      "Queen's Park",
+      "Ayr United",
+      "Hamilton",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Andy Cunningham",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "How did some Aberdeen fans travel to Gothenburg for the 1983 final?",
+    "options": [
+      "By hot-air balloon",
+      "By fishing boat",
+      "By submarine",
+      "On bicycles"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Aberdeen",
+      "Gothenburg",
+      "fishing boat"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Which injured Aberdeen full-back was named as a substitute for the 1983 final as a mark of respect?",
+    "options": [
+      "Stuart Kennedy",
+      "Doug Rougvie",
+      "John McMaster",
+      "Neale Cooper"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aberdeen",
+      "Stuart Kennedy",
+      "1983"
+    ],
+    "source": "manual"
+  }
+]

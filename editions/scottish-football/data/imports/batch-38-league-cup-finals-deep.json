@@ -1,0 +1,779 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "derbies",
+    "difficulty": 2,
+    "question": "Who won the 2019–20 League Cup Final, 1–0 against Rangers?",
+    "options": [
+      "Aberdeen",
+      "Hearts",
+      "Hibernian",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 2019",
+      "Celtic",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "derbies",
+    "difficulty": 2,
+    "question": "Who won the 2022–23 League Cup Final, 2–1 against Rangers?",
+    "options": [
+      "Motherwell",
+      "Aberdeen",
+      "Hearts",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 2023",
+      "Celtic",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 1–0 in the 2018–19 League Cup Final?",
+    "options": [
+      "Rangers",
+      "Aberdeen",
+      "Hearts",
+      "Motherwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 2018",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 2008–09 League Cup Final, 2–0 after extra time against Rangers?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Aberdeen",
+      "Dundee United"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 2009",
+      "Celtic",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 2002–03 Old Firm League Cup Final, 2–1?",
+    "options": [
+      "It was replayed",
+      "Rangers",
+      "Celtic",
+      "It went to penalties"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 2003",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2–0 in the 1999–2000 League Cup Final?",
+    "options": [
+      "Kilmarnock",
+      "St Johnstone",
+      "Dundee United",
+      "Aberdeen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 2000",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "At which ground did Rangers beat St Johnstone in the 1998–99 League Cup Final?",
+    "options": [
+      "Ibrox",
+      "Hampden",
+      "Celtic Park",
+      "McDiarmid Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup Final 1998",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–1 after extra time in the 1992–93 League Cup Final?",
+    "options": [
+      "Celtic",
+      "Aberdeen",
+      "Hearts",
+      "Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1992",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1990–91 Old Firm League Cup Final, 2–1 after extra time?",
+    "options": [
+      "Celtic",
+      "It went to penalties",
+      "Rangers",
+      "It was replayed"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup Final 1990",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 3–2 in the 1988–89 League Cup Final?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Dundee United",
+      "Aberdeen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 1988",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1986–87 Old Firm League Cup Final, 2–1?",
+    "options": [
+      "Rangers",
+      "It went to penalties",
+      "It was replayed",
+      "Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1986",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 1–0 in the 1984–85 League Cup Final?",
+    "options": [
+      "Aberdeen",
+      "Celtic",
+      "Dundee United",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup Final 1984",
+      "Rangers",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1983–84 Old Firm League Cup Final, 3–2 after extra time?",
+    "options": [
+      "It went to penalties",
+      "Rangers",
+      "Celtic",
+      "It was replayed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1984",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1982–83 Old Firm League Cup Final, 2–1?",
+    "options": [
+      "Celtic",
+      "It was replayed",
+      "Rangers",
+      "It went to penalties"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1982",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–1 in the 1981–82 League Cup Final?",
+    "options": [
+      "Dundee United",
+      "Aberdeen",
+      "Celtic",
+      "St Mirren"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1981",
+      "Rangers",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–1 in the 1978–79 League Cup Final?",
+    "options": [
+      "Hibernian",
+      "Celtic",
+      "Dundee United",
+      "Aberdeen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 1979",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1977–78 Old Firm League Cup Final, 2–1 after extra time?",
+    "options": [
+      "It was replayed",
+      "Rangers",
+      "It went to penalties",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1978",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1975–76 Old Firm League Cup Final, 1–0?",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "It was replayed",
+      "It went to penalties"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1975",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 5–3 in the 1967–68 League Cup Final?",
+    "options": [
+      "Hibernian",
+      "Dundee",
+      "St Johnstone",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1967",
+      "Celtic",
+      "Dundee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1966–67 Old Firm League Cup Final, 1–0?",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "It was replayed",
+      "It went to penalties"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1966",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1965–66 Old Firm League Cup Final, 2–1?",
+    "options": [
+      "Celtic",
+      "It was replayed",
+      "Rangers",
+      "It went to penalties"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1965",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1964–65 Old Firm League Cup Final, 2–1?",
+    "options": [
+      "It went to penalties",
+      "Rangers",
+      "Celtic",
+      "It was replayed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1964",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Hearts beat which club 1–0 in the 1962–63 League Cup Final?",
+    "options": [
+      "Rangers",
+      "Kilmarnock",
+      "Celtic",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1962",
+      "Hearts",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 3–1 in a replay to win the 1961–62 League Cup?",
+    "options": [
+      "Kilmarnock",
+      "Celtic",
+      "Third Lanark",
+      "Hearts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 1961",
+      "Rangers",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 2–0 in the 1960–61 League Cup Final?",
+    "options": [
+      "Kilmarnock",
+      "Hearts",
+      "Third Lanark",
+      "Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1960",
+      "Rangers",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Dundee beat which club 2–0 in the 1952–53 League Cup Final, retaining the trophy?",
+    "options": [
+      "Kilmarnock",
+      "Rangers",
+      "Hearts",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Cup Final 1952",
+      "Dundee",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 2–0 in the 1948–49 League Cup Final?",
+    "options": [
+      "East Fife",
+      "Raith Rovers",
+      "Falkirk",
+      "Dunfermline"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League Cup Final 1949",
+      "Rangers",
+      "Raith Rovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was the crowd at the 1965–66 Old Firm League Cup Final?",
+    "options": [
+      "57,609",
+      "87,609",
+      "127,609",
+      "107,609"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "League Cup Final 1965",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was the crowd when Rangers beat Aberdeen in the first League Cup Final in 1947?",
+    "options": [
+      "102,700",
+      "42,700",
+      "82,700",
+      "62,700"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup Final 1947",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "How many times did Rangers win the League Cup between 1975–76 and 1978–79?",
+    "options": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "League Cup",
+      "1970s"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league-cup",
+    "difficulty": 5,
+    "question": "How many League Cup Finals did Aberdeen reach between 1976–77 and 1992–93?",
+    "options": [
+      "Six",
+      "Five",
+      "Eight",
+      "Ten"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Aberdeen",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club lost League Cup Finals in 1981–82, 1984–85, 1997–98 and 2007–08?",
+    "options": [
+      "Hibernian",
+      "Dundee",
+      "Aberdeen",
+      "Dundee United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee United",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club lost the League Cup Final in 1985–86, 1993–94, 2003–04 and 2015–16?",
+    "options": [
+      "Hearts",
+      "Aberdeen",
+      "Dundee United",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hibernian",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club lost League Cup Finals in 1960–61, 1962–63, 2000–01 and 2006–07?",
+    "options": [
+      "Kilmarnock",
+      "Hearts",
+      "Partick Thistle",
+      "St Mirren"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kilmarnock",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club lost League Cup Finals in 2004–05 and 2017–18?",
+    "options": [
+      "Motherwell",
+      "Kilmarnock",
+      "Dundee United",
+      "Hibernian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Motherwell",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club lost League Cup Finals in 1949–50, 1991–92 and 2005–06?",
+    "options": [
+      "East Fife",
+      "Falkirk",
+      "Dunfermline Athletic",
+      "Raith Rovers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dunfermline Athletic",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league-cup",
+    "difficulty": 5,
+    "question": "Which club lost League Cup Finals in 1967–68, 1980–81 and 1995–96?",
+    "options": [
+      "Dundee United",
+      "Dundee",
+      "Aberdeen",
+      "Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league-cup",
+    "difficulty": 5,
+    "question": "Which club lost the League Cup Final in 1969–70 and 1998–99?",
+    "options": [
+      "Dundee",
+      "Motherwell",
+      "St Johnstone",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Johnstone",
+      "League Cup finals"
+    ],
+    "source": "manual"
+  }
+]

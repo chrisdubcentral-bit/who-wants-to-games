@@ -1,0 +1,779 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club won the first ever Scottish Premier Division title in 1975–76?",
+    "options": [
+      "Rangers",
+      "Aberdeen",
+      "Hibernian",
+      "Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Premier Division",
+      "1975–76",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which two clubs were relegated from the first Premier Division in 1975–76?",
+    "options": [
+      "Hearts and Ayr United",
+      "Dundee United and Aberdeen",
+      "Dundee and St Johnstone",
+      "Motherwell and Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Premier Division",
+      "1975–76",
+      "relegation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which two big derbies were deliberately scheduled on the opening weekend of the 1975–76 Premier Division?",
+    "options": [
+      "The Dundee and Lanarkshire derbies",
+      "The Edinburgh and Dundee derbies",
+      "The Old Firm and the New Firm",
+      "The Old Firm and the Edinburgh derby"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Premier Division",
+      "1975–76",
+      "derbies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "In which season were Hearts relegated for the first time in their history?",
+    "options": [
+      "1983–84",
+      "1975–76",
+      "1980–81",
+      "1976–77"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "relegation",
+      "1976–77"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Why was the new top flight called the \"Premier Division\" in 1975?",
+    "options": [
+      "Clubs had bad memories of earlier \"Division Three\" setups",
+      "The SFA insisted",
+      "A sponsor chose it",
+      "It copied the English name"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Premier Division",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Two clubs only avoided relegation on goal difference in the first Premier Division season. Who were they?",
+    "options": [
+      "Dundee United and Aberdeen",
+      "Motherwell and Ayr United",
+      "Kilmarnock and Partick Thistle",
+      "Hearts and Hibernian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Premier Division",
+      "1975–76"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Between which years was the Premier Division the top tier of Scottish football?",
+    "options": [
+      "1980 and 2000",
+      "1975 and 1998",
+      "1965 and 1998",
+      "1975 and 1994"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Premier Division",
+      "1975–1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Between which years was the First Division the second tier in Scotland?",
+    "options": [
+      "1975 and 1998",
+      "1994 and 2013",
+      "1890 and 1975",
+      "1975 and 2013"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "First Division",
+      "1975–2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which division replaced the Second Division as Scotland's third tier in 2013?",
+    "options": [
+      "The Lowland League",
+      "The Championship",
+      "League Two",
+      "League One"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Second Division",
+      "League One",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which division replaced the Third Division as Scotland's fourth tier in 2013?",
+    "options": [
+      "League One",
+      "The Championship",
+      "League Two",
+      "The Highland League"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Third Division",
+      "League Two",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Between which years did the Third Division exist?",
+    "options": [
+      "1975 and 1998",
+      "1994 and 2013",
+      "1923 and 1926",
+      "1946 and 1955"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Third Division",
+      "1994–2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Was there relegation from the Scottish Third Division?",
+    "options": [
+      "Yes, two clubs",
+      "Only in 2005",
+      "Yes, one club a season",
+      "No"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Third Division",
+      "relegation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "How many times a season did clubs play each other in the ten-team First, Second and Third Divisions?",
+    "options": [
+      "Three",
+      "Four",
+      "Six",
+      "Two"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "First Division",
+      "format"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "In the mid-1960s the SFL proposed allocating clubs to divisions based on what?",
+    "options": [
+      "A ballot",
+      "Age of the club",
+      "Attendances",
+      "Ground size"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "reconstruction"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "How many clubs were in the top tier when the Premier Division was formed?",
+    "options": [
+      "14",
+      "18",
+      "12",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Premier Division",
+      "10 clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which club set the Championship record of 91 points in 2014–15?",
+    "options": [
+      "Hibernian",
+      "Dundee United",
+      "Hearts",
+      "Rangers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Championship",
+      "Hearts",
+      "91 points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which club took just 4 points in the 2017–18 Championship, a record low?",
+    "options": [
+      "Livingston",
+      "Dumbarton",
+      "Queen of the South",
+      "Brechin City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Championship",
+      "Brechin City",
+      "2017–18"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What is the biggest away win in the Scottish Championship, in January 2016?",
+    "options": [
+      "Cowdenbeath 0–7 Hibernian",
+      "Morton 0–5 Rangers",
+      "Alloa 0–6 Hearts",
+      "Dumbarton 0–6 Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Championship",
+      "Dumbarton",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which club conceded only 23 goals in the 2023–24 Championship, a record?",
+    "options": [
+      "Dundee United",
+      "Raith Rovers",
+      "Airdrieonians",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Championship",
+      "Dundee United",
+      "2023–24"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many goals did Brechin City score in the 2017–18 Championship, a record low?",
+    "options": [
+      "28",
+      "9",
+      "12",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Championship",
+      "Brechin City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Since 2014–15, the bottom club in League Two faces a play-off against which clubs' champions?",
+    "options": [
+      "The Junior Cup winners",
+      "The Championship's reserves",
+      "The Highland or Lowland League",
+      "The East of Scotland League"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Two",
+      "pyramid play-off"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which placed Championship club joins the League One play-offs?",
+    "options": [
+      "10th",
+      "9th",
+      "8th",
+      "7th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "League One",
+      "play-offs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "In the Premiership play-offs, which placed Championship clubs meet first?",
+    "options": [
+      "3rd and 4th",
+      "2nd and 3rd",
+      "1st and 2nd",
+      "2nd and 4th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Championship",
+      "play-offs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Inverness club won the first Highland League in 1893–94?",
+    "options": [
+      "Clachnacuddin",
+      "Inverness Thistle",
+      "Caledonian",
+      "Inverness Citadel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Inverness Thistle",
+      "Highland League",
+      "1893–94"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What was the name of Inverness Thistle's ground?",
+    "options": [
+      "Grant Street Park",
+      "Telford Street Park",
+      "Kingsmills Park",
+      "Bught Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness Thistle",
+      "Kingsmills Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What colours did Inverness Thistle wear?",
+    "options": [
+      "Blue and white",
+      "Green and white hoops",
+      "Yellow and black",
+      "Black and red stripes"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Inverness Thistle",
+      "colours"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Inverness Thistle's famous Scottish Cup win in 1984–85 was 3–0 against which club?",
+    "options": [
+      "Ayr United",
+      "Motherwell",
+      "Kilmarnock",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness Thistle",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which Highland League club's ground received Inverness Thistle's old floodlights?",
+    "options": [
+      "Wick Academy",
+      "Forres Mechanics",
+      "Nairn County",
+      "Brora Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inverness Thistle",
+      "Wick Academy",
+      "floodlights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Which club broke Inverness Thistle's postwar Highland League scoring record in 2015?",
+    "options": [
+      "Cove Rangers",
+      "Brora Rangers",
+      "Formartine United",
+      "Fraserburgh"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Inverness Thistle",
+      "Brora Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What was Caledonian FC's ground, beside the Caledonian Canal?",
+    "options": [
+      "Telford Street Park",
+      "Bught Park",
+      "Kingsmills Park",
+      "Grant Street Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Caledonian",
+      "Telford Street Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "How many times did Caledonian win the Highland League, a record?",
+    "options": [
+      "18",
+      "25",
+      "8",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Caledonian",
+      "Highland League",
+      "record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Inverness club equalled Caledonian's 18 Highland League titles in 2004?",
+    "options": [
+      "Clachnacuddin",
+      "Inverness Thistle",
+      "Nairn County",
+      "Elgin City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clachnacuddin",
+      "Highland League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Who scored Caledonian's winner in the last ever Inverness derby with Thistle in 1994?",
+    "options": [
+      "Alex Main",
+      "Wilson Robertson",
+      "Alan Hercher",
+      "Billy Urquhart"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Caledonian",
+      "Billy Urquhart",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scandal",
+    "difficulty": 5,
+    "question": "Why were Caledonian fined £200 after the last Inverness derby in 1994?",
+    "options": [
+      "Starting late",
+      "Crowd trouble",
+      "Their scorer was unregistered",
+      "Fielding 12 players"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Caledonian",
+      "Billy Urquhart",
+      "fine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which journalist managed Caledonian to three titles and wrote their centenary book?",
+    "options": [
+      "Bob Crampsey",
+      "Archie Macpherson",
+      "Jim Delahunt",
+      "Alex Main"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Caledonian",
+      "Alex Main"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Caledonian's last ever match, in 1994, was a 1–1 draw at which ground?",
+    "options": [
+      "Grant Park, Forres",
+      "Christie Park, Huntly",
+      "Kynoch Park, Keith",
+      "Borough Briggs, Elgin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Caledonian",
+      "Huntly",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Caledonian took which Premier Division club to a replay in the 1992 Scottish Cup?",
+    "options": [
+      "Aberdeen",
+      "Dundee United",
+      "Motherwell",
+      "St Johnstone"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Caledonian",
+      "St Johnstone",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Why had Highland League clubs like Caledonian been unable to step up to the Scottish League?",
+    "options": [
+      "They were amateur",
+      "The SFA banned them",
+      "Their grounds were too far north",
+      "There was no pyramid system"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Caledonian",
+      "pyramid"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,1206 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "St Mirren are named after the patron saint of which town?",
+    "options": [
+      "Greenock",
+      "Kilmarnock",
+      "Paisley",
+      "Perth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Mirren",
+      "Saint Mirin",
+      "Paisley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "What animal appears on Dumbarton's badge, representing Dumbarton Rock?",
+    "options": [
+      "An eagle",
+      "A bull",
+      "A lion",
+      "An elephant"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dumbarton",
+      "elephant",
+      "badge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Arbroath player scored 13 goals in the 36–0 win over Bon Accord in 1885?",
+    "options": [
+      "Jim Dyet",
+      "Jimmy McGrory",
+      "Jocky Petrie",
+      "Owen McNally"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Arbroath",
+      "Jocky Petrie",
+      "13 goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "Which Berwick Rangers player-manager masterminded the 1967 Scottish Cup win over Rangers?",
+    "options": [
+      "Dave Smith",
+      "Willie Waddell",
+      "Ally MacLeod",
+      "Jock Wallace"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Berwick Rangers",
+      "Jock Wallace",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "St Johnstone were formed by members of which sports club looking to keep fit in winter?",
+    "options": [
+      "A rugby club",
+      "A cricket club",
+      "A rowing club",
+      "A curling club"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "cricket club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which religious symbol is on St Johnstone's badge?",
+    "options": [
+      "The Lamb of God",
+      "A bishop's mitre",
+      "A dove",
+      "A Celtic cross"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "St Johnstone",
+      "Agnus Dei",
+      "badge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which Perth park were St Johnstone's founders kicking a ball in 1884?",
+    "options": [
+      "The North Inch",
+      "Kinnoull Hill",
+      "Moncreiffe",
+      "The South Inch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Johnstone",
+      "South Inch"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What was St Johnstone's highest top-flight finish, achieved in 1971, 1999 and 2013?",
+    "options": [
+      "Third",
+      "Second",
+      "First",
+      "Fourth"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "St Johnstone",
+      "third place"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which Perth club beat St Johnstone 7–1 in their first Scottish Cup tie in 1886–87?",
+    "options": [
+      "Fair City Athletic",
+      "Erin Rovers",
+      "Perth Thistle",
+      "Caledonian Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "Erin Rovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What colour stripes have St Mirren worn since their second season?",
+    "options": [
+      "Blue and white",
+      "Green and white",
+      "Black and white",
+      "Red and white"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Mirren",
+      "black and white"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "St Mirren won a 1922 tournament to open Les Corts, the then home of which club?",
+    "options": [
+      "Real Madrid",
+      "Barcelona",
+      "Espanyol",
+      "Athletic Bilbao"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "Barcelona",
+      "Les Corts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "St Mirren played one of the first night games in 1890, lit by what?",
+    "options": [
+      "Bonfires",
+      "Oil lamps",
+      "Gas lamps",
+      "Electric bulbs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "oil lamps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Which club beat St Mirren 5–1 in their first Scottish Cup Final, in 1908?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Rangers",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "Celtic",
+      "1908"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Who managed Dunfermline in his first ever managerial job, winning the 1961 Scottish Cup?",
+    "options": [
+      "George Farm",
+      "Jim Leishman",
+      "Willie Cunningham",
+      "Jock Stein"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dunfermline",
+      "Jock Stein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club beat Dunfermline by a goal in the 1969 Cup Winners' Cup semi-final, then won it?",
+    "options": [
+      "Slovan Bratislava",
+      "Fiorentina",
+      "Bayern Munich",
+      "Barcelona"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dunfermline",
+      "Slovan Bratislava"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which fan group took control of Dunfermline in 2013?",
+    "options": [
+      "The Pars Trust",
+      "Dunfermline Supporters' Society",
+      "Pars United",
+      "Fife Fans United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dunfermline",
+      "Pars United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Dunfermline lost three cup finals in the 2000s, all to which club?",
+    "options": [
+      "Celtic",
+      "Hibernian",
+      "Rangers",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dunfermline",
+      "Celtic",
+      "finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which club legend took Dunfermline back to the top tier in 1987?",
+    "options": [
+      "George Farm",
+      "Bert Paton",
+      "Jock Stein",
+      "Jim Leishman"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dunfermline",
+      "Jim Leishman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Dunfermline Athletic split from which cricket club's football section in 1885?",
+    "options": [
+      "Carnegie Cricket Club",
+      "Dunfermline Cricket Club",
+      "Pittencrieff Cricket Club",
+      "Fife Cricket Club"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dunfermline",
+      "1885"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Dumbarton were the first club to win a league title in each of how many top tiers?",
+    "options": [
+      "Four",
+      "Three",
+      "Five",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dumbarton",
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Where did Dumbarton play before moving to The Rock in 2000?",
+    "options": [
+      "Boghead",
+      "Kilbowie",
+      "Firhill",
+      "Cliftonhill"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dumbarton",
+      "Boghead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Who became the youngest manager in SPFL history, aged 28, at Dumbarton in 2026?",
+    "options": [
+      "Martin Fellowes",
+      "Stephen Farrell",
+      "Ian Murray",
+      "Jim Chapman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dumbarton",
+      "Martin Fellowes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Which club beat East Fife 3–1 in the 1927 Scottish Cup Final?",
+    "options": [
+      "Celtic",
+      "Kilmarnock",
+      "Hearts",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "East Fife",
+      "Celtic",
+      "1927"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which future Rangers manager managed East Fife in their \"Golden Period\" from 1947?",
+    "options": [
+      "Jock Wallace",
+      "Scot Symon",
+      "Willie Waddell",
+      "Bill Struth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "East Fife",
+      "Scot Symon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Roughly how many fans watched East Fife win the 1938 Scottish Cup Final replay?",
+    "options": [
+      "92,000",
+      "52,000",
+      "132,000",
+      "22,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "East Fife",
+      "1938",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is the name of Berwick Rangers' ground, their home since 1954?",
+    "options": [
+      "Netherdale",
+      "Shielfield Park",
+      "Central Park",
+      "Victoria Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Berwick Rangers",
+      "Shielfield Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which team did Berwick Rangers beat 8–1, a club record, on the way to beating Rangers in 1967?",
+    "options": [
+      "Gala Fairydean",
+      "Peebles Rovers",
+      "Coldstream",
+      "Vale of Leithen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Berwick Rangers",
+      "Vale of Leithen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which club knocked Berwick Rangers out in the next round after their famous 1967 win over Rangers?",
+    "options": [
+      "Kilmarnock",
+      "Hibernian",
+      "Hearts",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Berwick Rangers",
+      "Hibernian",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What was the crowd at Shielfield when Berwick Rangers beat Rangers in 1967, a club record?",
+    "options": [
+      "8,000",
+      "23,365",
+      "13,365",
+      "3,365"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Berwick Rangers",
+      "attendance",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Arbroath's 36–0 win in 1885 is a world record for what?",
+    "options": [
+      "The most goals by one player",
+      "The longest cup tie",
+      "The biggest win in senior football",
+      "The biggest away win"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Arbroath",
+      "36–0",
+      "world record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many more goals were disallowed for offside in Arbroath's 36–0 win?",
+    "options": [
+      "Twenty",
+      "Twelve",
+      "None",
+      "Five to seven"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Arbroath",
+      "Bon Accord",
+      "offside"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Montrose are known by which nickname, used for players George Bowman and Sandy Keillor?",
+    "options": [
+      "The Angus Men",
+      "The Red Lichties",
+      "The Links Lads",
+      "The Gable Endies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Montrose",
+      "Gable Endies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "What is the name of Montrose's ground?",
+    "options": [
+      "Gayfield",
+      "Station Park",
+      "Links Park",
+      "Glebe Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Montrose",
+      "Links Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was the first Montrose player capped by Scotland, in 1891?",
+    "options": [
+      "Sandy Keillor",
+      "George Bowman",
+      "Bill Thomson",
+      "Frank Barrett"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Montrose",
+      "Sandy Keillor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Peterhead's ground?",
+    "options": [
+      "Balmoor",
+      "Bellslea",
+      "Christie Park",
+      "Borough Briggs"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peterhead",
+      "Balmoor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What is Peterhead's biggest win, against Fort William in 1998?",
+    "options": [
+      "17–0",
+      "10–1",
+      "12–0",
+      "21–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peterhead",
+      "Fort William",
+      "17–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which club are Peterhead's traditional Highland League rivals?",
+    "options": [
+      "Huntly",
+      "Keith",
+      "Fraserburgh",
+      "Deveronvale"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peterhead",
+      "Fraserburgh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "In which year did Peterhead win their first trophy as a league club, the League Two title?",
+    "options": [
+      "2008",
+      "2000",
+      "2019",
+      "2014"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peterhead",
+      "League Two",
+      "2014"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Stenhousemuir's ground, their home since 1890?",
+    "options": [
+      "Recreation Park",
+      "Firs Park",
+      "Ochilview Park",
+      "Forthbank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stenhousemuir",
+      "Ochilview"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What is Stenhousemuir's nickname?",
+    "options": [
+      "The Bairns",
+      "The Warriors",
+      "The Shire",
+      "The Wasps"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stenhousemuir",
+      "Warriors"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scandal",
+    "difficulty": 5,
+    "question": "Which Stenhousemuir goalkeeper rejected a £50 bribe to throw a match in 1925–26?",
+    "options": [
+      "Joe Shortt",
+      "Jack Harkness",
+      "Jimmy Cowan",
+      "John Thomson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stenhousemuir",
+      "Joe Shortt",
+      "bribe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What is Stenhousemuir's record win, against Dundee United in 1936–37?",
+    "options": [
+      "9–2",
+      "7–0",
+      "6–1",
+      "10–3"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stenhousemuir",
+      "Dundee United",
+      "9–2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Bonnyrigg Rose's home match against Hibernian in 2017 was moved to which ground?",
+    "options": [
+      "Easter Road",
+      "Meadowbank",
+      "Tynecastle",
+      "Murrayfield"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bonnyrigg Rose",
+      "Tynecastle",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "By what score did Bonnyrigg Rose beat Burntisland Shipyard in the 2016–17 Scottish Cup?",
+    "options": [
+      "8–1",
+      "12–2",
+      "10–0",
+      "14–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bonnyrigg Rose",
+      "Burntisland Shipyard",
+      "14–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "What is the name of Bonnyrigg Rose's ground?",
+    "options": [
+      "Ainslie Park",
+      "Central Park",
+      "Newbattle Park",
+      "New Dundas Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bonnyrigg Rose",
+      "New Dundas Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which former Rangers and Scotland captain managed Kelty Hearts from 2018?",
+    "options": [
+      "Barry Ferguson",
+      "Richard Gough",
+      "Lorenzo Amoruso",
+      "John Greig"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kelty Hearts",
+      "Barry Ferguson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Kelty Hearts reached the SPFL in 2021 by beating which club in the play-off final?",
+    "options": [
+      "Cowdenbeath",
+      "Brechin City",
+      "Edinburgh City",
+      "Albion Rovers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kelty Hearts",
+      "Brechin City",
+      "2021"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Kelty Hearts lost Scottish Junior Cup finals in 1999 and 2007. Who beat them in 2007?",
+    "options": [
+      "Linlithgow Rose",
+      "Pollok",
+      "Kilwinning Rangers",
+      "Auchinleck Talbot"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kelty Hearts",
+      "Linlithgow Rose",
+      "Junior Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "In which year were Kelty Hearts formed, as an amateur club?",
+    "options": [
+      "1945",
+      "1999",
+      "1975",
+      "1885"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kelty Hearts",
+      "1975"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "The original Edinburgh City, formed in 1928, aimed to be Edinburgh's version of which club?",
+    "options": [
+      "Leith Athletic",
+      "Corinthian",
+      "Hearts",
+      "Queen's Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Edinburgh City",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Edinburgh City lost out in league election votes in 2002 and 2008 to Gretna and which club?",
+    "options": [
+      "Elgin City",
+      "Annan Athletic",
+      "Spartans",
+      "Cove Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Edinburgh City",
+      "Annan Athletic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Edinburgh City were the first non-league club promoted through the pyramid play-off, beating which club?",
+    "options": [
+      "East Stirlingshire",
+      "Cowdenbeath",
+      "Montrose",
+      "Berwick Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Edinburgh City",
+      "East Stirlingshire",
+      "pyramid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which club, founded in 1966, adopted the Edinburgh City name in 1986?",
+    "options": [
+      "Postal United",
+      "Ferranti Thistle",
+      "Civil Service Strollers",
+      "Telephone United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Edinburgh City",
+      "Postal United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In 1968 Elgin City reached which round of the Scottish Cup, a Highland League record?",
+    "options": [
+      "Fifth round",
+      "Semi-finals",
+      "Quarter-finals",
+      "Final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Elgin City",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Elgin City were formed in 1893 by merging Rovers and which club?",
+    "options": [
+      "Lossiemouth",
+      "Moray United",
+      "Vale of Lossie",
+      "Elgin Thistle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Elgin City",
+      "Vale of Lossie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is the name of Albion Rovers' ground, their home since 1919?",
+    "options": [
+      "Broomfield",
+      "Cliftonhill",
+      "Excelsior Stadium",
+      "Meadow Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Albion Rovers",
+      "Cliftonhill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Albion Rovers were formed in 1882 by merging Albion and which other Coatbridge side?",
+    "options": [
+      "Whifflet",
+      "Rovers",
+      "Coatbridge Thistle",
+      "Drumpellier"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Albion Rovers",
+      "merger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which Albion Rovers winger became, jointly with Alf Common, the world's most expensive player?",
+    "options": [
+      "Alex Jackson",
+      "Jimmy Conlin",
+      "Alan Morton",
+      "Jimmy Quinn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Albion Rovers",
+      "Jimmy Conlin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Albion Rovers beat Rangers in the 1920 Scottish Cup semi-final, then lost the final to which club?",
+    "options": [
+      "Celtic",
+      "Kilmarnock",
+      "Hearts",
+      "Morton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Albion Rovers",
+      "Kilmarnock",
+      "1920"
+    ],
+    "source": "manual"
+  }
+]

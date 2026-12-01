@@ -1,0 +1,15 @@
+{
+  "name": "Who Wants To Sign To Creation · Creation Records Edition",
+  "short_name": "Creation Quiz",
+  "description": "From The Living Room to a Number One album, 8 stages. One wrong answer and you're dropped.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0a09",
+  "theme_color": "#0d0a09",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

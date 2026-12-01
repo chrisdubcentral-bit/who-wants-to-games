@@ -1,0 +1,1395 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "What is the top division of Scottish football called today?",
+    "options": [
+      "Scottish Premier League",
+      "Scottish Championship",
+      "Scottish Premiership",
+      "Division One"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Premiership"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "How many teams play in the Scottish Premiership?",
+    "options": [
+      "16",
+      "12",
+      "10",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Premiership"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "What is the second tier of the SPFL called?",
+    "options": [
+      "Scottish Championship",
+      "Premier Division",
+      "First Division",
+      "League One"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "What does SPFL stand for?",
+    "options": [
+      "Scottish Public Football League",
+      "Scottish Professional Football League",
+      "Scottish Professional Footballers' League",
+      "Scottish Premier Football League"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SPFL"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "What is the fourth tier of the SPFL called?",
+    "options": [
+      "League Two",
+      "Third Division",
+      "Championship",
+      "League One"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "League Two"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "derbies",
+    "difficulty": 1,
+    "question": "In which city are both Old Firm clubs based?",
+    "options": [
+      "Edinburgh",
+      "Glasgow",
+      "Dundee",
+      "Paisley"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Old Firm",
+      "Glasgow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "league",
+    "difficulty": 1,
+    "question": "Which two clubs have won the vast majority of Scottish league titles?",
+    "options": [
+      "Celtic and Rangers",
+      "Celtic and Aberdeen",
+      "Hearts and Hibernian",
+      "Aberdeen and Dundee United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Old Firm",
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "league",
+    "difficulty": 1,
+    "question": "Which club has won the most Scottish league titles, with 56 as of 2026?",
+    "options": [
+      "Rangers",
+      "Hearts",
+      "Aberdeen",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "league titles",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "league",
+    "difficulty": 1,
+    "question": "How many Scottish league titles have Rangers won, as of 2026?",
+    "options": [
+      "50",
+      "56",
+      "55",
+      "54"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "In which year was the SPFL formed?",
+    "options": [
+      "2013",
+      "1998",
+      "1975",
+      "2008"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SPFL",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "The SPFL was formed by merging the Scottish Premier League with which body?",
+    "options": [
+      "The Scottish Junior FA",
+      "The Highland League",
+      "The SFA",
+      "The Scottish Football League"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPFL",
+      "merger",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "In which year did the Premier Division clubs vote to break away and form the SPL?",
+    "options": [
+      "1994",
+      "1975",
+      "2000",
+      "1997"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPL",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "In which season was the Scottish Premier Division of ten clubs first played?",
+    "options": [
+      "1890–91",
+      "1975–76",
+      "1994–95",
+      "1998–99"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Premier Division",
+      "1975–76"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "In which year was the Scottish Football League formed?",
+    "options": [
+      "1888",
+      "1890",
+      "1873",
+      "1900"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League",
+      "1890"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "How many games does each Scottish Premiership team play in a season?",
+    "options": [
+      "38",
+      "44",
+      "36",
+      "33"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Premiership",
+      "split"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "After how many games does the Scottish Premiership split into a top six and bottom six?",
+    "options": [
+      "36",
+      "33",
+      "30",
+      "22"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Premiership",
+      "split"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "Which bookmaker sponsors the Scottish Premiership as of 2024?",
+    "options": [
+      "Ladbrokes",
+      "Paddy Power",
+      "Bet365",
+      "William Hill"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Premiership",
+      "William Hill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which used car company sponsored the SPFL before walking away from the deal in 2023?",
+    "options": [
+      "Arnold Clark",
+      "Cinch",
+      "Motorpoint",
+      "Cazoo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SPFL",
+      "Cinch",
+      "sponsorship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which soft drink became the SPFL's official drink in 2013?",
+    "options": [
+      "Tunnock's",
+      "Lucozade",
+      "Irn-Bru",
+      "Coca-Cola"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPFL",
+      "Irn-Bru"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which bank sponsored the Scottish Premier League until 2013?",
+    "options": [
+      "Bank of Scotland",
+      "TSB",
+      "Royal Bank of Scotland",
+      "Clydesdale Bank"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPL",
+      "Clydesdale Bank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Who became the SPFL's first chief executive in 2013?",
+    "options": [
+      "Ian Maxwell",
+      "Neil Doncaster",
+      "Stewart Regan",
+      "David Longmuir"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Neil Doncaster",
+      "SPFL"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which former First Minister led a review of Scottish football published in 2010?",
+    "options": [
+      "Jack McConnell",
+      "Alex Salmond",
+      "Donald Dewar",
+      "Henry McLeish"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Henry McLeish",
+      "review"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "In which season did a fourth division, the Third Division, start in Scotland?",
+    "options": [
+      "2000–01",
+      "1975–76",
+      "1984–85",
+      "1994–95"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Third Division",
+      "1994–95"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Since which season has the Scottish top flight had 12 clubs, its longest unchanged spell?",
+    "options": [
+      "2013–14",
+      "1994–95",
+      "1998–99",
+      "2000–01"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Premiership",
+      "12 clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "In the Premiership play-offs, which placed club meets the Championship play-off winners?",
+    "options": [
+      "10th",
+      "9th",
+      "12th",
+      "11th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Premiership",
+      "play-offs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What is the biggest home win in Scottish Premiership history, in November 2020?",
+    "options": [
+      "Celtic 9–0 Aberdeen",
+      "Rangers 8–0 Hamilton",
+      "Rangers 7–1 Dundee",
+      "Celtic 7–0 Motherwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Premiership",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which match had the most goals in a Scottish Premiership game, in May 2018?",
+    "options": [
+      "Celtic 6–5 Dundee",
+      "Kilmarnock 5–5 Motherwell",
+      "Hibernian 5–5 Rangers",
+      "Hearts 5–4 Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Premiership",
+      "Hibernian",
+      "Rangers",
+      "5–5"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which club won only two league games in 2025–26, a Premiership record low?",
+    "options": [
+      "Ross County",
+      "Dundee",
+      "Livingston",
+      "Hamilton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Livingston",
+      "2025–26",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many points did Dundee get in 2018–19, a joint Premiership record low?",
+    "options": [
+      "21",
+      "28",
+      "18",
+      "15"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee",
+      "2018–19",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club is the only one to have played top-flight football in every Scottish season?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "top flight"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Aberdeen, Celtic and which other club have played in every Scottish Premiership season since 2013?",
+    "options": [
+      "Motherwell",
+      "St Johnstone",
+      "Hearts",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Premiership",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "How many clubs other than Celtic and Rangers have won the Scottish league title?",
+    "options": [
+      "Seven",
+      "Nine",
+      "Twelve",
+      "Five"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Since which season has one half of the Old Firm won every Scottish title?",
+    "options": [
+      "1975–76",
+      "1990–91",
+      "1964–65",
+      "1985–86"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "derbies",
+    "difficulty": 2,
+    "question": "What other name do many Celtic fans use for matches with Rangers?",
+    "options": [
+      "The Govan derby",
+      "The Clyde Clash",
+      "The Southside derby",
+      "The Glasgow derby"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "Glasgow derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "A cartoon before which year's Scottish Cup Final may have given us the term \"Old Firm\"?",
+    "options": [
+      "1928",
+      "1888",
+      "1957",
+      "1904"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "1904",
+      "Scottish Referee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Which newspaper carried the 1904 cartoon reading \"Patronise The Old Firm\"?",
+    "options": [
+      "The Evening Times",
+      "The Daily Record",
+      "The Scottish Referee",
+      "The Glasgow Herald"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Old Firm",
+      "Scottish Referee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "As of the source, roughly how many major matches had Celtic and Rangers played against each other?",
+    "options": [
+      "454",
+      "554",
+      "254",
+      "354"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Old Firm",
+      "head-to-head"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Celtic and Rangers jointly registered \"Old Firm\" as what?",
+    "options": [
+      "A trademark",
+      "A charity",
+      "A song",
+      "A company"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Old Firm",
+      "trademark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "scandal",
+    "difficulty": 2,
+    "question": "The pitch battle after the 1980 Scottish Cup Final led to what being banned at Scottish grounds?",
+    "options": [
+      "Away fans",
+      "Flags",
+      "Standing",
+      "Alcohol"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1980 Scottish Cup Final",
+      "alcohol ban"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "In which year did Rangers briefly ban Celtic fans from Ibrox over vandalism?",
+    "options": [
+      "2004",
+      "1999",
+      "1988",
+      "1994"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "1994",
+      "ban"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Which two Rangers players were convicted after a 1987 Old Firm match at Ibrox?",
+    "options": [
+      "Graeme Souness and Chris Woods",
+      "Chris Woods and Terry Butcher",
+      "Graham Roberts and Ian Durrant",
+      "Ally McCoist and Ian Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Old Firm",
+      "1987",
+      "court"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Which Celtic goalkeeper became known as the \"Holy Goalie\"?",
+    "options": [
+      "Fraser Forster",
+      "Rab Douglas",
+      "Pat Bonner",
+      "Artur Boruc"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Artur Boruc",
+      "Holy Goalie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Which Celtic manager and Rangers coach had to be separated on the touchline in March 2011?",
+    "options": [
+      "Gordon Strachan and Walter Smith",
+      "Neil Lennon and Walter Smith",
+      "Neil Lennon and Ally McCoist",
+      "Tony Mowbray and Ally McCoist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Old Firm",
+      "2011",
+      "Neil Lennon",
+      "Ally McCoist"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Which former Rangers player said in 2015 that the Old Firm topped the Milan derby?",
+    "options": [
+      "Paul Gascoigne",
+      "Gennaro Gattuso",
+      "Brian Laudrup",
+      "Giovanni van Bronckhorst"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brian Laudrup",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Which Belfast shipbuilders opened a yard in Govan in 1912, bringing workers who adopted Rangers?",
+    "options": [
+      "Short Brothers",
+      "Fairfield",
+      "Workman, Clark",
+      "Harland and Wolff"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harland and Wolff",
+      "Govan",
+      "1912"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "How many people were killed when a stand collapsed at Ibrox during Scotland v England in 1902?",
+    "options": [
+      "12",
+      "66",
+      "40",
+      "25"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1902 Ibrox disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "early-years",
+    "difficulty": 2,
+    "question": "Which Scottish king's 1424 Act of Parliament banned men from \"playing at the football\"?",
+    "options": [
+      "Robert the Bruce",
+      "James I",
+      "James IV",
+      "David II"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Football Act 1424",
+      "James I"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "In which year was Scotland's 1424 football ban finally repealed?",
+    "options": [
+      "1951",
+      "1906",
+      "1873",
+      "1707"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Football Act 1424",
+      "1906"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "Why did the 1424 Act ban football?",
+    "options": [
+      "It was played on Sundays",
+      "It damaged crops",
+      "It caused too many deaths",
+      "It distracted men from military duties"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Football Act 1424"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "Which Scottish queen is known to have played an early form of football?",
+    "options": [
+      "Queen Margaret",
+      "Mary, Queen of Scots",
+      "Mary of Guise",
+      "Queen Anne"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mary, Queen of Scots",
+      "football"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "In which city were schoolboys recorded playing a \"football\" game with passing in 1633?",
+    "options": [
+      "Aberdeen",
+      "Glasgow",
+      "Perth",
+      "St Andrews"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aberdeen",
+      "1633"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "In 16th-century Perth, what did apprentices becoming master craftsmen have to pay for?",
+    "options": [
+      "A town feast",
+      "A banquet and a game of football",
+      "A new church window",
+      "A horse race"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Perth",
+      "football",
+      "apprentices"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "early-years",
+    "difficulty": 2,
+    "question": "What is the Scots word for football?",
+    "options": [
+      "Baw",
+      "Futbaw",
+      "Kickie",
+      "Fitba"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "fitba",
+      "Scots"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "The half-day on which day of the week helped football grow in 19th-century Scotland?",
+    "options": [
+      "Saturday",
+      "Friday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "early football",
+      "Saturday half day"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Scotland is one of how many permanent members of the IFAB, which sets the Laws of the Game?",
+    "options": [
+      "Eight",
+      "Six",
+      "Two",
+      "Four"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "IFAB",
+      "Laws of the Game"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In 2025, the Scottish Premiership had Europe's highest top-flight attendance by what measure?",
+    "options": [
+      "Season tickets sold",
+      "Per head of population",
+      "Average crowd",
+      "Total crowds"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Premiership",
+      "attendance",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Roughly how many registered players does the SFA estimate there are in Scotland?",
+    "options": [
+      "170,000",
+      "470,000",
+      "47,000",
+      "1.2 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "registered players"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which European Cup tie at Hampden in 1970 drew the biggest crowd for any UEFA match?",
+    "options": [
+      "Real Madrid v Eintracht Frankfurt",
+      "Celtic v Inter Milan",
+      "Rangers v Eintracht Frankfurt",
+      "Celtic v Leeds United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Leeds United",
+      "1970",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What was the record crowd for Celtic v Leeds United in the 1970 European Cup semi-final?",
+    "options": [
+      "105,000",
+      "116,505",
+      "149,415",
+      "136,505"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Leeds United",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "How many Scottish clubs have won a UEFA competition?",
+    "options": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "UEFA trophies",
+      "Celtic",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "How many Scottish clubs have reached the UEFA Cup or Europa League final?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "UEFA Cup",
+      "finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which teams from outside Scotland joined the Challenge Cup from 2016–17?",
+    "options": [
+      "Irish League of Ireland clubs",
+      "Faroese clubs",
+      "English Premier League reserves",
+      "Welsh and Northern Irish clubs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Challenge Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league-cup",
+    "difficulty": 3,
+    "question": "Since which season has the Scottish Challenge Cup been played?",
+    "options": [
+      "1946–47",
+      "1975–76",
+      "2000–01",
+      "1990–91"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Challenge Cup",
+      "1990–91"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Since which season has the Scottish Junior Cup been played?",
+    "options": [
+      "1909–10",
+      "1946–47",
+      "1873–74",
+      "1886–87"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Junior Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Since which season has the Scottish Amateur Cup been played?",
+    "options": [
+      "1909–10",
+      "1920–21",
+      "1886–87",
+      "1946–47"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Amateur Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which two SPL clubs voted against a 12–12–18 league plan in April 2013?",
+    "options": [
+      "Kilmarnock and Motherwell",
+      "Celtic and Rangers",
+      "Ross County and St Mirren",
+      "Aberdeen and Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPFL",
+      "Ross County",
+      "St Mirren"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "In 2022 the SPFL took over running which competition?",
+    "options": [
+      "The Junior Cup",
+      "The Highland League",
+      "The Scottish Cup",
+      "The Scottish Women's Premier League"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPFL",
+      "SWPL",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In 2017 Celtic's average wage was close to what, compared with the other Premiership clubs?",
+    "options": [
+      "Double Aberdeen's",
+      "The other eleven clubs combined",
+      "Half of Rangers'",
+      "The same as Rangers'"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "wages",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "After which scandal at Celtic Park in 1999 were Old Firm title deciders deliberately avoided?",
+    "options": [
+      "The floodlights failed",
+      "A referee was struck by a missile",
+      "A pitch invasion stopped the game",
+      "A stand collapsed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Old Firm",
+      "1999",
+      "Hugh Dallas"
+    ],
+    "source": "manual"
+  }
+]

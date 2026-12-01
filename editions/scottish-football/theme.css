@@ -1,0 +1,101 @@
+/* Scottish Football edition colours and design tokens: "Hampden Roar". Midnight navy terracing, saltire blue and white,
+   and lion-rampant yellow for the accents. Every edition has its own theme.css with these same names. Loaded before the
+   engine's stylesheets (engine/css). Extra styling for this edition (lettering, programme stub) is in edition.css. */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #08102a;
+  --studio-glow-top: rgba(0, 101, 189, 0.24);
+  --studio-glow-bottom: rgba(245, 197, 24, 0.07);
+  --chrome: linear-gradient(180deg, #ffffff 0%, #c9d6ea 20%, #1d3a72 47%, #e6eefa 53%, #8ea7cf 80%, #ffffff 100%);
+  --chrome-text: linear-gradient(180deg, #ffffff 0%, #eef2f8 40%, #b8c4d8 55%, #ffffff 62%, #d6deeb 100%);
+  --plate: linear-gradient(180deg, #15244a 0%, #0d1836 55%, #081028 100%);
+  --plate-hover: linear-gradient(180deg, #1d3060 0%, #132248 55%, #0b1632 100%);
+  --plate-panel: linear-gradient(180deg, #111f42 0%, #070d22 100%);
+  --plate-dull: linear-gradient(180deg, #101a36 0%, #0a1228 100%);
+  /* "Gold" here is lion-rampant yellow */
+  --gold-plate: linear-gradient(180deg, #ffe066 0%, #f5c518 50%, #d9a400 100%);
+  --gold-plate-hover: linear-gradient(180deg, #ffe885 0%, #ffd033 50%, #e6b000 100%);
+  --gold-rim: linear-gradient(180deg, #fff3b8 0%, #f5c518 25%, #8a6400 50%, #ffe066 56%, #d9a400 100%);
+  --ink-gold: #0a1430;
+  --gold-pale: #fff4c2;
+  --studio-beam: rgba(255, 255, 255, 0.06);
+  --topbar-bg: rgba(8, 16, 42, 0.9);
+  --chrome-rule: linear-gradient(90deg, #0065bd 0%, #ffffff 30%, #f5c518 50%, #ffffff 70%, #0065bd 100%);
+  --question-plate: linear-gradient(180deg, #ffffff 0%, #e8edf5 100%);
+  --chrome-disc: #f5c518;
+  --chrome-disc-ink: #0a1430;
+  --rim-dull: #26365c;
+  --tick: #f5c518;
+  --kbd-hint: #a3b1cc;
+  --emerald-plate: linear-gradient(180deg, #1f5fae 0%, #0f3d78 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(8, 16, 42, 0.82), rgba(8, 16, 42, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #08102a;
+  --bg-panel: #0c1634;
+  --card: #111e40;
+  --card-hover: #18284f;
+
+  /* "Emerald" slots: saltire blues in this edition */
+  --emerald-dark: #0f3d78;
+  --emerald: #1f5fae;
+  --emerald-bright: #5aa0ea;
+
+  /* "Gold" slots: lion-rampant yellow in this edition */
+  --gold: #f5c518;
+  --gold-bright: #ffe066;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 245, 197, 24;
+  --gold-bright-rgb: 255, 224, 102;
+  --emerald-rgb: 31, 95, 174;
+  --emerald-bright-rgb: 90, 160, 234;
+  --emerald-ink: #e6f0ff;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #d4dbe8;
+  --grey-muted: #8d9ab5;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(230, 240, 255, 0.10);
+  --line-strong: rgba(230, 240, 255, 0.18);
+  --glow-gold: 0 0 0 1px rgba(245, 197, 24, 0.6), 0 0 24px rgba(245, 197, 24, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(90, 160, 234, 0.45), 0 0 22px rgba(90, 160, 234, 0.2);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

@@ -1,0 +1,5463 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1890-91, with 21 goals?",
+    "options": [
+      "Sandy McMahon",
+      "Peter Dowds",
+      "John Campbell",
+      "Willie Groves"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peter Dowds",
+      "1890-91",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1891-92, with 30 goals?",
+    "options": [
+      "Sandy McMahon",
+      "Willie Groves",
+      "John Campbell",
+      "Peter Dowds"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sandy McMahon",
+      "1891-92",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1892-93, with 25 goals?",
+    "options": [
+      "Allan Martin",
+      "John Campbell",
+      "Peter Dowds",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Campbell",
+      "1892-93",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1893-94, with 30 goals?",
+    "options": [
+      "Peter Dowds",
+      "Allan Martin",
+      "John Campbell",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sandy McMahon",
+      "1893-94",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1895-96, with 21 goals?",
+    "options": [
+      "Allan Martin",
+      "Jack Bell",
+      "Peter Dowds",
+      "George Allan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Allan Martin",
+      "1895-96",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1897-98, with 17 goals?",
+    "options": [
+      "Jack Bell",
+      "George Allan",
+      "Allan Martin",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "George Allan",
+      "1897-98",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1898-99, with 21 goals?",
+    "options": [
+      "Jack Bell",
+      "George Allan",
+      "Sandy McMahon",
+      "John Campbell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sandy McMahon",
+      "1898-99",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1899-1900, with 14 goals?",
+    "options": [
+      "John Campbell",
+      "George Allan",
+      "Sandy McMahon",
+      "Jack Bell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jack Bell",
+      "1899-1900",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1900-01, with 14 goals?",
+    "options": [
+      "Jack Bell",
+      "Sandy McMahon",
+      "Jimmy Quinn",
+      "John Campbell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sandy McMahon",
+      "1900-01",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1901-02, with 15 goals?",
+    "options": [
+      "Jack Bell",
+      "John Campbell",
+      "Jimmy Quinn",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Campbell",
+      "1901-02",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1902-03, with 17 goals?",
+    "options": [
+      "Sandy McMahon",
+      "John Campbell",
+      "Jack Bell",
+      "Jimmy Quinn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Campbell",
+      "1902-03",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1903-04, with 17 goals?",
+    "options": [
+      "Sandy McMahon",
+      "Jimmy Quinn",
+      "John Campbell",
+      "Jack Bell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy Quinn",
+      "1903-04",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1904-05, with 22 goals?",
+    "options": [
+      "Jimmy Quinn",
+      "Sandy McMahon",
+      "John Campbell",
+      "Jack Bell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy Quinn",
+      "1904-05",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1905-06, with 23 goals?",
+    "options": [
+      "Jimmy Quinn",
+      "Jimmy McMenemy",
+      "John Campbell",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy Quinn",
+      "1905-06",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1906-07, with 32 goals?",
+    "options": [
+      "Jimmy Quinn",
+      "Jimmy McMenemy",
+      "John Campbell",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy Quinn",
+      "1906-07",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1907-08, with 22 goals?",
+    "options": [
+      "John Campbell",
+      "Jimmy McMenemy",
+      "Jimmy Quinn",
+      "Patsy Gallacher"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Quinn",
+      "1907-08",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1908-09, with 31 goals?",
+    "options": [
+      "Patsy Gallacher",
+      "Jimmy Quinn",
+      "Jimmy McColl",
+      "Jimmy McMenemy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy Quinn",
+      "1908-09",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1909-10, with 33 goals?",
+    "options": [
+      "Jimmy McMenemy",
+      "Jimmy Quinn",
+      "Patsy Gallacher",
+      "Jimmy McColl"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy Quinn",
+      "1909-10",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1910-11, with 18 goals?",
+    "options": [
+      "Jimmy McMenemy",
+      "Jimmy McColl",
+      "Patsy Gallacher",
+      "Jimmy Quinn"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy Quinn",
+      "1910-11",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1911-12, with 12 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Jimmy Quinn",
+      "Patsy Gallacher",
+      "Jimmy McMenemy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McMenemy",
+      "1911-12",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1912-13, with 14 goals?",
+    "options": [
+      "Jimmy McMenemy",
+      "Patsy Gallacher",
+      "Jimmy Quinn",
+      "Jimmy McColl"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Quinn",
+      "1912-13",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1913-14, with 24 goals?",
+    "options": [
+      "Patsy Gallacher",
+      "Jimmy McColl",
+      "Jimmy Quinn",
+      "Jimmy McMenemy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Patsy Gallacher",
+      "1913-14",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1914-15, with 26 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Patsy Gallacher",
+      "Jimmy Quinn",
+      "Jimmy McMenemy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McColl",
+      "1914-15",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1915-16, with 36 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Jimmy McMenemy",
+      "Jimmy Quinn",
+      "Patsy Gallacher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McColl",
+      "1915-16",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1916-17, with 24 goals?",
+    "options": [
+      "Patsy Gallacher",
+      "Jimmy McColl",
+      "Joe Cassidy",
+      "Tommy McInally"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McColl",
+      "1916-17",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1917-18, with 17 goals?",
+    "options": [
+      "Patsy Gallacher",
+      "Tommy McInally",
+      "Jimmy McColl",
+      "Joe Cassidy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Patsy Gallacher",
+      "1917-18",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1918-19, with 17 goals?",
+    "options": [
+      "Tommy McInally",
+      "Joe Cassidy",
+      "Patsy Gallacher",
+      "Jimmy McColl"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McColl",
+      "1918-19",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Who was Celtic's top scorer in 1919-20, with 35 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Patsy Gallacher",
+      "Tommy McInally",
+      "Joe Cassidy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tommy McInally",
+      "1919-20",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1920-21, with 32 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Tommy McInally",
+      "Joe Cassidy",
+      "Patsy Gallacher"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tommy McInally",
+      "1920-21",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1921-22, with 20 goals?",
+    "options": [
+      "Jimmy McGrory",
+      "Joe Cassidy",
+      "Jimmy McColl",
+      "Tommy McInally"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe Cassidy",
+      "1921-22",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1922-23, with 34 goals?",
+    "options": [
+      "Joe Cassidy",
+      "Tommy McInally",
+      "Jimmy McGrory",
+      "Jimmy McColl"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joe Cassidy",
+      "1922-23",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1923-24, with 25 goals?",
+    "options": [
+      "Jimmy McGrory",
+      "Jimmy McColl",
+      "Joe Cassidy",
+      "Tommy McInally"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Joe Cassidy",
+      "1923-24",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1924-25, with 31 goals?",
+    "options": [
+      "Tommy McInally",
+      "Joe Cassidy",
+      "Frank O'Donnell",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1924-25",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1925-26, with 48 goals?",
+    "options": [
+      "Tommy McInally",
+      "Jimmy McGrory",
+      "Joe Cassidy",
+      "Jimmy McColl"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McGrory",
+      "1925-26",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1926-27, with 58 goals?",
+    "options": [
+      "Jimmy McColl",
+      "Joe Cassidy",
+      "Tommy McInally",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1926-27",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1927-28, with 63 goals?",
+    "options": [
+      "Joe Cassidy",
+      "Tommy McInally",
+      "Frank O'Donnell",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1927-28",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1928-29, with 34 goals?",
+    "options": [
+      "Frank O'Donnell",
+      "Tommy McInally",
+      "Joe Cassidy",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1928-29",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1929-30, with 38 goals?",
+    "options": [
+      "Jimmy McGrory",
+      "Johnny Crum",
+      "Joe Cassidy",
+      "Frank O'Donnell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McGrory",
+      "1929-30",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1930-31, with 45 goals?",
+    "options": [
+      "Jimmy McGrory",
+      "Johnny Crum",
+      "Frank O'Donnell",
+      "Joe Cassidy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McGrory",
+      "1930-31",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1931-32, with 30 goals?",
+    "options": [
+      "Frank O'Donnell",
+      "John Divers",
+      "Joe Cassidy",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1931-32",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1932-33, with 32 goals?",
+    "options": [
+      "Frank O'Donnell",
+      "Johnny Crum",
+      "John Divers",
+      "Jimmy McGrory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1932-33",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1934-35, with 20 goals?",
+    "options": [
+      "Frank O'Donnell",
+      "Jimmy McGrory",
+      "John Divers",
+      "Johnny Crum"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McGrory",
+      "1934-35",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1935-36, with 50 goals?",
+    "options": [
+      "John Divers",
+      "Jimmy McGrory",
+      "Frank O'Donnell",
+      "Johnny Crum"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McGrory",
+      "1935-36",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1936-37, with 27 goals?",
+    "options": [
+      "Frank O'Donnell",
+      "Johnny Crum",
+      "Jimmy McGrory",
+      "John Divers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy McGrory",
+      "1936-37",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1937-38, with 27 goals?",
+    "options": [
+      "John Divers",
+      "Frank O'Donnell",
+      "Jimmy McGrory",
+      "Johnny Crum"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Johnny Crum",
+      "1937-38",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1938-39, with 27 goals?",
+    "options": [
+      "Johnny Crum",
+      "John Divers",
+      "Jimmy McGrory",
+      "Frank O'Donnell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Divers",
+      "1938-39",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1946-47, with 17 goals?",
+    "options": [
+      "Jackie Gallacher",
+      "John McPhail",
+      "Johnny Paton",
+      "Tommy Kiernan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tommy Kiernan",
+      "1946-47",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1947-48, with 10 goals?",
+    "options": [
+      "Jackie Gallacher",
+      "John McPhail",
+      "Johnny Paton",
+      "Tommy Kiernan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Johnny Paton",
+      "1947-48",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1948-49, with 21 goals?",
+    "options": [
+      "Johnny Paton",
+      "John McPhail",
+      "Jackie Gallacher",
+      "Tommy Kiernan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jackie Gallacher",
+      "1948-49",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1949-50, with 21 goals?",
+    "options": [
+      "John McPhail",
+      "Bobby Collins",
+      "Jackie Gallacher",
+      "Bertie Peacock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John McPhail",
+      "1949-50",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1950-51, with 30 goals?",
+    "options": [
+      "Bertie Peacock",
+      "Bobby Collins",
+      "Neil Mochan",
+      "John McPhail"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John McPhail",
+      "1950-51",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1951-52, with 13 goals?",
+    "options": [
+      "Bertie Peacock",
+      "John McPhail",
+      "Jackie Gallacher",
+      "Bobby Collins"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bobby Collins",
+      "1951-52",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1952-53, with 12 goals?",
+    "options": [
+      "Bertie Peacock",
+      "John McPhail",
+      "Jimmy Walsh",
+      "Bobby Collins"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bertie Peacock",
+      "1952-53",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1953-54, with 22 goals?",
+    "options": [
+      "Jimmy Walsh",
+      "Bertie Peacock",
+      "Bobby Collins",
+      "Neil Mochan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Mochan",
+      "1953-54",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1954-55, with 25 goals?",
+    "options": [
+      "Jimmy Walsh",
+      "Neil Mochan",
+      "John McPhail",
+      "Billy McPhail"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy Walsh",
+      "1954-55",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1955-56, with 24 goals?",
+    "options": [
+      "Neil Mochan",
+      "Billy McPhail",
+      "Jimmy Walsh",
+      "Bertie Peacock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Mochan",
+      "1955-56",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1956-57, with 18 goals?",
+    "options": [
+      "Jimmy Walsh",
+      "Billy McPhail",
+      "Neil Mochan",
+      "Sammy Wilson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Billy McPhail",
+      "1956-57",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1957-58, with 32 goals?",
+    "options": [
+      "Billy McPhail",
+      "John Colrain",
+      "John Hughes",
+      "Sammy Wilson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sammy Wilson",
+      "1957-58",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1958-59, with 18 goals?",
+    "options": [
+      "Billy McPhail",
+      "Sammy Wilson",
+      "John Colrain",
+      "Neil Mochan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Colrain",
+      "1958-59",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1959-60, with 22 goals?",
+    "options": [
+      "Neil Mochan",
+      "Sammy Wilson",
+      "John Colrain",
+      "John Hughes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Mochan",
+      "1959-60",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1960-61, with 26 goals?",
+    "options": [
+      "John Hughes",
+      "Stevie Chalmers",
+      "Neil Mochan",
+      "John Colrain"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stevie Chalmers",
+      "1960-61",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1961-62, with 31 goals?",
+    "options": [
+      "Stevie Chalmers",
+      "Neil Mochan",
+      "John Hughes",
+      "John Colrain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Hughes",
+      "1961-62",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was Celtic's top scorer in 1962-63, with 20 goals?",
+    "options": [
+      "John Hughes",
+      "Neil Mochan",
+      "John Colrain",
+      "Stevie Chalmers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Hughes",
+      "1962-63",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1963-64, with 40 goals?",
+    "options": [
+      "Stevie Chalmers",
+      "Bobby Lennox",
+      "John Hughes",
+      "Joe McBride"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stevie Chalmers",
+      "1963-64",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1964-65, with 27 goals?",
+    "options": [
+      "Stevie Chalmers",
+      "Joe McBride",
+      "John Hughes",
+      "Bobby Lennox"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stevie Chalmers",
+      "1964-65",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1965-66, with 43 goals?",
+    "options": [
+      "Stevie Chalmers",
+      "Joe McBride",
+      "Willie Wallace",
+      "Bobby Lennox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe McBride",
+      "1965-66",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1968-69, with 34 goals?",
+    "options": [
+      "Bobby Lennox",
+      "Willie Wallace",
+      "Joe McBride",
+      "Harry Hood"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Wallace",
+      "1968-69",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1970-71, with 33 goals?",
+    "options": [
+      "Paul Wilson",
+      "Harry Hood",
+      "Kenny Dalglish",
+      "Willie Wallace"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Harry Hood",
+      "1970-71",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1971-72, with 29 goals?",
+    "options": [
+      "Harry Hood",
+      "Paul Wilson",
+      "Kenny Dalglish",
+      "Willie Wallace"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kenny Dalglish",
+      "1971-72",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1972-73, with 39 goals?",
+    "options": [
+      "Kenny Dalglish",
+      "Harry Hood",
+      "Dixie Deans",
+      "Paul Wilson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kenny Dalglish",
+      "1972-73",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1973-74, with 33 goals?",
+    "options": [
+      "Harry Hood",
+      "Dixie Deans",
+      "Paul Wilson",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dixie Deans",
+      "1973-74",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1974-75, with 26 goals?",
+    "options": [
+      "Paul Wilson",
+      "Dixie Deans",
+      "Kenny Dalglish",
+      "Harry Hood"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Wilson",
+      "1974-75",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1978-79, with 16 goals?",
+    "options": [
+      "Frank McGarvey",
+      "Joe Craig",
+      "George McCluskey",
+      "Tom McAdam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tom McAdam",
+      "1978-79",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1979-80, with 17 goals?",
+    "options": [
+      "Joe Craig",
+      "Tom McAdam",
+      "Frank McGarvey",
+      "George McCluskey"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "George McCluskey",
+      "1979-80",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1980-81, with 29 goals?",
+    "options": [
+      "Tom McAdam",
+      "Frank McGarvey",
+      "George McCluskey",
+      "Charlie Nicholas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frank McGarvey",
+      "1980-81",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was Celtic's top scorer in 1981-82, with 25 goals?",
+    "options": [
+      "George McCluskey",
+      "Frank McGarvey",
+      "Charlie Nicholas",
+      "Brian McClair"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George McCluskey",
+      "1981-82",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1983-84, with 31 goals?",
+    "options": [
+      "George McCluskey",
+      "Brian McClair",
+      "Frank McGarvey",
+      "Charlie Nicholas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brian McClair",
+      "1983-84",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1984-85, with 24 goals?",
+    "options": [
+      "Andy Walker",
+      "Charlie Nicholas",
+      "George McCluskey",
+      "Brian McClair"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brian McClair",
+      "1984-85",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1985-86, with 29 goals?",
+    "options": [
+      "Mark McGhee",
+      "Dariusz Dziekanowski",
+      "Andy Walker",
+      "Brian McClair"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brian McClair",
+      "1985-86",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 1991-92, with 25 goals?",
+    "options": [
+      "Tommy Coyne",
+      "Charlie Nicholas",
+      "Pat McGinlay",
+      "John Collins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Charlie Nicholas",
+      "1991-92",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Who was Celtic's top scorer in 2000-01, with 53 goals?",
+    "options": [
+      "Mark Viduka",
+      "John Hartson",
+      "Jorge Cadete",
+      "Henrik Larsson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Henrik Larsson",
+      "2000-01",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Who was Celtic's top scorer in 2001-02, with 34 goals?",
+    "options": [
+      "Mark Viduka",
+      "John Hartson",
+      "Jorge Cadete",
+      "Henrik Larsson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Henrik Larsson",
+      "2001-02",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Who was Celtic's top scorer in 2003-04, with 41 goals?",
+    "options": [
+      "Scott McDonald",
+      "Mark Viduka",
+      "Henrik Larsson",
+      "John Hartson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Henrik Larsson",
+      "2003-04",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 2011-12, with 29 goals?",
+    "options": [
+      "Gary Hooper",
+      "Kris Commons",
+      "Jan Vennegoor of Hesselink",
+      "Scott McDonald"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gary Hooper",
+      "2011-12",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 2014-15, with 20 goals?",
+    "options": [
+      "Kris Commons",
+      "Leigh Griffiths",
+      "Moussa Dembélé",
+      "Gary Hooper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leigh Griffiths",
+      "2014-15",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 2017-18, with 18 goals?",
+    "options": [
+      "Moussa Dembélé",
+      "Scott Sinclair",
+      "Odsonne Édouard",
+      "Leigh Griffiths"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scott Sinclair",
+      "2017-18",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 2019-20, with 29 goals?",
+    "options": [
+      "Odsonne Édouard",
+      "Scott Sinclair",
+      "Kyōgo Furuhashi",
+      "Moussa Dembélé"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Odsonne Édouard",
+      "2019-20",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was Celtic's top scorer in 2021-22, with 20 goals?",
+    "options": [
+      "Daizen Maeda",
+      "Kyōgo Furuhashi",
+      "Benjamin Nygren",
+      "Odsonne Édouard"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kyōgo Furuhashi",
+      "2021-22",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Peter Dowds score as Celtic's top scorer in 1890-91?",
+    "options": [
+      "21",
+      "26",
+      "24",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Dowds",
+      "1890-91",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did John Campbell score as Celtic's top scorer in 1892-93?",
+    "options": [
+      "25",
+      "30",
+      "28",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Campbell",
+      "1892-93",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Allan Martin score as Celtic's top scorer in 1895-96?",
+    "options": [
+      "28",
+      "21",
+      "18",
+      "19"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Allan Martin",
+      "1895-96",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Sandy McMahon score as Celtic's top scorer in 1898-99?",
+    "options": [
+      "26",
+      "21",
+      "16",
+      "19"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sandy McMahon",
+      "1898-99",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did John Campbell score as Celtic's top scorer in 1902-03?",
+    "options": [
+      "19",
+      "12",
+      "17",
+      "20"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Campbell",
+      "1902-03",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Jimmy Quinn score as Celtic's top scorer in 1905-06?",
+    "options": [
+      "21",
+      "23",
+      "28",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy Quinn",
+      "1905-06",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Jimmy Quinn score as Celtic's top scorer in 1907-08?",
+    "options": [
+      "27",
+      "20",
+      "22",
+      "25"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Quinn",
+      "1907-08",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Jimmy Quinn score as Celtic's top scorer in 1909-10?",
+    "options": [
+      "29",
+      "27",
+      "33",
+      "39"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Quinn",
+      "1909-10",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Patsy Gallacher score as Celtic's top scorer in 1913-14?",
+    "options": [
+      "24",
+      "19",
+      "27",
+      "31"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Patsy Gallacher",
+      "1913-14",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Jimmy McColl score as Celtic's top scorer in 1915-16?",
+    "options": [
+      "27",
+      "30",
+      "40",
+      "36"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McColl",
+      "1915-16",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Jimmy McColl score as Celtic's top scorer in 1918-19?",
+    "options": [
+      "17",
+      "20",
+      "12",
+      "24"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McColl",
+      "1918-19",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Tommy McInally score as Celtic's top scorer in 1920-21?",
+    "options": [
+      "38",
+      "26",
+      "28",
+      "32"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tommy McInally",
+      "1920-21",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Joe Cassidy score as Celtic's top scorer in 1922-23?",
+    "options": [
+      "30",
+      "40",
+      "34",
+      "28"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Joe Cassidy",
+      "1922-23",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Jimmy McGrory score as Celtic's top scorer in 1924-25?",
+    "options": [
+      "43",
+      "31",
+      "37",
+      "25"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McGrory",
+      "1924-25",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Jimmy McGrory score as Celtic's top scorer in 1926-27?",
+    "options": [
+      "64",
+      "46",
+      "52",
+      "58"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1926-27",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Jimmy McGrory score as Celtic's top scorer in 1929-30?",
+    "options": [
+      "29",
+      "50",
+      "42",
+      "38"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McGrory",
+      "1929-30",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Jimmy McGrory score as Celtic's top scorer in 1931-32?",
+    "options": [
+      "25",
+      "30",
+      "32",
+      "33"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jimmy McGrory",
+      "1931-32",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Frank O'Donnell score as Celtic's top scorer in 1933-34?",
+    "options": [
+      "25",
+      "28",
+      "33",
+      "26"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frank O'Donnell",
+      "1933-34",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Jimmy McGrory score as Celtic's top scorer in 1936-37?",
+    "options": [
+      "27",
+      "32",
+      "29",
+      "24"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McGrory",
+      "1936-37",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did John Divers score as Celtic's top scorer in 1938-39?",
+    "options": [
+      "22",
+      "34",
+      "25",
+      "27"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Divers",
+      "1938-39",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did John McPhail score as Celtic's top scorer in 1949-50?",
+    "options": [
+      "21",
+      "24",
+      "19",
+      "23"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John McPhail",
+      "1949-50",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Neil Mochan score as Celtic's top scorer in 1953-54?",
+    "options": [
+      "17",
+      "22",
+      "29",
+      "24"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Neil Mochan",
+      "1953-54",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Neil Mochan score as Celtic's top scorer in 1955-56?",
+    "options": [
+      "24",
+      "26",
+      "22",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Mochan",
+      "1955-56",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Sammy Wilson score as Celtic's top scorer in 1957-58?",
+    "options": [
+      "26",
+      "28",
+      "32",
+      "41"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sammy Wilson",
+      "1957-58",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did Neil Mochan score as Celtic's top scorer in 1959-60?",
+    "options": [
+      "22",
+      "17",
+      "19",
+      "27"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Mochan",
+      "1959-60",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "How many goals did John Hughes score as Celtic's top scorer in 1962-63?",
+    "options": [
+      "20",
+      "22",
+      "15",
+      "23"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Hughes",
+      "1962-63",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Stevie Chalmers score as Celtic's top scorer in 1964-65?",
+    "options": [
+      "27",
+      "29",
+      "30",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stevie Chalmers",
+      "1964-65",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Joe McBride score as Celtic's top scorer in 1966-67?",
+    "options": [
+      "50",
+      "38",
+      "34",
+      "42"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe McBride",
+      "1966-67",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Willie Wallace score as Celtic's top scorer in 1968-69?",
+    "options": [
+      "25",
+      "34",
+      "43",
+      "46"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Wallace",
+      "1968-69",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Harry Hood score as Celtic's top scorer in 1970-71?",
+    "options": [
+      "39",
+      "37",
+      "33",
+      "27"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Harry Hood",
+      "1970-71",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Dixie Deans score as Celtic's top scorer in 1973-74?",
+    "options": [
+      "24",
+      "39",
+      "42",
+      "33"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dixie Deans",
+      "1973-74",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Kenny Dalglish score as Celtic's top scorer in 1975-76?",
+    "options": [
+      "32",
+      "36",
+      "44",
+      "41"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kenny Dalglish",
+      "1975-76",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Joe Craig score as Celtic's top scorer in 1977-78?",
+    "options": [
+      "16",
+      "13",
+      "23",
+      "18"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joe Craig",
+      "1977-78",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did George McCluskey score as Celtic's top scorer in 1979-80?",
+    "options": [
+      "19",
+      "15",
+      "12",
+      "17"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "George McCluskey",
+      "1979-80",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did George McCluskey score as Celtic's top scorer in 1981-82?",
+    "options": [
+      "30",
+      "32",
+      "22",
+      "25"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "George McCluskey",
+      "1981-82",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Brian McClair score as Celtic's top scorer in 1984-85?",
+    "options": [
+      "24",
+      "27",
+      "31",
+      "21"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Brian McClair",
+      "1984-85",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many goals did Brian McClair score as Celtic's top scorer in 1986-87?",
+    "options": [
+      "47",
+      "37",
+      "35",
+      "41"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brian McClair",
+      "1986-87",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Mark McGhee score as Celtic's top scorer in 1988-89?",
+    "options": [
+      "21",
+      "16",
+      "19",
+      "26"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark McGhee",
+      "1988-89",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Tommy Coyne score as Celtic's top scorer in 1990-91?",
+    "options": [
+      "20",
+      "17",
+      "15",
+      "18"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Coyne",
+      "1990-91",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How many goals did Andy Payton score as Celtic's top scorer in 1992-93?",
+    "options": [
+      "18",
+      "15",
+      "20",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Payton",
+      "1992-93",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Henrik Larsson score as Celtic's top scorer in 1997-98?",
+    "options": [
+      "26",
+      "19",
+      "24",
+      "22"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Henrik Larsson",
+      "1997-98",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Mark Viduka score as Celtic's top scorer in 1999-2000?",
+    "options": [
+      "29",
+      "22",
+      "34",
+      "27"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mark Viduka",
+      "1999-2000",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Henrik Larsson score as Celtic's top scorer in 2002-03?",
+    "options": [
+      "53",
+      "38",
+      "35",
+      "44"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Henrik Larsson",
+      "2002-03",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did John Hartson score as Celtic's top scorer in 2004-05?",
+    "options": [
+      "27",
+      "32",
+      "30",
+      "25"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Hartson",
+      "2004-05",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Scott McDonald score as Celtic's top scorer in 2007-08?",
+    "options": [
+      "22",
+      "25",
+      "31",
+      "40"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scott McDonald",
+      "2007-08",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Gary Hooper score as Celtic's top scorer in 2010-11?",
+    "options": [
+      "19",
+      "25",
+      "17",
+      "22"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gary Hooper",
+      "2010-11",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Gary Hooper score as Celtic's top scorer in 2012-13?",
+    "options": [
+      "31",
+      "22",
+      "27",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gary Hooper",
+      "2012-13",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Leigh Griffiths score as Celtic's top scorer in 2014-15?",
+    "options": [
+      "15",
+      "22",
+      "25",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Leigh Griffiths",
+      "2014-15",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Scott Sinclair score as Celtic's top scorer in 2017-18?",
+    "options": [
+      "20",
+      "23",
+      "13",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scott Sinclair",
+      "2017-18",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "How many goals did Odsonne Édouard score as Celtic's top scorer in 2019-20?",
+    "options": [
+      "34",
+      "29",
+      "27",
+      "32"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Odsonne Édouard",
+      "2019-20",
+      "top scorer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1891-92?",
+    "options": [
+      "3rd",
+      "5th",
+      "6th",
+      "2nd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1891-92",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1896-97?",
+    "options": [
+      "1st",
+      "5th",
+      "8th",
+      "4th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1896-97",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1898-99?",
+    "options": [
+      "2nd",
+      "4th",
+      "3rd",
+      "7th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1898-99",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1902-03?",
+    "options": [
+      "5th",
+      "1st",
+      "3rd",
+      "4th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1902-03",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1903-04?",
+    "options": [
+      "7th",
+      "6th",
+      "1st",
+      "4th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1903-04",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1910-11?",
+    "options": [
+      "1st",
+      "5th",
+      "9th",
+      "8th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1910-11",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "Where did Celtic finish in the league in 1919-20?",
+    "options": [
+      "1st",
+      "6th",
+      "4th",
+      "2nd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1919-20",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1922-23?",
+    "options": [
+      "1st",
+      "6th",
+      "3rd",
+      "4th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1922-23",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1923-24?",
+    "options": [
+      "3rd",
+      "4th",
+      "1st",
+      "2nd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1923-24",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1924-25?",
+    "options": [
+      "1st",
+      "4th",
+      "5th",
+      "3rd"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1924-25",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1926-27?",
+    "options": [
+      "2nd",
+      "7th",
+      "6th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1926-27",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1929-30?",
+    "options": [
+      "4th",
+      "2nd",
+      "3rd",
+      "1st"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1929-30",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1931-32?",
+    "options": [
+      "3rd",
+      "2nd",
+      "6th",
+      "1st"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1931-32",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1932-33?",
+    "options": [
+      "7th",
+      "2nd",
+      "8th",
+      "4th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1932-33",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1933-34?",
+    "options": [
+      "7th",
+      "1st",
+      "4th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1933-34",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1936-37?",
+    "options": [
+      "6th",
+      "3rd",
+      "7th",
+      "1st"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1936-37",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1946-47?",
+    "options": [
+      "7th",
+      "4th",
+      "8th",
+      "5th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1946-47",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1948-49?",
+    "options": [
+      "6th",
+      "9th",
+      "10th",
+      "8th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1948-49",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1949-50?",
+    "options": [
+      "4th",
+      "3rd",
+      "6th",
+      "5th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1949-50",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1950-51?",
+    "options": [
+      "6th",
+      "7th",
+      "8th",
+      "4th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1950-51",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1951-52?",
+    "options": [
+      "7th",
+      "5th",
+      "9th",
+      "10th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1951-52",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1952-53?",
+    "options": [
+      "10th",
+      "7th",
+      "6th",
+      "8th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1952-53",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1955-56?",
+    "options": [
+      "2nd",
+      "5th",
+      "6th",
+      "7th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1955-56",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1956-57?",
+    "options": [
+      "5th",
+      "8th",
+      "9th",
+      "3rd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1956-57",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1957-58?",
+    "options": [
+      "3rd",
+      "4th",
+      "7th",
+      "6th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1957-58",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1958-59?",
+    "options": [
+      "10th",
+      "8th",
+      "2nd",
+      "6th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1958-59",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1959-60?",
+    "options": [
+      "10th",
+      "8th",
+      "9th",
+      "5th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1959-60",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1960-61?",
+    "options": [
+      "2nd",
+      "6th",
+      "4th",
+      "5th"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1960-61",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1961-62?",
+    "options": [
+      "4th",
+      "1st",
+      "6th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1961-62",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1962-63?",
+    "options": [
+      "8th",
+      "6th",
+      "4th",
+      "3rd"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1962-63",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1963-64?",
+    "options": [
+      "1st",
+      "2nd",
+      "7th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1963-64",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "Where did Celtic finish in the league in 1964-65?",
+    "options": [
+      "8th",
+      "10th",
+      "4th",
+      "9th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1964-65",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1974-75?",
+    "options": [
+      "7th",
+      "2nd",
+      "3rd",
+      "1st"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1974-75",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1975-76?",
+    "options": [
+      "3rd",
+      "1st",
+      "4th",
+      "2nd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1975-76",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1977-78?",
+    "options": [
+      "5th",
+      "3rd",
+      "6th",
+      "9th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1977-78",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1988-89?",
+    "options": [
+      "5th",
+      "3rd",
+      "2nd",
+      "7th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1988-89",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1990-91?",
+    "options": [
+      "2nd",
+      "6th",
+      "5th",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1990-91",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1991-92?",
+    "options": [
+      "4th",
+      "5th",
+      "1st",
+      "3rd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1991-92",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "Where did Celtic finish in the league in 1992-93?",
+    "options": [
+      "6th",
+      "3rd",
+      "5th",
+      "4th"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1992-93",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "qualifier-2",
+    "category": "domestic-trophies",
+    "difficulty": 2,
+    "question": "Where did Celtic finish in the league in 1998-99?",
+    "options": [
+      "2nd",
+      "4th",
+      "6th",
+      "3rd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998-99",
+      "league position"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1976-77 title with?",
+    "options": [
+      "52",
+      "59",
+      "55",
+      "49"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1976-77",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1978-79 title with?",
+    "options": [
+      "52",
+      "48",
+      "46",
+      "54"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978-79",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1980-81 title with?",
+    "options": [
+      "56",
+      "60",
+      "53",
+      "62"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1980-81",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1981-82 title with?",
+    "options": [
+      "53",
+      "55",
+      "57",
+      "51"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1981-82",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1985-86 title with?",
+    "options": [
+      "48",
+      "56",
+      "46",
+      "50"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1985-86",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league points did Celtic win the 1997-98 title with?",
+    "options": [
+      "76",
+      "77",
+      "74",
+      "71"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1997-98",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2000-01 title with?",
+    "options": [
+      "100",
+      "94",
+      "97",
+      "101"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2000-01",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2003-04 title with?",
+    "options": [
+      "96",
+      "95",
+      "98",
+      "101"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2003-04",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2005-06 title with?",
+    "options": [
+      "91",
+      "93",
+      "95",
+      "89"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2005-06",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2006-07 title with?",
+    "options": [
+      "78",
+      "88",
+      "84",
+      "80"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2006-07",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2007-08 title with?",
+    "options": [
+      "95",
+      "89",
+      "86",
+      "85"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2007-08",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2011-12 title with?",
+    "options": [
+      "96",
+      "91",
+      "95",
+      "93"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2011-12",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2012-13 title with?",
+    "options": [
+      "79",
+      "73",
+      "82",
+      "85"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2012-13",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2014-15 title with?",
+    "options": [
+      "92",
+      "86",
+      "89",
+      "90"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2014-15",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2015-16 title with?",
+    "options": [
+      "86",
+      "83",
+      "80",
+      "84"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2015-16",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2017-18 title with?",
+    "options": [
+      "80",
+      "76",
+      "84",
+      "82"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2017-18",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2018-19 title with?",
+    "options": [
+      "91",
+      "87",
+      "83",
+      "85"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2018-19",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2019-20 title with?",
+    "options": [
+      "78",
+      "80",
+      "82",
+      "74"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2019-20",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2021-22 title with?",
+    "options": [
+      "90",
+      "93",
+      "91",
+      "99"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2021-22",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2022-23 title with?",
+    "options": [
+      "95",
+      "103",
+      "97",
+      "99"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2022-23",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2023-24 title with?",
+    "options": [
+      "96",
+      "93",
+      "95",
+      "89"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2023-24",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2024-25 title with?",
+    "options": [
+      "98",
+      "96",
+      "86",
+      "92"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2024-25",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league points did Celtic win the 2025-26 title with?",
+    "options": [
+      "76",
+      "82",
+      "79",
+      "85"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2025-26",
+      "league title",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1889-90 Scottish Cup?",
+    "options": [
+      "Fourth round",
+      "First round",
+      "Second round",
+      "Third round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1889-90",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1894-95 Scottish Cup?",
+    "options": [
+      "Final",
+      "Third round",
+      "Quarter-final",
+      "Semi-final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1894-95",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1896-97 Scottish Cup?",
+    "options": [
+      "Second round",
+      "First round",
+      "Fourth round",
+      "Third round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1896-97",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1902-03 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Final",
+      "Fourth round",
+      "Quarter-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1902-03",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1905-06 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Third round",
+      "Semi-final",
+      "Fourth round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1905-06",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1912-13 Scottish Cup?",
+    "options": [
+      "Semi-final",
+      "Final",
+      "Quarter-final",
+      "Fourth round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1912-13",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1920-21 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Third round",
+      "First round",
+      "Fourth round"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1920-21",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1923-24 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Fourth round",
+      "Second round",
+      "First round"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1923-24",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1929-30 Scottish Cup?",
+    "options": [
+      "Second round",
+      "Quarter-final",
+      "First round",
+      "Third round"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1929-30",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1933-34 Scottish Cup?",
+    "options": [
+      "Semi-final",
+      "Quarter-final",
+      "Fourth round",
+      "Third round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1933-34",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1937-38 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Quarter-final",
+      "Second round",
+      "First round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1937-38",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1946-47 Scottish Cup?",
+    "options": [
+      "Fourth round",
+      "Second round",
+      "First round",
+      "Third round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1946-47",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1948-49 Scottish Cup?",
+    "options": [
+      "Second round",
+      "First round",
+      "Third round",
+      "Fourth round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1948-49",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1951-52 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Second round",
+      "Fourth round",
+      "First round"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1951-52",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1956-57 Scottish Cup?",
+    "options": [
+      "Final",
+      "Fourth round",
+      "Quarter-final",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1956-57",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1958-59 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Semi-final",
+      "Final",
+      "Fourth round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1958-59",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "In which round did Celtic go out of the 1961-62 Scottish Cup?",
+    "options": [
+      "Semi-final",
+      "Final",
+      "Quarter-final",
+      "Fourth round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1961-62",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1967-68 Scottish Cup?",
+    "options": [
+      "Second round",
+      "First round",
+      "Third round",
+      "Fourth round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1967-68",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1977-78 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Semi-final",
+      "Second round",
+      "Fourth round"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1977-78",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1980-81 Scottish Cup?",
+    "options": [
+      "Semi-final",
+      "Quarter-final",
+      "Final",
+      "Fourth round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1980-81",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1985-86 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Third round",
+      "Fourth round",
+      "Semi-final"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1985-86",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1990-91 Scottish Cup?",
+    "options": [
+      "Semi-final",
+      "Quarter-final",
+      "Final",
+      "Fourth round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1990-91",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "In which round did Celtic go out of the 1992-93 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Semi-final",
+      "Fourth round",
+      "Second round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1992-93",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 1995-96 Scottish Cup?",
+    "options": [
+      "Quarter-final",
+      "Final",
+      "Fourth round",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1995-96",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 1997-98 Scottish Cup?",
+    "options": [
+      "Final",
+      "Quarter-final",
+      "Fourth round",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1997-98",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 2002-03 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Final",
+      "Semi-final",
+      "Quarter-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2002-03",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 2007-08 Scottish Cup?",
+    "options": [
+      "Final",
+      "Fourth round",
+      "Semi-final",
+      "Quarter-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2007-08",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 2009-10 Scottish Cup?",
+    "options": [
+      "Fourth round",
+      "Final",
+      "Quarter-final",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2009-10",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 2013-14 Scottish Cup?",
+    "options": [
+      "Third round",
+      "Fifth round",
+      "Second round",
+      "Semi-final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2013-14",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "In which round did Celtic go out of the 2015-16 Scottish Cup?",
+    "options": [
+      "Final",
+      "Fourth round",
+      "Semi-final",
+      "Quarter-final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2015-16",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1946-47 League Cup?",
+    "options": [
+      "Semi-final",
+      "Group stage",
+      "Quarter-final",
+      "Final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1946-47",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1948-49 League Cup?",
+    "options": [
+      "Final",
+      "Group stage",
+      "Semi-final",
+      "Quarter-final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1948-49",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1950-51 League Cup?",
+    "options": [
+      "Semi-final",
+      "Quarter-final",
+      "Final",
+      "Group stage"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1950-51",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1952-53 League Cup?",
+    "options": [
+      "Quarter-final",
+      "Group stage",
+      "Semi-final",
+      "Final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1952-53",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1954-55 League Cup?",
+    "options": [
+      "Group stage",
+      "Quarter-final",
+      "Semi-final",
+      "Final"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1954-55",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1958-59 League Cup?",
+    "options": [
+      "Group stage",
+      "Final",
+      "Quarter-final",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1958-59",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1960-61 League Cup?",
+    "options": [
+      "Quarter-final",
+      "Semi-final",
+      "Group stage",
+      "Final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1960-61",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "final",
+    "category": "domestic-trophies",
+    "difficulty": 5,
+    "question": "At which stage did Celtic go out of the 1962-63 League Cup?",
+    "options": [
+      "Group stage",
+      "Quarter-final",
+      "Final",
+      "Semi-final"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1962-63",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1978-79 League Cup?",
+    "options": [
+      "Third round",
+      "Quarter-final",
+      "Second round",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978-79",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1980-81 League Cup?",
+    "options": [
+      "Quarter-final",
+      "Final",
+      "Semi-final",
+      "Second round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1980-81",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1985-86 League Cup?",
+    "options": [
+      "Semi-final",
+      "Quarter-final",
+      "Final",
+      "Third round"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1985-86",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1988-89 League Cup?",
+    "options": [
+      "Second round",
+      "Quarter-final",
+      "Semi-final",
+      "Final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1988-89",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1991-92 League Cup?",
+    "options": [
+      "Quarter-final",
+      "Semi-final",
+      "Third round",
+      "Second round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1991-92",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "domestic-trophies",
+    "difficulty": 4,
+    "question": "At which stage did Celtic go out of the 1993-94 League Cup?",
+    "options": [
+      "Third round",
+      "Second round",
+      "Semi-final",
+      "Quarter-final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1993-94",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 1996-97 League Cup?",
+    "options": [
+      "Semi-final",
+      "Final",
+      "Quarter-final",
+      "Third round"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1996-97",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 2001-02 League Cup?",
+    "options": [
+      "Third round",
+      "Quarter-final",
+      "Final",
+      "Semi-final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2001-02",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 2004-05 League Cup?",
+    "options": [
+      "Second round",
+      "Quarter-final",
+      "Semi-final",
+      "Final"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2004-05",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 2007-08 League Cup?",
+    "options": [
+      "Third round",
+      "Second round",
+      "Quarter-final",
+      "Final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2007-08",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 2012-13 League Cup?",
+    "options": [
+      "Semi-final",
+      "Final",
+      "Quarter-final",
+      "Third round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2012-13",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "domestic-trophies",
+    "difficulty": 3,
+    "question": "At which stage did Celtic go out of the 2015-16 League Cup?",
+    "options": [
+      "Semi-final",
+      "Second round",
+      "Quarter-final",
+      "Third round"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2015-16",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 1897-98, when they won the title?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1897-98",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 1916-17, when they won the title?",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1916-17",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 1967-68, when they won the title?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1967-68",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 2001-02, when they won the title?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2001-02",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-1",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 2013-14, when they won the title?",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2013-14",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "round-2",
+    "category": "club-records",
+    "difficulty": 3,
+    "question": "How many league games did Celtic lose in 2016-17, when they won the title?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "2016-17",
+      "league title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 1925-26?",
+    "options": [
+      "101",
+      "93",
+      "86",
+      "97"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1925-26",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 1938-39?",
+    "options": [
+      "92",
+      "103",
+      "106",
+      "99"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1938-39",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 1969-70?",
+    "options": [
+      "89",
+      "107",
+      "100",
+      "96"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1969-70",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 1971-72?",
+    "options": [
+      "89",
+      "107",
+      "100",
+      "96"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1971-72",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 2002-03?",
+    "options": [
+      "98",
+      "91",
+      "94",
+      "102"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2002-03",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 2022-23?",
+    "options": [
+      "121",
+      "107",
+      "110",
+      "114"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2022-23",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "semi-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 2023-24?",
+    "options": [
+      "95",
+      "102",
+      "99",
+      "91"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2023-24",
+      "league goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "celtic",
+    "stage": "quarter-final",
+    "category": "club-records",
+    "difficulty": 4,
+    "question": "How many league goals did Celtic score in 2024-25?",
+    "options": [
+      "101",
+      "116",
+      "108",
+      "112"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2024-25",
+      "league goals"
+    ],
+    "source": "manual"
+  }
+]

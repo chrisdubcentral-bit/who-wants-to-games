@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "early-years",   "label": "Newton Heath & Early Years", "club": "ManUnited", "active": true },
+    { "key": "busby-era",     "label": "The Busby Years",            "club": "ManUnited", "active": true },
+    { "key": "munich",        "label": "Munich 1958",                "club": "ManUnited", "active": true },
+    { "key": "ferguson-era",  "label": "The Ferguson Years",         "club": "ManUnited", "active": true },
+    { "key": "modern-era",    "label": "Since Fergie",               "club": "ManUnited", "active": true },
+    { "key": "players",       "label": "Players",                    "club": "ManUnited", "active": true },
+    { "key": "managers",      "label": "Managers",                   "club": "ManUnited", "active": true },
+    { "key": "league",        "label": "League Titles",              "club": "ManUnited", "active": true },
+    { "key": "fa-cup",        "label": "The FA Cup",                 "club": "ManUnited", "active": true },
+    { "key": "league-cup",    "label": "The League Cup",             "club": "ManUnited", "active": true },
+    { "key": "europe",        "label": "European Nights",            "club": "ManUnited", "active": true },
+    { "key": "old-trafford",  "label": "Old Trafford",               "club": "ManUnited", "active": true },
+    { "key": "rivalries",     "label": "Rivalries",                  "club": "ManUnited", "active": true },
+    { "key": "transfers",     "label": "Transfers",                  "club": "ManUnited", "active": true },
+    { "key": "records",       "label": "Records",                    "club": "ManUnited", "active": true },
+    { "key": "youth",         "label": "Youth & the Academy",        "club": "ManUnited", "active": true },
+    { "key": "club-culture",  "label": "Fans, Kits & Culture",       "club": "ManUnited", "active": true },
+    { "key": "ownership",     "label": "Boardroom & Ownership",      "club": "ManUnited", "active": true },
+    { "key": "womens",        "label": "Women's Team",               "club": "ManUnited", "active": true }
+  ]
+}

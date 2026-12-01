@@ -1,17 +1,25 @@
 // The edition's adverts (data/adverts.json) and the rules for which ones are showing on a given day.
 // Pure apart from the loaded list, so the game, the admin page and the tests all use the same rules.
 //
-// Each advert: { id, name, enabled, from, until, after, label, url, linkText, landscape, portrait, skipAfterMs }
+// Each advert: { id, name, enabled, from, until, label, url, linkText, landscape, portrait, skipAfterMs }
 //   enabled      false switches it off whatever the dates say
 //   from, until  optional 'YYYY-MM-DD' dates, both inclusive, in the player's own time zone
-//   after        the stage key it plays after (e.g. "round-1"); adverts sharing a stage take turns
+//   (older files also have "after", a stage key; it's no longer used, since every edition has the same breaks)
 //
-// The file's "order" says how adverts are chosen:
-//   'turns'   (the default) each advert plays after its own stage; adverts sharing a stage take turns
-//   'random'  every stage that has an advert is an advert break, and each break plays one of all the adverts
-//             showing today, picked at random, with no advert shown twice in the same game
+// Advert breaks come after round 2, then after every 4 rounds (6, 10, ...), counted within each season.
+//
+// The file's "order" says which advert plays in a break:
+//   'turns'   (the default) the adverts showing today take turns, in the order listed, carrying on from game to game
+//   'random'  one of the adverts showing today, picked at random, with no advert shown twice in the same game
 
 export const ORDERS = ['turns', 'random'];
+
+export const FIRST_BREAK = 2;   // the first advert break comes after this round
+export const BREAK_EVERY = 4;   // and then one every this many rounds
+
+/** True when an advert break follows the round with this number (stage.order: 1 is the first round). */
+export const isBreakAfter = (round) => Number.isInteger(round)
+  && round >= FIRST_BREAK && (round - FIRST_BREAK) % BREAK_EVERY === 0;
 
 let adverts = [];
 let order = 'turns';
@@ -50,35 +58,28 @@ export function advertStatus(ad, today = dayKey()) {
 
 export const isShowing = (ad, today) => advertStatus(ad, today) === 'showing';
 
-/** The adverts showing today after the given stage, in the order listed. */
-export function showingAfter(list, stageKey, today = dayKey()) {
-  return (Array.isArray(list) ? list : []).filter((a) => a && a.after === stageKey && isShowing(a, today));
-}
-
-/** The stages that have an advert break today (at least one advert showing after them). */
-export function breakStages(list, today = dayKey()) {
-  return [...new Set((Array.isArray(list) ? list : []).filter((a) => a && isShowing(a, today)).map((a) => a.after))];
+/** The adverts showing today, in the order listed. */
+export function showingToday(list, today = dayKey()) {
+  return (Array.isArray(list) ? list : []).filter((a) => a && isShowing(a, today));
 }
 
 /**
- * Random order: the advert for the break after the given stage, or undefined if that stage has no break.
- * Picked from every advert showing today, leaving out the ones already shown this game (usedIds) while
- * there are others left.
+ * Random order: one of the adverts showing today, leaving out the ones already shown this game (usedIds)
+ * while there are others left. Undefined when none are showing.
  */
-export function randomAfter(list, stageKey, usedIds = [], rand = Math.random, today = dayKey()) {
-  if (!breakStages(list, today).includes(stageKey)) return undefined;
-  const showing = list.filter((a) => a && isShowing(a, today));
+export function randomAdvert(list, usedIds = [], rand = Math.random, today = dayKey()) {
+  const showing = showingToday(list, today);
+  if (!showing.length) return undefined;
   const unseen = showing.filter((a) => !usedIds.includes(a.id));
   const pool = unseen.length ? unseen : showing;
   return pool[Math.min(pool.length - 1, Math.floor(rand() * pool.length))];
 }
 
 /** Problems that would stop an advert working properly (shown on the admin page, checked by the build). */
-export function advertProblems(ad, stageKeys = null) {
+export function advertProblems(ad) {
   const out = [];
   if (!ad.name?.trim()) out.push('Give it a name.');
   if (!ad.landscape && !ad.portrait) out.push('Add at least one video file.');
-  if (!ad.after || (stageKeys && !stageKeys.includes(ad.after))) out.push('Choose the stage it plays after.');
   if (ad.from && !isDay(ad.from)) out.push('The start date is not a valid date.');
   if (ad.until && !isDay(ad.until)) out.push('The end date is not a valid date.');
   if (isDay(ad.from) && isDay(ad.until) && ad.until < ad.from) out.push('The end date is before the start date.');

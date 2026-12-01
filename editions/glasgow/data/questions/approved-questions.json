@@ -1,8 +1,156 @@
 {
   "schemaVersion": 1,
   "collection": "approved",
-  "updatedAt": "2026-11-27T13:33:07.835Z",
+  "updatedAt": "2026-11-29T01:04:17.145Z",
   "questions": [
+    {
+      "id": "q_001085",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "art-school",
+      "category": "film-tv",
+      "difficulty": 2,
+      "question": "Which faun did James McAvoy play in The Chronicles of Narnia?",
+      "options": [
+        "Mr Tumnus",
+        "Aslan",
+        "Reepicheep",
+        "Mr Beaver"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "James McAvoy",
+        "Narnia",
+        "Mr Tumnus"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-24T07:40:32.235Z",
+      "updatedAt": "2026-11-29T01:04:14.848Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:04:14.848Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000005",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "king-tuts",
+      "category": "art-culture",
+      "difficulty": 1,
+      "question": "Which architect designed the Glasgow School of Art?",
+      "options": [
+        "Norman Foster",
+        "Alexander Thomson",
+        "Charles Rennie Mackintosh",
+        "Zaha Hadid"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Charles Rennie Mackintosh",
+        "Glasgow School of Art"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-23T00:22:00.840Z",
+      "updatedAt": "2026-11-29T01:04:11.610Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:04:11.610Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000168",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "king-tuts",
+      "category": "labels-scene",
+      "difficulty": 1,
+      "question": "Which record label did Glaswegian Alan McGee co-found in 1983?",
+      "options": [
+        "Domino",
+        "Creation Records",
+        "Chemikal Underground",
+        "Postcard Records"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Alan McGee",
+        "Creation Records"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-23T13:41:04.924Z",
+      "updatedAt": "2026-11-29T01:04:08.798Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:04:08.798Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000219",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "king-tuts",
+      "category": "songs-albums",
+      "difficulty": 1,
+      "question": "Which 1991 Primal Scream album won the first Mercury Music Prize?",
+      "options": [
+        "XTRMNTR",
+        "Vanishing Point",
+        "Riot City Blues",
+        "Screamadelica"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Primal Scream",
+        "Screamadelica",
+        "Mercury Prize"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-23T14:19:50.045Z",
+      "updatedAt": "2026-11-29T01:04:04.281Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:04:04.281Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000844",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "art-school",
+      "category": "film-tv",
+      "difficulty": 2,
+      "question": "With which comedian did Rikki Fulton form the double act Francie and Josie?",
+      "options": [
+        "Chic Murray",
+        "Jimmy Logan",
+        "Jack Milroy",
+        "Stanley Baxter"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Rikki Fulton",
+        "Jack Milroy",
+        "Francie and Josie"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-23T16:52:24.876Z",
+      "updatedAt": "2026-11-29T01:03:59.684Z",
+      "review": {
+        "reviewedAt": "2026-11-29T01:03:59.683Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
     {
       "schemaVersion": 1,
       "club": "glasgow",
@@ -25660,36 +25808,6 @@
       }
     },
     {
-      "id": "q_001085",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "nice-n-sleazys",
-      "category": "film-tv",
-      "difficulty": 1,
-      "question": "Which faun did James McAvoy play in The Chronicles of Narnia?",
-      "options": [
-        "Mr Tumnus",
-        "Aslan",
-        "Reepicheep",
-        "Mr Beaver"
-      ],
-      "correctAnswer": 0,
-      "tags": [
-        "James McAvoy",
-        "Narnia",
-        "Mr Tumnus"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-24T07:40:32.235Z",
-      "updatedAt": "2026-11-24T23:49:34.170Z",
-      "review": {
-        "reviewedAt": "2026-11-24T23:49:34.170Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
       "id": "q_001084",
       "schemaVersion": 1,
       "club": "glasgow",
@@ -32655,36 +32773,6 @@
       "tags": [
         "Rikki Fulton",
         "Scotch and Wry"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-23T16:52:24.876Z",
-      "updatedAt": "2026-11-24T23:31:09.497Z",
-      "review": {
-        "reviewedAt": "2026-11-24T23:31:09.497Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
-      "id": "q_000844",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "nice-n-sleazys",
-      "category": "film-tv",
-      "difficulty": 1,
-      "question": "With which comedian did Rikki Fulton form the double act Francie and Josie?",
-      "options": [
-        "Chic Murray",
-        "Jimmy Logan",
-        "Jack Milroy",
-        "Stanley Baxter"
-      ],
-      "correctAnswer": 2,
-      "tags": [
-        "Rikki Fulton",
-        "Jack Milroy",
-        "Francie and Josie"
       ],
       "source": "manual",
       "status": "approved",
@@ -50884,36 +50972,6 @@
       }
     },
     {
-      "id": "q_000219",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "nice-n-sleazys",
-      "category": "songs-albums",
-      "difficulty": 1,
-      "question": "Which 1991 Primal Scream album won the first Mercury Music Prize?",
-      "options": [
-        "XTRMNTR",
-        "Vanishing Point",
-        "Riot City Blues",
-        "Screamadelica"
-      ],
-      "correctAnswer": 3,
-      "tags": [
-        "Primal Scream",
-        "Screamadelica",
-        "Mercury Prize"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-23T14:19:50.045Z",
-      "updatedAt": "2026-11-23T15:31:24.604Z",
-      "review": {
-        "reviewedAt": "2026-11-23T15:31:24.604Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
       "id": "q_000218",
       "schemaVersion": 1,
       "club": "glasgow",
@@ -52384,35 +52442,6 @@
       "updatedAt": "2026-11-23T14:33:03.723Z",
       "review": {
         "reviewedAt": "2026-11-23T14:33:03.723Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
-      "id": "q_000168",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "nice-n-sleazys",
-      "category": "labels-scene",
-      "difficulty": 1,
-      "question": "Which record label did Glaswegian Alan McGee co-found in 1983?",
-      "options": [
-        "Domino",
-        "Creation Records",
-        "Chemikal Underground",
-        "Postcard Records"
-      ],
-      "correctAnswer": 1,
-      "tags": [
-        "Alan McGee",
-        "Creation Records"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-23T13:41:04.924Z",
-      "updatedAt": "2026-11-23T14:32:58.819Z",
-      "review": {
-        "reviewedAt": "2026-11-23T14:32:58.819Z",
         "rejectionReason": null,
         "rejectionNote": null
       }
@@ -57101,35 +57130,6 @@
         "Buchanan Street",
         "Sauchiehall Street",
         "Argyle Street"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-23T00:22:00.840Z",
-      "updatedAt": "2026-11-23T06:59:06.175Z",
-      "review": {
-        "reviewedAt": "2026-11-23T06:59:06.175Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
-      "id": "q_000005",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "nice-n-sleazys",
-      "category": "art-culture",
-      "difficulty": 1,
-      "question": "Which architect designed the Glasgow School of Art?",
-      "options": [
-        "Norman Foster",
-        "Alexander Thomson",
-        "Charles Rennie Mackintosh",
-        "Zaha Hadid"
-      ],
-      "correctAnswer": 2,
-      "tags": [
-        "Charles Rennie Mackintosh",
-        "Glasgow School of Art"
       ],
       "source": "manual",
       "status": "approved",

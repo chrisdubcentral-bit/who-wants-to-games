@@ -1,0 +1,2252 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "band-members",
+    "difficulty": 1,
+    "question": "Which of the three Gallagher brothers is the youngest?",
+    "options": [
+      "Paul",
+      "Tommy",
+      "Noel",
+      "Liam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "band-members",
+    "difficulty": 1,
+    "question": "In which city were Noel and Liam Gallagher born?",
+    "options": [
+      "Liverpool",
+      "Dublin",
+      "Manchester",
+      "London"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Liam Gallagher",
+      "Manchester"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "What is the name of the eldest Gallagher brother?",
+    "options": [
+      "Patrick",
+      "Peter",
+      "Thomas",
+      "Paul"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Paul Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "band-members",
+    "difficulty": 1,
+    "question": "What is the name of Noel and Liam's mother?",
+    "options": [
+      "Peggy",
+      "Kathleen",
+      "Mary",
+      "Maureen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peggy Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "In which Manchester suburb did the Gallaghers grow up, on Cranwell Drive?",
+    "options": [
+      "Chorlton",
+      "Levenshulme",
+      "Burnage",
+      "Didsbury"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Burnage",
+      "Gallagher family"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "In which year was Noel Gallagher born?",
+    "options": [
+      "1967",
+      "1972",
+      "1970",
+      "1965"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "birth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "In which year was Liam Gallagher born?",
+    "options": [
+      "1975",
+      "1972",
+      "1970",
+      "1967"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "birth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "On what date was Noel Gallagher born?",
+    "options": [
+      "21 September 1967",
+      "9 May 1971",
+      "23 June 1965",
+      "29 May 1967"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "birth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "On what date was Liam Gallagher born?",
+    "options": [
+      "26 May 1972",
+      "29 May 1972",
+      "21 September 1972",
+      "4 June 1971"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "birth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What is Noel Gallagher's full name?",
+    "options": [
+      "Noel John Gallagher",
+      "Noel Thomas David Gallagher",
+      "Noel Paul Gallagher",
+      "Noel Francis Gallagher"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What is Liam Gallagher's full first name?",
+    "options": [
+      "Lionel",
+      "Lewis",
+      "Liam",
+      "William"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "From which country did both Gallagher parents come?",
+    "options": [
+      "Ireland",
+      "Wales",
+      "Scotland",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gallagher family",
+      "Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "From which Irish county did Peggy Gallagher come?",
+    "options": [
+      "Donegal",
+      "Mayo",
+      "Cork",
+      "Kerry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peggy Gallagher",
+      "County Mayo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which speech problem did Noel and Paul both have as boys?",
+    "options": [
+      "A stammer",
+      "A rhotacism",
+      "A lisp",
+      "Mutism"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "stammer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Why was Noel expelled from school at 15?",
+    "options": [
+      "A flour bomb thrown at a teacher",
+      "Fighting",
+      "Smoking",
+      "Truancy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "school"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "At what age was Noel given probation for robbing a corner shop?",
+    "options": [
+      "16",
+      "12",
+      "18",
+      "14"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "probation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Who gave Noel his first guitar?",
+    "options": [
+      "Liam",
+      "His mother",
+      "His father",
+      "Johnny Marr"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "guitar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Seeing which band on Top of the Pops in 1983 inspired Noel?",
+    "options": [
+      "New Order",
+      "The Smiths",
+      "The Jam",
+      "The Stone Roses"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "The Smiths"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which guitarist did Noel say he \"wanted to be\"?",
+    "options": [
+      "Pete Townshend",
+      "Paul Weller",
+      "Johnny Marr",
+      "John Squire"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Johnny Marr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which Gaelic sport did Noel play at Croke Park in 1983?",
+    "options": [
+      "Hurling",
+      "Gaelic football",
+      "Handball",
+      "Camogie"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Croke Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "For which company's sub-contractor was Noel working when a gas pipe cap hurt his foot?",
+    "options": [
+      "British Telecom",
+      "British Gas",
+      "British Rail",
+      "Manchester City Council"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "British Gas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What did Noel nickname the storehouse where he wrote early Oasis songs?",
+    "options": [
+      "The Writing Room",
+      "The Song Shed",
+      "The Dream Factory",
+      "The Hit Hut"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "The Hit Hut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "What was Noel's early nickname in Oasis?",
+    "options": [
+      "The Gaffer",
+      "The Captain",
+      "The Chief",
+      "The Boss"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "The Chief"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Noel first turned down Liam's offer to do what for the band?",
+    "options": [
+      "Sing for it",
+      "Manage it",
+      "Drum for it",
+      "Drive its van"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many Brit Awards did Noel win while in Oasis?",
+    "options": [
+      "Twelve",
+      "Two",
+      "Seven",
+      "Four"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Brit Awards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many Ivor Novello Awards did Noel win while in Oasis?",
+    "options": [
+      "Seven",
+      "One",
+      "Five",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Ivor Novello"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which 1999 poll accolade did Noel call his favourite?",
+    "options": [
+      "Sexiest man in rock",
+      "Best songwriter of the decade",
+      "Worst dressed man",
+      "Most overrated guitarist of the millennium"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "overrated"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which record label did Noel found in 2001?",
+    "options": [
+      "Heavenly",
+      "Big Brother",
+      "Sour Mash",
+      "Poptones"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Sour Mash"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "What did Noel call his Belsize Park house, after an Oasis song?",
+    "options": [
+      "Supernova Heights",
+      "Morning Glory Mansion",
+      "Live Forever Lodge",
+      "Wonderwall Towers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Supernova Heights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "From which musician did Noel buy an Ibiza home in 1999?",
+    "options": [
+      "Phil Collins",
+      "Mike Oldfield",
+      "Brian Eno",
+      "Rick Wakeman"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Ibiza",
+      "Mike Oldfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What were Noel's cats called?",
+    "options": [
+      "Sid and Nancy",
+      "Laurel and Hardy",
+      "Lennon and McCartney",
+      "Benson and Hedges"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "cats"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "In which year did Noel marry Meg Mathews?",
+    "options": [
+      "2011",
+      "1995",
+      "2000",
+      "1997"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Meg Mathews"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What is the name of Noel's daughter, born in 2000?",
+    "options": [
+      "Gemma",
+      "Lily",
+      "Anaïs",
+      "Molly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Anaïs Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which Scottish publicist did Noel marry in 2011?",
+    "options": [
+      "Sara MacDonald",
+      "Nicole Appleton",
+      "Meg Mathews",
+      "Debbie Gwyther"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Sara MacDonald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Who was best man at Noel's 2011 wedding?",
+    "options": [
+      "Johnny Marr",
+      "Liam Gallagher",
+      "Russell Brand",
+      "Paul Weller"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Russell Brand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "At which Ibiza club did Noel meet Sara MacDonald in 2000?",
+    "options": [
+      "Amnesia",
+      "Space",
+      "Pacha",
+      "Ushuaïa"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Sara MacDonald",
+      "Ibiza"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which song did Noel write about meeting Sara MacDonald?",
+    "options": [
+      "Little by Little",
+      "Waiting for the Rapture",
+      "Songbird",
+      "Lyla"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Waiting for the Rapture",
+      "Sara MacDonald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "In which year was Noel and Sara MacDonald's divorce announced?",
+    "options": [
+      "2026",
+      "2023",
+      "2019",
+      "2015"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "divorce"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Through which MTV presenter did Noel meet Meg Mathews?",
+    "options": [
+      "Ray Cokes",
+      "Edith Bowman",
+      "Rebecca de Ruvo",
+      "Davina McCall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Meg Mathews"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Besides Manchester City, which Scottish football club does Noel support?",
+    "options": [
+      "Aberdeen",
+      "Hibernian",
+      "Rangers",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which political party has Noel called \"my team\"?",
+    "options": [
+      "Conservatives",
+      "Liberal Democrats",
+      "Labour",
+      "Green Party"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Labour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "On what date did Noel give up illicit drugs?",
+    "options": [
+      "1 January 2000",
+      "28 August 2009",
+      "10 August 1996",
+      "5 June 1998"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "drugs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which learning difficulty did Noel reveal in a 1996 Q interview?",
+    "options": [
+      "ADHD",
+      "Dyslexia",
+      "Dyscalculia",
+      "Dyspraxia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "dyslexia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Noel is naturally left-handed, but how does he play guitar?",
+    "options": [
+      "Upside down",
+      "Left-handed",
+      "With both hands",
+      "Right-handed"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "guitar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Noel's sunburst Les Paul from Johnny Marr once belonged to which Who guitarist?",
+    "options": [
+      "Roger Daltrey",
+      "Keith Moon",
+      "John Entwistle",
+      "Pete Townshend"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Les Paul",
+      "Pete Townshend"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which actor gave Noel a 1960s Fender Telecaster for his birthday?",
+    "options": [
+      "Keanu Reeves",
+      "Ewan McGregor",
+      "Johnny Depp",
+      "Robert Carlyle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Johnny Depp",
+      "Telecaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which guitar has been Noel's main stage guitar since 2001?",
+    "options": [
+      "Epiphone Riviera",
+      "Gibson ES-355",
+      "Fender Stratocaster",
+      "Rickenbacker 330"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Gibson ES-355"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which effects pedal is Noel's favourite?",
+    "options": [
+      "Ibanez Tube Screamer",
+      "Big Muff",
+      "Boss DS-1",
+      "Wah-wah"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Tube Screamer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "What did Noel tell Michael Hutchence at the 1996 Brits?",
+    "options": [
+      "Get your hair cut",
+      "Liam hates you",
+      "You're the best singer alive",
+      "Has-beens shouldn't present awards to gonna-be's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Michael Hutchence"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "What did Noel call Robbie Williams after Knebworth?",
+    "options": [
+      "The new Elvis",
+      "Mr Entertainment",
+      "The fat dancer from Take That",
+      "The best singer in Britain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Robbie Williams"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "Whose 2008 Glastonbury headline slot did Noel criticise?",
+    "options": [
+      "Kylie's",
+      "Kanye West's",
+      "Jay-Z's",
+      "Beyoncé's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Jay-Z",
+      "Glastonbury"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "Which drummer and singer has Noel called the \"Antichrist\"?",
+    "options": [
+      "Don Henley",
+      "Ringo Starr",
+      "Phil Collins",
+      "Dave Grohl"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Phil Collins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which comedian's song \"Free Love Freeway\" did Noel play on in 2004?",
+    "options": [
+      "Ricky Gervais",
+      "Steve Coogan",
+      "Matt Lucas",
+      "Peter Kay"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Ricky Gervais"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which Ian Brown single did Noel co-write in 2004?",
+    "options": [
+      "Dolphins Were Monkeys",
+      "Keep What Ya Got",
+      "My Star",
+      "F.E.A.R."
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Ian Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which Goldie single featured Noel in 1998?",
+    "options": [
+      "Angel",
+      "Inner City Life",
+      "Digital",
+      "Temper Temper"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Goldie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which band's 2024 album Ohio Players has three songs co-written by Noel?",
+    "options": [
+      "The Black Keys",
+      "The White Stripes",
+      "Arctic Monkeys",
+      "Kings of Leon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "The Black Keys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which Gorillaz song features Noel's backing vocals?",
+    "options": [
+      "Feel Good Inc.",
+      "We Got the Power",
+      "Clint Eastwood",
+      "Dare"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Gorillaz"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which character did Noel and Liam both design statues of for an NSPCC auction in 2014?",
+    "options": [
+      "Peter Rabbit",
+      "Wallace and Gromit",
+      "Winnie-the-Pooh",
+      "Paddington Bear"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Paddington Bear",
+      "NSPCC"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Where did Noel play his first solo concerts, in March 2010?",
+    "options": [
+      "The Royal Albert Hall",
+      "The O2",
+      "Manchester Apollo",
+      "Wembley Arena"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Royal Albert Hall",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which TV job did Noel turn down?",
+    "options": [
+      "Soccer AM host",
+      "X Factor judge",
+      "Top Gear presenter",
+      "Question Time panellist"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "X Factor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which World Cup bid was Noel an ambassador for?",
+    "options": [
+      "Scotland's 2026 bid",
+      "Ireland's 2030 bid",
+      "England's 2006 bid",
+      "England's 2018 bid"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "World Cup 2018"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "fallouts",
+    "difficulty": 3,
+    "question": "On what date did Noel quit Oasis?",
+    "options": [
+      "22 August 2009",
+      "28 August 2009",
+      "1 January 2010",
+      "4 June 2009"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "band-members",
+    "difficulty": 1,
+    "question": "Which Gallagher brother sings lead on most Oasis songs?",
+    "options": [
+      "Liam",
+      "Paul",
+      "Peggy",
+      "Noel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "Which Manchester Roman Catholic high school did Liam attend?",
+    "options": [
+      "Burnage High School",
+      "St Peter's Grammar School",
+      "Xaverian College",
+      "Barlow RC High School"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Barlow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What happened to Liam as a teenager that he says sparked his interest in music?",
+    "options": [
+      "He was hit on the head with a hammer",
+      "He met John Lennon",
+      "He fell off a bike",
+      "He won a talent show"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "hammer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which Beatle was Liam obsessed with, joking that he was his reincarnation?",
+    "options": [
+      "John Lennon",
+      "Ringo Starr",
+      "George Harrison",
+      "Paul McCartney"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "John Lennon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What was the first record Liam bought?",
+    "options": [
+      "Never Mind the Bollocks",
+      "The Stone Roses' debut album",
+      "Rubber Soul",
+      "The Smiths"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "The Stone Roses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which pop star's \"Like a Virgin\" did Liam say got him into music?",
+    "options": [
+      "Cyndi Lauper",
+      "Kylie Minogue",
+      "Madonna",
+      "Whitney Houston"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Madonna"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What job did Liam do for HM Revenue and Customs?",
+    "options": [
+      "Tax collector",
+      "Clerk",
+      "Cleaner",
+      "Driver"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "tax collector"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "How many GCSEs did Liam get in 1990?",
+    "options": [
+      "None",
+      "Ten",
+      "Four",
+      "Eight"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "GCSEs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "Which school friend invited Liam to sing for the Rain?",
+    "options": [
+      "Paul \"Guigsy\" McGuigan",
+      "Chris Hutton",
+      "Tony McCarroll",
+      "Bonehead"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "Guigsy",
+      "The Rain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Liam's son Lennon was born to which actress in 1999?",
+    "options": [
+      "Kate Moss",
+      "Lisa Moorish",
+      "Patsy Kensit",
+      "Nicole Appleton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lennon Gallagher",
+      "Patsy Kensit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Liam's son Gene was born in 2001 to which singer?",
+    "options": [
+      "Nicole Appleton",
+      "Liza Ghorbani",
+      "Patsy Kensit",
+      "Lisa Moorish"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gene Gallagher",
+      "Nicole Appleton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What is the name of Liam's daughter with Lisa Moorish?",
+    "options": [
+      "Anaïs",
+      "Lily",
+      "Gemma",
+      "Molly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Molly",
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What is the name of Liam's daughter with journalist Liza Ghorbani?",
+    "options": [
+      "Molly",
+      "Anaïs",
+      "Gemma",
+      "Grace"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gemma",
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "How many children does Liam have?",
+    "options": [
+      "Two",
+      "Five",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "children"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What is the name of Liam's partner and manager, to whom he proposed in 2019?",
+    "options": [
+      "Sara MacDonald",
+      "Debbie Gwyther",
+      "Nicole Appleton",
+      "Meg Mathews"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Debbie Gwyther"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Where did Liam propose to Debbie Gwyther in 2019?",
+    "options": [
+      "Lake Como",
+      "The Amalfi Coast",
+      "Paris",
+      "Ibiza"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Debbie Gwyther"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "In which London area does Liam live?",
+    "options": [
+      "Notting Hill",
+      "Highgate",
+      "Primrose Hill",
+      "Belsize Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Highgate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What are Liam's cats called?",
+    "options": [
+      "Bert and Ernie",
+      "Sid and Nancy",
+      "Benson and Hedges",
+      "Lennon and Ono"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "cats"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Where did Liam adopt his dog Buttons?",
+    "options": [
+      "Ireland",
+      "Thailand",
+      "Mexico",
+      "Spain"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Buttons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which two things did Liam say in 2019 he never learned to do?",
+    "options": [
+      "Read and write",
+      "Cook and iron",
+      "Drive and swim",
+      "Dance and whistle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which Irish Gaelic football team does Liam support?",
+    "options": [
+      "Meath",
+      "Dublin",
+      "Kerry",
+      "Mayo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Mayo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which Phil Daniels film is among Liam's favourite films?",
+    "options": [
+      "The Class of Miss MacMichael",
+      "Scum",
+      "Breaking Glass",
+      "Quadrophenia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Quadrophenia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "after-oasis",
+    "difficulty": 2,
+    "question": "What was the name of Liam's clothing label, named after a Jam song?",
+    "options": [
+      "Town Called Malice",
+      "Beat Surrender",
+      "Going Underground",
+      "Pretty Green"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Pretty Green"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "With which footballer did Liam reportedly brawl at the Groucho Club in 2006?",
+    "options": [
+      "Joey Barton",
+      "Wayne Rooney",
+      "Paul Gascoigne",
+      "Roy Keane"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Paul Gascoigne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "Which comedian called Liam a \"knobhead\" after the 2010 Brit Awards?",
+    "options": [
+      "Ricky Gervais",
+      "Frankie Boyle",
+      "Peter Kay",
+      "Jimmy Carr"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Peter Kay",
+      "Brit Awards 2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "Which 2000 Channel 4 documentary featured Liam?",
+    "options": [
+      "Bad Boys of Rock",
+      "Hellraisers",
+      "Rock Family Trees",
+      "Top Ten"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Hellraisers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "From what did Liam fall after his 2021 Isle of Wight Festival set?",
+    "options": [
+      "A helicopter",
+      "A horse",
+      "A bus",
+      "A stage"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "helicopter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which joint did Liam have surgery on in 2023?",
+    "options": [
+      "Elbow",
+      "Shoulder",
+      "Knee",
+      "Hip"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "hip"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which skin condition does Liam have, sometimes wearing gloves?",
+    "options": [
+      "Vitiligo",
+      "Rosacea",
+      "Psoriasis",
+      "Eczema"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "psoriasis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which footballer is the father of Liam's first grandchild?",
+    "options": [
+      "Jack Grealish",
+      "Trent Alexander-Arnold",
+      "Nat Phillips",
+      "Phil Foden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Nat Phillips"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which magazine's readers voted Liam the greatest frontman of all time in 2010?",
+    "options": [
+      "Kerrang!",
+      "Mojo",
+      "Q",
+      "NME"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Q",
+      "frontman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What award did Liam receive at the 2019 MTV EMAs, the first of its kind?",
+    "options": [
+      "Rock Icon",
+      "Global Icon",
+      "Best Video",
+      "Best Live Act"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "MTV EMA",
+      "Rock Icon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "How much did Beady Eye's Brixton Academy tsunami benefit raise for the British Red Cross?",
+    "options": [
+      "Over £1.5 million",
+      "Over £150,000",
+      "Over £50,000",
+      "Over £15,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Beady Eye",
+      "Brixton Academy",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "Which 2019 documentary followed Liam's solo comeback?",
+    "options": [
+      "Mad for It",
+      "Live Forever",
+      "As It Was",
+      "Supersonic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "As It Was"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which 2022 documentary followed Liam recording at a Welsh studio?",
+    "options": [
+      "48 Hours at Rockfield",
+      "Back to Wales",
+      "Rockfield Revisited",
+      "Monmouth Days"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "Rockfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "On which TV show did Liam appear in 2017 with his mother and son Gene?",
+    "options": [
+      "Celebrity Juice",
+      "The One Show",
+      "Gogglebox",
+      "This Morning"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Gallagher",
+      "Gogglebox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "On which two dates did Liam play Knebworth Park in 2022?",
+    "options": [
+      "25 and 26 May",
+      "10 and 11 August",
+      "1 and 2 July",
+      "3 and 4 June"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Knebworth 2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "What did Liam stop throwing at gigs in August 2025 after hitting a fan?",
+    "options": [
+      "Maracas",
+      "Plectrums",
+      "Water bottles",
+      "Tambourines"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "maracas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "On which flight route was Liam banned by Cathay Pacific in 1998?",
+    "options": [
+      "Manchester to Hong Kong",
+      "Sydney to Bangkok",
+      "London to Tokyo",
+      "Hong Kong to Perth"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "Cathay Pacific"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "fallouts",
+    "difficulty": 3,
+    "question": "What did Liam say he would \"rather\" do after his Cathay Pacific ban?",
+    "options": [
+      "Swim",
+      "Walk",
+      "Drive",
+      "Take the train"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Cathay Pacific"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which band did the Gallagher brothers see at a 1988 benefit at International 2 that changed Liam's life?",
+    "options": [
+      "Happy Mondays",
+      "The Stone Roses",
+      "The Smiths",
+      "New Order"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "The Stone Roses",
+      "International 2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which two divorces did Liam go through, from which wives?",
+    "options": [
+      "Nicole Appleton and Debbie Gwyther",
+      "Patsy Kensit and Meg Mathews",
+      "Meg Mathews and Sara MacDonald",
+      "Patsy Kensit and Nicole Appleton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Liam Gallagher",
+      "divorce"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Which political party did Liam vote for in 2019?",
+    "options": [
+      "The Green Party",
+      "The Conservatives",
+      "Labour",
+      "The Liberal Democrats"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "Green Party"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which Swedish climate activist did Liam praise?",
+    "options": [
+      "Malala Yousafzai",
+      "Greta Thunberg",
+      "Jane Goodall",
+      "Vanessa Nakate"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Liam Gallagher",
+      "Greta Thunberg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "Noel wrote \"Slide Away\" for which girlfriend, with whom he lived from 1988?",
+    "options": [
+      "Meg Mathews",
+      "Diane",
+      "Louise Jones",
+      "Sara MacDonald"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Louise Jones",
+      "Slide Away"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which famous Manchester City season did Noel cry at winning?",
+    "options": [
+      "2023 Champions League",
+      "2011–12 Premier League",
+      "1999 play-off final",
+      "2019 treble"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Noel Gallagher",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "How much were Noel and Liam's combined fortunes, per the 2009 Sunday Times Rich List?",
+    "options": [
+      "£5 million",
+      "£25 million",
+      "£52 million",
+      "£520 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "Liam Gallagher",
+      "Rich List"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which country's passport did Noel apply for after the 2016 Brexit vote?",
+    "options": [
+      "Spain",
+      "France",
+      "USA",
+      "Ireland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "Irish passport"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which country banned Noel from visiting after he played a 1997 Tibetan Freedom Concert?",
+    "options": [
+      "Iran",
+      "North Korea",
+      "Russia",
+      "China"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "China",
+      "Tibet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "What did Noel call Glastonbury in 2024?",
+    "options": [
+      "A bit woke now",
+      "Better than Knebworth",
+      "The best festival on earth",
+      "Too expensive"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "Glastonbury"
+    ],
+    "source": "manual"
+  }
+]

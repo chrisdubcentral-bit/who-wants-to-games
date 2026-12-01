@@ -1,0 +1,1007 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "What do Scottish fans and journalists traditionally call England?",
+    "options": [
+      "The Southern Rivals",
+      "The Sassenach Side",
+      "The Auld Enemy",
+      "The Old Foe"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Auld Enemy",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "Scotland v England is the oldest what in the world?",
+    "options": [
+      "Cup competition",
+      "Football stadium",
+      "Club derby",
+      "International football fixture"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "England–Scotland rivalry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "On which saint's day was the first international match, Scotland v England, played in 1872?",
+    "options": [
+      "St Andrew's Day",
+      "St George's Day",
+      "St David's Day",
+      "St Patrick's Day"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "St Andrew's Day"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "early-years",
+    "difficulty": 2,
+    "question": "How many spectators watched the first international at Hamilton Crescent in 1872?",
+    "options": [
+      "40,000",
+      "14,000",
+      "400",
+      "4,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1872",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "Hamilton Crescent, venue of the first international, was the ground of which club?",
+    "options": [
+      "Glasgow Academicals",
+      "Partick Thistle",
+      "West of Scotland Cricket Club",
+      "Queen's Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1872",
+      "Hamilton Crescent",
+      "cricket"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "How much did spectators pay to watch the first international in 1872?",
+    "options": [
+      "Sixpence",
+      "A penny",
+      "A guinea",
+      "A shilling"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1872",
+      "admission"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "Which FA secretary issued the challenges that led to the first internationals?",
+    "options": [
+      "Lord Kinnaird",
+      "Ebenezer Morley",
+      "Arthur Kinnaird",
+      "Charles Alcock"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Charles Alcock",
+      "1872"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "early-years",
+    "difficulty": 3,
+    "question": "Who was Scotland's goalkeeper, captain and selector in the first international?",
+    "options": [
+      "Robert Gardner",
+      "William Ker",
+      "Joseph Taylor",
+      "Robert Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Robert Gardner",
+      "1872"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "What colour headgear did the Scotland team wear in 1872?",
+    "options": [
+      "Red cowls",
+      "Blue caps",
+      "Tartan tams",
+      "White bonnets"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "red cowls"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "What did England's players wear on their heads in the 1872 international?",
+    "options": [
+      "Caps",
+      "Nothing",
+      "Red cowls",
+      "Bandanas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "early-years",
+    "difficulty": 5,
+    "question": "Which Queen's Park player was the only Scottish club player in the unofficial 1870–71 internationals?",
+    "options": [
+      "Robert Smith",
+      "William Ker",
+      "James Smith",
+      "Robert Gardner"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Robert Smith",
+      "1870"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "early-years",
+    "difficulty": 5,
+    "question": "On what date was the first of the five unofficial England v Scotland matches played at The Oval?",
+    "options": [
+      "5 March 1870",
+      "19 November 1870",
+      "30 November 1870",
+      "1 January 1871"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Oval",
+      "1870"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "early-years",
+    "difficulty": 5,
+    "question": "Who replaced Robert Gardner in goal for Scotland at half-time in the 1872 international?",
+    "options": [
+      "Joseph Taylor",
+      "Billy MacKinnon",
+      "James Thomson",
+      "Robert Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1872",
+      "Robert Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "Why was the pitch heavy for the first international in 1872?",
+    "options": [
+      "Three days of rain",
+      "Snow",
+      "A cricket match the day before",
+      "Flooding from the Clyde"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "rain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "early-years",
+    "difficulty": 4,
+    "question": "According to The Scotsman in 1872, roughly how many football clubs were there in Scotland?",
+    "options": [
+      "About a hundred",
+      "About three",
+      "About ten",
+      "About fifty"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1872",
+      "clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored the first ever goal between Scotland and England, in 1873?",
+    "options": [
+      "William Kenyon-Slaney",
+      "Cuthbert Ottaway",
+      "Henry Renny-Tailyour",
+      "Charles Alcock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "William Kenyon-Slaney",
+      "1873"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "In which year did Scotland record their first win over England, 2–1 at Hamilton Crescent?",
+    "options": [
+      "1873",
+      "1878",
+      "1876",
+      "1874"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scotland",
+      "England",
+      "1874"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Until which year did Scotland and England play each other every year?",
+    "options": [
+      "1972",
+      "1984",
+      "1999",
+      "1989"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "England–Scotland",
+      "1989"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "After the Home Championship ended, the England v Scotland fixture continued as which cup until 1989?",
+    "options": [
+      "The Rous Cup",
+      "The Nations Cup",
+      "The Jubilee Trophy",
+      "The Kirin Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rous Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "In 1961 Scotland suffered their heaviest defeat by England. What was the joke about the keeper?",
+    "options": [
+      "\"Seven past Brown\"",
+      "\"Nine past Haffey\"",
+      "\"Eight past Lawrence\"",
+      "\"Ten past Simpson\""
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frank Haffey",
+      "1961"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which goalkeeper conceded nine against England at Wembley in 1961?",
+    "options": [
+      "Bill Brown",
+      "Alan Rough",
+      "Frank Haffey",
+      "Ronnie Simpson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Frank Haffey",
+      "1961"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "As of 2023, how many times had England and Scotland played each other?",
+    "options": [
+      "96",
+      "136",
+      "150",
+      "116"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "England–Scotland",
+      "head-to-head"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "As of 2023, how many times had Scotland beaten England?",
+    "options": [
+      "33",
+      "41",
+      "26",
+      "49"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "England–Scotland",
+      "head-to-head"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Why were there two England v Scotland matches in 1973?",
+    "options": [
+      "The first was abandoned",
+      "One was a World Cup qualifier",
+      "One marked the SFA's centenary",
+      "The first ended in a riot"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "England–Scotland",
+      "1973",
+      "SFA centenary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Who scored a hat-trick for Scotland against England in the 1928 \"Wembley Wizards\" game?",
+    "options": [
+      "Alex James",
+      "Hughie Gallacher",
+      "Alex Jackson",
+      "Alan Morton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "Alex Jackson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who crossed for all three of Alex Jackson's headers for the Wembley Wizards in 1928?",
+    "options": [
+      "Jimmy Dunn",
+      "Alan Morton",
+      "Alex James",
+      "Jimmy McMullan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley Wizards",
+      "Alan Morton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Alex Jackson scored three for the Wembley Wizards. Who scored the other two?",
+    "options": [
+      "Hughie Gallacher",
+      "Alan Morton",
+      "Alex James",
+      "Jimmy Dunn"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "Alex James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who captained Scotland's Wembley Wizards in 1928?",
+    "options": [
+      "Alex James",
+      "Hughie Gallacher",
+      "Jimmy McMullan",
+      "Tom Bradshaw"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "Jimmy McMullan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "What did Wembley Wizards captain Jimmy McMullan tell his players to pray for?",
+    "options": [
+      "Rain",
+      "Snow",
+      "An early goal",
+      "A Scottish referee"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wembley Wizards",
+      "Jimmy McMullan",
+      "rain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "\"We could have had ten!\" said which Wembley Wizard after the 5–1 win in 1928?",
+    "options": [
+      "Alex James",
+      "Alex Jackson",
+      "Alan Morton",
+      "Hughie Gallacher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wembley Wizards",
+      "Alex James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "How tall was Alex Jackson, the tallest of the Wembley Wizards forwards?",
+    "options": [
+      "6 ft 1 in",
+      "5 ft 4 in",
+      "5 ft 11 in",
+      "5 ft 7 in"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wembley Wizards",
+      "Alex Jackson",
+      "height"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which famous Everton striker did debutant Tom Bradshaw mark for the Wembley Wizards?",
+    "options": [
+      "Ted Drake",
+      "Tommy Lawton",
+      "Dixie Dean",
+      "Jimmy Hampson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "Dixie Dean",
+      "Tom Bradshaw"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Why was Hughie Gallacher suspended before the 1928 Wembley Wizards match?",
+    "options": [
+      "He punched an opponent",
+      "He sold his medals",
+      "He pushed a referee into a bath",
+      "He missed training"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hughie Gallacher",
+      "suspension",
+      "bath"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which regular was among those surprisingly left out of the Wembley Wizards team?",
+    "options": [
+      "Alan Morton",
+      "Jimmy McGrory",
+      "Alex James",
+      "Jimmy Dunn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley Wizards",
+      "selection"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Who scored England's consolation against the Wembley Wizards in 1928?",
+    "options": [
+      "Bob Kelly",
+      "Joe Hulme",
+      "Billy Smith",
+      "Dixie Dean"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wembley Wizards",
+      "Bob Kelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Who was Scotland's goalkeeper in the Wembley Wizards game?",
+    "options": [
+      "John Thomson",
+      "Jock Crawford",
+      "Jack Harkness",
+      "Willie Harper"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "Jack Harkness"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Which English goalkeeper conceded five to the Wembley Wizards?",
+    "options": [
+      "Frank Swift",
+      "Ted Hufton",
+      "Harry Hibbs",
+      "Jimmy Seed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley Wizards",
+      "Ted Hufton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Before the 1928 Wembley game, Scotland had drawn 2–2 with Wales in which town?",
+    "options": [
+      "Rhyl",
+      "Cardiff",
+      "Swansea",
+      "Wrexham"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wembley Wizards",
+      "Wales",
+      "Wrexham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "How many special trains took Scotland fans from Glasgow to London for the 1928 Wembley game?",
+    "options": [
+      "25",
+      "3",
+      "50",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wembley Wizards",
+      "Tartan Army",
+      "trains"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "The British Home Championship was played between Scotland and which other teams?",
+    "options": [
+      "England, Wales and Ireland",
+      "England, Wales and France",
+      "England only",
+      "England, Ireland and the Netherlands"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "British Home Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "The British Home Championship is the world's oldest what?",
+    "options": [
+      "International football tournament",
+      "Women's tournament",
+      "Youth tournament",
+      "Club competition"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "British Home Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "In which season was the last British Home Championship played?",
+    "options": [
+      "1977–78",
+      "1972–73",
+      "1983–84",
+      "1988–89"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "British Home Championship",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which team won the final British Home Championship and kept the trophy?",
+    "options": [
+      "Wales",
+      "Northern Ireland",
+      "England",
+      "Scotland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "British Home Championship",
+      "Northern Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In 1935 a British Home Championship trophy was created to honour whose silver jubilee?",
+    "options": [
+      "Queen Victoria",
+      "King George V",
+      "King Edward VII",
+      "King George VI"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "British Home Championship",
+      "Jubilee Trophy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which team first won the Jubilee Trophy, in 1935–36?",
+    "options": [
+      "Scotland",
+      "England",
+      "Ireland",
+      "Wales"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "British Home Championship",
+      "Jubilee Trophy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In 1956 the British Home Championship was unusual because what happened?",
+    "options": [
+      "Scotland won every game",
+      "No games were played",
+      "It was abandoned",
+      "All four teams finished level and shared it"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "British Home Championship",
+      "1956"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which British Home Championship was abandoned because of the Troubles in Northern Ireland?",
+    "options": [
+      "1980–81",
+      "1972–73",
+      "1983–84",
+      "1969–70"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "British Home Championship",
+      "1981"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which short-lived tournament between Scotland, Wales, Northern Ireland and the Republic was played in 2011?",
+    "options": [
+      "The Home Nations Cup",
+      "The Four Nations Trophy",
+      "The Celtic Cup",
+      "The Nations Cup"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nations Cup",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "From which season was goal difference used in the British Home Championship?",
+    "options": [
+      "1966–67",
+      "1978–79",
+      "1950–51",
+      "1983–84"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "British Home Championship",
+      "goal difference"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which two World Cups used the British Home Championship as a qualifying group?",
+    "options": [
+      "1958 and 1962",
+      "1950 and 1954",
+      "1966 and 1970",
+      "1934 and 1938"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "British Home Championship",
+      "World Cup qualifying"
+    ],
+    "source": "manual"
+  }
+]

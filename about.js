@@ -1,4 +1,4 @@
-// The About page's "Our quizzes" carousel: each game's front page on a 3D stage, moving both ways with the arrows,
+// The quiz carousel on the front page and the About page: each game's front page on a 3D stage, moving both ways with the arrows,
 // a swipe or drag, the ← → keys and the dots. The cards are written by tools/build.js (one per hosted edition).
 (function () {
   const root = document.querySelector('.stage');

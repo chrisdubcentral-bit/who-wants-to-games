@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Access pass emblem">
+  <circle cx="32" cy="32" r="30" fill="#0d1620" stroke="#8cc4ec" stroke-width="2.5"/>
+  <rect x="19" y="14" width="26" height="36" rx="4" fill="#8cc4ec"/>
+  <rect x="19" y="22" width="26" height="12" fill="#0d1620"/>
+  <text x="32" y="31.5" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="9" letter-spacing="1" text-anchor="middle" fill="#f6efdc">AAA</text>
+  <rect x="24" y="39" width="16" height="2.4" rx="1.2" fill="#0d1620" fill-opacity=".55"/>
+  <rect x="26.5" y="44" width="11" height="2.4" rx="1.2" fill="#0d1620" fill-opacity=".4"/>
+  <circle cx="32" cy="17.5" r="1.6" fill="#0d1620"/>
+</svg>

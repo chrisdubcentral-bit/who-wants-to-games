@@ -1,0 +1,489 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Which song opens (What's the Story) Morning Glory?",
+    "options": [
+      "Wonderwall",
+      "Roll with It",
+      "Some Might Say",
+      "Hello"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "Hello"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Which song closes (What's the Story) Morning Glory?",
+    "options": [
+      "Morning Glory",
+      "Champagne Supernova",
+      "Wonderwall",
+      "Cast No Shadow"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "Champagne Supernova"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "singles",
+    "difficulty": 1,
+    "question": "Who sings lead vocals on \"Don't Look Back in Anger\"?",
+    "options": [
+      "Bonehead",
+      "Noel Gallagher",
+      "Paul Weller",
+      "Liam Gallagher"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Look Back in Anger",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "\"Don't Look Back in Anger\" was Oasis's second UK number one, after which single?",
+    "options": [
+      "Roll with It",
+      "Some Might Say",
+      "Live Forever",
+      "Wonderwall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Look Back in Anger",
+      "Some Might Say"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "What was the first single released from (What's the Story) Morning Glory?",
+    "options": [
+      "Roll with It",
+      "Don't Look Back in Anger",
+      "Some Might Say",
+      "Wonderwall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Some Might Say",
+      "Morning Glory"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "\"Cast No Shadow\" is dedicated to which singer, a close friend of Noel's?",
+    "options": [
+      "Damon Albarn",
+      "Ian Brown",
+      "Richard Ashcroft",
+      "Paul Weller"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cast No Shadow",
+      "Richard Ashcroft",
+      "The Verve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Richard Ashcroft, to whom \"Cast No Shadow\" is dedicated, fronted which band?",
+    "options": [
+      "Ocean Colour Scene",
+      "Cast",
+      "The Charlatans",
+      "The Verve"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cast No Shadow",
+      "Richard Ashcroft",
+      "The Verve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which Morning Glory track, never a single, was named the 21st century's most played album track on UK radio?",
+    "options": [
+      "Cast No Shadow",
+      "Hey Now!",
+      "She's Electric",
+      "Hello"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "She's Electric",
+      "radio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What is the fifth track on (What's the Story) Morning Glory?",
+    "options": [
+      "Hello",
+      "She's Electric",
+      "Hey Now!",
+      "Cast No Shadow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hey Now!",
+      "Morning Glory"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Noel said \"Hello\" was written towards the end of the sessions for which album?",
+    "options": [
+      "The Masterplan",
+      "Be Here Now",
+      "(What's the Story) Morning Glory?",
+      "Definitely Maybe"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hello",
+      "Definitely Maybe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Where did \"Morning Glory\" peak on the Canadian chart?",
+    "options": [
+      "4",
+      "1",
+      "24",
+      "14"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morning Glory",
+      "Canada",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Where did \"Morning Glory\" peak in the US?",
+    "options": [
+      "4",
+      "24",
+      "11",
+      "58"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "USA",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "in-the-studio",
+    "difficulty": 4,
+    "question": "In how many working days did Noel say Morning Glory was recorded?",
+    "options": [
+      "30",
+      "12",
+      "5",
+      "60"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "recording",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "in-the-studio",
+    "difficulty": 5,
+    "question": "Noel said Morning Glory was recorded at a rate of how many tracks a day?",
+    "options": [
+      "Half of one",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "recording"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which instrument features on \"Wonderwall\", per the Seat Unique track guide?",
+    "options": [
+      "Cello",
+      "Saxophone",
+      "Trumpet",
+      "Harmonica"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wonderwall",
+      "cello"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Noel has described \"Wonderwall\" as a song about what?",
+    "options": [
+      "An imaginary friend",
+      "Liam",
+      "His mother",
+      "Manchester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wonderwall",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Noel told Select that \"Hey Now!\" is about what?",
+    "options": [
+      "Falling in love",
+      "Leaving Manchester",
+      "Being in a band",
+      "Football"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hey Now!",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "According to Noel, which Oasis song \"defines what Oasis is\"?",
+    "options": [
+      "Live Forever",
+      "Wonderwall",
+      "Rock 'n' Roll Star",
+      "Some Might Say"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Some Might Say",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Besides the UK, \"Some Might Say\" made the top 10 in Ireland, Iceland, Finland and which country?",
+    "options": [
+      "Norway",
+      "Sweden",
+      "France",
+      "Germany"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Some Might Say",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "On what date was (What's the Story) Morning Glory? released?",
+    "options": [
+      "30 October 1995",
+      "2 October 1995",
+      "14 August 1995",
+      "29 August 1995"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "britpop",
+    "difficulty": 1,
+    "question": "Oasis, Blur, Pulp and which other band led Britpop in 1994, per Seat Unique?",
+    "options": [
+      "Radiohead",
+      "Coldplay",
+      "Travis",
+      "Suede"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Britpop",
+      "Suede"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "after-oasis",
+    "difficulty": 2,
+    "question": "In which year did Noel launch Noel Gallagher's High Flying Birds?",
+    "options": [
+      "2010",
+      "2009",
+      "2012",
+      "2014"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "High Flying Birds",
+      "Noel Gallagher",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "Which album's 30th anniversary did the August 2024 reunion announcement mark?",
+    "options": [
+      "Definitely Maybe",
+      "Be Here Now",
+      "(What's the Story) Morning Glory?",
+      "The Masterplan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "reunion 2024",
+      "Definitely Maybe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "early-years",
+    "difficulty": 2,
+    "question": "Which three bands does Seat Unique name as Oasis's early influences?",
+    "options": [
+      "Nirvana, Pearl Jam and Soundgarden",
+      "The Beatles, The Stone Roses and The Jam",
+      "The Kinks, The Who and The Small Faces",
+      "Blur, Pulp and Suede"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "influences",
+      "The Jam",
+      "The Stone Roses"
+    ],
+    "source": "manual"
+  }
+]

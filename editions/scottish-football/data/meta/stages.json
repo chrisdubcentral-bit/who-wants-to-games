@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    { "order": 1, "key": "round-1",       "label": "First Round",   "short": "R1", "difficulty": [1, 1] },
+    { "order": 2, "key": "round-2",       "label": "Second Round",  "short": "R2", "difficulty": [1, 2] },
+    { "order": 3, "key": "round-3",       "label": "Third Round",   "short": "R3", "difficulty": [2, 2] },
+    { "order": 4, "key": "round-4",       "label": "Fourth Round",  "short": "R4", "difficulty": [2, 3] },
+    { "order": 5, "key": "round-5",       "label": "Fifth Round",   "short": "R5", "difficulty": [3, 3] },
+    { "order": 6, "key": "quarter-final", "label": "Quarter-Final", "short": "QF", "difficulty": [3, 4] },
+    { "order": 7, "key": "semi-final",    "label": "Semi-Final",    "short": "SF", "difficulty": [4, 5] },
+    { "order": 8, "key": "final",         "label": "Hampden Final", "short": "F",  "difficulty": [5, 5] }
+  ]
+}

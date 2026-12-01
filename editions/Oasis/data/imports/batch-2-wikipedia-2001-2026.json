@@ -1,0 +1,2201 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Which Oasis album was released in July 2002?",
+    "options": [
+      "Dig Out Your Soul",
+      "Don't Believe the Truth",
+      "Heathen Chemistry",
+      "Standing on the Shoulder of Giants"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Who wrote \"Songbird\", the first Oasis single not written by Noel?",
+    "options": [
+      "Gem Archer",
+      "Liam Gallagher",
+      "Andy Bell",
+      "Alan White"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Songbird",
+      "Liam Gallagher",
+      "Heathen Chemistry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "in-the-studio",
+    "difficulty": 4,
+    "question": "Which former Smiths guitarist played on a couple of Heathen Chemistry songs?",
+    "options": [
+      "Bernard Butler",
+      "Johnny Marr",
+      "John Squire",
+      "Graham Coxon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Johnny Marr",
+      "Heathen Chemistry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "in-the-studio",
+    "difficulty": 4,
+    "question": "Which band member was the only one not to write songs for Heathen Chemistry?",
+    "options": [
+      "Alan White",
+      "Andy Bell",
+      "Gem Archer",
+      "Liam Gallagher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alan White",
+      "Heathen Chemistry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "live",
+    "difficulty": 5,
+    "question": "Which band, along with Spacehog, joined Oasis on the 2001 Tour of Brotherly Love?",
+    "options": [
+      "The Black Crowes",
+      "Pearl Jam",
+      "The Verve",
+      "Kasabian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tour of Brotherly Love",
+      "The Black Crowes",
+      "2001"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 5,
+    "question": "Which star did Oasis support at a show in Paris in 2001?",
+    "options": [
+      "David Bowie",
+      "Bob Dylan",
+      "Paul McCartney",
+      "Neil Young"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Young",
+      "Paris",
+      "2001"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "In which US city were Noel, Andy Bell and Jay Darlington in a car crash in 2002?",
+    "options": [
+      "Cleveland",
+      "Indianapolis",
+      "Phoenix",
+      "Detroit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Indianapolis",
+      "car accident",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "In which city were Liam and Alan White arrested after a nightclub brawl in 2002?",
+    "options": [
+      "Munich",
+      "Hamburg",
+      "Vienna",
+      "Berlin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich",
+      "Liam Gallagher",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "Roughly how much was Liam fined over the 2002 Munich nightclub brawl?",
+    "options": [
+      "£100,000",
+      "£400,000",
+      "£4,000",
+      "£40,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich",
+      "Liam Gallagher",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "What injury did Liam suffer in the 2002 Munich nightclub brawl?",
+    "options": [
+      "He broke his wrist",
+      "He broke his nose",
+      "He lost two front teeth",
+      "He broke three ribs"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich",
+      "Liam Gallagher",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Who replaced Alan White on drums in 2004?",
+    "options": [
+      "Joey Waronker",
+      "Tony McCarroll",
+      "Zak Starkey",
+      "Chris Sharrock"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Zak Starkey",
+      "Alan White",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "Oasis drummer Zak Starkey is the son of which Beatle?",
+    "options": [
+      "George Harrison",
+      "Paul McCartney",
+      "John Lennon",
+      "Ringo Starr"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Zak Starkey",
+      "Ringo Starr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "band-members",
+    "difficulty": 3,
+    "question": "Zak Starkey was also the drummer in which band?",
+    "options": [
+      "The Kinks",
+      "The Who",
+      "Blur",
+      "The Rolling Stones"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Zak Starkey",
+      "The Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "On what date was Alan White fired from Oasis?",
+    "options": [
+      "28 August 2004",
+      "1 May 2003",
+      "21 December 2003",
+      "16 January 2003"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alan White",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "in-the-studio",
+    "difficulty": 5,
+    "question": "Which producers did Oasis start their sixth album with at Sawmills Studios in 2004?",
+    "options": [
+      "Death in Vegas",
+      "Massive Attack",
+      "The Chemical Brothers",
+      "UNKLE"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Death in Vegas",
+      "Sawmills Studios",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "in-the-studio",
+    "difficulty": 5,
+    "question": "In which county is Sawmills Studios, where Oasis recorded in 2004?",
+    "options": [
+      "Surrey",
+      "Devon",
+      "Kent",
+      "Cornwall"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sawmills Studios",
+      "Cornwall",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 5,
+    "question": "Where did Zak Starkey first play publicly with Oasis?",
+    "options": [
+      "Wembley Arena",
+      "Glastonbury",
+      "Poole Lighthouse",
+      "Brixton Academy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Zak Starkey",
+      "Poole Lighthouse",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "live",
+    "difficulty": 3,
+    "question": "Which festival did Oasis headline in 2004, in a set NME called a \"disaster\"?",
+    "options": [
+      "Glastonbury",
+      "Reading",
+      "V Festival",
+      "T in the Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Glastonbury",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "live",
+    "difficulty": 5,
+    "question": "Which new Liam song did Oasis play at Glastonbury in 2004?",
+    "options": [
+      "The Meaning of Soul",
+      "Born on a Different Cloud",
+      "Songbird",
+      "Little James"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Meaning of Soul",
+      "Glastonbury",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "in-the-studio",
+    "difficulty": 3,
+    "question": "Who took over from Noel as lead producer for Don't Believe the Truth?",
+    "options": [
+      "Dave Sardy",
+      "Mark Stent",
+      "Johnny Marr",
+      "Owen Morris"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dave Sardy",
+      "Don't Believe the Truth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "in-the-studio",
+    "difficulty": 4,
+    "question": "At which Los Angeles studio was Don't Believe the Truth recorded?",
+    "options": [
+      "Capitol Studios",
+      "Sound City",
+      "Sunset Sound",
+      "Henson Studios"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Capitol Studios",
+      "Don't Believe the Truth",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Which Oasis album came out in May 2005?",
+    "options": [
+      "Heathen Chemistry",
+      "Stop the Clocks",
+      "Dig Out Your Soul",
+      "Don't Believe the Truth"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Don't Believe the Truth",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "\"Lyla\" and which other song were UK number ones from Don't Believe the Truth?",
+    "options": [
+      "The Importance of Being Idle",
+      "Stop Crying Your Heart Out",
+      "Let There Be Love",
+      "Songbird"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lyla",
+      "The Importance of Being Idle",
+      "Don't Believe the Truth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which single from Don't Believe the Truth entered the UK chart at number 2?",
+    "options": [
+      "The Importance of Being Idle",
+      "Let There Be Love",
+      "Little by Little",
+      "Lyla"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Let There Be Love",
+      "Don't Believe the Truth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which London venue did Oasis's 2005-06 world tour begin?",
+    "options": [
+      "Hammersmith Apollo",
+      "London Astoria",
+      "Brixton Academy",
+      "Wembley Arena"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "London Astoria",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "In which city did Oasis's 2005-06 world tour end?",
+    "options": [
+      "Mexico City",
+      "Tokyo",
+      "Los Angeles",
+      "Buenos Aires"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mexico City",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "live",
+    "difficulty": 5,
+    "question": "How many shows did Oasis headline on the 2005-06 world tour?",
+    "options": [
+      "152",
+      "113",
+      "26",
+      "68"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Believe the Truth Tour",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 5,
+    "question": "About how many people saw Oasis on the 2005-06 world tour?",
+    "options": [
+      "5.5 million",
+      "800,000",
+      "1.2 million",
+      "3.2 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Don't Believe the Truth Tour",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "live",
+    "difficulty": 3,
+    "question": "Which New York arena did Oasis sell out on their 2005-06 tour?",
+    "options": [
+      "Yankee Stadium",
+      "Barclays Center",
+      "Shea Stadium",
+      "Madison Square Garden"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Madison Square Garden",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Who directed the 2007 Oasis rockumentary Lord Don't Slow Me Down?",
+    "options": [
+      "Steven Knight",
+      "Baillie Walsh",
+      "Dylan Southern",
+      "Mat Whitecross"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "Baillie Walsh",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was the 2006 double compilation of Oasis's \"definitive\" songs called?",
+    "options": [
+      "Time Flies... 1994-2009",
+      "The Masterplan",
+      "Familiar to Millions",
+      "Stop the Clocks"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stop the Clocks",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Brit Award did Oasis receive in February 2007?",
+    "options": [
+      "Best British Album",
+      "Outstanding Contribution to Music",
+      "Best Live Act",
+      "Best British Single"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brit Awards",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which song was Oasis's first digital-only release, in 2007?",
+    "options": [
+      "Lord Don't Slow Me Down",
+      "The Shock of the Lightning",
+      "Lyla",
+      "Falling Down"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lord Don't Slow Me Down",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which Oasis album came first in a 2008 Q and HMV poll of great British albums?",
+    "options": [
+      "Don't Believe the Truth",
+      "Be Here Now",
+      "(What's the Story) Morning Glory?",
+      "Definitely Maybe"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe",
+      "Q",
+      "HMV",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "What was Oasis's seventh and last studio album?",
+    "options": [
+      "Heathen Chemistry",
+      "Dig Out Your Soul",
+      "Be Here Now",
+      "Don't Believe the Truth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dig Out Your Soul",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "In which year was Dig Out Your Soul released?",
+    "options": [
+      "2008",
+      "2009",
+      "2005",
+      "2006"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dig Out Your Soul",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What was the lead single from Dig Out Your Soul?",
+    "options": [
+      "Lyla",
+      "Falling Down",
+      "The Shock of the Lightning",
+      "I'm Outta Time"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Shock of the Lightning",
+      "Dig Out Your Soul"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "in-the-studio",
+    "difficulty": 5,
+    "question": "Why did recording of Dig Out Your Soul pause for two months in 2007?",
+    "options": [
+      "A tour of Japan",
+      "The birth of Noel's son",
+      "A flooded studio",
+      "Liam's wedding"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dig Out Your Soul",
+      "Noel Gallagher",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "Which drummer replaced Zak Starkey on tour in 2008?",
+    "options": [
+      "Joey Waronker",
+      "Alan White",
+      "Steve White",
+      "Chris Sharrock"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chris Sharrock",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "band-members",
+    "difficulty": 5,
+    "question": "Chris Sharrock had played in the Icicle Works and which other band?",
+    "options": [
+      "Cast",
+      "Ride",
+      "The Verve",
+      "The La's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chris Sharrock",
+      "The La's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "live",
+    "difficulty": 5,
+    "question": "Which band supported Oasis with Kasabian and Twisted Wheel on the Dig Out Your Soul tour?",
+    "options": [
+      "The Enemy",
+      "Bloc Party",
+      "The Coral",
+      "The Libertines"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Enemy",
+      "Dig Out Your Soul Tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "in-the-studio",
+    "difficulty": 5,
+    "question": "In which year did Oasis re-sign with Sony BMG for a three-album deal?",
+    "options": [
+      "2005",
+      "2002",
+      "2010",
+      "2008"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sony BMG",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "In which city was Noel attacked on stage by a fan in September 2008?",
+    "options": [
+      "Montreal",
+      "New York",
+      "Toronto",
+      "Chicago"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Toronto",
+      "Noel Gallagher",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "What injury did Noel suffer when a fan attacked him on stage in 2008?",
+    "options": [
+      "A broken arm",
+      "Concussion",
+      "A broken nose",
+      "Three broken ribs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Toronto",
+      "Noel Gallagher",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was Noel's blog, Best Blog at the 2009 NME Awards, called?",
+    "options": [
+      "Tales from the Middle of Nowhere",
+      "Mad for It",
+      "The Chief's Diary",
+      "Notes from the Road"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "NME Awards",
+      "Noel Gallagher",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "live",
+    "difficulty": 3,
+    "question": "In which Manchester park did Oasis play three gigs in June 2009?",
+    "options": [
+      "Platt Fields",
+      "Wythenshawe Park",
+      "Heaton Park",
+      "Philips Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heaton Park",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "What forced Oasis off stage twice at their first Heaton Park gig in 2009?",
+    "options": [
+      "Torrential rain",
+      "A crowd surge",
+      "Generator failure",
+      "Liam losing his voice"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heaton Park",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Where did Oasis play their last completed show before the 2009 split?",
+    "options": [
+      "Heaton Park",
+      "Wembley Stadium",
+      "Rock en Seine, Paris",
+      "V Festival, Weston Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "V Festival",
+      "Weston Park",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "In 2009, Oasis's show in which town was cancelled because Liam had laryngitis?",
+    "options": [
+      "Chelmsford",
+      "Colchester",
+      "Brighton",
+      "Ipswich"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Chelmsford",
+      "laryngitis",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "In 2011, Noel claimed the Chelmsford gig was really cancelled because Liam had what?",
+    "options": [
+      "A hangover",
+      "Flu",
+      "A football injury",
+      "Jet lag"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Chelmsford",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "fallouts",
+    "difficulty": 2,
+    "question": "Near which city did Oasis split in August 2009?",
+    "options": [
+      "Paris",
+      "London",
+      "Manchester",
+      "Berlin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paris",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "fallouts",
+    "difficulty": 3,
+    "question": "At which festival did Noel quit Oasis in 2009?",
+    "options": [
+      "Main Square",
+      "Rock Werchter",
+      "Les Eurockéennes",
+      "Rock en Seine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rock en Seine",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "Which band's singer told the Rock en Seine crowd that Oasis would not perform?",
+    "options": [
+      "The Enemy",
+      "Bloc Party",
+      "Kasabian",
+      "Arctic Monkeys"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bloc Party",
+      "Kele Okereke",
+      "Rock en Seine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "fallouts",
+    "difficulty": 1,
+    "question": "Which member quit Oasis in 2009, ending the band?",
+    "options": [
+      "Noel Gallagher",
+      "Gem Archer",
+      "Liam Gallagher",
+      "Andy Bell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Noel Gallagher",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "fallouts",
+    "difficulty": 2,
+    "question": "In which year did Noel quit Oasis?",
+    "options": [
+      "2010",
+      "2007",
+      "2009",
+      "2005"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noel Gallagher",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "after-oasis",
+    "difficulty": 1,
+    "question": "What was the band Liam formed with the rest of Oasis after the 2009 split?",
+    "options": [
+      "Beady Eye",
+      "Ride",
+      "High Flying Birds",
+      "The Rain"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Beady Eye",
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "after-oasis",
+    "difficulty": 1,
+    "question": "What is the name of Noel's post-Oasis band?",
+    "options": [
+      "Noel and the Supernovas",
+      "Noel Gallagher's High Flying Birds",
+      "Beady Eye",
+      "The Chief's Men"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "High Flying Birds",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "In which year did Beady Eye split?",
+    "options": [
+      "2011",
+      "2016",
+      "2014",
+      "2019"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Beady Eye",
+      "2014"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "How many studio albums did Beady Eye release?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Beady Eye"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 4,
+    "question": "Which band did Andy Bell rejoin after Oasis split?",
+    "options": [
+      "The Verve",
+      "Hurricane #1",
+      "Ride",
+      "Heavy Stereo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Bell",
+      "Ride"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Oasis album won Best British Album of the Last 30 Years at the 2010 Brits?",
+    "options": [
+      "Don't Believe the Truth",
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?",
+      "Be Here Now"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brit Awards",
+      "Morning Glory",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "What did Liam throw into the crowd after collecting a Brit Award in 2010?",
+    "options": [
+      "His sunglasses",
+      "His parka",
+      "His microphone and the award",
+      "His tambourine"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brit Awards",
+      "Liam Gallagher",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What was the 2010 Oasis singles compilation called?",
+    "options": [
+      "The Masterplan",
+      "Stop the Clocks",
+      "Familiar to Millions",
+      "Time Flies... 1994-2009"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Time Flies",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "after-oasis",
+    "difficulty": 3,
+    "question": "What was the 2016 documentary about Oasis's early years called?",
+    "options": [
+      "...There and Then",
+      "Oasis: Don't Look Back in Anger",
+      "Oasis: Supersonic",
+      "Lord Don't Slow Me Down"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supersonic",
+      "documentary",
+      "2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which rediscovered Oasis song was released during the COVID-19 pandemic in 2020?",
+    "options": [
+      "Half the World Away",
+      "Don't Stop...",
+      "Let's All Make Believe",
+      "Lord Don't Slow Me Down"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Stop",
+      "2020"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Where did \"Don't Stop...\" reach on the UK Singles Chart in 2020?",
+    "options": [
+      "31",
+      "80",
+      "8",
+      "52"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Stop",
+      "2020",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "reunion",
+    "difficulty": 1,
+    "question": "In which year did Oasis announce they were reforming?",
+    "options": [
+      "2023",
+      "2024",
+      "2025",
+      "2022"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "reunion 2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "On what date did Oasis announce their reunion?",
+    "options": [
+      "1 January 2024",
+      "14 August 2024",
+      "27 August 2024",
+      "4 July 2024"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "reunion 2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "What did Liam reserve for Noel at every gig of his 2024 tour?",
+    "options": [
+      "A seat",
+      "A dressing room",
+      "A microphone",
+      "A guitar"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liam Gallagher",
+      "reunion 2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "\"The guns have fallen silent. The stars have aligned.\" What did this announce in 2024?",
+    "options": [
+      "A Knebworth film",
+      "Liam's solo tour",
+      "A Beady Eye reunion",
+      "The Oasis reunion"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "reunion 2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "Which Oasis album got a 30th anniversary edition in August 2024?",
+    "options": [
+      "Be Here Now",
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?",
+      "Heathen Chemistry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "30th anniversary",
+      "2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Where did \"Live Forever\" reach on the UK singles chart in 2024?",
+    "options": [
+      "1",
+      "8",
+      "10",
+      "31"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Live Forever",
+      "2024",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "Where did Heathen Chemistry chart in the UK in September 2024?",
+    "options": [
+      "42",
+      "3",
+      "97",
+      "41"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry",
+      "2024",
+      "charts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which sportswear brand launched an \"Original Forever\" range with Oasis in 2025?",
+    "options": [
+      "Puma",
+      "Umbro",
+      "Nike",
+      "Adidas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Adidas",
+      "Original Forever",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "reunion",
+    "difficulty": 1,
+    "question": "What was Oasis's 2025 reunion tour called?",
+    "options": [
+      "Supersonic 2025",
+      "Definitely Maybe Tour",
+      "Oasis Forever",
+      "Oasis Live '25"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "Which stadium hosted Oasis's first reunion gig on 4 July 2025?",
+    "options": [
+      "Etihad Stadium",
+      "Wembley Stadium",
+      "Principality Stadium, Cardiff",
+      "Croke Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Principality Stadium",
+      "Cardiff",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "How many years had passed since Oasis's last show when they played Cardiff in 2025?",
+    "options": [
+      "12",
+      "10",
+      "16",
+      "20"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Principality Stadium",
+      "Cardiff",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which three former members rejoined the Gallaghers for the 2025 tour?",
+    "options": [
+      "Gem Archer, Andy Bell and Zak Starkey",
+      "Bonehead, Gem Archer and Andy Bell",
+      "Bonehead, Guigsy and Alan White",
+      "Guigsy, Alan White and Tony McCarroll"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Bonehead",
+      "Gem Archer",
+      "Andy Bell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Who played drums for Oasis on the 2025 reunion tour?",
+    "options": [
+      "Zak Starkey",
+      "Chris Sharrock",
+      "Joey Waronker",
+      "Alan White"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Joey Waronker",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "Who played keyboards on Oasis's 2025 reunion tour?",
+    "options": [
+      "Steve Hamilton",
+      "Christian Madden",
+      "Mike Moore",
+      "Jay Darlington"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christian Madden",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "Which instrument did Steve Hamilton play on Oasis's 2025 tour?",
+    "options": [
+      "Keyboards",
+      "Saxophone",
+      "Trombone",
+      "Trumpet"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steve Hamilton",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Why did Bonehead miss the Asian and Australian dates of the 2025 tour?",
+    "options": [
+      "A family wedding",
+      "A row with Noel",
+      "Prostate cancer treatment",
+      "A broken wrist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paul Arthurs",
+      "Bonehead",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Who stood in for Bonehead on the Asian and Australian legs of the 2025 tour?",
+    "options": [
+      "Mike Moore",
+      "Jay Darlington",
+      "Scott McLeod",
+      "David Potts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mike Moore",
+      "Bonehead",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "In which city did Oasis's 2025 reunion tour end?",
+    "options": [
+      "Tokyo",
+      "Sydney",
+      "São Paulo",
+      "Buenos Aires"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "São Paulo",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "At which stadium did Oasis's 2025 reunion tour end?",
+    "options": [
+      "Estádio da Luz",
+      "Maracanã",
+      "Estádio do Morumbi",
+      "La Bombonera"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Estádio do Morumbi",
+      "São Paulo",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Who supported Oasis on the final leg of the 2025 tour?",
+    "options": [
+      "Richard Ashcroft",
+      "Kasabian",
+      "Bloc Party",
+      "Paul Weller"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Richard Ashcroft",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "Oasis paid tribute on their 2025 tour to which late Stone Roses bassist?",
+    "options": [
+      "Paul Ryder",
+      "Gary \"Mani\" Mounfield",
+      "Peter Hook",
+      "Andy Rourke"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mani",
+      "Gary Mounfield",
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "What did Big Brother Recordings release on 22 August 2025?",
+    "options": [
+      "A Stop the Clocks reissue",
+      "Complete Studio Album Collection box set",
+      "A Time Flies reissue",
+      "A Knebworth 1996 live album"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Complete Studio Album Collection",
+      "Big Brother Recordings",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which year were Oasis inducted into the Rock and Roll Hall of Fame?",
+    "options": [
+      "2023",
+      "2024",
+      "2026",
+      "2025"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rock and Roll Hall of Fame",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which city was Oasis's 2026 Rock and Roll Hall of Fame induction held?",
+    "options": [
+      "Los Angeles",
+      "New York",
+      "Cleveland",
+      "Nashville"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rock and Roll Hall of Fame",
+      "Los Angeles",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "What is the 2026 documentary about Oasis's reunion tour called?",
+    "options": [
+      "Oasis: Don't Look Back in Anger",
+      "Lord Don't Slow Me Down",
+      "Oasis: Supersonic",
+      "Oasis: Live Forever"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Don't Look Back in Anger",
+      "documentary",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "reunion",
+    "difficulty": 5,
+    "question": "Who wrote the 2026 documentary Oasis: Don't Look Back in Anger?",
+    "options": [
+      "Steven Knight",
+      "Danny Boyle",
+      "Shane Meadows",
+      "Baillie Walsh"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steven Knight",
+      "Don't Look Back in Anger",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "How many dates were announced for the Oasis Live '27 tour?",
+    "options": [
+      "38",
+      "50",
+      "113",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '27",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "britpop",
+    "difficulty": 2,
+    "question": "Oasis are seen as spearheads of which 1990s British music movement?",
+    "options": [
+      "Britpop",
+      "Shoegaze",
+      "Madchester",
+      "Grunge"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Britpop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "britpop",
+    "difficulty": 2,
+    "question": "Which band were Oasis most heavily influenced by?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Kinks",
+      "The Who"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Beatles",
+      "influences"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 4,
+    "question": "Promo copies of Morning Glory were withdrawn over a song like whose \"Uptight\"?",
+    "options": [
+      "Stevie Wonder",
+      "Otis Redding",
+      "Smokey Robinson",
+      "Marvin Gaye"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Step Out",
+      "Stevie Wonder",
+      "plagiarism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "Which Oasis song was said to resemble Stevie Wonder's \"Uptight (Everything's Alright)\"?",
+    "options": [
+      "Acquiesce",
+      "Round Are Way",
+      "Headshrinker",
+      "Step Out"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Step Out",
+      "Stevie Wonder",
+      "plagiarism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "fallouts",
+    "difficulty": 5,
+    "question": "Noel was later credited as a co-writer of which Girls Aloud song?",
+    "options": [
+      "Love Machine",
+      "Sound of the Underground",
+      "Life Got Cold",
+      "The Promise"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Girls Aloud",
+      "Life Got Cold",
+      "Wonderwall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "people",
+    "difficulty": 4,
+    "question": "Which Telegraph critic called Oasis \"the greatest rock band of the modern age\" in 2025?",
+    "options": [
+      "Neil McCormick",
+      "Alexis Petridis",
+      "Neil Strauss",
+      "Dorian Lynskey"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil McCormick",
+      "Daily Telegraph",
+      "legacy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "britpop",
+    "difficulty": 5,
+    "question": "In which MTV show did the Gallagher brothers' feud appear in 1998?",
+    "options": [
+      "Celebrity Deathmatch",
+      "The Real World",
+      "Daria",
+      "Beavis and Butt-Head"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celebrity Deathmatch",
+      "MTV",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "after-oasis",
+    "difficulty": 5,
+    "question": "What was AISIS, released in 2023?",
+    "options": [
+      "An album with AI deepfake vocals of Liam",
+      "A Liam Gallagher perfume",
+      "A stage musical about Oasis",
+      "An official Oasis B-sides album"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "AISIS",
+      "AI",
+      "2023"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "band-members",
+    "difficulty": 2,
+    "question": "Which instrument does Andy Bell play in Oasis?",
+    "options": [
+      "Lead guitar",
+      "Bass",
+      "Keyboards",
+      "Drums"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Bell",
+      "bass"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "band-members",
+    "difficulty": 4,
+    "question": "What is Gem Archer's real first name?",
+    "options": [
+      "Graham",
+      "Gerald",
+      "Colin",
+      "Gary"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gem Archer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "band-members",
+    "difficulty": 5,
+    "question": "Which instrument is Gem Archer credited with playing in Oasis only from 2005 to 2008?",
+    "options": [
+      "Saxophone",
+      "Drums",
+      "Trumpet",
+      "Harmonica"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gem Archer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "band-members",
+    "difficulty": 5,
+    "question": "Before Oasis, Andy Bell played in Ride and which other band?",
+    "options": [
+      "Heavy Stereo",
+      "The Ya Ya's",
+      "Starclub",
+      "Hurricane #1"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Andy Bell",
+      "Hurricane #1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many Brit Awards have Oasis won?",
+    "options": [
+      "Seven",
+      "Three",
+      "Ten",
+      "Twelve"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Brit Awards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many Grammy nominations have Oasis received?",
+    "options": [
+      "Seven",
+      "None",
+      "Twelve",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Grammy Awards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "knebworth",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many of their four MTV Europe Music Award nominations did Oasis win?",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "MTV Europe Music Awards"
+    ],
+    "source": "manual"
+  }
+]

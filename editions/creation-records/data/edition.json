@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "creation-records",
+  "hosted": false,
+  "vars": {
+    "team": "Your band",
+    "prize": "Gold Disc",
+    "prizes": "Gold Discs",
+    "champion": "Creation Legend",
+    "start": "Sign The Deal",
+    "game": "record deal",
+    "games": "record deals",
+    "season": "Release"
+  },
+  "seasons": {
+    "restartStage": "indie-chart"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/gold-disc.svg",
+    "home": "assets/img/seven-inch.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Sign To",
+      "titleAccent": "Creation",
+      "edition": "Creation Records Edition",
+      "tagline": "From The Living Room to a Number One album, 8 stages. One wrong answer and you're dropped."
+    },
+    "how": {
+      "eyebrow": "A&R Briefing",
+      "roadTitle": "The Road to Number One",
+      "road": "Each step of the {game} is one question: {stages}. Get it right and {team} climb a rung higher.",
+      "knockoutTitle": "Dropped",
+      "knockout": "One wrong answer and you're dropped from the label. Reach the top and you're a {champion}, with a {prize} on the wall to prove it.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you carry on into a new release.",
+      "seasonsTitle": "The Next Release",
+      "seasons": "Hit Number One and you can put out a new record, going straight in at {restart}. Keep going to add more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest stage reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the crowd roar when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "Road to Number One",
+      "ladderLabel": "Stage ladder",
+      "bye": "already behind you",
+      "won": "{count} won",
+      "correct": "Correct! {team} climb the chart."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "The Indie Inkie",
+      "special": "Creation Special",
+      "sub": "{won}: done · Next up: {next}",
+      "headline": "McGee's New Signing Are Going Places",
+      "helped": "New Signing Get a Helping Hand",
+      "stages": {
+        "demo-tape": "Demo Tape Lands on McGee's Desk",
+        "seven-inch": "Debut Single Pressed and Shipped",
+        "indie-chart": "Straight in at the Top of the Indies",
+        "music-press": "Front Cover of the Weekly Music Press",
+        "totp": "Band Mime Their Way Through Top of the Pops",
+        "mercury": "Mercury Judges Fall for the Album"
+      }
+    },
+    "results": {
+      "edition": "Creation Records Edition",
+      "champion": "You Hit Number One",
+      "wonOnce": "You Have Won A {prize}",
+      "wonMany": "You Have Won {n} {prizes}",
+      "prizeAlt": "A {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonButton": "NEXT RELEASE",
+      "seasonNote": "Put out another record from {restart} and try to do it again. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "outEyebrow": "Contract Torn Up",
+      "out": "You've Been Dropped",
+      "outIn": "Dropped at {stage}",
+      "leftIn": "Walked out at {stage}",
+      "retired": "Label Folded",
+      "retiredSub": "Signed off at Number One with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Discs",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Sign To Creation (Creation Records Edition)",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Sign To",
+      "cardTitle": "Creation",
+      "cardEdition": "Creation Records Edition",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your Record So Far",
+      "won": "Hit Number One",
+      "outIn": "Dropped at {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Record Deals",
+      "barsLabel": "Number of {games} ending at each stage"
+    },
+    "boot": {
+      "notReadyEyebrow": "In the Studio",
+      "notReady": "Record Not Finished",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Release delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You were at {stage}. If you don't resume, the {game} ends and counts as a wrong answer.",
+      "end": "Tear Up Contract"
+    },
+    "admin": {
+      "eyebrow": "Creation Records Edition · Admin"
+    }
+  }
+}

@@ -14,12 +14,13 @@
   <link rel="stylesheet" href="editions/beatles/about-card.css">
   <link rel="stylesheet" href="editions/celtic/about-card.css">
   <link rel="stylesheet" href="editions/glasgow/about-card.css">
+  <link rel="stylesheet" href="editions/scottish-football/about-card.css">
 <!-- edition-styles:end -->
 </head>
 <body>
   <main>
-    <nav class="top-nav"><a class="btn btn-small" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Home</a></nav>
     <a class="logo-link" href="./"><img class="logo" src="media/brand/logo.svg" alt="Who Wants To Win" width="1000" height="204"></a>
+<!-- carousel:start (tools/build.js puts this carousel on the front page too) -->
     <div class="stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Our quizzes. Use the left and right arrow keys to move between them.">
       <div class="viewport">
         <div class="floor" aria-hidden="true"></div>
@@ -27,6 +28,7 @@
           <div class="card" data-title="Who Wants To Play Shea Stadium · Beatles Edition" data-desc="Take The Beatles from Hamburg to Shea Stadium in this music knowledge quiz."><a class="front beatles" href="editions/beatles/index.html" style="--card: #000000" draggable="false" aria-label="Play Who Wants To Play Shea Stadium · Beatles Edition"><span class="bg"></span><span class="inner"><img class="prize" src="editions/beatles/assets/img/shea-ticket.webp" alt="" draggable="false"><span class="top">Who Wants To Play</span><span class="accent">Shea Stadium</span><span class="edition">Beatles Edition</span><span class="tagline">Take The Beatles from Hamburg to Shea Stadium. Eight venues. One wrong answer and it's over.</span><span class="start">Kick Off Tour</span></span></a></div>
           <div class="card" data-title="Who Wants To Win The European Cup · Celtic Edition" data-desc="Guide Celtic through a European campaign in this football knowledge quiz."><a class="front celtic" href="editions/celtic/index.html" style="--card: #06100B" draggable="false" aria-label="Play Who Wants To Win The European Cup · Celtic Edition"><span class="bg"></span><span class="inner"><img class="prize" src="editions/celtic/assets/img/trophy-placeholder.svg" alt="" draggable="false"><span class="top">Who Wants To Win</span><span class="accent">The European Cup</span><span class="edition">Celtic Edition</span><span class="tagline">Guide Celtic through a European campaign. Eight ties. One wrong answer and you're out.</span><span class="start">Kick Off</span></span></a></div>
           <div class="card" data-title="Who Wants To Play The Barras · Glasgow Edition" data-desc="Take your band from Nice N Sleazys to The Barras in this Glasgow quiz."><a class="front glasgow" href="editions/glasgow/index.html" style="--card: #0a0606" draggable="false" aria-label="Play Who Wants To Play The Barras · Glasgow Edition"><span class="bg"></span><span class="inner"><img class="prize" src="editions/glasgow/assets/img/barras-stamp.png" alt="" draggable="false"><span class="top">Who Wants To Play</span><span class="accent">The Barras</span><span class="edition">Glasgow Quiz</span><span class="tagline">Take your band from Nice N Sleazys to The Barras. Eight Glasgow venues. One wrong answer and it's over.</span><span class="start">Start The Tour</span></span></a></div>
+          <div class="card" data-title="Who Wants To Win The Scottish Cup · Scottish Football Edition" data-desc="153 years of Scottish football in one quiz: eight rounds to the Scottish Cup Final at Hampden."><a class="front scottish-football" href="editions/scottish-football/index.html" style="--card: #08102a" draggable="false" aria-label="Play Who Wants To Win The Scottish Cup · Scottish Football Edition"><span class="bg"></span><span class="inner"><img class="prize" src="editions/scottish-football/assets/img/scottish-cup.svg" alt="" draggable="false"><span class="top">Who Wants To Win</span><span class="accent">The Scottish Cup</span><span class="edition">Scottish Football Edition</span><span class="tagline">Eight rounds to Hampden. One wrong answer and you're out of the Cup.</span><span class="start">Kick Off</span></span></a></div>
 <!-- editions:end -->
       </div>
       <button class="arrow prev" type="button" aria-label="Previous quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -34,6 +36,7 @@
     </div>
     <div class="dots"></div>
     <p class="caption" aria-live="polite"></p>
+<!-- carousel:end -->
 
     <h1 class="about-title">About us</h1>
     <p class="lead">Quick-fire quiz games where one wrong answer and you're out.<br>Pick a quiz, climb the stages and see if you can make the Top 40.</p>
@@ -59,6 +62,8 @@
     <div class="links">
       <a class="btn btn-primary" href="contact.html">Contact us</a>
     </div>
+
+    <nav class="bottom-nav"><a class="btn btn-small" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Home</a></nav>
   </main>
   <script src="about.js"></script>
 </body>

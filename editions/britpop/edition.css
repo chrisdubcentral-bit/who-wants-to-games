@@ -1,0 +1,242 @@
+/* Britpop edition only: the "Wall of colour" extras that colours alone can't do.
+   Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win.
+   The five collage colours (--c-blue, --c-red, --c-mustard, --c-cream, --c-ink) come from theme.css. */
+:root {
+  --collage: url("assets/img/collage.jpg");
+  --black: #141414;
+  --red-ink: #a3161f;   /* a darker red for small lettering on paper */
+  --label: rgba(10, 18, 48, 0.88);
+  --paper:
+    radial-gradient(ellipse at 20% 10%, rgba(255, 255, 255, 0.5), transparent 50%),
+    radial-gradient(ellipse at 90% 90%, rgba(150, 110, 50, 0.25), transparent 60%),
+    var(--c-cream);
+  /* Torn edges: one for big sheets, one for wide, short strips */
+  --torn-sheet: polygon(0% 2%, 6% 0%, 11% 1.5%, 17% .3%, 24% 1.8%, 31% 0%, 38% 1.2%, 45% .2%, 52% 1.9%, 60% .4%, 67% 1.6%, 74% 0%, 81% 1.4%, 88% .3%, 94% 1.7%, 100% .5%,
+    99.4% 10%, 100% 22%, 99% 35%, 100% 50%, 99.2% 64%, 100% 78%, 99.5% 90%,
+    100% 99%, 93% 100%, 86% 98.4%, 79% 99.8%, 71% 98.2%, 63% 100%, 55% 98.6%, 47% 99.7%, 39% 98.1%, 31% 99.9%, 23% 98.5%, 15% 100%, 8% 98.6%, 0% 99.5%,
+    .7% 88%, 0% 75%, .9% 61%, 0% 47%, .6% 33%, 0% 19%, .8% 8%);
+  --torn-strip: polygon(0% 5%, 7% 0%, 15% 5%, 24% 1%, 33% 6%, 43% 0%, 54% 5%, 63% 1%, 73% 6%, 83% 0%, 92% 5%, 100% 1%,
+    99.5% 35%, 100% 65%, 99.6% 96%, 91% 100%, 82% 95%, 72% 99%, 62% 94%, 52% 100%, 42% 95%, 31% 99%, 21% 94%, 11% 100%, 0% 96%,
+    .5% 62%, 0% 30%);
+}
+
+/* ================= The collage, behind every screen ================= */
+/* The engine's spotlight beams (body::before and ::after) become the user's pop-art collage and a grain layer.
+   The collage drifts under a light wash on the home screen. Everywhere else the wash is darker and it holds
+   still, so nothing moves behind the questions. */
+body {
+  --wash: linear-gradient(rgba(10, 18, 48, 0.6), rgba(10, 18, 48, 0.6));
+  background: var(--c-ink);
+}
+body:has(.screen.home) {
+  --wash: radial-gradient(ellipse 60% 55% at 50% 48%, rgba(10, 18, 48, 0.15), rgba(10, 18, 48, 0.55) 85%);
+}
+body::before {
+  left: -4%; top: -4%; right: -4%; bottom: -4%; width: auto; height: auto; transform: none;
+  background: var(--wash), var(--collage) 50% 40% / cover no-repeat, var(--c-ink);
+  animation: collageDrift 50s ease-in-out infinite alternate paused;
+}
+body:has(.screen.home)::before { animation-play-state: running; }
+body::after {
+  display: block;
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.1; mix-blend-mode: overlay;
+}
+@media (max-width: 640px) { body::after { display: block; } }
+@keyframes collageDrift {
+  from { transform: scale(1.02) translate(-1%, 0); }
+  to { transform: scale(1.12) translate(1.5%, -1%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body:has(.screen.home)::before { animation: none; }
+}
+
+/* ================= Lettering ================= */
+/* Tall condensed headline type, like a weekly music paper's front page. Black, because every heading is on paper. */
+.title-main, .stage-title h1, .page-head h1, .results-hero h1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+.title-main, .stage-title h1, .page-head h1, .results-hero h1,
+.results.is-won .results-hero h1, .results.is-eliminated .results-hero h1 {
+  background: none;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  color: var(--black); filter: none;
+}
+
+/* ================= Front page: a torn paper sheet ================= */
+/* Chosen from mockups/britpop-front (design 1): old paper, taped on, with a yellow star. The collage has its
+   own mod targets, so the front-page mod target (images.home) is hidden. */
+.home { align-content: start; padding-top: clamp(20px, 5vh, 56px); }
+.home-trophy { display: none; }
+
+.home-inner {
+  position: relative; isolation: isolate;
+  width: min(600px, 100%);
+  padding: clamp(30px, 5vh, 44px) clamp(18px, 4vw, 36px) clamp(26px, 4vh, 36px);
+  rotate: -1.2deg;
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.55));
+}
+.home-inner::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--paper);
+  clip-path: var(--torn-sheet);
+}
+/* Two strips of tape on the corners and a yellow star, drawn as small pictures */
+.home-inner::after {
+  content: ""; position: absolute; inset: -22px -30px; z-index: 1; pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 100 100'%3E%3Cpolygon points='50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35' fill='%23e8a51c' transform='rotate(14 50 50)'/%3E%3C/svg%3E") right 54px top -4px / 64px 64px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='130' height='90'%3E%3Crect x='10' y='31' width='110' height='28' fill='%23f0e4be' fill-opacity='.78' transform='rotate(-32 65 45)'/%3E%3C/svg%3E") left top / 130px 90px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='130' height='90'%3E%3Crect x='10' y='31' width='110' height='28' fill='%23f0e4be' fill-opacity='.78' transform='rotate(-28 65 45)'/%3E%3C/svg%3E") right bottom / 130px 90px no-repeat;
+}
+
+/* "Britpop Star" in red with a hard black shadow */
+.home .title-main { text-shadow: none; font-size: clamp(1.25rem, 5.6vw, 2.5rem); line-height: 1; }
+.home .title-main .accent {
+  font-size: 1.42em;
+  background: none; color: var(--c-red);
+  -webkit-text-stroke: 1px var(--black);
+  text-shadow: 3px 3px 0 var(--black);
+}
+.home .title-edition { color: var(--c-blue); }
+.home .title-edition.gold-rule::before { background: linear-gradient(90deg, transparent, var(--c-blue)); }
+.home .title-edition.gold-rule::after { background: linear-gradient(90deg, var(--c-blue), transparent); }
+.home-tagline { color: #2b2b2b; font-weight: 600; }
+.home .btn.btn-primary { rotate: -1.5deg; }
+.home-links { color: #4a4a4a; }
+.home-links a { color: var(--black); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--c-red); padding: 2px 2px 3px; }
+
+@media (max-width: 640px) {
+  .home { padding-top: 26px; }
+  .home-inner { rotate: -0.8deg; }
+  .home-inner::after { inset: -16px -12px; background-size: 48px 48px, 96px 66px, 96px 66px; background-position: right 30px top -6px, left top, right bottom; }
+}
+
+/* ================= Headings on torn paper, so they read clearly on the collage ================= */
+.page-head, .stage-head, .results-hero {
+  position: relative; isolation: isolate;
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.45));
+}
+.page-head::before, .stage-head::before, .results-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--paper); clip-path: var(--torn-strip);
+}
+.page-head { padding: 22px 24px; }
+.page-head.has-corner-action { padding-right: 130px; }
+.page-corner-action { top: 20px; right: 20px; }
+.page-head .eyebrow, .results-hero .eyebrow { color: var(--red-ink); }
+.page-head .muted { color: #46412f; }
+
+/* The stage name is on mustard paper */
+.stage-head { padding: 14px 20px; }
+.stage-head::before { background: var(--c-mustard); }
+.stage-title .eyebrow { color: var(--c-ink); }
+.stage-meta .badge { background: var(--c-ink); border-color: var(--c-ink); color: var(--c-cream); }
+
+.results-hero::before { clip-path: var(--torn-sheet); }
+.results-hero { padding: 30px clamp(20px, 5vw, 48px); }
+.results.is-won .results-hero .sub, .results.is-retired .results-hero .sub { color: var(--emerald-dark); }
+.results.is-eliminated .results-hero .sub { color: var(--red-ink); }
+
+/* Small notes that would sit straight on the collage get a dark label */
+.kbd-hint, .season-note, .board-miss {
+  padding: 8px 14px; border-radius: var(--radius-sm);
+  background: var(--label); color: var(--c-cream);
+}
+.toast { background: var(--c-ink); }
+
+@media (max-width: 640px) {
+  .page-head { padding: 18px 16px; }
+  .page-head.has-corner-action { padding-right: 110px; }
+  .page-corner-action { top: 14px; right: 14px; }
+  .stage-head { padding: 12px 14px; }
+  /* No dark bar behind the 50:50 button: it would end in a hard edge on the collage */
+  .quiz-actions { background: none; }
+}
+
+/* ================= Buttons and panels: cut-out paper ================= */
+.btn, .answer, .rung, .recent li { border-radius: var(--radius); }
+.ladder { border-radius: var(--radius-lg); }
+
+/* Main buttons ("Form The Band", "Play Again"): a red block with a hard black shadow, like a sticker slapped on */
+.btn.btn-primary {
+  --btn-color: #ffffff;
+  background: var(--c-red);
+  border: 3px solid var(--black); border-radius: 0;
+  box-shadow: 5px 5px 0 var(--black);
+  font-weight: 900; letter-spacing: 0.1em;
+  transition: translate 0.12s ease, box-shadow 0.12s ease;
+}
+.btn.btn-primary:hover:not(:disabled) {
+  background: #d32d37; border-color: var(--black);
+  transform: none; translate: -2px -2px; box-shadow: 7px 7px 0 var(--black);
+}
+.btn.btn-primary:active:not(:disabled) { translate: 3px 3px; box-shadow: 2px 2px 0 var(--black); }
+/* Outline-free buttons would be lost on the collage */
+.page-actions .btn.btn-ghost { background: var(--c-ink); border: 2px solid var(--c-cream); }
+
+/* Answer letters are mustard discs */
+.answer .letter { background: var(--c-mustard); color: var(--c-ink); }
+
+/* Faded answers and the switched-off 50:50 are dull but solid, so the collage doesn't show through the words */
+.answer.is-dimmed, .answer.is-removed {
+  opacity: 1; color: #8fa0bd;
+  background: var(--plate-dull) padding-box, linear-gradient(var(--rim-dull), var(--rim-dull)) border-box;
+}
+.answer.is-removed { color: #62759a; }
+.answer.is-dimmed .letter, .answer.is-removed .letter { background: var(--rim-dull); color: var(--c-ink); }
+.btn.lifeline:disabled:not(.is-used) { opacity: 1; background: #8a6a2b; border-color: var(--rim-dull); box-shadow: none; }
+
+/* How To Play cards take turns: red, mustard, blue */
+.how-card { --tab: var(--c-red); --tab-ink: #ffffff; box-shadow: inset 0 8px 0 var(--tab), 0 16px 40px rgba(0, 0, 0, 0.5); }
+.how-card:nth-child(3n+2) { --tab: var(--c-mustard); --tab-ink: var(--c-ink); }
+.how-card:nth-child(3n) { --tab: var(--c-blue); }
+.how-card .icon { background: var(--tab); color: var(--tab-ink); }
+
+/* Stages already passed on the ladder: solid blue */
+.rung.is-done { background: var(--c-blue); }
+.recent li { background: rgba(10, 18, 48, 0.6); }
+
+/* ================= Question: a cream press-cutting with a coloured strip ================= */
+.question-panel {
+  --strip: 46px;
+  border-radius: var(--radius-lg);
+  padding-left: calc(var(--strip) + clamp(16px, 4vw, 40px));
+  background: var(--question-plate) padding-box, var(--question-plate) border-box;
+  box-shadow: inset 0 -30px 60px rgba(150, 110, 50, 0.08), 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+/* The strip: "Cool Britannia" running up the side on blue, with mustard and red edges */
+.question-panel::before {
+  display: flex; align-items: center; justify-content: center;
+  content: "Cool Britannia";
+  left: 0; top: 0; bottom: 0; right: auto;
+  width: var(--strip); height: auto;
+  background: linear-gradient(90deg, var(--c-red) 0 10%, var(--c-mustard) 10% 20%, var(--c-blue) 20%);
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+.question-panel .eyebrow { color: var(--red-ink); }
+.question-text { color: var(--c-ink); }
+
+@media (max-width: 640px) {
+  .question-panel { --strip: 36px; border-radius: var(--radius); }
+  .question-panel::before { font-size: 0.75rem; letter-spacing: 0.16em; }
+}
+
+/* ================= Between stages: newspaper and advert ================= */
+/* Solid, so the next question can't be seen behind them */
+.splash, .advert {
+  background: linear-gradient(rgba(10, 18, 48, 0.5), rgba(10, 18, 48, 0.5)), var(--collage) 50% 40% / cover no-repeat, var(--c-ink);
+}
+.advert-bar .eyebrow { padding: 6px 10px; background: var(--label); }
+.paper-sub { color: var(--red-ink); }
+/* The newspaper's photo is the greyhound from the collage, not the platinum disc. The box is bigger than the
+   engine's and has the right shape to show the whole dog. */
+.paper-body { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.paper-photo { height: auto; aspect-ratio: 4 / 3; background: var(--collage) 50% 58% / 100% auto no-repeat; }
+.paper-photo img { display: none; }
+.paper-cols i { height: 100%; }

@@ -7,6 +7,8 @@ import beatlesStages from '../../editions/beatles/data/meta/stages.json' with { 
 import beatlesEdition from '../../editions/beatles/data/edition.json' with { type: 'json' };
 import glasgowStages from '../../editions/glasgow/data/meta/stages.json' with { type: 'json' };
 import glasgowEdition from '../../editions/glasgow/data/edition.json' with { type: 'json' };
+import scottishFootballStages from '../../editions/scottish-football/data/meta/stages.json' with { type: 'json' };
+import scottishFootballEdition from '../../editions/scottish-football/data/edition.json' with { type: 'json' };
 
 export function describeEdition(stagesFile, edition) {
   const stages = [...stagesFile.stages].sort((a, b) => a.order - b.order);
@@ -22,4 +24,5 @@ export const EDITIONS = {
   celtic: describeEdition(celticStages, celticEdition),
   beatles: describeEdition(beatlesStages, beatlesEdition),
   glasgow: describeEdition(glasgowStages, glasgowEdition),
+  'scottish-football': describeEdition(scottishFootballStages, scottishFootballEdition),
 };

@@ -1,0 +1,1972 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "What is the name of Celtic's home ground?",
+    "options": [
+      "Hampden Park",
+      "Ibrox Stadium",
+      "Celtic Park",
+      "Firhill"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Celtic Park is commonly known as Parkhead or what?",
+    "options": [
+      "The Jungle",
+      "The Cauldron",
+      "Paradise",
+      "Heaven"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic Park",
+      "Paradise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What is Celtic's official nickname?",
+    "options": [
+      "The Bhoys",
+      "The Celts",
+      "The Tims",
+      "The Hoops"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Bhoys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Celtic won the European Cup in 1967 by beating which club?",
+    "options": [
+      "Benfica",
+      "Inter Milan",
+      "AC Milan",
+      "Real Madrid"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Lisbon 1967",
+      "Inter Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which city did Celtic win the 1967 European Cup Final?",
+    "options": [
+      "Rome",
+      "Lisbon",
+      "Madrid",
+      "Vienna"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Lisbon 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "What nickname was given to Celtic's 1967 European Cup-winning team?",
+    "options": [
+      "The Celtic Tigers",
+      "The Lisbon Lions",
+      "The Iberian Bhoys",
+      "The Lisbon Legends"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lisbon Lions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who managed Celtic to European Cup glory in 1967?",
+    "options": [
+      "Jimmy McGrory",
+      "Sean Fallon",
+      "Jock Stein",
+      "Billy McNeill"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jock Stein",
+      "Lisbon 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Celtic were the first British club to win which trophy?",
+    "options": [
+      "European Cup",
+      "UEFA Cup",
+      "Fairs Cup",
+      "Cup Winners' Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "European Cup",
+      "first British"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "All the Lisbon Lions were born within how many miles of Glasgow?",
+    "options": [
+      "10",
+      "100",
+      "50",
+      "30"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lisbon Lions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "By what score did Celtic beat Inter Milan in the 1967 European Cup Final?",
+    "options": [
+      "1–0",
+      "2–0",
+      "3–1",
+      "2–1"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lisbon 1967",
+      "Inter Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "At which stadium in Lisbon was the 1967 European Cup Final played?",
+    "options": [
+      "Estádio José Alvalade",
+      "Estádio Nacional",
+      "Estádio da Luz",
+      "Estádio do Restelo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lisbon 1967",
+      "Estádio Nacional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "On what date did Celtic win the European Cup in Lisbon?",
+    "options": [
+      "31 May 1967",
+      "18 May 1967",
+      "1 June 1967",
+      "25 May 1967"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lisbon 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Celtic lost the 1970 European Cup Final to which Dutch club?",
+    "options": [
+      "Feyenoord",
+      "PSV Eindhoven",
+      "Ajax",
+      "AZ Alkmaar"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Feyenoord",
+      "1970"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In which stadium did Celtic lose the 1970 European Cup Final?",
+    "options": [
+      "Prater, Vienna",
+      "Estádio Nacional, Lisbon",
+      "Wembley, London",
+      "San Siro, Milan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Feyenoord",
+      "San Siro",
+      "1970"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Argentine club beat Celtic in the 1967 Intercontinental Cup?",
+    "options": [
+      "Boca Juniors",
+      "Racing Club",
+      "Estudiantes",
+      "River Plate"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Racing Club",
+      "Intercontinental Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Celtic lost the 2003 UEFA Cup Final to which club?",
+    "options": [
+      "Sevilla",
+      "Benfica",
+      "Boavista",
+      "Porto"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Porto",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which city was the 2003 UEFA Cup Final between Celtic and Porto played?",
+    "options": [
+      "Madrid",
+      "Porto",
+      "Lisbon",
+      "Seville"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Seville",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who managed Porto when they beat Celtic in the 2003 UEFA Cup Final?",
+    "options": [
+      "Bobby Robson",
+      "José Mourinho",
+      "Fernando Santos",
+      "André Villas-Boas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "José Mourinho",
+      "Porto",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Roughly how many Celtic fans travelled to Seville for the 2003 UEFA Cup Final?",
+    "options": [
+      "40,000",
+      "80,000",
+      "150,000",
+      "20,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Seville",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which English club did Celtic knock out on the way to the 2003 UEFA Cup Final, alongside Blackburn?",
+    "options": [
+      "Newcastle United",
+      "Chelsea",
+      "Liverpool",
+      "Leeds United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Liverpool",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "The year after reaching the UEFA Cup Final, Celtic knocked out which Spanish giants?",
+    "options": [
+      "Real Madrid",
+      "Sevilla",
+      "Barcelona",
+      "Valencia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Barcelona",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Celtic beat which club 2–1 in the Champions League in the week of their 125th anniversary in 2012?",
+    "options": [
+      "AC Milan",
+      "Real Madrid",
+      "Barcelona",
+      "Juventus"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Barcelona",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which religious brother founded Celtic in 1887?",
+    "options": [
+      "Brother Walfrid",
+      "Father Tom Maley",
+      "Brother Kerins",
+      "Brother Dorotheus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Brother Walfrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which Glasgow district was Celtic formally constituted, in St Mary's church hall?",
+    "options": [
+      "Parkhead",
+      "Gorbals",
+      "Calton",
+      "Bridgeton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Calton",
+      "St Mary's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What was the name of the charity Celtic was founded to raise money for?",
+    "options": [
+      "The Glasgow Orphans' Fund",
+      "The Poor Children's Dinner Table",
+      "St Vincent de Paul",
+      "The East End Soup Kitchen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Poor Children's Dinner Table"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club's example largely inspired Brother Walfrid to form Celtic?",
+    "options": [
+      "Rangers",
+      "Hibernian",
+      "Belfast Celtic",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Hibernian",
+      "Brother Walfrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "On what date was Celtic formally constituted?",
+    "options": [
+      "17 March 1887",
+      "28 May 1888",
+      "6 November 1887",
+      "1 January 1888"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "1887"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who scored Celtic's first ever goal, against Rangers in 1888?",
+    "options": [
+      "Neil McCallum",
+      "Willie Maley",
+      "Johnny Madden",
+      "Sandy McMahon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil McCallum",
+      "Celtic",
+      "1888"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "What colour was the shirt in Celtic's first kit?",
+    "options": [
+      "Green and white stripes",
+      "White with a green collar",
+      "All green",
+      "Green and white hoops"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "first kit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Between 1889 and 1903, what pattern were Celtic's shirts?",
+    "options": [
+      "Green and white halves",
+      "Plain green",
+      "Green and white vertical stripes",
+      "Green and white hoops"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "stripes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Against which club did Celtic first wear their famous hoops in August 1903?",
+    "options": [
+      "Partick Thistle",
+      "Third Lanark",
+      "Hibernian",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "hoops",
+      "1903"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Celtic's 11–0 win over which club in 1895 is a league record home score?",
+    "options": [
+      "Dundee",
+      "Leith Athletic",
+      "Hibernian",
+      "St Mirren"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Dundee",
+      "11–0",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who became Celtic's first secretary-manager in 1897?",
+    "options": [
+      "Tom Maley",
+      "Jimmy McGrory",
+      "Willie Maley",
+      "Jimmy McStay"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Willie Maley",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "How many league titles in a row did Celtic win between 1905 and 1910?",
+    "options": [
+      "Nine",
+      "Five",
+      "Six",
+      "Four"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "six in a row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In 1907 Celtic became the first Scottish club to win which pair of trophies?",
+    "options": [
+      "The league and Scottish Cup double",
+      "The Scottish Cup and Glasgow Cup",
+      "The League Cup and Scottish Cup",
+      "The league and Charity Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "double",
+      "1907"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Between November 1915 and April 1917, how many matches did Celtic go unbeaten?",
+    "options": [
+      "75",
+      "42",
+      "62",
+      "50"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "unbeaten run",
+      "1917"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Celtic striker scored a British record 550 goals in 547 games?",
+    "options": [
+      "Jimmy McGrory",
+      "Bobby Lennox",
+      "Henrik Larsson",
+      "Patsy Gallacher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McGrory",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Jimmy McGrory scored 16 goals while on loan at which club in 1923–24?",
+    "options": [
+      "Clydebank",
+      "St Mirren",
+      "Partick Thistle",
+      "Clyde"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jimmy McGrory",
+      "Clydebank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "How old was Willie Maley when his retirement as Celtic manager was announced in 1940?",
+    "options": [
+      "71",
+      "60",
+      "65",
+      "78"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Willie Maley",
+      "1940"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who succeeded Willie Maley as Celtic manager in 1940?",
+    "options": [
+      "Sean Fallon",
+      "Jock Stein",
+      "Jimmy McGrory",
+      "Jimmy McStay"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy McStay",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which one-off trophy did Celtic win in May 1945 to celebrate the end of the war in Europe?",
+    "options": [
+      "Peace Cup",
+      "Victory Cup",
+      "Victory in Europe Cup",
+      "Liberation Shield"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Victory in Europe Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Celtic won which one-off tournament in 1953, beating Arsenal, Manchester United and Hibernian?",
+    "options": [
+      "St Mungo Cup",
+      "Festival of Britain Cup",
+      "Empire Exhibition Trophy",
+      "Coronation Cup"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Coronation Cup",
+      "1953"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which manager led Celtic to the 1953 Coronation Cup and the 1954 double?",
+    "options": [
+      "Jimmy McStay",
+      "Willie Maley",
+      "Jimmy McGrory",
+      "Jock Stein"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy McGrory",
+      "Coronation Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Celtic's 7–1 win over Rangers in 1957 is the highest-scoring what in Britain?",
+    "options": [
+      "League match",
+      "Derby",
+      "Domestic cup final",
+      "International"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup Final 1957",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "In which year did Jock Stein become Celtic manager?",
+    "options": [
+      "1970",
+      "1967",
+      "1965",
+      "1960"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jock Stein",
+      "Celtic",
+      "1965"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "records",
+    "difficulty": 2,
+    "question": "In 1967 Celtic won every competition they entered. How many was that?",
+    "options": [
+      "Five",
+      "Six",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "1967",
+      "quadruple"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Celtic's nine successive titles to 1974 equalled the record of MTK Budapest and which club?",
+    "options": [
+      "Dinamo Bucharest",
+      "Benfica",
+      "Red Star Belgrade",
+      "CSKA Sofia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "nine-in-a-row",
+      "CSKA Sofia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who replaced Jock Stein as Celtic manager in 1978?",
+    "options": [
+      "Davie Hay",
+      "Lou Macari",
+      "Billy McNeill",
+      "Liam Brady"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Billy McNeill",
+      "Celtic",
+      "1978"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which season, Celtic's centenary, did they win the league and Scottish Cup double?",
+    "options": [
+      "1986–87",
+      "1985–86",
+      "1987–88",
+      "1988–89"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "centenary",
+      "1987–88"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which expatriate businessman took control of Celtic in 1994, minutes before bankruptcy?",
+    "options": [
+      "Dermot Desmond",
+      "Fergus McCann",
+      "Kevin Kelly",
+      "Brian Dempsey"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Fergus McCann",
+      "Celtic",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which bank called in the receivers on Celtic in March 1994?",
+    "options": [
+      "Bank of Scotland",
+      "Barclays",
+      "Royal Bank of Scotland",
+      "Clydesdale Bank"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Bank of Scotland",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which Dutch manager led Celtic to the 1998 title, stopping Rangers getting ten in a row?",
+    "options": [
+      "Dick Advocaat",
+      "Wim Jansen",
+      "Ronald Koeman",
+      "Jozef Vengloš"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wim Jansen",
+      "Celtic",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which manager led Celtic to the 2003 UEFA Cup Final?",
+    "options": [
+      "Gordon Strachan",
+      "Neil Lennon",
+      "Martin O'Neill",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin O'Neill",
+      "Celtic",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "What was the score of Martin O'Neill's first Old Firm game in August 2000?",
+    "options": [
+      "Celtic 6–2 Rangers",
+      "Celtic 4–2 Rangers",
+      "Celtic 5–1 Rangers",
+      "Celtic 3–0 Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin O'Neill",
+      "Old Firm",
+      "6–2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In 2003–04 Celtic set a British record of how many consecutive league wins?",
+    "options": [
+      "18",
+      "21",
+      "30",
+      "25"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "consecutive wins",
+      "2003–04"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "What was Martin O'Neill's win rate at Celtic, the highest in the club's history?",
+    "options": [
+      "81.2%",
+      "75.5%",
+      "69.1%",
+      "72.0%"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Martin O'Neill",
+      "win rate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Whose 11th-minute goal won the 2005 Scottish Cup Final, Martin O'Neill's last game?",
+    "options": [
+      "Stilian Petrov",
+      "Alan Thompson",
+      "John Hartson",
+      "Chris Sutton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alan Thompson",
+      "Scottish Cup Final 2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who succeeded Martin O'Neill as Celtic manager in 2005?",
+    "options": [
+      "Tony Mowbray",
+      "Neil Lennon",
+      "Gordon Strachan",
+      "Wim Jansen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gordon Strachan",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who managed Celtic for one season between Gordon Strachan and Neil Lennon?",
+    "options": [
+      "Ronny Deila",
+      "Tony Mowbray",
+      "John Barnes",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Mowbray",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Celtic's 9–0 win over which club in 2010 was the biggest in SPL history?",
+    "options": [
+      "Gretna",
+      "Hamilton",
+      "Dunfermline",
+      "Aberdeen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Aberdeen",
+      "9–0",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Celtic goalkeeper went 1,256 league minutes without conceding in 2013–14?",
+    "options": [
+      "Artur Boruc",
+      "Joe Hart",
+      "Fraser Forster",
+      "Craig Gordon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fraser Forster",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Norwegian was appointed Celtic manager in June 2014?",
+    "options": [
+      "Ronny Deila",
+      "Åge Hareide",
+      "Kjetil Rekdal",
+      "Ole Gunnar Solskjær"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ronny Deila",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who became Celtic manager in May 2016 and won an unbeaten treble in his first season?",
+    "options": [
+      "Ronny Deila",
+      "Ange Postecoglou",
+      "Neil Lennon",
+      "Brendan Rodgers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brendan Rodgers",
+      "Celtic",
+      "invincible"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "How many points did Celtic record in their unbeaten 2016–17 league season?",
+    "options": [
+      "110",
+      "99",
+      "106",
+      "102"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "106 points",
+      "2016–17"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Celtic's domestic unbeaten run ended at 69 games with a defeat by which club in November 2017?",
+    "options": [
+      "Rangers",
+      "Hibernian",
+      "Hearts",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Hearts",
+      "69 games"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Celtic's 100th major trophy was the 2016 League Cup, won by beating which club 3–0?",
+    "options": [
+      "Motherwell",
+      "Aberdeen",
+      "Rangers",
+      "Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "100th trophy",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which club did Brendan Rodgers leave Celtic for in February 2019?",
+    "options": [
+      "Liverpool",
+      "Swansea City",
+      "Leicester City",
+      "Arsenal"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brendan Rodgers",
+      "Leicester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who returned as Celtic manager in 2019 and completed the \"treble treble\"?",
+    "options": [
+      "Ronny Deila",
+      "Gordon Strachan",
+      "John Kennedy",
+      "Neil Lennon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Lennon",
+      "treble treble"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which season was Celtic's first without a trophy since 2010, as their ten-in-a-row bid failed?",
+    "options": [
+      "2021–22",
+      "2019–20",
+      "2020–21",
+      "2017–18"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "2020–21"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Which club knocked Celtic out of the League Cup in 2020–21?",
+    "options": [
+      "Ross County",
+      "Hibernian",
+      "St Mirren",
+      "Livingston"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Ross County",
+      "2020–21"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Whose 100th-minute penalty won Celtic's 3–2 victory at Motherwell in May 2026?",
+    "options": [
+      "Callum McGregor",
+      "Kelechi Iheanacho",
+      "Kyogo Furuhashi",
+      "Daizen Maeda"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kelechi Iheanacho",
+      "Motherwell",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3–1 on the final day of 2025–26 to win the title?",
+    "options": [
+      "Rangers",
+      "Hibernian",
+      "Aberdeen",
+      "Hearts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Hearts",
+      "2025–26",
+      "title decider"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "How many days had Hearts spent top of the Premiership before losing the 2026 title decider at Celtic Park?",
+    "options": [
+      "300",
+      "250",
+      "100",
+      "180"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "2025–26",
+      "title race"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Which two players scored late for Celtic in the 2026 title decider against Hearts?",
+    "options": [
+      "Daizen Maeda and Callum Osmand",
+      "Kelechi Iheanacho and Reo Hatate",
+      "Kyogo Furuhashi and Matt O'Riley",
+      "Callum McGregor and Daizen Maeda"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Daizen Maeda",
+      "Callum Osmand",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Before 2026, in which years was the Scottish title decided between the top two on the final day?",
+    "options": [
+      "1965 and 1991",
+      "1979 and 1998",
+      "1955 and 2003",
+      "1986 and 2005"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "title decider",
+      "1965",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Celtic's first shirt sponsor in 1984 was a double glazing firm from Fife. What was it?",
+    "options": [
+      "Safestyle",
+      "Anglian",
+      "Everest",
+      "CR Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "CR Smith",
+      "sponsorship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Until 1994, where did Celtic players wear their numbers?",
+    "options": [
+      "On the front of the shirt",
+      "On their socks",
+      "On their shorts",
+      "On their sleeves"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "shirt numbers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which sportswear firm replaced Umbro as Celtic's kit supplier in 2005?",
+    "options": [
+      "New Balance",
+      "Nike",
+      "Adidas",
+      "Puma"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Nike",
+      "Umbro"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Boston-based firm made Celtic's kits from 2015?",
+    "options": [
+      "Under Armour",
+      "New Balance",
+      "Reebok",
+      "Converse"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "New Balance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What was added to Celtic's crest to mark the 1967 European Cup win?",
+    "options": [
+      "A lion",
+      "A star",
+      "A laurel wreath",
+      "A crown"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "crest",
+      "star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Celtic's kits in 2017–18 had a line on each side to represent what?",
+    "options": [
+      "The hoops of 1903",
+      "The handles of the European Cup",
+      "The Lisbon runway",
+      "The River Clyde"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Lisbon Lions",
+      "2017–18"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the capacity of Celtic Park, Scotland's largest football stadium?",
+    "options": [
+      "52,103",
+      "67,500",
+      "50,987",
+      "60,411"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic Park",
+      "capacity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is Celtic Park's record attendance, set at an Old Firm derby in 1938?",
+    "options": [
+      "75,000",
+      "83,500",
+      "105,000",
+      "92,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic Park",
+      "1938",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "At which ground did Celtic play the 1994–95 season while Celtic Park was rebuilt?",
+    "options": [
+      "Firhill",
+      "Hampden Park",
+      "Fir Park",
+      "Ibrox Stadium"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Hampden",
+      "1994–95"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In 2016 Celtic Park became the first British football stadium to have what?",
+    "options": [
+      "Solar panels",
+      "A retractable roof",
+      "Rail seating (safe standing)",
+      "An artificial pitch"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic Park",
+      "safe standing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which event's opening ceremony was held at Celtic Park in 2014?",
+    "options": [
+      "Commonwealth Games",
+      "European Championships",
+      "Special Olympics",
+      "Ryder Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic Park",
+      "2014 Commonwealth Games"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Which world championships were held at Celtic Park in 1897?",
+    "options": [
+      "Shinty",
+      "Athletics",
+      "Track cycling",
+      "Boxing"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic Park",
+      "1897",
+      "cycling"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which song is played at Celtic Park as fans raise their scarves?",
+    "options": [
+      "The Fields of Athenry",
+      "You'll Never Walk Alone",
+      "Hail Hail",
+      "Flower of Scotland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "You'll Never Walk Alone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which captain introduced the Celtic Huddle in 1995?",
+    "options": [
+      "Paul McStay",
+      "Tom Boyd",
+      "Peter Grant",
+      "Tony Mowbray"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic Huddle",
+      "Tony Mowbray"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which award did Celtic fans win in 2017 for their tifo marking 50 years since Lisbon?",
+    "options": [
+      "FIFA Fan Award",
+      "UEFA Fair Play Award",
+      "Laureus Award",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "FIFA Fan Award",
+      "tifo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What is the name of Celtic's club newspaper, first published in 1965?",
+    "options": [
+      "The Hoops Herald",
+      "The Bhoys' Bulletin",
+      "The Celtic View",
+      "Paradise Post"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic View"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Who came up with the idea for The Celtic View, later becoming Celtic chairman?",
+    "options": [
+      "Desmond White",
+      "Robert Kelly",
+      "Jack McGinn",
+      "Brian Quinn"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic View",
+      "Jack McGinn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "The Celtic View is the oldest what in football?",
+    "options": [
+      "Fanzine",
+      "Matchday programme",
+      "Radio show",
+      "Club magazine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic View",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Which referee was struck by a missile thrown from the crowd at an Old Firm match in May 1999?",
+    "options": [
+      "Stuart Dougal",
+      "Hugh Dallas",
+      "Willie Young",
+      "Kenny Clark"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hugh Dallas",
+      "Old Firm",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What was the name of Celtic's anti-sectarianism campaign launched in 1996?",
+    "options": [
+      "Celtic Together",
+      "Bhoys Against Bigotry",
+      "Hoops for Harmony",
+      "One Glasgow"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bhoys Against Bigotry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Between them, how many Scottish league titles had Celtic and Rangers won, compared with 19 for everyone else?",
+    "options": [
+      "89",
+      "110",
+      "95",
+      "120"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Old Firm",
+      "league titles"
+    ],
+    "source": "manual"
+  }
+]

@@ -63,7 +63,7 @@ function copyBrand() {
   }
 }
 
-/** Copies one edition and returns what the landing page shows for it. */
+/** Copies one edition and returns what its carousel card shows. */
 function copyEdition(id) {
   const from = path.join(ROOT, 'editions', id);
   const to = path.join(DIST, 'editions', id);
@@ -80,12 +80,11 @@ function copyEdition(id) {
   try {
     manifest = JSON.parse(fs.readFileSync(path.join(from, 'manifest.webmanifest'), 'utf8'));
   } catch { /* fall back to the folder name */ }
-  const icon = ['assets/img/logo.svg', 'assets/img/icon-192.png'].find((f) => fs.existsSync(path.join(from, f)));
   let edition = {};
   try {
     edition = JSON.parse(fs.readFileSync(path.join(from, 'data/edition.json'), 'utf8'));
-  } catch { /* the About card falls back to the title */ }
-  // The home screen's words, with {team}, {prize} and so on filled in, for the About page carousel
+  } catch { /* the carousel card falls back to the title */ }
+  // The home screen's words, with {team}, {prize} and so on filled in, for the carousel
   const vars = edition.vars || {};
   const fill = (text) => String(text || '').replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
   const home = edition.text?.home || {};
@@ -95,7 +94,6 @@ function copyEdition(id) {
     title: manifest.name || id,
     description: manifest.description || '',
     background: /^#[0-9a-f]{3,8}$/i.test(manifest.background_color || '') ? manifest.background_color : '#151b18',
-    icon: icon ? `editions/${id}/${icon}` : null,
     home: {
       top: fill(home.titleTop) || 'Who Wants To Win',
       accent: fill(home.titleAccent) || manifest.short_name || id,
@@ -175,7 +173,7 @@ function checkAdverts(id) {
 function checkTop100(ids) {
   const src = fs.readFileSync(path.join(ROOT, 'server/top100/editions.js'), 'utf8');
   for (const id of ids) {
-    if (!new RegExp(`^\\s*${id}:`, 'm').test(src)) warnings.push(`${id}: not in server/top100/editions.js, so its Top 100 won't work online`);
+    if (!new RegExp(`^\\s*["']?${id}["']?:`, 'm').test(src)) warnings.push(`${id}: not in server/top100/editions.js, so its Top 100 won't work online`);
   }
 }
 
@@ -193,12 +191,7 @@ function previewTags(id) {
   } catch { return ''; }
 }
 
-/** One edition's card on the "Choose your quiz" front page. */
-function editionCard(e) {
-  return `      <li><a class="edition" href="editions/${encodeURIComponent(e.id)}/index.html" style="--card: ${e.background}">${e.icon ? `<img src="${esc(e.icon)}" alt="" width="64" height="64">` : ''}<span class="text"><span class="title">${esc(e.title)}</span>${e.description ? `<span class="desc">${esc(e.description)}</span>` : ''}</span><span class="play" aria-hidden="true">Play</span></a></li>`;
-}
-
-/** One edition's front page in miniature, for the carousel on the About page (moved by about.js). */
+/** One edition's front page in miniature, for the carousel on the front and About pages (moved by about.js). */
 function aboutCard(e) {
   const h = e.home;
   return `          <div class="card" data-title="${esc(e.title)}" data-desc="${esc(e.description)}"><a class="front ${esc(e.id)}" href="editions/${encodeURIComponent(e.id)}/index.html" style="--card: ${e.background}" draggable="false" aria-label="Play ${esc(e.title)}"><span class="bg"></span><span class="inner">${h.prize ? `<img class="prize" src="${esc(h.prize)}" alt="" draggable="false">` : ''}<span class="top">${esc(h.top)}</span><span class="accent">${esc(h.accent)}</span>${h.edition ? `<span class="edition">${esc(h.edition)}</span>` : ''}${h.tagline ? `<span class="tagline">${esc(h.tagline)}</span>` : ''}<span class="start">${esc(h.start)}</span></span></a></div>`;
@@ -217,17 +210,37 @@ function writeSitePages(editions) {
   for (const file of SITE_PAGES) {
     let text = fs.readFileSync(path.join(ROOT, file), 'utf8');
     if (file === 'about.html') {
-      const list = /<!-- editions:start[^>]*-->[\s\S]*?<!-- editions:end -->\n?/;
-      if (!list.test(text)) throw new Error('about.html: the editions:start / editions:end markers are missing');
-      text = text.replace(list, () => `${editions.map(aboutCard).join('\n')}\n`);
+      text = fillCarousel(text, editions);
       const styles = /<!-- edition-styles:start[^>]*-->[\s\S]*?<!-- edition-styles:end -->\n?/;
       if (!styles.test(text)) throw new Error('about.html: the edition-styles:start / edition-styles:end markers are missing');
-      text = text.replace(styles, () => editions.filter((e) => e.aboutStyles).map((e) => `  <link rel="stylesheet" href="${esc(e.aboutStyles)}">\n`).join(''));
+      text = text.replace(styles, () => editionStyles(editions));
+      text = text.replace(/<!-- carousel:(start|end)[^>]*-->\n?/g, '');
     }
     fs.writeFileSync(path.join(DIST, file), text);
   }
 }
 
+/** Links to the hosted editions' own card styles (about-card.css). */
+function editionStyles(editions) {
+  return editions.filter((e) => e.aboutStyles).map((e) => `  <link rel="stylesheet" href="${esc(e.aboutStyles)}">\n`).join('');
+}
+
+/** Puts the hosted editions' cards between the editions:start / editions:end markers. */
+function fillCarousel(text, editions) {
+  const list = /<!-- editions:start[^>]*-->[\s\S]*?<!-- editions:end -->\n?/;
+  if (!list.test(text)) throw new Error('about.html: the editions:start / editions:end markers are missing');
+  return text.replace(list, () => `${editions.map(aboutCard).join('\n')}\n`);
+}
+
+/** The carousel from about.html (between the carousel markers), so the front page always has the same one. */
+function carousel(editions) {
+  const about = fs.readFileSync(path.join(ROOT, 'about.html'), 'utf8');
+  const part = about.match(/<!-- carousel:start[^>]*-->\r?\n?([\s\S]*?)<!-- carousel:end -->/);
+  if (!part) throw new Error('about.html: the carousel:start / carousel:end markers are missing');
+  return fillCarousel(part[1], editions);
+}
+
+/** The site's front page: the carousel with two or more editions, or straight to the game with only one. */
 function writeLandingPage(editions) {
   const link = (e) => `editions/${encodeURIComponent(e.id)}/index.html`;
   const head = `<!doctype html>
@@ -263,39 +276,16 @@ function writeLandingPage(editions) {
   <meta property="og:image:alt" content="Who Wants To Win: gold lettering on a green quiz-show answer plate">` : ''}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0b0f0d">
-  <style>
-    :root { color-scheme: dark; --bg: #0b0f0d; --line: rgba(255,255,255,.14); --text: #e8ece9; --muted: #b3bcb7; --accent: #e0c27a; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; padding: 56px 16px; background: radial-gradient(ellipse at top, #18201c 0%, var(--bg) 60%) var(--bg); color: var(--text); font: 16px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
-    main { max-width: 640px; margin: 0 auto; }
-    .logo { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto 20px; }
-    h1 { margin: 4px 0 8px; font-size: clamp(1.8rem, 6vw, 2.4rem); line-height: 1.15; text-align: center; }
-    .lead { margin: 0 0 32px; color: var(--muted); text-align: center; }
-    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-    a.edition { display: flex; gap: 16px; align-items: center; padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; transition: transform .15s ease, border-color .15s ease; }
-    a.edition:hover { transform: translateY(-2px); border-color: var(--accent); }
-    a.edition:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    a.edition img { flex: none; width: 64px; height: 64px; border-radius: 14px; }
-    .text { min-width: 0; flex: 1; }
-    .title { display: block; font-weight: 700; font-size: 1.05rem; line-height: 1.3; }
-    .desc { display: block; margin-top: 4px; color: var(--muted); font-size: .92rem; }
-    .play { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--accent); color: #0b0f0d; font-weight: 700; font-size: .9rem; }
-    .foot { margin: 36px 0 0; text-align: center; color: var(--muted); font-size: .92rem; }
-    .foot a { color: var(--accent); }
-    @media (max-width: 420px) { .play { display: none; } a.edition img { width: 52px; height: 52px; } }
-    @media (prefers-reduced-motion: reduce) { a.edition { transition: none; } a.edition:hover { transform: none; } }
-  </style>
-</head>
+  <link rel="stylesheet" href="site.css">
+${editionStyles(editions)}</head>
 <body>
   <main>
-    <img class="logo" src="media/brand/logo.svg" alt="Who Wants To Win" width="1000" height="204">
+    <img class="logo home-logo" src="media/brand/logo.svg" alt="Who Wants To Win" width="1000" height="204">
     <h1>Choose your quiz</h1>
     <p class="lead">One wrong answer and you're out. How far can you go?</p>
-    <ul>
-${editions.map(editionCard).join('\n')}
-    </ul>
-    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
+${carousel(editions)}    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
   </main>
+  <script src="about.js"></script>
 </body>
 </html>
 `;

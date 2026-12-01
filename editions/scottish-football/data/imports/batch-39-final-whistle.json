@@ -1,0 +1,1170 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which national team did Celtic manager Ange Postecoglou play for and later manage?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "South Africa",
+      "Japan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ange Postecoglou",
+      "Australia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which country is former Rangers manager Steven Gerrard from?",
+    "options": [
+      "Ireland",
+      "Scotland",
+      "England",
+      "Wales"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Steven Gerrard",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which country is former Rangers manager Giovanni van Bronckhorst from?",
+    "options": [
+      "Denmark",
+      "Netherlands",
+      "Germany",
+      "Belgium"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Giovanni van Bronckhorst",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which country is former Rangers manager Pedro Caixinha from?",
+    "options": [
+      "Mozambique",
+      "Spain",
+      "Brazil",
+      "Portugal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pedro Caixinha",
+      "Portugal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which country is former Celtic manager Martin O'Neill from?",
+    "options": [
+      "Northern Ireland",
+      "England",
+      "Scotland",
+      "Republic of Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin O'Neill",
+      "Northern Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country is Celtic's former midfielder Ľubomír Moravčík from?",
+    "options": [
+      "Slovenia",
+      "Slovakia",
+      "Poland",
+      "Czech Republic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ľubomír Moravčík",
+      "Slovakia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country did Celtic striker Pierre van Hooijdonk play for?",
+    "options": [
+      "Belgium",
+      "Netherlands",
+      "Morocco",
+      "Denmark"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Pierre van Hooijdonk",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which country is former Rangers manager Danny Röhl from?",
+    "options": [
+      "Denmark",
+      "Germany",
+      "Austria",
+      "Netherlands"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Danny Röhl",
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at the Excelsior Stadium?",
+    "options": [
+      "Hamilton Academical",
+      "Albion Rovers",
+      "Airdrieonians",
+      "Motherwell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Excelsior Stadium",
+      "Airdrieonians"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Bayview Stadium in Methil?",
+    "options": [
+      "Kelty Hearts",
+      "Cowdenbeath",
+      "Raith Rovers",
+      "East Fife"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bayview",
+      "East Fife"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Ochilview Park?",
+    "options": [
+      "Alloa Athletic",
+      "Falkirk",
+      "Stenhousemuir",
+      "Stirling Albion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ochilview",
+      "Stenhousemuir"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Recreation Park in Alloa?",
+    "options": [
+      "Alloa Athletic",
+      "Clackmannan",
+      "Stirling Albion",
+      "Stenhousemuir"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Recreation Park",
+      "Alloa Athletic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Cliftonhill in Coatbridge?",
+    "options": [
+      "Hamilton",
+      "Albion Rovers",
+      "Airdrieonians",
+      "Clyde"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cliftonhill",
+      "Albion Rovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Forthbank Stadium?",
+    "options": [
+      "Stenhousemuir",
+      "Falkirk",
+      "Alloa Athletic",
+      "Stirling Albion"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Forthbank",
+      "Stirling Albion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Glebe Park?",
+    "options": [
+      "Arbroath",
+      "Forfar Athletic",
+      "Montrose",
+      "Brechin City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Glebe Park",
+      "Brechin City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Station Park?",
+    "options": [
+      "Forfar Athletic",
+      "Montrose",
+      "Brechin City",
+      "Arbroath"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Station Park",
+      "Forfar Athletic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Links Park?",
+    "options": [
+      "Montrose",
+      "Forfar Athletic",
+      "Peterhead",
+      "Arbroath"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Links Park",
+      "Montrose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Balmoor?",
+    "options": [
+      "Fraserburgh",
+      "Peterhead",
+      "Cove Rangers",
+      "Elgin City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Balmoor",
+      "Peterhead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Stair Park?",
+    "options": [
+      "Queen of the South",
+      "Ayr United",
+      "Annan Athletic",
+      "Stranraer"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stair Park",
+      "Stranraer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Galabank?",
+    "options": [
+      "Gretna",
+      "Stranraer",
+      "Annan Athletic",
+      "Queen of the South"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Galabank",
+      "Annan Athletic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at The Rock, beside Dumbarton Castle?",
+    "options": [
+      "Renton",
+      "Vale of Leven",
+      "Dumbarton",
+      "Clydebank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Rock",
+      "Dumbarton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "How many points does a team get for a win in the Scottish Premiership?",
+    "options": [
+      "Three",
+      "Four",
+      "One",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Premiership",
+      "points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "humour",
+    "difficulty": 1,
+    "question": "On which TV channel is \"Sportscene\" shown?",
+    "options": [
+      "Premier Sports",
+      "STV",
+      "Sky Sports",
+      "BBC Scotland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sportscene",
+      "BBC Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Who scored the famous dribbling goal for Scotland against the Netherlands at the 1978 World Cup?",
+    "options": [
+      "Archie Gemmill",
+      "Graeme Souness",
+      "Kenny Dalglish",
+      "Joe Jordan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Archie Gemmill",
+      "1978"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Celtic captain lifted the European Cup in Lisbon in 1967?",
+    "options": [
+      "Tommy Gemmell",
+      "Jimmy Johnstone",
+      "Billy McNeill",
+      "Bobby Murdoch"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Billy McNeill",
+      "Lisbon 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Rangers captain lifted the Cup Winners' Cup in 1972?",
+    "options": [
+      "Colin Stein",
+      "John Greig",
+      "Sandy Jardine",
+      "Willie Johnston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Greig",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Ange Postecoglou was the first Australian manager to coach a major club in Europe. Which club?",
+    "options": [
+      "Nottingham Forest",
+      "Tottenham",
+      "Rangers",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which English manager did Celtic miss out on hiring before appointing Ange Postecoglou in 2021?",
+    "options": [
+      "Graham Potter",
+      "Sean Dyche",
+      "Steve Cooper",
+      "Eddie Howe"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Eddie Howe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which Talksport presenter mocked Ange Postecoglou's appointment, then apologised a year later?",
+    "options": [
+      "Jim White",
+      "Simon Jordan",
+      "Alan Brazil",
+      "Ray Parlour"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ange Postecoglou",
+      "Alan Brazil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "With which English club did Ange Postecoglou win the 2025 Europa League?",
+    "options": [
+      "Nottingham Forest",
+      "Aston Villa",
+      "Manchester United",
+      "Tottenham Hotspur"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Tottenham",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Ange Postecoglou's last game for Celtic, in 2023, completed what?",
+    "options": [
+      "A record eighth domestic treble",
+      "A tenth title in a row",
+      "An unbeaten season",
+      "A Champions League run"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ange Postecoglou",
+      "treble",
+      "2023"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "How many Scottish Premiership titles did Ange Postecoglou win with Celtic?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ange Postecoglou",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which manager led Celtic to the 2026 title on the final day, his fourth Scottish title?",
+    "options": [
+      "Brendan Rodgers",
+      "Wilfried Nancy",
+      "Martin O'Neill",
+      "Neil Lennon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin O'Neill",
+      "2025–26"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which manager lasted only 33 days as Celtic boss before Martin O'Neill returned in January 2026?",
+    "options": [
+      "Neil Lennon",
+      "Brendan Rodgers",
+      "Wilfried Nancy",
+      "John Kennedy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wilfried Nancy",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Celtic won Martin O'Neill's first Old Firm game 6–2. What happened in his second?",
+    "options": [
+      "It was 0–0",
+      "Celtic won 2–1",
+      "Celtic lost 5–1",
+      "Celtic won 3–0"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin O'Neill",
+      "Old Firm",
+      "5–1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "How many consecutive Old Firm wins did Celtic record under Martin O'Neill, a record?",
+    "options": [
+      "Five",
+      "Seven",
+      "Four",
+      "Nine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Martin O'Neill",
+      "Old Firm",
+      "record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Neil Lennon joined Celtic from which club in 2000 for £5.75 million?",
+    "options": [
+      "Leicester City",
+      "Nottingham Forest",
+      "Crewe Alexandra",
+      "Manchester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Lennon",
+      "Leicester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "In which Northern Irish town was Neil Lennon born?",
+    "options": [
+      "Lurgan",
+      "Belfast",
+      "Armagh",
+      "Derry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Lennon",
+      "Lurgan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Neil Lennon's last game as a Celtic player was which 2007 final?",
+    "options": [
+      "Scottish Cup Final v Rangers",
+      "Scottish Cup Final v Dunfermline",
+      "League Cup Final v Kilmarnock",
+      "UEFA Cup Final v Porto"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Neil Lennon",
+      "Scottish Cup Final 2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Under Neil Lennon, Celtic won their fourth consecutive treble in which season?",
+    "options": [
+      "2018–19",
+      "2017–18",
+      "2020–21",
+      "2019–20"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Lennon",
+      "quadruple treble"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How much did Rangers pay Ipswich for Terry Butcher in 1986?",
+    "options": [
+      "£2 million",
+      "£1.5 million",
+      "£250,000",
+      "£725,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Terry Butcher",
+      "Rangers",
+      "transfer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Terry Butcher broke his leg in 1987 in a game against which club?",
+    "options": [
+      "Celtic",
+      "Dundee United",
+      "Aberdeen",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Terry Butcher",
+      "broken leg",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "After a game at Pittodrie in 1988, Terry Butcher kicked what off its hinges?",
+    "options": [
+      "A dressing room bench",
+      "The referee's room door",
+      "A dugout",
+      "A turnstile"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Terry Butcher",
+      "Pittodrie",
+      "door"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Terry Butcher left Rangers in 1990 to become player-manager of which club?",
+    "options": [
+      "Sunderland",
+      "Leeds United",
+      "Coventry City",
+      "Ipswich Town"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Terry Butcher",
+      "Coventry City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "What nickname did Rangers' Jörg Albertz earn for his powerful long-range shots?",
+    "options": [
+      "Der Bomber",
+      "The Hammer",
+      "The Rocket",
+      "The Cannon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jörg Albertz",
+      "The Hammer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Jörg Albertz scored a famous free kick against Celtic in January 1997, helping Rangers to which title?",
+    "options": [
+      "Their first SPL title",
+      "Their ninth in a row",
+      "Their treble",
+      "Their 50th title"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jörg Albertz",
+      "nine-in-a-row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Late in his career, Jörg Albertz helped which club avoid relegation in 2008?",
+    "options": [
+      "Partick Thistle",
+      "Clyde",
+      "Livingston",
+      "Morton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jörg Albertz",
+      "Clyde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Ľubomír Moravčík scored twice in his first Old Firm game, a famous win by what score?",
+    "options": [
+      "4–2",
+      "6–2",
+      "5–1",
+      "3–0"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ľubomír Moravčík",
+      "Old Firm",
+      "5–1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which fellow Slovak brought Ľubomír Moravčík to Celtic in 1998?",
+    "options": [
+      "Jozef Vengloš",
+      "Vladimír Weiss",
+      "Dušan Galis",
+      "Ján Kocian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ľubomír Moravčík",
+      "Jozef Vengloš"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "How much did Celtic pay for Ľubomír Moravčík in 1998?",
+    "options": [
+      "£3.3 million",
+      "£33,000",
+      "£1 million",
+      "£330,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ľubomír Moravčík",
+      "transfer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Who scored the only goal of the 1995 Scottish Cup Final, Celtic's first trophy in six years?",
+    "options": [
+      "Pierre van Hooijdonk",
+      "Andreas Thom",
+      "Paul McStay",
+      "John Collins"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Pierre van Hooijdonk",
+      "Scottish Cup Final 1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Pierre van Hooijdonk said a pay offer was \"good enough for\" whom, but not an international striker?",
+    "options": [
+      "A pensioner",
+      "A part-timer",
+      "A schoolboy",
+      "The homeless"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pierre van Hooijdonk",
+      "wage dispute"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who was Celtic's manager when Pierre van Hooijdonk scored 32 goals in 1995–96?",
+    "options": [
+      "Lou Macari",
+      "Liam Brady",
+      "Wim Jansen",
+      "Tommy Burns"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pierre van Hooijdonk",
+      "Tommy Burns"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Richard Gough became the first Scot transferred between Scottish clubs for over how much?",
+    "options": [
+      "£500,000",
+      "£1 million",
+      "£2 million",
+      "£100,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Richard Gough",
+      "transfer record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which MLS club did Richard Gough join from Rangers in 1997?",
+    "options": [
+      "LA Galaxy",
+      "D.C. United",
+      "San Jose Clash",
+      "Kansas City Wizards"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Richard Gough",
+      "Kansas City Wizards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Richard Gough won the SFWA Footballer of the Year in which season?",
+    "options": [
+      "1996–97",
+      "1992–93",
+      "1988–89",
+      "1986–87"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Richard Gough",
+      "SFWA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Richard Gough had a brief spell managing which Scottish club?",
+    "options": [
+      "Partick Thistle",
+      "Hearts",
+      "Livingston",
+      "Dundee United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Richard Gough",
+      "Livingston"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which manager made Terry Butcher one of the first players of the \"English invasion\" at Rangers?",
+    "options": [
+      "John Greig",
+      "Walter Smith",
+      "Graeme Souness",
+      "Jock Wallace"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Terry Butcher",
+      "Graeme Souness"
+    ],
+    "source": "manual"
+  }
+]

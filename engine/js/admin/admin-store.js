@@ -8,7 +8,7 @@ import { nowIso, nextQuestionId, deepClone, normalise } from '../core/utils.js';
 import { local, KEYS } from '../core/storage.js';
 import { bus } from '../core/events.js';
 import { loadAllCollections } from '../data-sources/json-file-source.js';
-import { readWorkingCopy, writeWorkingCopy, clearWorkingCopy } from '../data-sources/local-overlay-source.js';
+import { loadWorkingCopy, saveWorkingCopy, clearWorkingCopy, moveOldWorkingCopies } from '../data-sources/local-overlay-source.js';
 import { publish as publishFiles } from '../data-sources/publishers.js';
 
 const AUDIT_LIMIT = 500;
@@ -18,7 +18,26 @@ export function createAdminStore(meta) {
   let undoSnapshot = null;
   let conflict = false;
 
-  const save = () => { writeWorkingCopy(stripPrivate(w)); bus.emit('store:changed', api); };
+  let backup = 'saved';    // 'saved' | 'saving' | 'failed': the browser's copy of the latest changes
+  let backupRun = 0;
+
+  /** Saves the working copy in the browser. Never rejects: a failure shows in api.backup and 'store:backup'. */
+  async function backUp() {
+    const run = ++backupRun;
+    backup = 'saving';
+    let result = 'saved';
+    try {
+      await saveWorkingCopy(stripPrivate(w));
+    } catch (err) {
+      console.error('[admin] could not back up the working copy', err);
+      result = 'failed';
+    }
+    if (run !== backupRun) return; // a newer save will report instead
+    backup = result;
+    bus.emit('store:backup', result);
+  }
+
+  const save = () => { const done = backUp(); bus.emit('store:changed', api); return done; };
 
   function audit(action, id, detail = '') {
     const log = local.read(KEYS.adminAudit, []);
@@ -108,6 +127,7 @@ export function createAdminStore(meta) {
   const api = {
     get conflict() { return conflict; },
     get dirty() { return !!w?.dirty; },
+    get backup() { return backup; },
     get publishedAt() { return w?.publishedAt ?? null; },
     get canUndo() { return !!undoSnapshot; },
     get undoLabel() { return undoSnapshot?.label ?? ''; },
@@ -119,7 +139,15 @@ export function createAdminStore(meta) {
 
     async load() {
       const published = await loadAllCollections();
-      const saved = readWorkingCopy();
+      await moveOldWorkingCopies();
+      let saved;
+      try {
+        saved = await loadWorkingCopy();
+      } catch (err) {
+        // Carrying on without it would replace any unpublished changes at the next save.
+        console.error(err);
+        throw new Error("This browser couldn't open its saved copy of your unpublished changes, so nothing has been loaded or changed. Close other admin tabs, restart the browser and try again. Don't clear the site data: that would delete unpublished changes.");
+      }
       if (saved && saved.dirty) {
         w = saved;
         const changedOnDisk = COLLECTIONS.some((c) => (saved.baseVersions?.[c] ?? null) !== (published.versions[c] ?? null));
@@ -131,7 +159,7 @@ export function createAdminStore(meta) {
         conflict = false;
       }
       fixIds();
-      writeWorkingCopy(stripPrivate(w));
+      if (w.dirty) await backUp(); // with no changes, the files are the only copy needed
       bus.emit('store:changed', api);
     },
 
@@ -320,7 +348,7 @@ export function createAdminStore(meta) {
         w.dirty = false;
         w.publishedAt = nowIso();
         undoSnapshot = null;
-        save();
+        await save(); // so an out-of-date copy isn't left behind
       }
       audit('publish', '-', res.method === 'direct' ? 'saved to disk' : 'downloaded files');
       return res;
@@ -334,7 +362,8 @@ export function createAdminStore(meta) {
     },
 
     async discard() {
-      clearWorkingCopy();
+      await clearWorkingCopy();
+      backup = 'saved';
       undoSnapshot = null;
       audit('discard', '-', 'reloaded published files');
       await api.load();

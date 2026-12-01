@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "ManUnited",
+  "hosted": false,
+  "vars": {
+    "team": "United",
+    "prize": "Club World Cup",
+    "prizes": "Club World Cups",
+    "champion": "Champion of the World",
+    "start": "Kick Off",
+    "game": "season",
+    "games": "seasons",
+    "season": "Season"
+  },
+  "seasons": {
+    "restartStage": "title-contenders"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/world-trophy.svg",
+    "home": "assets/img/world-trophy.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Win",
+      "titleAccent": "The {prize}",
+      "edition": "Manchester United Edition",
+      "tagline": "From relegation fodder to champions of the world. Eight steps. One wrong answer and the season's over."
+    },
+    "how": {
+      "eyebrow": "Team Talk",
+      "roadTitle": "From the Bottom to the Top of the World",
+      "road": "Each step of the {game} is one question: {stages}. Get it right and {team} climb to the next level.",
+      "knockoutTitle": "No Second Chances",
+      "knockout": "One wrong answer and the {game} is over. Climb all eight steps and you're crowned {champion}.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you play on into a new season.",
+      "seasonsTitle": "Defend the Crown",
+      "seasons": "Win the {prize} and you can start a new season as world champions, going straight in as {restart}. Keep winning to add more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest step reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the Stretford End roar when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "The Climb",
+      "ladderLabel": "Season ladder",
+      "bye": "skipped by the world champions",
+      "won": "{count} won",
+      "correct": "Correct! {team} climb the table."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "The Stretford End Echo",
+      "special": "Season Special",
+      "sub": "{won} sorted · Next up: {next}",
+      "headline": "Red Devils on the Rise",
+      "helped": "United Scrape Through",
+      "stages": {
+        "relegation-fodder": "Great Escape! Reds Climb Clear of the Drop",
+        "mid-table": "United Leave Mid-Table Behind",
+        "european-qualification": "Europe Beckons for the Red Devils",
+        "title-contenders": "Reds Smell the Title",
+        "league-champions": "Champions! The Trophy Comes Home",
+        "euro-semis": "One Step from European Glory",
+        "champions-league-final": "Kings of Europe, Now for the World"
+      }
+    },
+    "results": {
+      "edition": "Manchester United Edition",
+      "champion": "Champions of the World",
+      "wonOnce": "You Have Won The {prize}",
+      "wonMany": "You Have Won The {prize} {n} Times",
+      "prizeAlt": "The {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonNote": "Carry on as world champions from {restart} and try to win it again. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "outEyebrow": "Full Time",
+      "out": "Season Over",
+      "outIn": "Finished at {stage}",
+      "leftIn": "Left during {stage}",
+      "retired": "Season Over",
+      "retiredSub": "Retired as world champions with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Cups",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest step reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Win The {prize} (Manchester United Edition)",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Win",
+      "cardTitle": "The {prize}",
+      "cardEdition": "Manchester United Edition",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your United Record",
+      "won": "Won the Club World Cup",
+      "outIn": "Finished at {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Seasons",
+      "barsLabel": "Number of {games} ending at each step"
+    },
+    "boot": {
+      "notReadyEyebrow": "Team Selection",
+      "notReady": "Squad Not Ready",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Kick-off delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You were at {stage}. If you don't resume, the {game} ends and counts as a defeat.",
+      "end": "End Season"
+    },
+    "admin": {
+      "eyebrow": "Manchester United Edition · Admin"
+    }
+  }
+}

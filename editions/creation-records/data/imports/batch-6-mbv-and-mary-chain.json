@@ -1,0 +1,1666 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "my-bloody-valentine",
+    "difficulty": 1,
+    "question": "In which city were My Bloody Valentine formed in 1983?",
+    "options": [
+      "Glasgow",
+      "London",
+      "Belfast",
+      "Dublin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "My Bloody Valentine",
+      "Dublin",
+      "1983"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 1,
+    "question": "Which brothers founded The Jesus and Mary Chain?",
+    "options": [
+      "Jim and William Reid",
+      "Ray and Dave Davies",
+      "Chris and Rich Robinson",
+      "Noel and Liam Gallagher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jim Reid",
+      "William Reid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 1,
+    "question": "What nationality are The Jesus and Mary Chain?",
+    "options": [
+      "Irish",
+      "English",
+      "Welsh",
+      "Scottish"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Jesus and Mary Chain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "my-bloody-valentine",
+    "difficulty": 2,
+    "question": "What is My Bloody Valentine often abbreviated to?",
+    "options": [
+      "BV",
+      "M.B.Val",
+      "MBV",
+      "MyBV"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "MBV",
+      "abbreviation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "my-bloody-valentine",
+    "difficulty": 2,
+    "question": "In which year did My Bloody Valentine sign to Creation Records?",
+    "options": [
+      "1991",
+      "1983",
+      "1985",
+      "1988"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "My Bloody Valentine",
+      "Creation",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "In which Scottish town were The Jesus and Mary Chain formed?",
+    "options": [
+      "Livingston",
+      "East Kilbride",
+      "Motherwell",
+      "Paisley"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "East Kilbride",
+      "1983"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "What was The Jesus and Mary Chain's debut single on Creation in 1984?",
+    "options": [
+      "Just Like Honey",
+      "You Trip Me Up",
+      "Upside Down",
+      "Never Understand"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Upside Down",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Which Jesus and Mary Chain album reached No. 5 in the UK in 1987?",
+    "options": [
+      "Psychocandy",
+      "Darklands",
+      "Honey's Dead",
+      "Automatic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Darklands",
+      "1987"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Which Jesus and Mary Chain single from Darklands reached No. 8 in the UK?",
+    "options": [
+      "April Skies",
+      "Just Like Honey",
+      "Happy When It Rains",
+      "Head On"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "April Skies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Which Jesus and Mary Chain album did they release on Creation in 1998 after re-signing?",
+    "options": [
+      "Stoned & Dethroned",
+      "Munki",
+      "Honey's Dead",
+      "Damage and Joy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munki",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Which 2017 album was The Jesus and Mary Chain's first in 19 years?",
+    "options": [
+      "Glasgow Eyes",
+      "Munki",
+      "Automatic",
+      "Damage and Joy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Damage and Joy",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "How did the Reid brothers decide which of them would sing?",
+    "options": [
+      "Their dad chose",
+      "Alan McGee chose",
+      "A singing contest",
+      "A coin toss"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jim Reid",
+      "coin toss"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Who passed The Jesus and Mary Chain's demo tape to Alan McGee?",
+    "options": [
+      "Ed Ball",
+      "Joe Foster",
+      "Bobby Gillespie",
+      "Douglas Hart"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bobby Gillespie",
+      "demo tape"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "myths-stories",
+    "difficulty": 2,
+    "question": "What tag did The Jesus and Mary Chain earn after trouble at their 1984 ICA show?",
+    "options": [
+      "The new Beatles",
+      "The new Clash",
+      "The new Stones",
+      "The new Sex Pistols"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "ICA",
+      "The Sun",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 2,
+    "question": "Which Jesus and Mary Chain song opens Psychocandy?",
+    "options": [
+      "Just Like Honey",
+      "Taste of Cindy",
+      "Never Understand",
+      "The Living End"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Just Like Honey",
+      "Psychocandy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Where did Kevin Shields and Colm Ó Cíosóig first meet in 1978?",
+    "options": [
+      "A karate tournament",
+      "A record shop",
+      "A football match",
+      "A school disco"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kevin Shields",
+      "Colm Ó Cíosóig",
+      "karate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "What pseudonym did My Bloody Valentine's first singer David Conway use?",
+    "options": [
+      "Dave Valentine",
+      "Dave Stelfox",
+      "Dave Vanian",
+      "Dave Bloody"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Conway",
+      "Dave Stelfox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Which American band did My Bloody Valentine open for in April 1984?",
+    "options": [
+      "Talking Heads",
+      "Sonic Youth",
+      "R.E.M.",
+      "Hüsker Dü"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "R.E.M.",
+      "1984",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Which Creation co-founder produced The New Record by My Bloody Valentine?",
+    "options": [
+      "Alan McGee",
+      "Joe Foster",
+      "Ed Ball",
+      "Dick Green"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe Foster",
+      "The New Record by My Bloody Valentine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Which Dolly Parton song did Bilinda Butcher sing at her My Bloody Valentine audition?",
+    "options": [
+      "Coat of Many Colors",
+      "The Bargain Store",
+      "9 to 5",
+      "Jolene"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bilinda Butcher",
+      "Dolly Parton",
+      "The Bargain Store"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Whose band were My Bloody Valentine supporting in Canterbury when McGee saw them in 1988?",
+    "options": [
+      "Primal Scream",
+      "The Membranes",
+      "Biff Bang Pow!",
+      "The Jesus and Mary Chain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Biff Bang Pow!",
+      "Canterbury",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "What was the peak UK Indie Chart position of You Made Me Realise?",
+    "options": [
+      "1",
+      "10",
+      "22",
+      "2"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "You Made Me Realise",
+      "indie chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "In which month and year was Isn't Anything released?",
+    "options": [
+      "March 1987",
+      "November 1991",
+      "August 1989",
+      "November 1988"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Isn't Anything",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "Where was Isn't Anything recorded?",
+    "options": [
+      "Rural Wales",
+      "West Berlin",
+      "New York",
+      "Rural Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Isn't Anything",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "What peak position did Isn't Anything reach on the UK Indie Chart?",
+    "options": [
+      "1",
+      "24",
+      "13",
+      "2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Isn't Anything",
+      "indie chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "In which London studio did the Loveless sessions begin?",
+    "options": [
+      "Konk",
+      "Olympic Studios",
+      "Blackwing Studios",
+      "Abbey Road"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "Blackwing Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "In which year did Googe and Ó Cíosóig leave My Bloody Valentine?",
+    "options": [
+      "1997",
+      "1991",
+      "1995",
+      "1993"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Debbie Googe",
+      "Colm Ó Cíosóig",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "my-bloody-valentine",
+    "difficulty": 3,
+    "question": "In which year did My Bloody Valentine release their EPs compilation?",
+    "options": [
+      "2012",
+      "2016",
+      "2008",
+      "2001"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "EP's 1988-1991",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Who was The Jesus and Mary Chain's original bassist?",
+    "options": [
+      "Murray Dalglish",
+      "Douglas Hart",
+      "John Moore",
+      "Ben Lurie"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Douglas Hart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Who was The Jesus and Mary Chain's original drummer before Bobby Gillespie?",
+    "options": [
+      "Murray Dalglish",
+      "Douglas Hart",
+      "John Moore",
+      "John Loder"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Murray Dalglish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which major-label subsidiary signed The Jesus and Mary Chain in 1985?",
+    "options": [
+      "Mute",
+      "Blanco y Negro",
+      "Elevation",
+      "Sire"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Blanco y Negro",
+      "WEA",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which US label released Munki with Creation handling the UK?",
+    "options": [
+      "Sire",
+      "Sub Pop",
+      "Matador",
+      "Merge"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munki",
+      "Sub Pop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which Jesus and Mary Chain album gave them their first top 10 UK album since 1988?",
+    "options": [
+      "Glasgow Eyes",
+      "Damage and Joy",
+      "Honey's Dead",
+      "Munki"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Glasgow Eyes",
+      "2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which Jesus and Mary Chain single was their most successful in the US?",
+    "options": [
+      "Head On",
+      "April Skies",
+      "Just Like Honey",
+      "Sometimes Always"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sometimes Always",
+      "Billboard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "What were The Jesus and Mary Chain originally called?",
+    "options": [
+      "The Poppy Seeds",
+      "The Wake",
+      "The Laughing Apple",
+      "The Drains"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Poppy Seeds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "According to one story, The Jesus and Mary Chain's name came from an offer on what?",
+    "options": [
+      "A church leaflet",
+      "A crisp packet",
+      "A cigarette packet",
+      "A breakfast cereal packet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Jesus and Mary Chain",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "In which part of London did The Jesus and Mary Chain settle in May 1984?",
+    "options": [
+      "Hackney",
+      "Brixton",
+      "Fulham",
+      "Camden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fulham",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "At which London club did McGee promote a Jesus and Mary Chain gig in June 1984?",
+    "options": [
+      "The Living Room",
+      "The 100 Club",
+      "The Marquee",
+      "The Electric Ballroom"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Living Room",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Who produced Upside Down before McGee remixed the A-side?",
+    "options": [
+      "Joe Foster",
+      "Alan McGee",
+      "Dick Green",
+      "Stephen Street"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Upside Down",
+      "Joe Foster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which Syd Barrett song did The Jesus and Mary Chain cover on the B-side of Upside Down?",
+    "options": [
+      "See Emily Play",
+      "Arnold Layne",
+      "Vegetable Man",
+      "Bike"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Upside Down",
+      "Vegetable Man",
+      "Syd Barrett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "How many weeks did Upside Down stay on the UK Indie Chart?",
+    "options": [
+      "76",
+      "6",
+      "26",
+      "150"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Upside Down",
+      "indie chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Roughly how long did The Jesus and Mary Chain's early gigs last?",
+    "options": [
+      "About 20 minutes",
+      "About 5 minutes",
+      "About 2 hours",
+      "About an hour"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "live",
+      "early gigs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Which way did The Jesus and Mary Chain often face the crowd at early gigs?",
+    "options": [
+      "In the middle of the crowd",
+      "With their backs to the audience",
+      "Lying on the floor",
+      "Behind a curtain all night"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "live",
+      "early gigs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Who replaced Bobby Gillespie as Jesus and Mary Chain drummer?",
+    "options": [
+      "John Moore",
+      "Murray Dalglish",
+      "Ben Lurie",
+      "Douglas Hart"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Moore",
+      "Psychocandy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 3,
+    "question": "Which Ronettes song's drum intro does Just Like Honey borrow?",
+    "options": [
+      "Walking in the Rain",
+      "Be My Baby",
+      "Then He Kissed Me",
+      "Baby, I Love You"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Just Like Honey",
+      "Be My Baby",
+      "Hal Blaine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which bassist was in My Bloody Valentine's first 1983 line-up, later known as the Engineer?",
+    "options": [
+      "Jimi Shields",
+      "Mark Loughlin",
+      "Paul Murtagh",
+      "Stephen Ivers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mark Loughlin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "In which Dublin suburb did Shields record My Bloody Valentine's first demo?",
+    "options": [
+      "Finglas",
+      "Howth",
+      "Killiney",
+      "Cabinteely"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Killiney",
+      "demo",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which label did the first My Bloody Valentine demo help secure?",
+    "options": [
+      "Lazy Records",
+      "Tycoon Records",
+      "Fever Records",
+      "Creation Records"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tycoon Records",
+      "demo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "What was the name of Joe Foster's label that released The New Record by My Bloody Valentine?",
+    "options": [
+      "Fever Records",
+      "Kaleidoscope Sound",
+      "Lazy Records",
+      "Rev-Ola"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kaleidoscope Sound",
+      "Joe Foster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which band founded Lazy Records, My Bloody Valentine's label in 1987?",
+    "options": [
+      "The Wedding Present",
+      "The Soup Dragons",
+      "The Primitives",
+      "The Darling Buds"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lazy Records",
+      "The Primitives"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which band were My Bloody Valentine supporting when David Conway quit in 1987?",
+    "options": [
+      "Biff Bang Pow!",
+      "The Membranes",
+      "The Soup Dragons",
+      "The Primitives"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "David Conway",
+      "The Soup Dragons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Mentioning which band in their adverts brought My Bloody Valentine unsuitable singers?",
+    "options": [
+      "The Cure",
+      "The Smiths",
+      "Joy Division",
+      "The Fall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Smiths",
+      "auditions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which Lazy compilation reissued Strawberry Wine and Ecstasy without the band's consent?",
+    "options": [
+      "Geek!",
+      "EP's 1988-1991",
+      "The New Record",
+      "Ecstasy and Wine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ecstasy and Wine",
+      "Lazy Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which label offered to fund a My Bloody Valentine album before Creation, but was turned down?",
+    "options": [
+      "Island",
+      "Rough Trade",
+      "Factory",
+      "4AD"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rough Trade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "In which East London area did My Bloody Valentine record You Made Me Realise?",
+    "options": [
+      "Stratford",
+      "Walthamstow",
+      "Bow",
+      "Hackney"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "You Made Me Realise",
+      "Walthamstow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which label released My Bloody Valentine's Geek! EP?",
+    "options": [
+      "Lazy Records",
+      "Creation Records",
+      "Fever Records",
+      "Tycoon Records"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Geek!",
+      "Fever Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "my-bloody-valentine",
+    "difficulty": 4,
+    "question": "Which keyboard player, Conway's girlfriend, joined My Bloody Valentine in 1984?",
+    "options": [
+      "Anjali Dutt",
+      "Tina Durkin",
+      "Bilinda Butcher",
+      "Debbie Googe"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tina Durkin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain album from 1989 gave them their first US chart singles?",
+    "options": [
+      "Psychocandy",
+      "Automatic",
+      "Darklands",
+      "Barbed Wire Kisses"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Automatic",
+      "1989"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain album came out in 1992?",
+    "options": [
+      "Munki",
+      "Stoned & Dethroned",
+      "Automatic",
+      "Honey's Dead"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Honey's Dead",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain album came out in 1994?",
+    "options": [
+      "Honey's Dead",
+      "Munki",
+      "Darklands",
+      "Stoned & Dethroned"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stoned & Dethroned",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "What was the band's second name, after The Poppy Seeds?",
+    "options": [
+      "Never Understand",
+      "The Upside Downs",
+      "Taste of Cindy",
+      "Death of Joey"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Death of Joey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "How much did the Reids' father give them, from his redundancy pay, to buy a Portastudio?",
+    "options": [
+      "£1,000",
+      "£30",
+      "£300",
+      "£3,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Portastudio",
+      "redundancy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "How many strings did Douglas Hart's bass have by 1985?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "One"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Douglas Hart",
+      "bass"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Which NME writer called The Jesus and Mary Chain the best band in the world?",
+    "options": [
+      "Neil Taylor",
+      "Steven Wells",
+      "Danny Kelly",
+      "Paul Morley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Neil Taylor",
+      "NME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "When did Upside Down first top the UK Indie Chart?",
+    "options": [
+      "November 1984",
+      "June 1985",
+      "January 1986",
+      "February 1985"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Upside Down",
+      "indie chart",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Roughly how many copies did Upside Down sell in total?",
+    "options": [
+      "35,000",
+      "3,500",
+      "350,000",
+      "1 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Upside Down",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "What was The Jesus and Mary Chain's first single for Blanco y Negro?",
+    "options": [
+      "Never Understand",
+      "Just Like Honey",
+      "You Trip Me Up",
+      "Some Candy Talking"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Never Understand",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain single reached No. 45 in October 1985, their biggest hit up to then?",
+    "options": [
+      "Never Understand",
+      "Just Like Honey",
+      "You Trip Me Up",
+      "Upside Down"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Just Like Honey",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "myths-stories",
+    "difficulty": 4,
+    "question": "How did McGee describe the North London Polytechnic riot of March 1985?",
+    "options": [
+      "Art as terrorism",
+      "The death of rock",
+      "Pop as war",
+      "Punk reborn"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "North London Polytechnic",
+      "art as terrorism",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "myths-stories",
+    "difficulty": 4,
+    "question": "Which Creation band's singer threw a bottle into the crowd at the North London Polytechnic gig?",
+    "options": [
+      "The Membranes",
+      "Biff Bang Pow!",
+      "The Jasmine Minks",
+      "Meat Whiplash"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Meat Whiplash",
+      "North London Polytechnic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "myths-stories",
+    "difficulty": 4,
+    "question": "At which Camden venue did violence flare at a Jesus and Mary Chain gig in September 1985?",
+    "options": [
+      "The Underworld",
+      "The Dublin Castle",
+      "The Electric Ballroom",
+      "Camden Palace"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Electric Ballroom",
+      "Camden",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "myths-stories",
+    "difficulty": 4,
+    "question": "Which Jesus and Mary Chain song did pressing plant staff refuse to press?",
+    "options": [
+      "Never Understand",
+      "Jesus Suck",
+      "Taste of Cindy",
+      "Upside Down"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jesus Suck",
+      "You Trip Me Up"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 4,
+    "question": "In which year did The Jesus and Mary Chain reunite?",
+    "options": [
+      "2007",
+      "2012",
+      "2001",
+      "1999"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Jesus and Mary Chain",
+      "reunion",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "Which guitarist joined My Bloody Valentine in April 1983 and left after the first demo?",
+    "options": [
+      "Stephen Ivers",
+      "Paul Murtagh",
+      "Mark Loughlin",
+      "Joe Byfield"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stephen Ivers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "Who replaced Mark Loughlin on bass in December 1983?",
+    "options": [
+      "Paul Murtagh",
+      "Debbie Googe",
+      "Stephen Ivers",
+      "Tina Durkin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Murtagh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "Which singer also auditioned with Bilinda Butcher but was found unsuitable?",
+    "options": [
+      "Dave Stelfox",
+      "Joe Byfield",
+      "David Conway",
+      "Paul Murtagh"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe Byfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "In which Dublin district did David Conway approach Gavin Friday for advice?",
+    "options": [
+      "Rathmines",
+      "Ballymun",
+      "Finglas",
+      "Tallaght"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Finglas",
+      "Gavin Friday"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "What peak indie chart positions did Strawberry Wine and Ecstasy reach?",
+    "options": [
+      "13 and 12",
+      "40 and 35",
+      "22 and 6",
+      "1 and 2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Wine",
+      "Ecstasy",
+      "indie chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "my-bloody-valentine",
+    "difficulty": 5,
+    "question": "At which studio, linked to Fever Records, did My Bloody Valentine rehearse?",
+    "options": [
+      "Blackwing Studios",
+      "Rockfield",
+      "Litton Lane",
+      "Salem Studios"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Salem Studios",
+      "Fever Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 5,
+    "question": "Which film star did the band first falsely claim a line about their name came from?",
+    "options": [
+      "Bing Crosby",
+      "Frank Sinatra",
+      "Elvis Presley",
+      "Cliff Richard"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bing Crosby",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 5,
+    "question": "Which managing director's office was The Jesus and Mary Chain falsely said to have trashed?",
+    "options": [
+      "Seymour Stein",
+      "Chris Blackwell",
+      "Geoff Travis",
+      "Rob Dickens"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rob Dickens",
+      "Blanco y Negro"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 5,
+    "question": "Who stood in for Gillespie as drummer at some Jesus and Mary Chain gigs?",
+    "options": [
+      "Douglas Hart",
+      "Martin Duffy",
+      "John Loder",
+      "Murray Dalglish"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Loder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "jesus-and-mary-chain",
+    "difficulty": 5,
+    "question": "What was the original B-side of Never Understand that the label objected to?",
+    "options": [
+      "Suck",
+      "Just Out of Reach",
+      "Upside Down",
+      "Vegetable Man"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Never Understand",
+      "Suck"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    { "order": 1, "key": "living-room",  "label": "The Living Room",     "short": "LIVE",  "difficulty": [1, 1] },
+    { "order": 2, "key": "demo-tape",    "label": "Demo Tape",           "short": "DEMO",  "difficulty": [1, 2] },
+    { "order": 3, "key": "seven-inch",   "label": "First 7-inch",        "short": "7IN",   "difficulty": [2, 2] },
+    { "order": 4, "key": "indie-chart",  "label": "Indie Chart No.1",    "short": "INDIE", "difficulty": [2, 3] },
+    { "order": 5, "key": "music-press",  "label": "Music Press Cover",   "short": "PRESS", "difficulty": [3, 3] },
+    { "order": 6, "key": "totp",         "label": "Top of the Pops",     "short": "TOTP",  "difficulty": [3, 4] },
+    { "order": 7, "key": "mercury",      "label": "Mercury Prize",       "short": "MERC",  "difficulty": [4, 5] },
+    { "order": 8, "key": "number-one",   "label": "Number One Album",    "short": "NO.1",  "difficulty": [5, 5] }
+  ]
+}

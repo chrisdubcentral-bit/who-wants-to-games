@@ -12,6 +12,10 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step.
 | Who Wants To Win The European Cup — Celtic Edition | `editions/celtic/` | Celtic football quiz in the "Celtic European Nights" style |
 | Who Wants To Play Shea Stadium — Beatles Edition | `editions/beatles/` | Beatles quiz: the band's journey from Hamburg to Shea Stadium. Still in the Celtic colours |
 | Who Wants To Play The Barras — Glasgow Edition | `editions/glasgow/` | Glasgow quiz: a band's tour of eight Glasgow venues, from Nice N Sleazys to The Barras. "Red Wash" gig-poster look |
+| Who Wants To Play Knebworth — Oasis Edition | `editions/oasis/` | Oasis quiz: from the Boardwalk to Knebworth. "Mad For It" navy and sky blue with a Knebworth ticket. Not live yet (`"hosted": false`); icons from `tools/brand/make-oasis-images.js` |
+| Who Wants To Win The Scottish Cup — Scottish Football Edition | `editions/scottish-football/` | 153 years of Scottish football: eight Scottish Cup rounds to the Hampden Final. "Hampden Roar" navy, saltire blue and lion-rampant yellow over a floodlit Hampden photo, with cup-tie ticket questions; icons from `tools/brand/make-scottish-football-images.js` |
+| Who Wants To Be A Britpop Star — Britpop Edition | `editions/britpop/` | Britpop quiz: the bands, hits, magazines and hangers-on, from a Camden pub gig to a Number One album. "Cool Britannia" navy, red and royal blue with a mod target and a platinum disc. Not live yet (`"hosted": false`, not in `server/top100/editions.js`); icons from `tools/brand/make-britpop-images.js` |
+| Who Wants To Win The Club World Cup — Manchester United Edition | `editions/ManUnited/` | Manchester United quiz: eight steps from Relegation Fodder to World Club Champions. "Theatre of Dreams" near-black, United red and trophy gold with a golden globe trophy. Not live yet (`"hosted": false`, not in `server/top100/editions.js`); icons from `tools/brand/make-manunited-images.js` |
 
 To add another, see [Starting a new edition](#starting-a-new-edition).
 
@@ -101,8 +105,8 @@ Netlify rebuilds the site a minute or two later. The link stays the same.
 ### One site, every edition
 
 Every edition lives on the one Netlify site; there's no new site per edition. With two or more editions the front page
-is a "Choose your quiz" page (written by `writeLandingPage` in `tools/build.js`, using each edition's manifest and
-`assets/img/logo.svg`). Each edition also gets a short address, e.g. `https://<site>.netlify.app/celtic`. The build
+is a "Choose your quiz" page (written by `writeLandingPage` in `tools/build.js`) with the same 3D carousel as the
+About page (see "About and Contact pages"). The project's own `index.html` is only a launcher for working locally. Each edition also gets a short address, e.g. `https://<site>.netlify.app/celtic`. The build
 writes these as 301 redirects in `dist/_redirects`, because the game pages must really be served from
 `/editions/<id>/`. The Share button and the link preview (og:url) use the short address.
 
@@ -214,7 +218,8 @@ live site (`/about`, `/contact`). Each edition's home screen links to them, as d
   under "Follow us", and in the footer of the "Choose your quiz" page (`tools/build.js`).
   - **The carousel** shows each game's front page in miniature: the current one in the middle, the others tilted
     either side. It moves both ways with the arrows, a swipe or drag, the ← → keys and the dots, and loops round.
-    `about.js` moves it. The build writes one card per hosted edition between the `editions:start` and
+    `about.js` moves it. The front page has the same carousel: the build copies it from between the `carousel:start`
+    and `carousel:end` markers in `about.html`, so change it there and both pages update. The build writes one card per hosted edition between the `editions:start` and
     `editions:end` markers, using the home screen's words (`text.home` and `vars.start` in `data/edition.json`) and
     picture (`images.home`, or `images.prize`), so new editions appear on their own. The cards in the project's own
     `about.html` are a copy for Live Server and are replaced in the build.
@@ -276,11 +281,11 @@ edition's data; the examples here are from the Celtic edition.
   the browser). The cheer is generated in the browser; to use a real recording instead, save it as
   `editions/<name>/assets/sfx/cheer.mp3` (make sure you're allowed to use it). To switch sound off for everyone and
   hide the toggle, set `"sound": { "enabled": false }` in the edition's `data/edition.json` (Celtic: off for now).
-- **Adverts:** an edition can play a short video between stages, after the newspaper (Celtic: after the First Round,
-  halfway through the eight stages).
+- **Adverts:** an edition can play a short video between stages, after the newspaper. Every edition has the same
+  breaks: after round 2, then after every 4 rounds (so rounds 2 and 6 of the eight, in every season).
   It plays muted, a Skip button appears after a few seconds, and the time it holds the game is given back so it
-  doesn't count towards your Top 100 time. Adverts after the same stage take turns, one per game, or the edition can
-  pick them at random (Celtic does). They are managed
+  doesn't count towards your Top 100 time. The adverts showing take turns, one per break, carrying on into the next
+  game, or the edition can pick them at random (Celtic does). They are managed
   on the [Adverts tab](#managing-adverts) and stored in the edition's `data/adverts.json`. The videos live in
   `media/ads/` at the project root (the compressed 720p copies only; see `media/ads/README.md`). If a video is
   missing the game simply carries on.
@@ -328,6 +333,13 @@ reloads the page after the first file is saved and the other files are never wri
 Until you publish, the game in the **same browser** uses your unpublished questions and shows a "Preview mode" chip,
 so you can try changes first.
 
+Unpublished questions are kept in the browser's IndexedDB, which has far more room than localStorage (about 5 million
+characters, shared by every edition on the same address). An edition with no unpublished changes stores at most a small
+note of when it was last published. Copies left in localStorage by older versions are moved across the next time any
+edition's admin page opens on the same address. If the browser can't save your latest changes, the page shows
+**Not backed up: publish now**: click Publish before you refresh or close it. Clearing the browser's site data deletes
+unpublished changes, so publish first.
+
 If new questions are added to the files while you have unpublished changes (for example a new batch in
 `pending-questions.json`), the review page adds them to your unpublished copy when it next loads, so they are not hidden
 or lost on the next Publish.
@@ -339,14 +351,15 @@ The **Adverts** tab on the edition's `admin-review.html` lists every advert with
 - switch it **on or off**;
 - give it a **Show from** and/or **Show until** date, so a time-limited advert starts and stops by itself (both days
   included, using the player's own date). Its badge says **Showing now**, **Starts …**, **Ended …** or **Off**;
-- change the stage it **plays after**, when the **Skip** button appears, the **advertiser name** shown under the
-  video, the **button text** and the **link**;
-- change the **turn order** (adverts after the same stage take turns in the order listed), or **delete** it.
+- change when the **Skip** button appears, the **advertiser name** shown under the video, the **button text** and
+  the **link**;
+- change the **turn order** (the adverts take turns in the order listed), or **delete** it.
 
-The **Order** setting above the list chooses how adverts are picked. **Take turns** plays each advert after its own
-stage. **Random** (Celtic) treats every stage that has an advert as an advert break and plays any of the adverts
-showing today in each one, picked at random, never the same advert twice in one game. It is saved as `"order"` in
-`adverts.json`.
+Breaks come after round 2, then every 4 rounds, in every edition (`FIRST_BREAK` and `BREAK_EVERY` in
+`engine/js/core/adverts.js`). The **Order** setting above the list chooses which advert plays in a break. **Take
+turns** plays the adverts showing today one after another, one per break, carrying on into the next game. **Random**
+(Celtic) plays any of them, picked at random, never the same advert twice in one game. It is saved as `"order"` in
+`adverts.json`. (Older adverts have an `"after"` stage in the file; it is no longer used.)
 
 The panel at the top says which adverts are showing today. Changes are kept in the browser until you click
 **Save Adverts** (separate from the questions' Publish). The first time, Chrome or Edge asks for the edition's `data`

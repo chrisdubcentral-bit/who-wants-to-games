@@ -1,0 +1,3380 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "What do the letters SFA stand for?",
+    "options": [
+      "Scottish Football Alliance",
+      "Scottish Football Authority",
+      "Scottish Football Association",
+      "Scottish Federation of Association Football"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 1,
+    "question": "In which year was the Scottish Football Association formed?",
+    "options": [
+      "1867",
+      "1873",
+      "1890",
+      "1888"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "1873"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "The SFA is the world's what-oldest national football association?",
+    "options": [
+      "Third-oldest",
+      "Oldest",
+      "Fifth-oldest",
+      "Second-oldest"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SFA",
+      "1873"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "At which stadium is the Scottish Football Association based?",
+    "options": [
+      "Celtic Park",
+      "Hampden Park",
+      "Murrayfield",
+      "Ibrox Stadium"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "Hampden Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "On what date in 1873 was the Scottish Football Association formed?",
+    "options": [
+      "13 March 1873",
+      "30 November 1873",
+      "1 January 1873",
+      "25 January 1873"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "1873"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "How many clubs founded the Scottish Football Association in 1873?",
+    "options": [
+      "Twelve",
+      "Eight",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "founding members"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "Which Glasgow club, founded in 1867, took the lead in forming the SFA?",
+    "options": [
+      "Queen's Park",
+      "Rangers",
+      "Clydesdale",
+      "Third Lanark"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Queen's Park",
+      "SFA",
+      "1873"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which club sent a letter, rather than a representative, to the meeting that formed the SFA?",
+    "options": [
+      "Vale of Leven",
+      "Dumbarton",
+      "Kilmarnock",
+      "Clydesdale"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kilmarnock",
+      "SFA",
+      "founding members"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Clydesdale, Dumbreck, Eastern and Granville were among the founders of what in 1873?",
+    "options": [
+      "The Glasgow FA",
+      "The Scottish Junior FA",
+      "The Scottish Football Association",
+      "The Scottish Football League"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SFA",
+      "founding members"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "On which body, responsible for the Laws of the Game, does the SFA hold a permanent seat?",
+    "options": [
+      "IFAB",
+      "FIFA Council",
+      "UEFA Executive Committee",
+      "European Club Association"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "IFAB",
+      "Laws of the Game"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Who was the SFA's first secretary, serving from 1873 to 1874?",
+    "options": [
+      "Archibald Rae",
+      "William Dick",
+      "John McDowall",
+      "Willie Allan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "Archibald Rae"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which SFA chief executive served the longest, from 1882 to 1928?",
+    "options": [
+      "Sir George Graham",
+      "John McDowall",
+      "Willie Allan",
+      "Ernie Walker"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "John McDowall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Who became chief executive of the SFA in 2018?",
+    "options": [
+      "Ian Maxwell",
+      "David Taylor",
+      "Stewart Regan",
+      "Gordon Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "Ian Maxwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Who was chief executive of the SFA from 2007 to 2010?",
+    "options": [
+      "Willie Henderson",
+      "Gordon Smith",
+      "Willie Johnston",
+      "Davie Cooper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "Gordon Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Who was the SFA's chief executive from 1990 to 1999?",
+    "options": [
+      "David Taylor",
+      "Ernie Walker",
+      "Stewart Regan",
+      "Jim Farry"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SFA",
+      "Jim Farry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Who was the SFA's chief executive from 1977 to 1990?",
+    "options": [
+      "Sir George Graham",
+      "Ernie Walker",
+      "Jim Farry",
+      "Willie Allan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "Ernie Walker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which knight ran the SFA from 1928 to 1957?",
+    "options": [
+      "Sir George Graham",
+      "Sir John Wilson",
+      "Sir Robert Kelly",
+      "Sir Matt Busby"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "Sir George Graham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Who was chief executive of the SFA from 2010 to 2018?",
+    "options": [
+      "Ian Maxwell",
+      "Stewart Regan",
+      "Gordon Smith",
+      "Neil Doncaster"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "Stewart Regan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Besides the national team, which annual cup competition does the SFA run?",
+    "options": [
+      "Scottish Challenge Cup",
+      "Scottish League Cup",
+      "Scottish Cup",
+      "Highland League Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SFA",
+      "Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "As of June 2025, which was the only Scottish club with a platinum-level SFA club licence?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Aberdeen",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "club licensing",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "The SFA set up its performance schools in 2012 for players of what age?",
+    "options": [
+      "Under-16",
+      "Under-14",
+      "Under-10",
+      "Under-12"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SFA",
+      "performance schools"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "How many hours of extra coaching does an SFA performance school provide?",
+    "options": [
+      "1,500",
+      "200",
+      "400",
+      "800"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SFA",
+      "performance schools"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "In which year was the SFA's semi-professional national team disbanded?",
+    "options": [
+      "2002",
+      "2008",
+      "1998",
+      "2014"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "semi-professional team"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "As of June 2026, how many clubs were full members of the SFA?",
+    "options": [
+      "162",
+      "42",
+      "134",
+      "98"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SFA",
+      "member clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "How many clubs play in the Scottish Professional Football League?",
+    "options": [
+      "38",
+      "44",
+      "40",
+      "42"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPFL",
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "How many clubs play in the Highland Football League?",
+    "options": [
+      "18",
+      "12",
+      "16",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Highland Football League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which North Caledonian League club is a full member of the SFA?",
+    "options": [
+      "Golspie Sutherland",
+      "Wick Academy",
+      "Brora Rangers",
+      "Halkirk United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "Golspie Sutherland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which university club plays in the West of Scotland League and is a full SFA member?",
+    "options": [
+      "Glasgow University",
+      "Stirling University",
+      "Edinburgh University",
+      "Aberdeen University"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SFA",
+      "Glasgow University"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Which country did Scotland play in the world's first official international football match?",
+    "options": [
+      "Ireland",
+      "Wales",
+      "England",
+      "Canada"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1872",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "In which year was the first official international football match played?",
+    "options": [
+      "1872",
+      "1901",
+      "1888",
+      "1863"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "first international"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "What was the score in the first official international match, Scotland v England in 1872?",
+    "options": [
+      "1–0 to Scotland",
+      "4–2 to Scotland",
+      "2–1 to England",
+      "0–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1872",
+      "first international"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "At which ground in Partick was the first official international match played in 1872?",
+    "options": [
+      "Hamilton Crescent",
+      "First Cathkin",
+      "Hampden Park",
+      "Kinning Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "Hamilton Crescent",
+      "Partick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "All eleven Scotland players in the 1872 international came from which club?",
+    "options": [
+      "Vale of Leven",
+      "Queen's Park",
+      "Rangers",
+      "Third Lanark"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1872",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "On what date was the first official international football match played?",
+    "options": [
+      "30 November 1872",
+      "1 January 1872",
+      "13 March 1872",
+      "25 December 1872"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1872",
+      "St Andrew's Day"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Before 1872, at which London ground did teams representing Scotland and England first meet?",
+    "options": [
+      "Crystal Palace",
+      "Stamford Bridge",
+      "Lord's",
+      "The Oval"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Oval",
+      "1870"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "What is Scotland's national football stadium?",
+    "options": [
+      "Hampden Park",
+      "Celtic Park",
+      "Murrayfield",
+      "Ibrox Stadium"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "What are Scotland's football supporters collectively known as?",
+    "options": [
+      "The Saltire Squad",
+      "The Bravehearts",
+      "The Blue Brigade",
+      "The Tartan Army"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which player holds the record for Scotland appearances, with 103 caps?",
+    "options": [
+      "Andy Robertson",
+      "Kenny Dalglish",
+      "Darren Fletcher",
+      "Jim Leighton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Robertson",
+      "caps record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Kenny Dalglish shares Scotland's goalscoring record with which player?",
+    "options": [
+      "Denis Law",
+      "Lawrie Reilly",
+      "Ally McCoist",
+      "Hughie Gallacher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Denis Law",
+      "Kenny Dalglish",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "records",
+    "difficulty": 2,
+    "question": "How many goals did Kenny Dalglish and Denis Law each score for Scotland?",
+    "options": [
+      "41",
+      "30",
+      "25",
+      "35"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kenny Dalglish",
+      "Denis Law",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Denis Law scored his 30 Scotland goals in how many games?",
+    "options": [
+      "70",
+      "43",
+      "55",
+      "102"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Denis Law",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many times did Kenny Dalglish play for Scotland?",
+    "options": [
+      "110",
+      "102",
+      "77",
+      "89"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kenny Dalglish",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Hughie Gallacher scored 24 Scotland goals in how many games?",
+    "options": [
+      "20",
+      "45",
+      "15",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hughie Gallacher",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "How many times have Scotland qualified for the World Cup finals?",
+    "options": [
+      "Seven",
+      "Nine",
+      "Eleven",
+      "Five"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "How far have Scotland ever progressed at a World Cup or European Championship finals?",
+    "options": [
+      "Never past the first round",
+      "Quarter-finals",
+      "Last 16",
+      "Semi-finals"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "World Cup",
+      "Euros"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "By what score did Scotland beat world champions England at Wembley in 1967?",
+    "options": [
+      "1–0",
+      "3–2",
+      "4–3",
+      "2–1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley 1967",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "After beating England in 1967, what did Scotland fans hail their team as?",
+    "options": [
+      "Champions of Britain",
+      "Unofficial world champions",
+      "Kings of Wembley",
+      "The new Wunderteam"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley 1967",
+      "unofficial world champions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Denis Law, Jim McCalliog and who else scored for Scotland against England at Wembley in 1967?",
+    "options": [
+      "Willie Wallace",
+      "Billy Bremner",
+      "Jimmy Johnstone",
+      "Bobby Lennox"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wembley 1967",
+      "Bobby Lennox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "What was Bobby Brown's first match as Scotland manager in 1967?",
+    "options": [
+      "Wales at Hampden",
+      "Northern Ireland in Belfast",
+      "Austria in Vienna",
+      "England at Wembley"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bobby Brown",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Archie Gemmill scored a famous goal at the 1978 World Cup against which country?",
+    "options": [
+      "Brazil",
+      "Iran",
+      "Netherlands",
+      "Peru"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Archie Gemmill",
+      "1978 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "What was the score when Scotland beat the Netherlands at the 1978 World Cup?",
+    "options": [
+      "4–1",
+      "2–1",
+      "1–0",
+      "3–2"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland beat which country 1–0 home and away in qualifying for Euro 2008?",
+    "options": [
+      "Ukraine",
+      "Italy",
+      "France",
+      "Georgia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2008",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "What was the score when Scotland beat England at Wembley in 1928, earning the name \"Wembley Wizards\"?",
+    "options": [
+      "4–0",
+      "2–1",
+      "5–1",
+      "3–2"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley Wizards",
+      "1928"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "The 1928 Scotland side that beat England 5–1 became known as what?",
+    "options": [
+      "The Lisbon Lions",
+      "The Wembley Wizards",
+      "The Hampden Heroes",
+      "The Wee Blue Devils"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley Wizards",
+      "1928"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which country did Scotland beat 7–3 in Bergen in 1929, their first match outside the British Isles?",
+    "options": [
+      "Norway",
+      "Sweden",
+      "Germany",
+      "Denmark"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1929",
+      "Norway",
+      "Bergen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In 1931 Scotland lost to Italy and which country's famous \"Wunderteam\"?",
+    "options": [
+      "Hungary",
+      "Germany",
+      "Czechoslovakia",
+      "Austria"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wunderteam",
+      "Austria",
+      "1931"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which country inflicted Scotland's first defeat by a side other than England, 2–0 in 1903?",
+    "options": [
+      "Norway",
+      "Ireland",
+      "Wales",
+      "Canada"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1903",
+      "Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Of their first 43 international matches, how many did Scotland lose?",
+    "options": [
+      "Five",
+      "Seven",
+      "None",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "early internationals",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "In which year did the British Home Championship begin?",
+    "options": [
+      "1883",
+      "1900",
+      "1890",
+      "1872"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "British Home Championship",
+      "1883"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "How many times did Scotland win the British Home Championship outright?",
+    "options": [
+      "41",
+      "12",
+      "17",
+      "24"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "British Home Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Why did Scotland not enter the World Cups of the 1930s?",
+    "options": [
+      "They failed to qualify",
+      "The war had started",
+      "The SFA could not afford it",
+      "The home nations had left FIFA"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "World Cup",
+      "1930s",
+      "FIFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "A Great Britain v Rest of the World match was played at Hampden in 1947 to mark what?",
+    "options": [
+      "Hampden's reopening",
+      "FIFA's 50th birthday",
+      "The home nations rejoining FIFA",
+      "The end of the war"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1947",
+      "Rest of the World",
+      "FIFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Why did Scotland not go to the 1950 World Cup after qualifying?",
+    "options": [
+      "The SFA said they had to win the Home Championship",
+      "The players went on strike",
+      "They couldn't afford the trip",
+      "FIFA expelled them"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1950 World Cup",
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Instead of the 1950 World Cup, where did the SFA send the Scotland team?",
+    "options": [
+      "A tour of South Africa",
+      "A tour of Scandinavia",
+      "A tour of North America",
+      "A tour of Australia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1950 World Cup",
+      "North America tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which England captain backed the Scotland players' pleas to be allowed to go to the 1950 World Cup?",
+    "options": [
+      "Tom Finney",
+      "Stanley Matthews",
+      "Billy Wright",
+      "Alf Ramsey"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1950 World Cup",
+      "Billy Wright"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "How many players did the SFA send to the 1954 World Cup finals?",
+    "options": [
+      "13",
+      "18",
+      "11",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1954 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who was Scotland's manager when he resigned during the 1954 World Cup?",
+    "options": [
+      "Ian McColl",
+      "Dawson Walker",
+      "Matt Busby",
+      "Andy Beattie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Andy Beattie",
+      "1954 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Scotland's record defeat was 7–0 at the 1954 World Cup against which country?",
+    "options": [
+      "Hungary",
+      "Uruguay",
+      "Brazil",
+      "Austria"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1954 World Cup",
+      "Uruguay",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which team beat Scotland 1–0 in their first match at the 1954 World Cup?",
+    "options": [
+      "West Germany",
+      "Hungary",
+      "Austria",
+      "Uruguay"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1954 World Cup",
+      "Austria"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which country did Scotland draw 1–1 with in their first game at the 1958 World Cup?",
+    "options": [
+      "Yugoslavia",
+      "France",
+      "Sweden",
+      "Paraguay"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1958 World Cup",
+      "Yugoslavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was meant to manage Scotland at the 1958 World Cup but was injured in the Munich air disaster?",
+    "options": [
+      "Bill Shankly",
+      "Andy Beattie",
+      "Jock Stein",
+      "Matt Busby"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Matt Busby",
+      "Munich air disaster",
+      "1958 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which trainer took charge of Scotland at the 1958 World Cup in Matt Busby's absence?",
+    "options": [
+      "Ian McColl",
+      "John Prentice",
+      "Dawson Walker",
+      "Andy Beattie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dawson Walker",
+      "1958 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Under which manager did Scotland win the British Home Championship in 1962 and 1963?",
+    "options": [
+      "Ian McColl",
+      "Jock Stein",
+      "John Prentice",
+      "Bobby Brown"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ian McColl",
+      "British Home Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who became Scotland manager in 1973 and took them to the 1974 World Cup?",
+    "options": [
+      "Tommy Docherty",
+      "Ally MacLeod",
+      "Willie Ormond",
+      "Bobby Brown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Willie Ormond",
+      "1974 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "By what score did England beat Scotland in Willie Ormond's first match in charge?",
+    "options": [
+      "3–0",
+      "4–1",
+      "2–0",
+      "5–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Willie Ormond",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Scotland were unbeaten at which World Cup but still went out in the group stage?",
+    "options": [
+      "1974",
+      "1978",
+      "1998",
+      "1986"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1974 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which African side did Scotland beat at the 1974 World Cup?",
+    "options": [
+      "Nigeria",
+      "Morocco",
+      "Zaïre",
+      "Cameroon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1974 World Cup",
+      "Zaïre"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "In which country was the 1974 World Cup held?",
+    "options": [
+      "Mexico",
+      "Spain",
+      "Argentina",
+      "West Germany"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1974 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which Scotland manager said his side would come home from the 1978 World Cup with a medal?",
+    "options": [
+      "Tommy Docherty",
+      "Jock Stein",
+      "Ally MacLeod",
+      "Willie Ormond"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally MacLeod",
+      "1978 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1978 World Cup held?",
+    "options": [
+      "Argentina",
+      "Mexico",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1978 World Cup",
+      "Argentina"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which team beat Scotland 3–1 in their first game at the 1978 World Cup?",
+    "options": [
+      "Netherlands",
+      "Argentina",
+      "Iran",
+      "Peru"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Peru"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Scotland drew 1–1 with which World Cup newcomers in 1978?",
+    "options": [
+      "Peru",
+      "Tunisia",
+      "Mexico",
+      "Iran"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Iran"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "In which Argentine city did Scotland lose 3–1 to Peru in 1978?",
+    "options": [
+      "Rosario",
+      "Buenos Aires",
+      "Córdoba",
+      "Mendoza"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1978 World Cup",
+      "Córdoba"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which airport did thousands of fans line the route to as Scotland left for the 1978 World Cup?",
+    "options": [
+      "Edinburgh",
+      "Abbotsinch",
+      "Prestwick",
+      "Glasgow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1978 World Cup",
+      "Prestwick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Archie Gemmill lifted the ball over which Dutch goalkeeper for his 1978 wonder goal?",
+    "options": [
+      "Piet Schrijvers",
+      "Jan Jongbloed",
+      "Edwin van der Sar",
+      "Hans van Breukelen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Archie Gemmill",
+      "Jan Jongbloed"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "What did Scotland fans destroy after invading the Wembley pitch in 1977?",
+    "options": [
+      "The dugouts",
+      "The scoreboard",
+      "The royal box",
+      "The goalposts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wembley 1977",
+      "Tartan Army"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which two countries did Scotland beat to clinch qualification for the 1978 World Cup?",
+    "options": [
+      "England and Wales",
+      "Czechoslovakia and Wales",
+      "Sweden and Norway",
+      "Austria and Finland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Scotland beat which team 5–2 in their first match at the 1982 World Cup?",
+    "options": [
+      "Iran",
+      "Kuwait",
+      "New Zealand",
+      "Honduras"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1982 World Cup",
+      "New Zealand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "By what score did Brazil beat Scotland at the 1982 World Cup?",
+    "options": [
+      "2–0",
+      "3–1",
+      "4–1",
+      "5–2"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1982 World Cup",
+      "Brazil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "A 2–2 draw with which team knocked Scotland out of the 1982 World Cup?",
+    "options": [
+      "Belgium",
+      "Soviet Union",
+      "Brazil",
+      "Poland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1982 World Cup",
+      "Soviet Union"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "heartbreak",
+    "difficulty": 1,
+    "question": "Which Scotland manager died after the 1–1 draw with Wales at Ninian Park in 1985?",
+    "options": [
+      "Jock Stein",
+      "Andy Roxburgh",
+      "Willie Ormond",
+      "Ally MacLeod"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jock Stein",
+      "Wales 1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Who scored the penalty against Wales in 1985 that sent Scotland to a World Cup play-off?",
+    "options": [
+      "Graeme Souness",
+      "Mo Johnston",
+      "Davie Cooper",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Davie Cooper",
+      "Wales 1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who took over as Scotland manager after Jock Stein's death in 1985?",
+    "options": [
+      "Walter Smith",
+      "Craig Brown",
+      "Andy Roxburgh",
+      "Alex Ferguson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Ferguson",
+      "Jock Stein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which country did Scotland beat 2–0 in a play-off to reach the 1986 World Cup?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "Israel",
+      "Iceland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1986 World Cup",
+      "Australia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland's only point at the 1986 World Cup came from a 0–0 draw with which country?",
+    "options": [
+      "Uruguay",
+      "Denmark",
+      "Spain",
+      "West Germany"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1986 World Cup",
+      "Uruguay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was the surprise choice as Scotland manager in July 1986?",
+    "options": [
+      "Andy Roxburgh",
+      "Jim McLean",
+      "Craig Brown",
+      "Billy McNeill"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Roxburgh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Scotland's 1–0 win in which country in 1987 helped the Republic of Ireland reach Euro 88?",
+    "options": [
+      "Luxembourg",
+      "Romania",
+      "Belgium",
+      "Bulgaria"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bulgaria 1987",
+      "Euro 88",
+      "Republic of Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which country beat Scotland 1–0 in their first game at the 1990 World Cup?",
+    "options": [
+      "Brazil",
+      "Sweden",
+      "Egypt",
+      "Costa Rica"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1990 World Cup",
+      "Costa Rica"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which country did Scotland beat 2–1 at the 1990 World Cup?",
+    "options": [
+      "Egypt",
+      "Brazil",
+      "Costa Rica",
+      "Sweden"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1990 World Cup",
+      "Sweden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "In which year did Scotland first qualify for the European Championship finals?",
+    "options": [
+      "1992",
+      "1988",
+      "1984",
+      "1996"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 92"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which team did Scotland beat at Euro 92?",
+    "options": [
+      "Denmark",
+      "Netherlands",
+      "Germany",
+      "CIS"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 92",
+      "CIS"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Which England player scored a famous goal against Scotland at Euro 96?",
+    "options": [
+      "Alan Shearer",
+      "Teddy Sheringham",
+      "Steve McManaman",
+      "Paul Gascoigne"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 96",
+      "Paul Gascoigne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Which Scotland captain missed a penalty against England at Euro 96?",
+    "options": [
+      "Ally McCoist",
+      "Gary McAllister",
+      "Colin Hendry",
+      "John Collins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 96",
+      "Gary McAllister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who scored Scotland's winner against Switzerland at Euro 96?",
+    "options": [
+      "Ally McCoist",
+      "Kevin Gallacher",
+      "John Collins",
+      "Gordon Durie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 96",
+      "Ally McCoist",
+      "Switzerland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who scored Scotland's penalty against Brazil in the opening game of the 1998 World Cup?",
+    "options": [
+      "Craig Burley",
+      "Gary McAllister",
+      "Kevin Gallacher",
+      "John Collins"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998 World Cup",
+      "John Collins",
+      "Brazil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Whose own goal gave Brazil victory over Scotland at the 1998 World Cup?",
+    "options": [
+      "Tom Boyd",
+      "Colin Calderwood",
+      "Colin Hendry",
+      "Christian Dailly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998 World Cup",
+      "Tom Boyd",
+      "own goal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which team beat Scotland 3–0 in their last game at the 1998 World Cup?",
+    "options": [
+      "Norway",
+      "Morocco",
+      "Nigeria",
+      "Brazil"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1998 World Cup",
+      "Morocco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "In which French city did Scotland draw 1–1 with Norway at the 1998 World Cup?",
+    "options": [
+      "Marseille",
+      "Paris",
+      "Lyon",
+      "Bordeaux"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998 World Cup",
+      "Norway",
+      "Bordeaux"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "What did the media nickname the Scotland v England Euro 2000 play-off?",
+    "options": [
+      "The Battle of Britain",
+      "The Auld Enemy Derby",
+      "The Home Nations Final",
+      "The Border War"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2000",
+      "Battle of Britain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored Scotland's winner at Wembley in the 1999 play-off second leg?",
+    "options": [
+      "Kevin Gallacher",
+      "Billy Dodds",
+      "Don Hutchison",
+      "Neil McCann"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2000",
+      "Don Hutchison",
+      "Wembley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who became Scotland's first foreign manager in 2002?",
+    "options": [
+      "Dick Advocaat",
+      "Berti Vogts",
+      "Paul Le Guen",
+      "Guus Hiddink"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Berti Vogts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "By what score did the Netherlands win the second leg of the Euro 2004 play-off against Scotland?",
+    "options": [
+      "6–0",
+      "5–0",
+      "4–1",
+      "3–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2004",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which friendly tournament in Japan did Scotland win under Walter Smith?",
+    "options": [
+      "Emperor's Cup",
+      "Kirin Cup",
+      "Asia Trophy",
+      "Korea Cup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kirin Cup",
+      "Walter Smith",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was Scotland's highest FIFA world ranking, reached in October 2007?",
+    "options": [
+      "9th",
+      "5th",
+      "20th",
+      "13th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FIFA ranking",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was Scotland's lowest FIFA world ranking, reached in March 2005?",
+    "options": [
+      "77th",
+      "64th",
+      "88th",
+      "101st"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "FIFA ranking",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which club did Alex McLeish leave the Scotland job to manage in 2007?",
+    "options": [
+      "Birmingham City",
+      "Aston Villa",
+      "Wolves",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex McLeish",
+      "Birmingham City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which club did George Burley leave to become Scotland manager?",
+    "options": [
+      "Southampton",
+      "Derby County",
+      "Hearts",
+      "Ipswich Town"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George Burley",
+      "Southampton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Which Scotland captain was dropped with Allan McGregor in 2009 after a \"breach of discipline\"?",
+    "options": [
+      "Barry Ferguson",
+      "Kenny Miller",
+      "Stephen McManus",
+      "Darren Fletcher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Barry Ferguson",
+      "Allan McGregor",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was appointed Scotland head coach in December 2009?",
+    "options": [
+      "Walter Smith",
+      "Gordon Strachan",
+      "Craig Levein",
+      "Billy Stark"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Levein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was appointed Scotland manager in January 2013?",
+    "options": [
+      "Steve Clarke",
+      "Gordon Strachan",
+      "Alex McLeish",
+      "Craig Levein"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gordon Strachan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Steven Fletcher scored Scotland's first hat-trick since 1969 against which team?",
+    "options": [
+      "Faroe Islands",
+      "Gibraltar",
+      "San Marino",
+      "Georgia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steven Fletcher",
+      "Gibraltar",
+      "hat-trick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Who scored two late free-kicks for Scotland against England at Hampden in 2017?",
+    "options": [
+      "Kieran Tierney",
+      "James Forrest",
+      "Leigh Griffiths",
+      "Robert Snodgrass"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Leigh Griffiths",
+      "England 2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which England player scored an added-time equaliser at Hampden in 2017 to make it 2–2?",
+    "options": [
+      "Jamie Vardy",
+      "Raheem Sterling",
+      "Dele Alli",
+      "Harry Kane"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harry Kane",
+      "England 2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which 117th-ranked team beat Scotland 3–0 in Euro 2020 qualifying?",
+    "options": [
+      "Moldova",
+      "Cyprus",
+      "Kazakhstan",
+      "Andorra"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kazakhstan",
+      "Euro 2020 qualifying",
+      "Alex McLeish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who was appointed Scotland manager in May 2019?",
+    "options": [
+      "Alex McLeish",
+      "Steve Clarke",
+      "Derek McInnes",
+      "Gordon Strachan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steve Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Scotland reached Euro 2020 after penalty shoot-out wins over Israel and which country?",
+    "options": [
+      "Czech Republic",
+      "Serbia",
+      "Slovakia",
+      "Norway"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 2020",
+      "Serbia",
+      "penalties"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "What was the score when Scotland played England at Euro 2020?",
+    "options": [
+      "2–0 to England",
+      "1–1",
+      "1–0 to Scotland",
+      "0–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2020",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which country beat Scotland 3–1 in their 2022 World Cup play-off semi-final at Hampden?",
+    "options": [
+      "Austria",
+      "Wales",
+      "Poland",
+      "Ukraine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2022 World Cup",
+      "Ukraine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "By what score did Scotland beat Spain at Hampden in Euro 2024 qualifying?",
+    "options": [
+      "1–0",
+      "2–1",
+      "3–1",
+      "2–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024",
+      "Spain",
+      "Hampden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "By what score did Germany beat Scotland in the opening match of Euro 2024?",
+    "options": [
+      "3–0",
+      "5–1",
+      "2–0",
+      "4–1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 2024",
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which country beat Scotland 1–0 in their last group game at Euro 2024?",
+    "options": [
+      "Hungary",
+      "Switzerland",
+      "Croatia",
+      "Germany"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2024",
+      "Hungary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Roughly how many Scotland fans were estimated to have travelled to Euro 2024?",
+    "options": [
+      "500,000",
+      "200,000",
+      "50,000",
+      "20,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 2024",
+      "Tartan Army"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Scotland beat which team 4–2 at Hampden in November 2025 to qualify for the 2026 World Cup?",
+    "options": [
+      "Norway",
+      "Denmark",
+      "Greece",
+      "Belarus"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2026 World Cup",
+      "Denmark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Who scored Scotland's winner against Haiti at the 2026 World Cup?",
+    "options": [
+      "Scott McTominay",
+      "John McGinn",
+      "Lyndon Dykes",
+      "Che Adams"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2026 World Cup",
+      "John McGinn",
+      "Haiti"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which two teams beat Scotland in their group at the 2026 World Cup?",
+    "options": [
+      "Haiti and Brazil",
+      "Morocco and Haiti",
+      "Senegal and Brazil",
+      "Morocco and Brazil"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2026 World Cup",
+      "Morocco",
+      "Brazil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which team edged Scotland out on goal difference at the 2026 World Cup?",
+    "options": [
+      "Ghana",
+      "Haiti",
+      "Croatia",
+      "Senegal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2026 World Cup",
+      "Senegal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "records",
+    "difficulty": 2,
+    "question": "What is Scotland's record win, against Ireland in 1901?",
+    "options": [
+      "10–1",
+      "13–2",
+      "9–0",
+      "11–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "records",
+      "Ireland",
+      "1901"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What was the official crowd at Hampden for Scotland v England in 1937?",
+    "options": [
+      "149,415",
+      "135,210",
+      "128,000",
+      "112,750"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1937",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 3,
+    "question": "The 1937 Scotland v England crowd still holds which attendance record?",
+    "options": [
+      "European record",
+      "Indoor record",
+      "World record",
+      "British Cup record"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1937",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Scotland manager held the job for the longest, a nine-year spell?",
+    "options": [
+      "Andy Roxburgh",
+      "Steve Clarke",
+      "Craig Brown",
+      "Willie Ormond"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Brown",
+      "managers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "In which year was the role of Scotland team manager first created?",
+    "options": [
+      "1967",
+      "1954",
+      "1958",
+      "1946"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland manager",
+      "Andy Beattie",
+      "1954"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Before 1954, who picked the Scotland team?",
+    "options": [
+      "The newspapers",
+      "The Queen's Park committee",
+      "An SFA selection committee",
+      "The captain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "selection committee",
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which Scotland manager had the worst record of those who took charge of at least ten games?",
+    "options": [
+      "George Burley",
+      "Berti Vogts",
+      "Tommy Docherty",
+      "Craig Levein"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George Burley",
+      "managers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Statistically, who is Scotland's most successful manager, winning seven of ten games in his first spell?",
+    "options": [
+      "Alex McLeish",
+      "Steve Clarke",
+      "Ally MacLeod",
+      "Walter Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex McLeish",
+      "managers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "What colour shirts does Scotland traditionally wear?",
+    "options": [
+      "Dark blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland kit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Scotland's dark blue shirts come from the colours of which club?",
+    "options": [
+      "Vale of Leven",
+      "Rangers",
+      "Queen's Park",
+      "Third Lanark"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland kit",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "At which major tournament did Scotland wear a tartan kit in all three matches?",
+    "options": [
+      "World Cup 1990",
+      "Euro 92",
+      "Euro 96",
+      "World Cup 1998"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland kit",
+      "tartan",
+      "Euro 96"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Whose primrose and pink racing colours did Scotland sometimes wear between 1881 and 1951?",
+    "options": [
+      "The Earl of Glasgow",
+      "Lord Kinnaird",
+      "The Duke of Hamilton",
+      "Lord Rosebery"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rosebery colours",
+      "kit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Lord Rosebery said he hadn't seen his colours so well sported since which horse won the Derby?",
+    "options": [
+      "Persimmon",
+      "Ladas",
+      "Sir Visto",
+      "Galtee More"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rosebery colours",
+      "Ladas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "What colour was Scotland's away kit in 2016–17?",
+    "options": [
+      "Amber",
+      "Pink",
+      "Cherry red",
+      "Sky blue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland kit",
+      "pink"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Scotland wore an all-cherry-red kit just once, against which team in 2007?",
+    "options": [
+      "France",
+      "Georgia",
+      "Lithuania",
+      "Ukraine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland kit",
+      "Georgia",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "How many thistles are in the background of the Scotland crest's shield?",
+    "options": [
+      "11",
+      "7",
+      "9",
+      "13"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland crest",
+      "thistles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which animal appears on the Scotland national team crest?",
+    "options": [
+      "Stag",
+      "Lion",
+      "Unicorn",
+      "Eagle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland crest",
+      "lion rampant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "From which year did Hampden Park become Scotland's main home ground?",
+    "options": [
+      "1937",
+      "1906",
+      "1878",
+      "1920"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "1906"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In which year did the SFA buy Hampden Park from Queen's Park?",
+    "options": [
+      "1999",
+      "2014",
+      "2020",
+      "2008"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "Queen's Park",
+      "2020"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Hampden was converted for athletics for which event in 2014?",
+    "options": [
+      "Diamond League",
+      "European Championships",
+      "Commonwealth Games",
+      "World Indoor Championships"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "2014 Commonwealth Games"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which broadcaster secured the rights to all Scotland matches in March 2025?",
+    "options": [
+      "BBC",
+      "Sky Sports",
+      "STV",
+      "Viaplay"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "BBC",
+      "broadcasting"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "At which tournament were the Tartan Army named the best supporters?",
+    "options": [
+      "Euro 92",
+      "World Cup 1990",
+      "Euro 96",
+      "Euro 2020"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tartan Army",
+      "Euro 92"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many appearances must a player make to join the SFA's international roll of honour?",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "roll of honour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "As of May 2026, who was the most recent player added to the SFA roll of honour?",
+    "options": [
+      "John McGinn",
+      "Andy Robertson",
+      "Kieran Tierney",
+      "Scott McTominay"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "roll of honour",
+      "Kieran Tierney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "What is the main reason Scotland don't play at the Olympic Games?",
+    "options": [
+      "Only a Great Britain team can enter",
+      "The SFA lost its licence",
+      "FIFA bans it",
+      "UEFA forbids it"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Olympics",
+      "Great Britain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which friendly trophy did Scotland win in 1985?",
+    "options": [
+      "Rous Cup",
+      "Kirin Cup",
+      "Stanley Rous Shield",
+      "Nehru Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rous Cup",
+      "1985"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Which friendly trophy did Scotland win in 2015?",
+    "options": [
+      "Qatar Airways Cup",
+      "China Cup",
+      "Kirin Cup",
+      "Rous Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Qatar Airways Cup",
+      "2015"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In which year did Scotland last win the British Home Championship outright?",
+    "options": [
+      "1984",
+      "1967",
+      "1972",
+      "1977"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "British Home Championship",
+      "1977"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Scotland won the 2018–19 Nations League group under which manager?",
+    "options": [
+      "Craig Levein",
+      "Gordon Strachan",
+      "Alex McLeish",
+      "Steve Clarke"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nations League",
+      "Alex McLeish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In which city did Scotland draw 0–0 with Ukraine to win promotion to Nations League A?",
+    "options": [
+      "Lviv",
+      "Warsaw",
+      "Kraków",
+      "Kyiv"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nations League",
+      "Ukraine",
+      "Kraków"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Which country beat Scotland in a play-off to relegate them from Nations League A?",
+    "options": [
+      "Portugal",
+      "Croatia",
+      "Greece",
+      "Poland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nations League",
+      "Greece"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Which club side did Scotland play on 23 May 2002, a game the SFA counts in its records?",
+    "options": [
+      "A Singapore XI",
+      "A Hong Kong League XI",
+      "A Korean Select",
+      "A Japan J-League XI"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hong Kong League XI",
+      "2002"
+    ],
+    "source": "manual"
+  }
+]

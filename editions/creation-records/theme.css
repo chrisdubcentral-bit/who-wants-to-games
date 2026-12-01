@@ -1,0 +1,101 @@
+/* Creation Records edition colours and design tokens: "Acid Sunrise", an indie label office at 3am in 1991. Vinyl black,
+   hot orange, a magenta glow and cream record-label paper. Every edition has its own theme.css with these same names. Loaded
+   before the engine's stylesheets (engine/css). Extra Creation-only styling (lettering, record label) is in edition.css. */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #0d0a09;
+  --studio-glow-top: rgba(255, 122, 47, 0.20);
+  --studio-glow-bottom: rgba(255, 122, 47, 0.08);
+  --chrome: linear-gradient(180deg, #fff1e4 0%, #f0b98f 20%, #5a2a1a 47%, #ffe2c8 53%, #c97a4a 80%, #fff1e4 100%);
+  --chrome-text: linear-gradient(180deg, #f4ead6 0%, #ead9bc 40%, #b89a74 55%, #f4ead6 62%, #d8c09c 100%);
+  --plate: linear-gradient(180deg, #2a1d1a 0%, #1a1210 55%, #0f0a09 100%);
+  --plate-hover: linear-gradient(180deg, #3a2620 0%, #221714 55%, #140d0b 100%);
+  --plate-panel: linear-gradient(180deg, #231816 0%, #0b0807 100%);
+  --plate-dull: linear-gradient(180deg, #1c1412 0%, #120d0c 100%);
+  /* "Gold" here is hot orange: the accent colour of the Creation look */
+  --gold-plate: linear-gradient(180deg, #ffa45c 0%, #ff7a2f 50%, #e2541a 100%);
+  --gold-plate-hover: linear-gradient(180deg, #ffb878 0%, #ff8f45 50%, #ee6527 100%);
+  --gold-rim: linear-gradient(180deg, #fff1e4 0%, #ff7a2f 25%, #8a3412 50%, #ffa45c 56%, #e2541a 100%);
+  --ink-gold: #1a0b05;
+  --gold-pale: #ffe6d2;
+  --studio-beam: rgba(255, 122, 47, 0.07);
+  --topbar-bg: rgba(13, 10, 9, 0.88);
+  --chrome-rule: linear-gradient(90deg, #5a2a1a 0%, #ff7a2f 30%, #f4ead6 50%, #ff7a2f 70%, #5a2a1a 100%);
+  --question-plate: linear-gradient(180deg, #f4ead6 0%, #e4d3b2 100%);
+  --chrome-disc: #ff7a2f;
+  --chrome-disc-ink: #1a0b05;
+  --rim-dull: #4a3530;
+  --tick: #ff7a2f;
+  --kbd-hint: #c4aa98;
+  --emerald-plate: linear-gradient(180deg, #7a2a4f 0%, #3f1528 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(13, 10, 9, 0.82), rgba(13, 10, 9, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #0d0a09;
+  --bg-panel: #140f0d;
+  --card: #1d1513;
+  --card-hover: #2a1e1b;
+
+  /* "Emerald" slots: deep magenta in this edition */
+  --emerald-dark: #3f1528;
+  --emerald: #7a2a4f;
+  --emerald-bright: #ff7a2f;
+
+  /* "Gold" slots: hot orange in this edition */
+  --gold: #ff7a2f;
+  --gold-bright: #ffa45c;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 255, 122, 47;
+  --gold-bright-rgb: 255, 164, 92;
+  --emerald-rgb: 122, 42, 79;
+  --emerald-bright-rgb: 255, 122, 47;
+  --emerald-ink: #ffe6d2;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #e6dad0;
+  --grey-muted: #ab9a8f;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(255, 236, 220, 0.10);
+  --line-strong: rgba(255, 236, 220, 0.18);
+  --glow-gold: 0 0 0 1px rgba(255, 122, 47, 0.6), 0 0 24px rgba(255, 122, 47, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(255, 122, 47, 0.45), 0 0 22px rgba(255, 122, 47, 0.2);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape: squarer corners, like record sleeves */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

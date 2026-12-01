@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "oasis",
+  "hosted": false,
+  "vars": {
+    "team": "Oasis",
+    "prize": "Knebworth Pass",
+    "prizes": "Knebworth Passes",
+    "champion": "Knebworth Headliner",
+    "start": "Start The Tour",
+    "game": "tour",
+    "games": "tours",
+    "season": "Tour"
+  },
+  "seasons": {
+    "restartStage": "earls-court"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/knebworth-pass.svg",
+    "home": "assets/img/knebworth-ticket.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Play",
+      "titleAccent": "Knebworth",
+      "edition": "Oasis Edition",
+      "tagline": "From the Boardwalk to Knebworth, 8 stages. One wrong answer and it's over."
+    },
+    "how": {
+      "eyebrow": "Backstage Briefing",
+      "roadTitle": "The Road to Knebworth",
+      "road": "Each stop on the {game} is one question: {stages}. Get it right and {team} move on to a bigger stage.",
+      "knockoutTitle": "One Bust-Up",
+      "knockout": "One wrong answer and the {game} is over. Play the last stage and you're a {champion}, with a {prize} to show for it.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you play on into a new tour.",
+      "seasonsTitle": "The Next Tour",
+      "seasons": "Play Knebworth and you can start a new tour, going straight in at {restart}. Keep going to add more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest stage reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the crowd roar when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "Road to Knebworth",
+      "ladderLabel": "Stage ladder",
+      "bye": "already behind you",
+      "won": "{count} won",
+      "correct": "Correct! {team} move on."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "The Mad For It Gazette",
+      "special": "Britpop Special",
+      "sub": "{won}: done · Next stop: {next}",
+      "headline": "Oasis Are Going Places",
+      "helped": "Oasis Get a Helping Hand",
+      "stages": {
+        "king-tuts": "Record Deal Signed After Glasgow Gig",
+        "rockfield": "Second Album in the Can",
+        "earls-court": "Biggest Indoor Gigs in Europe",
+        "maine-road": "Homecoming Triumph at Maine Road",
+        "loch-lomond": "Thousands Flock to the Loch",
+        "wembley": "Wembley Bows to the Brothers"
+      }
+    },
+    "results": {
+      "edition": "Oasis Edition",
+      "champion": "You Played Knebworth",
+      "wonOnce": "You Have Won A {prize}",
+      "wonMany": "You Have Won {n} {prizes}",
+      "prizeAlt": "A {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonButton": "CONTINUE TOUR",
+      "seasonNote": "Carry on with the tour from {restart} and try to do it again. A wrong answer ends your run, but you keep the {prizes} you've won.",
+      "outEyebrow": "The Show's Over",
+      "out": "The Tour Ends Here",
+      "outIn": "Out at {stage}",
+      "leftIn": "Left at {stage}",
+      "retired": "Tour Over",
+      "retiredSub": "Bowed out at Knebworth with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Passes",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Play Knebworth (Oasis Edition)",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Play",
+      "cardTitle": "Knebworth",
+      "cardEdition": "Oasis Edition",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your Record So Far",
+      "won": "Played Knebworth",
+      "outIn": "Out at {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Tours",
+      "barsLabel": "Number of {games} ending at each stage"
+    },
+    "boot": {
+      "notReadyEyebrow": "Soundcheck",
+      "notReady": "Band Not Ready",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Show delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You were at {stage}. If you don't resume, the {game} ends and counts as a wrong answer.",
+      "end": "End Tour"
+    },
+    "admin": {
+      "eyebrow": "Oasis Edition · Admin"
+    }
+  }
+}

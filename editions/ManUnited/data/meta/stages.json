@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    { "order": 1, "key": "relegation-fodder",     "label": "Relegation Fodder",        "short": "RF",  "difficulty": [1, 1] },
+    { "order": 2, "key": "mid-table",             "label": "Mid-Table Obscurity",      "short": "MT",  "difficulty": [1, 2] },
+    { "order": 3, "key": "european-qualification","label": "European Qualification",   "short": "EQ",  "difficulty": [2, 2] },
+    { "order": 4, "key": "title-contenders",      "label": "Title Contenders",         "short": "TC",  "difficulty": [2, 3] },
+    { "order": 5, "key": "league-champions",      "label": "Premier League Champions", "short": "PL",  "difficulty": [3, 3] },
+    { "order": 6, "key": "euro-semis",            "label": "European Semi-Finals",     "short": "SF",  "difficulty": [3, 4] },
+    { "order": 7, "key": "champions-league-final","label": "Champions League Final",   "short": "CLF", "difficulty": [4, 5] },
+    { "order": 8, "key": "world-club",            "label": "World Club Champions",     "short": "WC",  "difficulty": [5, 5] }
+  ]
+}

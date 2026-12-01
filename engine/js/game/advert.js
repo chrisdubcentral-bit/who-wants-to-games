@@ -1,65 +1,53 @@
 // Short video adverts between stages. Each edition lists them in data/adverts.json (managed on the admin page's
 // Adverts tab); which ones are showing today is decided in core/adverts.js (on/off switch and start/end dates):
-//   { "id", "name", "enabled": true, "from": "2026-12-01", "until": null, "after": "round-1", "landscape": "….mp4",
+//   { "id", "name", "enabled": true, "from": "2026-12-01", "until": null, "landscape": "….mp4",
 //     "portrait": "….mp4", "skipAfterMs": 5000, "label": "Celtic Pools", "url": "https://…", "linkText": "Join Now" }
+// Every edition has the same breaks: after round 2, then every 4 rounds (see isBreakAfter in core/adverts.js).
 // The advert plays once the newspaper splash has gone. It's muted (phones only autoplay muted video) and a Skip button
 // appears after skipAfterMs. With a "url", tapping the video or the link button opens it in a new tab, so the game
 // carries on underneath. A missing or broken video never holds the game up: the overlay just closes.
-// Adverts showing after the same stage take turns: one per game, in the order listed (a new season counts as a new game).
-// With "order": "random" in the file, each break instead plays any of the adverts showing today, picked at random.
+// The adverts showing today take turns, one per break, in the order listed, carrying on into the next game.
+// With "order": "random" in the file, each break instead plays any of them, picked at random (none twice in a game).
 
 import { html, esc } from '../ui/dom.js';
 import { t } from '../core/edition.js';
-import { getAdverts, getAdvertOrder, showingAfter, randomAfter, breakStages, isShowing } from '../core/adverts.js';
+import { getAdverts, getAdvertOrder, showingToday, randomAdvert, isBreakAfter } from '../core/adverts.js';
 import { track } from '../core/analytics.js';
 import { local, KEYS } from '../core/storage.js';
 
 const MAX_HOLD_MS = 20000;     // the longest an advert can hold the game, even if the video stalls
 const DEFAULT_SKIP_MS = 5000;
+const PICKS = '~breaks';       // where this game's picks and the running turn are kept
 
 /**
- * The break to play after the given stage, or undefined. When several breaks share the stage they take turns:
- * runKey identifies the game, so the same game always gets the same advert and the next game gets the next one.
+ * The advert to play after the given stage, or undefined if no break follows it (or nothing is showing today).
+ * runKey identifies the game: the picks are remembered per game, so preloading, showing and a reload mid-game
+ * all get the same advert, and the turn carries on from one game to the next.
  */
-export function breakAfter(stageKey, runKey = null) {
-  if (getAdvertOrder() === 'random') return randomBreakAfter(stageKey, runKey);
-  const options = showingAfter(getAdverts(), stageKey);
-  if (options.length <= 1 || !runKey) return options[0];
+export function breakAfter(stage, runKey = null) {
+  if (!stage || !isBreakAfter(stage.order)) return undefined;
+  const showing = showingToday(getAdverts());
+  if (!showing.length) return undefined;
 
-  const turns = local.read(KEYS.advertTurns, {}) ?? {};
-  let turn = turns[stageKey];
-  if (!turn || turn.run !== runKey) {
-    turn = { run: runKey, n: turn && Number.isInteger(turn.n) ? turn.n + 1 : 0 };
-    local.write(KEYS.advertTurns, { ...turns, [stageKey]: turn });
-  }
-  return options[turn.n % options.length];
-}
+  const stored = local.read(KEYS.advertTurns, {}) ?? {};
+  const saved = stored[PICKS] && typeof stored[PICKS] === 'object' ? stored[PICKS] : {};
+  const picks = runKey && saved.run === runKey && saved.picks && typeof saved.picks === 'object' ? saved.picks : {};
+  let n = Number.isInteger(saved.n) ? saved.n : 0;
 
-const RANDOM_TURN = '~random';   // where the random picks are kept, beside the per-stage turns
-
-/**
- * Random order: each break plays one of all the adverts showing today, and a game never gets the same one twice.
- * The picks are remembered per game, so preloading, showing and a reload mid-game all get the same advert.
- */
-function randomBreakAfter(stageKey, runKey) {
-  const list = getAdverts();
-  const turns = local.read(KEYS.advertTurns, {}) ?? {};
-  const saved = turns[RANDOM_TURN];
-  const picks = runKey && saved?.run === runKey && saved.picks && typeof saved.picks === 'object' ? saved.picks : {};
-
-  // Still showing today? (An advert can end at midnight, or be switched off, in the middle of a game.)
-  let pick = picks[stageKey] != null
-    ? list.find((a) => a.id === picks[stageKey] && isShowing(a) && breakStages(list).includes(stageKey))
-    : null;
+  // Already picked for this break, and still showing? (One can end at midnight, or be switched off, mid-game.)
+  let pick = picks[stage.key] != null ? showing.find((a) => a.id === picks[stage.key]) : null;
   if (!pick) {
-    const used = Object.entries(picks).filter(([key]) => key !== stageKey).map(([, id]) => id);
-    pick = randomAfter(list, stageKey, used);
-    if (pick && runKey) {
-      local.write(KEYS.advertTurns, { ...turns, [RANDOM_TURN]: { run: runKey, picks: { ...picks, [stageKey]: pick.id } } });
+    if (getAdvertOrder() === 'random') {
+      const used = Object.entries(picks).filter(([key]) => key !== stage.key).map(([, id]) => id);
+      pick = randomAdvert(showing, used);
+    } else {
+      pick = showing[n % showing.length];
+      n += 1;
     }
+    if (runKey) local.write(KEYS.advertTurns, { [PICKS]: { run: runKey, n, picks: { ...picks, [stage.key]: pick.id } } });
   }
   // "after" is the break it is playing in, which the preloader uses to match the video to the stage.
-  return pick ? { ...pick, after: stageKey } : undefined;
+  return { ...pick, after: stage.key };
 }
 
 /** The landscape file on a wide screen, the portrait one on a phone held upright (or whichever one is set). */

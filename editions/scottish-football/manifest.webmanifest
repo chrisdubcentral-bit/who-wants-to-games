@@ -1,0 +1,15 @@
+{
+  "name": "Who Wants To Win The Scottish Cup · Scottish Football Edition",
+  "short_name": "Scottish Football",
+  "description": "153 years of Scottish football in one quiz: eight rounds to the Scottish Cup Final at Hampden.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08102a",
+  "theme_color": "#08102a",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

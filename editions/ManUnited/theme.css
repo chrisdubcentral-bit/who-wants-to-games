@@ -1,0 +1,101 @@
+/* Manchester United edition colours and design tokens: "Theatre of Dreams", a floodlit night at Old Trafford.
+   Near-black, United red, white and trophy gold. Every edition has its own theme.css with these same names. Loaded
+   before the engine's stylesheets (engine/css). Extra edition-only styling is in edition.css. */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #120a0b;
+  --studio-glow-top: rgba(218, 41, 28, 0.22);
+  --studio-glow-bottom: rgba(242, 194, 48, 0.08);
+  --chrome: linear-gradient(180deg, #ffffff 0%, #f1d9d6 20%, #5a1410 47%, #fbe9e6 53%, #c99088 80%, #ffffff 100%);
+  --chrome-text: linear-gradient(180deg, #ffffff 0%, #fbf1ef 40%, #d9b3ad 55%, #ffffff 62%, #efd6d2 100%);
+  --plate: linear-gradient(180deg, #2e1514 0%, #1f0e0e 55%, #150909 100%);
+  --plate-hover: linear-gradient(180deg, #45201d 0%, #2e1514 55%, #1c0d0d 100%);
+  --plate-panel: linear-gradient(180deg, #2a1312 0%, #0e0606 100%);
+  --plate-dull: linear-gradient(180deg, #221110 0%, #170b0b 100%);
+  /* "Gold" here is United red: the accent colour of the edition */
+  --gold-plate: linear-gradient(180deg, #f0473a 0%, #da291c 50%, #a91c12 100%);
+  --gold-plate-hover: linear-gradient(180deg, #f8645a 0%, #e5382b 50%, #bd2117 100%);
+  --gold-rim: linear-gradient(180deg, #ffe08a 0%, #da291c 25%, #5e0d08 50%, #f0473a 56%, #a91c12 100%);
+  --ink-gold: #ffffff;
+  --gold-pale: #ffe4e1;
+  --studio-beam: rgba(255, 255, 255, 0.05);
+  --topbar-bg: rgba(18, 10, 11, 0.9);
+  --chrome-rule: linear-gradient(90deg, #2a1312 0%, #da291c 30%, #f2c230 50%, #da291c 70%, #2a1312 100%);
+  --question-plate: linear-gradient(180deg, #ffffff 0%, #f4eeed 100%);
+  --chrome-disc: #da291c;
+  --chrome-disc-ink: #ffffff;
+  --rim-dull: #4a2724;
+  --tick: #f2c230;
+  --kbd-hint: #d9b3ad;
+  --emerald-plate: linear-gradient(180deg, #f2c230 0%, #b88a10 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(18, 10, 11, 0.82), rgba(18, 10, 11, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #120a0b;
+  --bg-panel: #1a0e0e;
+  --card: #241312;
+  --card-hover: #321a18;
+
+  /* "Emerald" slots: trophy gold in this edition */
+  --emerald-dark: #8a6508;
+  --emerald: #c99a14;
+  --emerald-bright: #f2c230;
+
+  /* "Gold" slots: United red in this edition */
+  --gold: #da291c;
+  --gold-bright: #f0473a;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 218, 41, 28;
+  --gold-bright-rgb: 240, 71, 58;
+  --emerald-rgb: 201, 154, 20;
+  --emerald-bright-rgb: 242, 194, 48;
+  --emerald-ink: #120a0b;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #f0e4e2;
+  --grey-muted: #b59d99;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(255, 230, 225, 0.10);
+  --line-strong: rgba(255, 230, 225, 0.18);
+  --glow-gold: 0 0 0 1px rgba(240, 71, 58, 0.6), 0 0 24px rgba(240, 71, 58, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(242, 194, 48, 0.5), 0 0 22px rgba(242, 194, 48, 0.22);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

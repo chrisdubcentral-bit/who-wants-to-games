@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" role="img" aria-label="A framed platinum disc award">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22306a"/><stop offset="1" stop-color="#080e26"/></linearGradient>
+    <radialGradient id="plat" cx="38%" cy="34%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#dfe5ee"/><stop offset="0.75" stop-color="#9aa6b8"/><stop offset="1" stop-color="#5e6878"/>
+    </radialGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef4a50"/><stop offset="1" stop-color="#ad1820"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="372" rx="10" fill="url(#frame)" stroke="#d7262e" stroke-width="4"/>
+  <rect x="20" y="20" width="260" height="340" rx="4" fill="#0a1230" stroke="#2f62d6" stroke-opacity=".6" stroke-width="2"/>
+  <circle cx="150" cy="150" r="108" fill="url(#plat)"/>
+  <g fill="none" stroke="#6e7889" stroke-opacity=".45" stroke-width="1">
+    <circle cx="150" cy="150" r="98"/><circle cx="150" cy="150" r="88"/><circle cx="150" cy="150" r="78"/><circle cx="150" cy="150" r="68"/><circle cx="150" cy="150" r="58"/>
+  </g>
+  <circle cx="150" cy="150" r="40" fill="url(#label)"/>
+  <circle cx="150" cy="150" r="7" fill="#0a1230"/>
+  <rect x="50" y="282" width="200" height="54" rx="3" fill="#ffffff"/>
+  <g font-family="Anton, Impact, 'Arial Narrow', sans-serif" text-anchor="middle">
+    <text x="150" y="306" font-size="20" letter-spacing="3" fill="#0a1230">PLATINUM DISC</text>
+    <text x="150" y="327" font-size="12" letter-spacing="3" fill="#d7262e">BRITPOP EDITION</text>
+  </g>
+</svg>

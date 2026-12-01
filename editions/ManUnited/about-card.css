@@ -1,0 +1,11 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   Near-black with a red floodlight glow, white Anton lettering and the gold globe trophy, as on the game's home screen. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+.front.ManUnited .bg { background: radial-gradient(ellipse 60% 55% at 50% -8%, rgba(218,41,28,.45), transparent 70%), radial-gradient(ellipse 40% 45% at 10% 105%, rgba(242,194,48,.16), transparent 70%), #120a0b; }
+.front.ManUnited .prize { width: 34cqi; height: 42cqi; }
+.front.ManUnited .top { font: 400 9.6cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #ffffff; }
+.front.ManUnited .accent { font: 400 12cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; background: linear-gradient(180deg, #fff3c4 0%, #f2c230 45%, #b88a10 55%, #f7d867 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.front.ManUnited .edition { padding-top: 3cqi; border-top: 1px solid rgba(240,71,58,.6); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .3em; color: #f0473a; }
+.front.ManUnited .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #f0e4e2; }
+.front.ManUnited .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #ffffff; background: linear-gradient(180deg, #f0473a 0%, #da291c 50%, #a91c12 100%); }

@@ -1,0 +1,707 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "In the TV drama \"Succession\", which Scottish club does Roman Roy buy?",
+    "options": [
+      "Aberdeen",
+      "Hearts",
+      "Dundee",
+      "Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Succession"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which video game's rival gangs, in green and maroon, are thought to nod to Hibs and Hearts?",
+    "options": [
+      "Football Manager",
+      "Crazy Taxi",
+      "Grand Theft Auto: San Andreas",
+      "Lemmings"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Hibernian",
+      "Grand Theft Auto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which comedian, a St Mirren fan, wrote and performed \"The Hearts Song\"?",
+    "options": [
+      "Billy Connolly",
+      "Hector Nicol",
+      "Rikki Fulton",
+      "Andy Cameron"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts Song",
+      "Hector Nicol"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which snooker world champion is a famous Hearts fan?",
+    "options": [
+      "John Higgins",
+      "Stephen Hendry",
+      "Graeme Dott",
+      "Stephen Maguire"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Stephen Hendry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which Olympic cycling champion is a famous Hearts fan?",
+    "options": [
+      "Sir Bradley Wiggins",
+      "Katie Archibald",
+      "Sir Chris Hoy",
+      "Callum Skinner"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Chris Hoy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "What is the old Edinburgh tradition when passing the Heart of Midlothian mosaic?",
+    "options": [
+      "Spitting on it",
+      "Touching it for luck",
+      "Throwing a coin",
+      "Bowing"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Heart of Midlothian mosaic",
+      "tradition"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "For one season, Hearts wore red, white and blue stripes, the colours of which absorbed club?",
+    "options": [
+      "Hibernia",
+      "Edinburgh Thistle",
+      "St Andrew",
+      "St Bernard's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "St Andrew",
+      "colours"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What colour was Hearts' original strip, with maroon trimmings?",
+    "options": [
+      "All maroon",
+      "Blue",
+      "All white",
+      "Red and white stripes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "original strip"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In 2014–15, why did Hearts have no sponsor on their home shirt?",
+    "options": [
+      "A UEFA rule",
+      "To honour McCrae's Battalion",
+      "They couldn't find one",
+      "A fan vote"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "McCrae's Battalion",
+      "sponsor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Tynecastle Park is named after what?",
+    "options": [
+      "The River Tyne",
+      "A local castle",
+      "The Tynecastle Tollhouse",
+      "A brewery"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tynecastle",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "While Tynecastle's main stand was rebuilt in 2017, where did Hearts play some home games?",
+    "options": [
+      "Meadowbank",
+      "Hampden",
+      "Easter Road",
+      "Murrayfield"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Murrayfield",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which manager replaced Derek McInnes at Hearts in June 2026?",
+    "options": [
+      "Wouter Vrancken",
+      "Robbie Neilson",
+      "Steven Naismith",
+      "Neil Critchley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "Wouter Vrancken"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What are Aberdeen's supporters known as?",
+    "options": [
+      "The Dons Army",
+      "The North Army",
+      "The Granite Army",
+      "The Red Army"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Aberdeen",
+      "Red Army"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which shirt number is given to Aberdeen's supporters in the squad list?",
+    "options": [
+      "12",
+      "1",
+      "11",
+      "99"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aberdeen",
+      "Red Army",
+      "number 12"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "What does the name Pittodrie come from, in an old Celtic term?",
+    "options": [
+      "\"Field by the sea\"",
+      "\"Hill of the king\"",
+      "\"Stone circle\"",
+      "\"Place of manure\""
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Which Pittodrie stand is nicknamed the \"Red Shed\"?",
+    "options": [
+      "The Merkland Road Stand",
+      "The Main Stand",
+      "The Richard Donald Stand",
+      "The South Stand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Pittodrie",
+      "Red Shed"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "Which Pittodrie stand, opened in 1993, is named after a former chairman?",
+    "options": [
+      "The Richard Donald Stand",
+      "The Paddy Travers Stand",
+      "The Dave Halliday Stand",
+      "The Merkland Road Stand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Pittodrie",
+      "Richard Donald Stand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is the name of Aberdeen's training ground, opened by Alex Ferguson in 2019?",
+    "options": [
+      "Cormack Park",
+      "Ferguson Park",
+      "Seaton Park",
+      "Balgownie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aberdeen",
+      "Cormack Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "What does Aberdeen's 1972 crest show, designed by Donald Addison?",
+    "options": [
+      "A ship",
+      "A lion holding a ball",
+      "A letter A as a goal with a ball in the net",
+      "A granite castle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Aberdeen",
+      "crest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Aberdeen's yellow and black change strips refer back to what?",
+    "options": [
+      "The Aberdeenshire flag",
+      "A sponsor",
+      "Their pre-war black and gold strips",
+      "The city's coat of arms"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Aberdeen",
+      "change strip"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Spanish club adopted Celtic-style green and white stripes in 1911?",
+    "options": [
+      "Real Betis",
+      "Elche",
+      "Racing Santander",
+      "Sporting Gijón"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "Real Betis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Belfast club, formed in 1891, was inspired by Celtic and played at a ground called Celtic Park?",
+    "options": [
+      "Lurgan Celtic",
+      "Distillery",
+      "Belfast Celtic",
+      "Donegal Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Belfast Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which English club changed to Celtic-style hoops after Celtic's 2003 UEFA Cup run?",
+    "options": [
+      "Cleator Moor Celtic",
+      "Yeovil Town",
+      "Plymouth Argyle",
+      "Forest Green Rovers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Yeovil Town",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Which South African club is named after Celtic?",
+    "options": [
+      "Kaizer Chiefs",
+      "Bloemfontein Celtic",
+      "Orlando Pirates",
+      "Bidvest Wits"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bloemfontein Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "clubs",
+    "difficulty": 5,
+    "question": "Celtic donated the entire proceeds of John Kennedy's 2011 testimonial to which charity?",
+    "options": [
+      "Oxfam",
+      "Red Cross",
+      "Unicef",
+      "Save the Children"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "John Kennedy",
+      "Oxfam"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "When Jock Stein was offered a Celtic board role in ticket sales, what did he say?",
+    "options": [
+      "\"A football man, not a ticket salesman\"",
+      "\"Football is my life\"",
+      "\"Not for me, thanks\"",
+      "\"I'm a manager, not a clerk\""
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jock Stein",
+      "ticket salesman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which chairman, son of an original player, dominated Celtic in the mid-20th century?",
+    "options": [
+      "Jack McGinn",
+      "Fergus McCann",
+      "Desmond White",
+      "Robert Kelly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "Robert Kelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Which Glasgow brewer once sponsored both Celtic and Rangers at the same time?",
+    "options": [
+      "Belhaven",
+      "McEwan's",
+      "Carling",
+      "Tennent's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "Tennent's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which 2012 law, aimed at Old Firm sectarianism, was repealed in 2018?",
+    "options": [
+      "The Offensive Behaviour at Football Act",
+      "The Football Spectators Act",
+      "The Public Order Act",
+      "The Sporting Events Act"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Offensive Behaviour at Football Act"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "derbies",
+    "difficulty": 5,
+    "question": "In 2018 Rangers cut Celtic's away allocation at Ibrox from about 7,000 to how many?",
+    "options": [
+      "3,500",
+      "5,000",
+      "2,000",
+      "800"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Old Firm",
+      "tickets",
+      "2018"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "In 2012–13 Rangers and Celtic did not play each other for the first time in how many years?",
+    "options": [
+      "100",
+      "80",
+      "120",
+      "50"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Old Firm",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "What is a match between Dundee United and Aberdeen known as?",
+    "options": [
+      "The North derby",
+      "The Granite derby",
+      "The New Firm derby",
+      "The Tangerine derby"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "New Firm derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Dundee United won their first major trophy in the 1979–80 League Cup Final against which New Firm rivals?",
+    "options": [
+      "Dundee",
+      "Rangers",
+      "Aberdeen",
+      "St Johnstone"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dundee United",
+      "Aberdeen",
+      "1979"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Who was the first manager of Dundee Hibernian, in 1909?",
+    "options": [
+      "Pat Reilly",
+      "Willie MacFadyen",
+      "Jim McLean",
+      "Jerry Kerr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee Hibernian",
+      "Pat Reilly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "league",
+    "difficulty": 5,
+    "question": "Dundee United's first trophy was which division title, won in 1925?",
+    "options": [
+      "The Northern League",
+      "Division Two",
+      "The Third Division",
+      "Division One"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee United",
+      "Division Two",
+      "1925"
+    ],
+    "source": "manual"
+  }
+]

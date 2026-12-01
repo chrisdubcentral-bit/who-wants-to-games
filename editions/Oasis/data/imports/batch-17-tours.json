@@ -1,0 +1,1702 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "boardwalk",
+    "category": "reunion",
+    "difficulty": 1,
+    "question": "In which year did Oasis play their Live '25 reunion tour?",
+    "options": [
+      "2023",
+      "2026",
+      "2025",
+      "2024"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "In which Welsh city did the Live '25 tour begin?",
+    "options": [
+      "Cardiff",
+      "Wrexham",
+      "Swansea",
+      "Newport"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Cardiff"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Roughly how much did Live '25 gross?",
+    "options": [
+      "$525 million",
+      "$1 billion",
+      "$52 million",
+      "$125 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "gross"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Roughly how many people attended Live '25?",
+    "options": [
+      "289,000",
+      "9 million",
+      "2.89 million",
+      "1 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "How many people reportedly sought tickets for the first 17 Live '25 shows?",
+    "options": [
+      "About 140,000",
+      "About 1.4 million",
+      "About 40 million",
+      "About 14 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "Which ticket-selling practice caused controversy during the Live '25 sale?",
+    "options": [
+      "Dynamic pricing",
+      "Paper tickets only",
+      "Cash-only sales",
+      "Ballots"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "dynamic pricing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which government body investigated the Live '25 ticket sale?",
+    "options": [
+      "Trading Standards",
+      "Ofcom",
+      "The FCA",
+      "The Competition and Markets Authority"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "CMA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which ticket company did the CMA say \"may have misled Oasis fans\"?",
+    "options": [
+      "Ticketmaster",
+      "See Tickets",
+      "Eventbrite",
+      "Viagogo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Ticketmaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which question did pre-sale fans have to answer about a former member?",
+    "options": [
+      "The name of the original drummer",
+      "Who played bass on Wonderwall",
+      "Bonehead's real name",
+      "Guigsy's birthday"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Tony McCarroll"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "How many Live '25 tickets were cancelled and resold at face value in late 2024?",
+    "options": [
+      "Over 500,000",
+      "About 5,000",
+      "About 500",
+      "Over 50,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "resale"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "What hashtag trended on X during the Live '25 ticket sale?",
+    "options": [
+      "#shambles",
+      "#wonderwall",
+      "#madferit",
+      "#definitelymaybe"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "shambles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Within how long did the North American Live '25 dates sell out?",
+    "options": [
+      "A minute",
+      "A week",
+      "A day",
+      "An hour"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "North America"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which US band supported Oasis in North America on Live '25?",
+    "options": [
+      "Kings of Leon",
+      "The Killers",
+      "The Black Keys",
+      "Cage the Elephant"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "Cage the Elephant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which British band, one of the support acts, opened for Oasis on Live '25 alongside Richard Ashcroft?",
+    "options": [
+      "The Verve",
+      "Ocean Colour Scene",
+      "Cast",
+      "Kasabian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25",
+      "Cast"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which Japanese band was among the Live '25 support acts?",
+    "options": [
+      "X Japan",
+      "Otoboke Beaver",
+      "One Ok Rock",
+      "Babymetal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Otoboke Beaver"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which Manchester park hosted Live '25 shows?",
+    "options": [
+      "Wythenshawe Park",
+      "Heaton Park",
+      "Philips Park",
+      "Platt Fields"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Heaton Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which Dublin stadium hosted Oasis on Live '25?",
+    "options": [
+      "Tallaght Stadium",
+      "Dalymount Park",
+      "Croke Park",
+      "Aviva Stadium"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25",
+      "Croke Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "At which Edinburgh stadium did Oasis play Live '25?",
+    "options": [
+      "Murrayfield",
+      "Meadowbank",
+      "Easter Road",
+      "Tynecastle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Murrayfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Los Angeles-area stadium did Oasis play Live '25?",
+    "options": [
+      "The Coliseum",
+      "Dodger Stadium",
+      "SoFi Stadium",
+      "The Rose Bowl"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "Rose Bowl"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Japanese venue did Oasis play Live '25?",
+    "options": [
+      "Tokyo Dome",
+      "Nippon Budokan",
+      "Osaka Castle Hall",
+      "Saitama Super Arena"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Tokyo Dome"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which Chicago stadium hosted Oasis on Live '25?",
+    "options": [
+      "Soldier Field",
+      "United Center",
+      "Guaranteed Rate Field",
+      "Wrigley Field"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "Soldier Field"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Buenos Aires stadium did Oasis play Live '25?",
+    "options": [
+      "Estadio Único",
+      "La Bombonera",
+      "Estadio Monumental",
+      "Luna Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25",
+      "Buenos Aires"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "rockfield",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "Which song opened the Live '25 shows, after the \"Fuckin' in the Bushes\" tape?",
+    "options": [
+      "Columbia",
+      "Rock 'n' Roll Star",
+      "Supersonic",
+      "Hello"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "Hello"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which song closed the main set at Live '25 shows, before the encore?",
+    "options": [
+      "Live Forever",
+      "Rock 'n' Roll Star",
+      "Wonderwall",
+      "Champagne Supernova"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Rock 'n' Roll Star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "Which song opened the encore at Live '25 shows?",
+    "options": [
+      "The Masterplan",
+      "Half the World Away",
+      "Wonderwall",
+      "Don't Look Back in Anger"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '25",
+      "The Masterplan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Who stood in for Bonehead on guitar on the Asia and Australia legs of Live '25?",
+    "options": [
+      "Drew McConnell",
+      "Barrie Cadogan",
+      "Jay Mehler",
+      "Mike Moore"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "Mike Moore"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which three instruments did Live '25's horn section play?",
+    "options": [
+      "Trumpet, cornet and flugelhorn",
+      "Saxophone, clarinet and horn",
+      "Tuba, flute and trumpet",
+      "Trombone, saxophone and trumpet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '25",
+      "brass"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which Prime Minister said he was \"glad Oasis are getting back together\"?",
+    "options": [
+      "Boris Johnson",
+      "Keir Starmer",
+      "Tony Blair",
+      "Rishi Sunak"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Keir Starmer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which city's festival clashed with Oasis's Live '25 shows, drawing criticism?",
+    "options": [
+      "Glastonbury",
+      "Edinburgh",
+      "Reading",
+      "Belfast"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '25",
+      "Edinburgh Festival Fringe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Whose 2026 book of 1,000 photographs documented Live '25?",
+    "options": [
+      "Jill Furmanovsky",
+      "Michael Spencer Jones",
+      "Simon Emmett",
+      "Kevin Cummins"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '25",
+      "Simon Emmett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "king-tuts",
+    "category": "reunion",
+    "difficulty": 2,
+    "question": "At which Glasgow stadium does Live '27 begin?",
+    "options": [
+      "Firhill",
+      "Hampden Park",
+      "Celtic Park",
+      "Ibrox"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '27",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "How many shows are on the Live '27 tour?",
+    "options": [
+      "42",
+      "17",
+      "60",
+      "27"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '27"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "How did Oasis sell Live '27 tickets to avoid queue and pricing problems?",
+    "options": [
+      "First come, first served",
+      "A pre-registration ballot",
+      "Box offices only",
+      "By post"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oasis Live '27",
+      "ballot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "reunion",
+    "difficulty": 3,
+    "question": "How many Knebworth nights are on the Live '27 tour?",
+    "options": [
+      "Ten",
+      "Four",
+      "Two",
+      "Six"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '27",
+      "Knebworth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Munich stadium will Oasis play on Live '27?",
+    "options": [
+      "Allianz Arena",
+      "Grünwalder Stadion",
+      "Olympiahalle",
+      "Olympiastadion"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Oasis Live '27",
+      "Munich"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Amsterdam stadium will Oasis play on Live '27?",
+    "options": [
+      "De Kuip",
+      "Philips Stadion",
+      "Ziggo Dome",
+      "Johan Cruijff Arena"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '27",
+      "Amsterdam"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "At which Irish castle will Oasis play two Live '27 shows?",
+    "options": [
+      "Kilkenny Castle",
+      "Malahide Castle",
+      "Blarney Castle",
+      "Slane Castle"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '27",
+      "Slane Castle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Which two US cities are on the Live '27 tour, billed as Boston and Las Vegas?",
+    "options": [
+      "Chicago and Miami",
+      "Seattle and Denver",
+      "Foxborough and Paradise",
+      "New York and Los Angeles"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '27",
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "Why was a Live '27 Stade de France date moved?",
+    "options": [
+      "A strike",
+      "A clash with the Olympics",
+      "Railway engineering works",
+      "A football match"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Oasis Live '27",
+      "Stade de France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "reunion",
+    "difficulty": 4,
+    "question": "On what date does Live '27 end at Knebworth?",
+    "options": [
+      "31 December 2027",
+      "11 August 2027",
+      "4 July 2027",
+      "26 September 2027"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Oasis Live '27",
+      "Knebworth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "live",
+    "difficulty": 3,
+    "question": "How many shows were on the Definitely Maybe Tour?",
+    "options": [
+      "103",
+      "143",
+      "41",
+      "82"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe Tour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which band did Oasis take methamphetamine with before the infamous 1994 Whisky a Go Go gig?",
+    "options": [
+      "Primal Scream",
+      "The Dandy Warhols",
+      "The Verve",
+      "The Brian Jonestown Massacre"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Whisky a Go Go",
+      "Brian Jonestown Massacre"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why was Oasis's February 1994 Amsterdam show cancelled?",
+    "options": [
+      "Liam lost his voice",
+      "A power cut",
+      "Snow",
+      "The ferry incident"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe Tour",
+      "Amsterdam",
+      "ferry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which band were Oasis due to support in Amsterdam before the 1994 ferry incident?",
+    "options": [
+      "Primal Scream",
+      "Blur",
+      "Ride",
+      "The Verve"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe Tour",
+      "The Verve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song closed the typical Definitely Maybe Tour set?",
+    "options": [
+      "Live Forever",
+      "I Am the Walrus",
+      "Rock 'n' Roll Star",
+      "Supersonic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe Tour",
+      "I Am the Walrus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which Tokyo club did Oasis play on their first Japanese dates in 1994?",
+    "options": [
+      "Shibuya Club Quattro",
+      "Liquid Room",
+      "Tokyo Dome",
+      "Nippon Budokan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Definitely Maybe Tour",
+      "Club Quattro"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which famous London hall did Oasis play on 4 June 1994?",
+    "options": [
+      "The Royal Festival Hall",
+      "The Royal Albert Hall",
+      "Wigmore Hall",
+      "The Barbican"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe Tour",
+      "Royal Albert Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "live",
+    "difficulty": 3,
+    "question": "Where did the Morning Glory tour begin, as a Glastonbury warm-up?",
+    "options": [
+      "Bath Pavilion",
+      "Exeter University",
+      "Bristol Colston Hall",
+      "Cardiff Arena"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morning Glory tour",
+      "Bath Pavilion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which Danish festival did Oasis play on 30 June 1995?",
+    "options": [
+      "Tinderbox",
+      "Smukfest",
+      "Roskilde",
+      "NorthSide"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory tour",
+      "Roskilde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why was Oasis's July 1995 Lisbon show with R.E.M. cancelled?",
+    "options": [
+      "A stage collapse",
+      "Mike Mills had abdominal surgery",
+      "Riots",
+      "Liam lost his voice"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory tour",
+      "R.E.M.",
+      "Lisbon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which singer did Oasis support in Barrie, Canada, in August 1996?",
+    "options": [
+      "Bob Dylan",
+      "Bryan Adams",
+      "Neil Young",
+      "Alanis Morissette"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory tour",
+      "Neil Young"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song opened the San Francisco show of April 1996, as a typical Morning Glory tour opener?",
+    "options": [
+      "Hello",
+      "The Swamp Song",
+      "Acquiesce",
+      "Columbia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory tour",
+      "The Swamp Song"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why were Oasis's April 1996 Los Angeles and Phoenix shows cancelled?",
+    "options": [
+      "Liam lost his voice",
+      "Earthquake",
+      "Noel had the flu",
+      "A riot"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory tour",
+      "flu"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "What record does Wikipedia say Knebworth 1996 holds?",
+    "options": [
+      "The largest ticket demand in history",
+      "The longest concert",
+      "The most expensive tickets",
+      "The loudest concert ever"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Knebworth 1996",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "live",
+    "difficulty": 3,
+    "question": "Where did the Be Here Now tour begin in 1997?",
+    "options": [
+      "Earls Court",
+      "KROQ Weenie Roast, California",
+      "Tokyo Budokan",
+      "Wembley Arena"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Be Here Now tour",
+      "KROQ Weenie Roast"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "live",
+    "difficulty": 3,
+    "question": "In which city did the Be Here Now tour end in 1998?",
+    "options": [
+      "Mexico City",
+      "Tokyo",
+      "Perth",
+      "Buenos Aires"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Be Here Now tour",
+      "Mexico City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which props featured on the Be Here Now tour stage?",
+    "options": [
+      "A double-decker bus",
+      "A football pitch",
+      "A giant inflatable Liam",
+      "A Rolls-Royce and an oversized phone box"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Be Here Now tour",
+      "stage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why did Oasis walk off at Glasgow's SECC in December 1997?",
+    "options": [
+      "Liam lost his voice",
+      "A fire alarm",
+      "Bonehead was hit by a bottle",
+      "A power cut"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Be Here Now tour",
+      "Glasgow",
+      "Bonehead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why was Oasis's January 1998 Montreal show cancelled?",
+    "options": [
+      "Poor ticket sales",
+      "Liam's throat",
+      "A strike",
+      "An ice storm"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Be Here Now tour",
+      "Montreal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which TV talk show did Oasis play on 21 January 1998?",
+    "options": [
+      "The Daily Show",
+      "Conan",
+      "The Late Show with David Letterman",
+      "The Tonight Show with Jay Leno"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Be Here Now tour",
+      "Jay Leno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which famous Tokyo hall did Oasis play for three nights in 1998?",
+    "options": [
+      "Club Quattro",
+      "Zepp Tokyo",
+      "Nippon Budokan",
+      "Tokyo Dome"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Be Here Now tour",
+      "Budokan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song opened the Be Here Now tour shows, as at Manchester G-Mex?",
+    "options": [
+      "D'You Know What I Mean?",
+      "My Big Mouth",
+      "Be Here Now",
+      "Stand by Me"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Be Here Now tour",
+      "opener"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "In which city did the Standing on the Shoulder of Giants tour end in 2001?",
+    "options": [
+      "Caracas",
+      "Bangkok",
+      "Rio de Janeiro",
+      "Tokyo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Giants tour",
+      "Bangkok"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why was Oasis's July 2000 Roskilde show cancelled?",
+    "options": [
+      "A storm",
+      "Nine people died during Pearl Jam's set",
+      "Poor sales",
+      "Noel quit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Giants tour",
+      "Roskilde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which Bolton stadium did Oasis play two sold-out shows in July 2000?",
+    "options": [
+      "The Reebok Stadium",
+      "Burnden Park",
+      "The Macron",
+      "Gigg Lane"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Giants tour",
+      "Bolton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Who did Noel dedicate \"Hey Hey, My My\" to in Seattle in April 2000?",
+    "options": [
+      "Kurt Cobain",
+      "Layne Staley",
+      "Chris Cornell",
+      "Jimi Hendrix"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Giants tour",
+      "Kurt Cobain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song opened the Wembley 2000 shows, after the intro tape?",
+    "options": [
+      "Hello",
+      "Supersonic",
+      "Go Let It Out",
+      "Who Feels Love?"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Giants tour",
+      "Wembley 2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which festival did Oasis play in Rio de Janeiro in January 2001?",
+    "options": [
+      "Lollapalooza Brasil",
+      "Planeta Atlântida",
+      "Hollywood Rock",
+      "Rock in Rio"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Giants tour",
+      "Rock in Rio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which Teenage Cancer Trust benefit venue did Oasis play in February 2002?",
+    "options": [
+      "Shepherd's Bush Empire",
+      "The O2",
+      "The Royal Albert Hall",
+      "Wembley Arena"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry tour",
+      "Royal Albert Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "How many people attended each of Oasis's three Finsbury Park shows in 2002?",
+    "options": [
+      "125,000",
+      "4,056",
+      "40,562",
+      "80,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry tour",
+      "Finsbury Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which Who song closed the encore on the Heathen Chemistry tour?",
+    "options": [
+      "Won't Get Fooled Again",
+      "Baba O'Riley",
+      "My Generation",
+      "Substitute"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Heathen Chemistry tour",
+      "My Generation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which hurricane cancelled an Oasis show in Houston in September 2005?",
+    "options": [
+      "Hurricane Rita",
+      "Hurricane Wilma",
+      "Hurricane Katrina",
+      "Hurricane Ike"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Don't Believe the Truth tour",
+      "Hurricane Rita"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which Glasgow stadium did Oasis play on 29 June 2005?",
+    "options": [
+      "Firhill",
+      "Celtic Park",
+      "Hampden Park",
+      "Ibrox"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Don't Believe the Truth tour",
+      "Hampden Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which Dublin venue did Oasis play an outdoor show in July 2005?",
+    "options": [
+      "Phoenix Park",
+      "Marlay Park",
+      "Croke Park",
+      "Slane Castle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Don't Believe the Truth tour",
+      "Marlay Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song opened the Don't Believe the Truth tour shows, after the intro tape?",
+    "options": [
+      "Lyla",
+      "Rock 'n' Roll Star",
+      "Turn Up the Sun",
+      "Hello"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Don't Believe the Truth tour",
+      "Turn Up the Sun"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "At which Seattle venue did the Dig Out Your Soul tour begin in 2008?",
+    "options": [
+      "WaMu Theater",
+      "The Showbox",
+      "The Paramount",
+      "KeyArena"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "WaMu Theater"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Why did China cancel Oasis's Shanghai and Beijing shows in 2009?",
+    "options": [
+      "Liam swore on TV",
+      "Poor sales",
+      "Noel had played a Free Tibet concert",
+      "A flu outbreak"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "China"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "How many UK tickets did Oasis sell in seven hours on 24 October 2008?",
+    "options": [
+      "Over 50,000",
+      "Over 500,000",
+      "About 5,000",
+      "Over 5 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which band replaced Oasis as V Festival Chelmsford headliner in 2009?",
+    "options": [
+      "Snow Patrol",
+      "Kasabian",
+      "Coldplay",
+      "Elbow"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "V Festival 2009",
+      "Snow Patrol"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "maine-road",
+    "category": "live",
+    "difficulty": 3,
+    "question": "How did Noel's 2009 statement begin: \"It's with some sadness and a great relief to tell you that...\"?",
+    "options": [
+      "We need a break",
+      "Liam has left",
+      "Oasis are over",
+      "I quit Oasis tonight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Noel Gallagher",
+      "split 2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Who did Noel dedicate \"Live Forever\" to at Wembley in July 2009, as he was in the crowd?",
+    "options": [
+      "Ian Brown",
+      "Richard Ashcroft",
+      "Paul Weller",
+      "Johnny Marr"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "Richard Ashcroft"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "In which Peruvian city did Oasis play for the first time in April 2009?",
+    "options": [
+      "Cusco",
+      "Trujillo",
+      "Arequipa",
+      "Lima"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "Lima"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "loch-lomond",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which song closed the encore on the Dig Out Your Soul tour?",
+    "options": [
+      "Champagne Supernova",
+      "Live Forever",
+      "I Am the Walrus",
+      "My Generation"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "I Am the Walrus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "wembley",
+    "category": "live",
+    "difficulty": 4,
+    "question": "Which Rolling Stones tour did Noel joke Dig Out Your Soul would try to outplay?",
+    "options": [
+      "Bridges to Babylon",
+      "Voodoo Lounge",
+      "A Bigger Bang",
+      "Steel Wheels"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "A Bigger Bang"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "oasis",
+    "stage": "earls-court",
+    "category": "live",
+    "difficulty": 3,
+    "question": "Which Wembley venue's 2008 Oasis show was broadcast live on MTV One?",
+    "options": [
+      "Wembley Stadium",
+      "Wembley Arena",
+      "The O2",
+      "Earls Court"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dig Out Your Soul tour",
+      "Wembley Arena"
+    ],
+    "source": "manual"
+  }
+]

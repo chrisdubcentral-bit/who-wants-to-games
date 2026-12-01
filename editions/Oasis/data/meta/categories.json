@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "early-years", "label": "Early Years", "club": "oasis", "active": true },
+    { "key": "band-members", "label": "Liam, Noel & the Band", "club": "oasis", "active": true },
+    { "key": "singles", "label": "Singles", "club": "oasis", "active": true },
+    { "key": "albums", "label": "Albums", "club": "oasis", "active": true },
+    { "key": "in-the-studio", "label": "In the Studio", "club": "oasis", "active": true },
+    { "key": "live", "label": "Live & Touring", "club": "oasis", "active": true },
+    { "key": "britpop", "label": "Britpop & Rivals", "club": "oasis", "active": true },
+    { "key": "people", "label": "People Around the Band", "club": "oasis", "active": true },
+    { "key": "fallouts", "label": "Fall-outs & Controversies", "club": "oasis", "active": true },
+    { "key": "records", "label": "Records & Honours", "club": "oasis", "active": true },
+    { "key": "after-oasis", "label": "After Oasis", "club": "oasis", "active": true },
+    { "key": "reunion", "label": "The Reunion", "club": "oasis", "active": true }
+  ]
+}

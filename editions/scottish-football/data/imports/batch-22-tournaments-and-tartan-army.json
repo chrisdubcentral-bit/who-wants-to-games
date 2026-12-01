@@ -1,0 +1,1196 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "tournaments",
+    "difficulty": 1,
+    "question": "How many consecutive World Cups did Scotland qualify for from 1974?",
+    "options": [
+      "Five",
+      "Seven",
+      "Three",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland",
+      "World Cup",
+      "1974–1990"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "tournaments",
+    "difficulty": 1,
+    "question": "How many European Championship finals have Scotland played in?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland",
+      "Euros"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "In which year did Scotland play their first ever World Cup finals?",
+    "options": [
+      "1954",
+      "1930",
+      "1950",
+      "1958"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland",
+      "1954 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1954 World Cup held, Scotland's first?",
+    "options": [
+      "Switzerland",
+      "Sweden",
+      "Brazil",
+      "Italy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1954 World Cup",
+      "Switzerland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1982 World Cup held?",
+    "options": [
+      "Argentina",
+      "Italy",
+      "Mexico",
+      "Spain"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1982 World Cup",
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1986 World Cup held?",
+    "options": [
+      "USA",
+      "Spain",
+      "Mexico",
+      "Italy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1986 World Cup",
+      "Mexico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1990 World Cup held?",
+    "options": [
+      "USA",
+      "Mexico",
+      "Spain",
+      "Italy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1990 World Cup",
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was the 1998 World Cup held?",
+    "options": [
+      "USA",
+      "Germany",
+      "Japan and South Korea",
+      "France"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1998 World Cup",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Where was Euro 92 held?",
+    "options": [
+      "England",
+      "Germany",
+      "Sweden",
+      "Denmark"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 92",
+      "Sweden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Which country hosted Euro 2024?",
+    "options": [
+      "England",
+      "Germany",
+      "Spain",
+      "France"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 2024",
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "In which three countries was the 2026 World Cup held?",
+    "options": [
+      "USA, Canada and Mexico",
+      "Mexico, Spain and Portugal",
+      "Canada, USA and Costa Rica",
+      "USA, Brazil and Mexico"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2026 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "tournaments",
+    "difficulty": 2,
+    "question": "Which US city hosted Scotland's first two games at the 2026 World Cup?",
+    "options": [
+      "Boston",
+      "Los Angeles",
+      "New York",
+      "Miami"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tartan Army",
+      "Boston",
+      "2026 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland went out of the 1974 World Cup because they beat which team by too small a margin?",
+    "options": [
+      "Haiti",
+      "Zaire",
+      "Australia",
+      "Iran"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1974 World Cup",
+      "Zaire",
+      "goal difference"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland lost a 1961 play-off for the 1962 World Cup to which country?",
+    "options": [
+      "Hungary",
+      "Yugoslavia",
+      "Spain",
+      "Czechoslovakia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1962 World Cup",
+      "Czechoslovakia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland missed the 1966 World Cup after losing 3–0 in their final qualifier in which country?",
+    "options": [
+      "Finland",
+      "Poland",
+      "Italy",
+      "West Germany"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1966 World Cup",
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland missed the 1970 World Cup after losing 3–2 to West Germany in which city?",
+    "options": [
+      "Munich",
+      "Frankfurt",
+      "Berlin",
+      "Hamburg"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1970 World Cup",
+      "Hamburg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland scored how many goals in two qualifiers against Cyprus for the 1970 World Cup?",
+    "options": [
+      "8",
+      "10",
+      "13",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1970 World Cup",
+      "Cyprus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which team beat Scotland 3–2 at the 1958 World Cup, after scouts warned they were rough?",
+    "options": [
+      "France",
+      "Paraguay",
+      "Yugoslavia",
+      "Uruguay"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1958 World Cup",
+      "Paraguay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which Scotland player was left out against Paraguay in 1958 despite scouting them?",
+    "options": [
+      "Archie Robertson",
+      "Jackie Mudie",
+      "Tommy Docherty",
+      "Bobby Collins"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1958 World Cup",
+      "Tommy Docherty"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "What did the Royal Mail design in case Scotland won the 1978 World Cup?",
+    "options": [
+      "A special banknote",
+      "Commemorative stamps",
+      "A gold coin",
+      "A new postbox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "Royal Mail",
+      "stamps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which great Dutch coach rated Scotland among the 1978 World Cup favourites?",
+    "options": [
+      "Guus Hiddink",
+      "Ernst Happel",
+      "Johan Cruyff",
+      "Rinus Michels"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Rinus Michels"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "At the 1978 World Cup, which team did Scotland fail to scout before drawing with them?",
+    "options": [
+      "Peru",
+      "Iran",
+      "Netherlands",
+      "Tunisia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "Iran",
+      "scouting"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which Iranian defender scored an own goal for Scotland at the 1978 World Cup?",
+    "options": [
+      "Ali Parvin",
+      "Nasser Hejazi",
+      "Andranik Eskandarian",
+      "Iraj Danaeifard"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1978 World Cup",
+      "Andranik Eskandarian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which Peru player scored a hat-trick against Iran in 1978, after scoring twice against Scotland?",
+    "options": [
+      "José Velásquez",
+      "Teófilo Cubillas",
+      "Hugo Sotil",
+      "Juan Carlos Oblitas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "Teófilo Cubillas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which Brian Glanville phrase described the SFA's refusal to go to the 1950 World Cup?",
+    "options": [
+      "Wilful madness",
+      "Stubborn pride",
+      "Baffling insularity and pique",
+      "Arrogant folly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1950 World Cup",
+      "Brian Glanville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "In which city did Scotland draw 1–1 with Wales in their first ever European Championship qualifier, in 1966?",
+    "options": [
+      "Glasgow",
+      "Wrexham",
+      "Cardiff",
+      "Swansea"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 68",
+      "Wales",
+      "Cardiff"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Who scored Scotland's 86th-minute equaliser against Wales in their first Euro qualifier in 1966?",
+    "options": [
+      "Denis Law",
+      "Billy Bremner",
+      "Jim Baxter",
+      "Willie Henderson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 68",
+      "Denis Law"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Who scored Scotland's late equaliser in Romania in Euro 76 qualifying?",
+    "options": [
+      "Bruce Rioch",
+      "Joe Jordan",
+      "Kenny Dalglish",
+      "Gordon McQueen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 76",
+      "Gordon McQueen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Who scored Scotland's goal in the 1–1 home draw with Germany in Euro 2004 qualifying?",
+    "options": [
+      "Darren Fletcher",
+      "Paul Dickov",
+      "James McFadden",
+      "Kenny Miller"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2004",
+      "Kenny Miller",
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which country, in the same group, did Scotland's win over Bulgaria in 1987 help qualify for Euro 88?",
+    "options": [
+      "Belgium",
+      "Luxembourg",
+      "Republic of Ireland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 88",
+      "Republic of Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Under which manager did Scotland qualify for the European Championship for the first time?",
+    "options": [
+      "Jock Stein",
+      "Andy Roxburgh",
+      "Craig Brown",
+      "Alex Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 92",
+      "Andy Roxburgh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which team won Scotland's Euro 96 qualifying group?",
+    "options": [
+      "Greece",
+      "Faroe Islands",
+      "Finland",
+      "Russia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 96 qualifying",
+      "Russia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which team won all their games in Scotland's Euro 2000 qualifying group?",
+    "options": [
+      "Estonia",
+      "Czech Republic",
+      "Lithuania",
+      "Bosnia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 2000 qualifying",
+      "Czech Republic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "At Euro 92, Scotland faced the Netherlands, the CIS and which other team?",
+    "options": [
+      "Sweden",
+      "France",
+      "Denmark",
+      "Germany"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 92",
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which Swiss player scored a famous goal against Scotland at Euro 2024?",
+    "options": [
+      "Xherdan Shaqiri",
+      "Haris Seferović",
+      "Granit Xhaka",
+      "Breel Embolo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2024",
+      "Xherdan Shaqiri"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which Hungarian scored the latest regulation-time goal in Euro history, against Scotland in 2024?",
+    "options": [
+      "Dominik Szoboszlai",
+      "Barnabás Varga",
+      "Roland Sallai",
+      "Kevin Csoboth"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024",
+      "Kevin Csoboth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which Hungarian striker was knocked unconscious in a collision with Angus Gunn at Euro 2024?",
+    "options": [
+      "Roland Sallai",
+      "Martin Ádám",
+      "Barnabás Varga",
+      "Kevin Csoboth"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2024",
+      "Barnabás Varga",
+      "Angus Gunn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who was Scotland's goalkeeper at Euro 2024?",
+    "options": [
+      "Angus Gunn",
+      "Zander Clark",
+      "Craig Gordon",
+      "David Marshall"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2024",
+      "Angus Gunn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Julian Nagelsmann became the youngest coach to take charge of a Euros match against Scotland in 2024. Which team did he manage?",
+    "options": [
+      "Switzerland",
+      "Austria",
+      "Hungary",
+      "Germany"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024",
+      "Julian Nagelsmann"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which elephant \"predicted\" Germany v Scotland at Euro 2024?",
+    "options": [
+      "Nelly",
+      "Dumbo",
+      "Bubi",
+      "Paul"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2024",
+      "Bubi the Elephant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "In which German city did Scotland open Euro 2024 against the hosts?",
+    "options": [
+      "Munich",
+      "Berlin",
+      "Cologne",
+      "Stuttgart"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2024",
+      "Munich"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "In which city did Scotland play Switzerland at Euro 2024?",
+    "options": [
+      "Stuttgart",
+      "Dortmund",
+      "Munich",
+      "Cologne"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024",
+      "Cologne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "In which city did Scotland lose to Hungary at Euro 2024?",
+    "options": [
+      "Cologne",
+      "Frankfurt",
+      "Stuttgart",
+      "Munich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2024",
+      "Stuttgart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Which 1970s disco song became a Tartan Army anthem at Euro 2024?",
+    "options": [
+      "Daddy Cool",
+      "Yes Sir, I Can Boogie",
+      "Rivers of Babylon",
+      "Rasputin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tartan Army",
+      "Yes Sir, I Can Boogie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Which chant, meaning the fun stops without Scotland, was heard at Euro 2024?",
+    "options": [
+      "We're on the March",
+      "No Scotland, No Party",
+      "Loch Lomond",
+      "Scotland Til I Die"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tartan Army",
+      "No Scotland, No Party"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Since when has the name \"Tartan Army\" been widely used?",
+    "options": [
+      "The 1990s",
+      "The 1950s",
+      "The 1920s",
+      "The 1970s"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army",
+      "1970s"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "How many arrests were made at Wembley during England v Scotland in 1979?",
+    "options": [
+      "149",
+      "349",
+      "1,000",
+      "49"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tartan Army",
+      "1979",
+      "arrests"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which club, set up in 1980, aimed to improve Scotland fans' behaviour?",
+    "options": [
+      "The Saltire Society",
+      "The Hampden Supporters' Trust",
+      "The Tartan Army Sunshine Appeal",
+      "The Scotland Travel Club"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army",
+      "Scotland Travel Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "In which year did the Scotland Travel Club become the Scotland Supporters Club?",
+    "options": [
+      "2012",
+      "1998",
+      "2005",
+      "1990"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland Supporters Club",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "How many Tartan Army fans travelled to Sweden for Euro 92?",
+    "options": [
+      "50,000",
+      "20,000",
+      "500",
+      "5,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army",
+      "Euro 92"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Roughly how many Scotland fans travelled to France for the 1998 World Cup?",
+    "options": [
+      "100,000",
+      "3,000",
+      "10,000",
+      "30,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army",
+      "1998 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Roughly how many Tartan Army fans marched through Paris before Scotland beat France in 2007?",
+    "options": [
+      "5,000",
+      "1,500",
+      "15,000",
+      "50,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tartan Army",
+      "Paris",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "What did Tartan Army fans fill the Trafalgar Square fountains with in 2013?",
+    "options": [
+      "Irn-Bru",
+      "Tartan dye",
+      "Washing-up liquid",
+      "Whisky"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tartan Army",
+      "Trafalgar Square"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Which song replaced \"God Save the Queen\" and then \"Scotland the Brave\" as Scotland's football anthem?",
+    "options": [
+      "Auld Lang Syne",
+      "Scots Wha Hae",
+      "Flower of Scotland",
+      "Loch Lomond"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Flower of Scotland",
+      "anthem"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which Euro 2020 group match did over 20,000 Scotland fans travel to London for, with only 2,600 tickets?",
+    "options": [
+      "Scotland v Czech Republic",
+      "England v Croatia",
+      "England v Scotland",
+      "Scotland v Croatia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tartan Army",
+      "Euro 2020",
+      "Wembley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "What did Tartan Army fans famously place on statues in Boston in 2026?",
+    "options": [
+      "Traffic cones",
+      "Saltire flags",
+      "Kilts",
+      "Tam o' shanters"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tartan Army",
+      "Boston",
+      "traffic cones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Roughly how many Scotland fans visited the Boston area during the 2026 World Cup?",
+    "options": [
+      "15,000",
+      "50,000",
+      "5,000",
+      "200,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tartan Army",
+      "Boston",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which Scottish First Minister cited the Tartan Army's reputation in the Euro 2008 hosting bid?",
+    "options": [
+      "Donald Dewar",
+      "Alex Salmond",
+      "Henry McLeish",
+      "Jack McConnell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tartan Army",
+      "Jack McConnell",
+      "Euro 2008 bid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland's record at Euros finals, after Euro 2024, is how many wins from twelve matches?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scotland",
+      "Euros",
+      "record"
+    ],
+    "source": "manual"
+  }
+]

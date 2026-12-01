@@ -1,0 +1,1717 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Screamadelica?",
+    "options": [
+      "Primal Scream",
+      "Oasis",
+      "Teenage Fanclub",
+      "Ride"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Screamadelica",
+      "Primal Scream"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Loveless?",
+    "options": [
+      "The House of Love",
+      "My Bloody Valentine",
+      "Slowdive",
+      "Ride"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Loveless",
+      "My Bloody Valentine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released Definitely Maybe?",
+    "options": [
+      "Blur",
+      "The Verve",
+      "Oasis",
+      "Primal Scream"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Definitely Maybe",
+      "Oasis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "living-room",
+    "category": "albums-singles",
+    "difficulty": 1,
+    "question": "Which band released (What's the Story) Morning Glory?",
+    "options": [
+      "Blur",
+      "Oasis",
+      "Suede",
+      "Pulp"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "Oasis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "In which year was Loveless released?",
+    "options": [
+      "1991",
+      "1997",
+      "1988",
+      "1994"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Loveless",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "In which year was Morning Glory released?",
+    "options": [
+      "1999",
+      "1993",
+      "1997",
+      "1995"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which DJ handled much of the production on Screamadelica?",
+    "options": [
+      "Pete Tong",
+      "Andrew Weatherall",
+      "Fatboy Slim",
+      "Paul Oakenfold"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Screamadelica",
+      "Andrew Weatherall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Morning Glory single became Oasis's biggest-selling UK hit?",
+    "options": [
+      "Roll with It",
+      "Don't Look Back in Anger",
+      "Some Might Say",
+      "Wonderwall"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wonderwall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which award did Morning Glory win at the 1996 Brit Awards?",
+    "options": [
+      "Best Newcomer",
+      "Best Video",
+      "Best British Album",
+      "Best Single"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "Brit Awards",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "At the 2010 Brits, Morning Glory was named the greatest British album since when?",
+    "options": [
+      "1970",
+      "1960",
+      "1980",
+      "1990"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "Brit Awards",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Mod legend played on Champagne Supernova?",
+    "options": [
+      "Ray Davies",
+      "Paul Weller",
+      "Pete Townshend",
+      "Steve Marriott"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Champagne Supernova",
+      "Paul Weller"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Who produced Morning Glory with Noel Gallagher?",
+    "options": [
+      "Mark Coyle",
+      "Dave Batchelor",
+      "John Leckie",
+      "Owen Morris"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "Owen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "demo-tape",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "Which Oasis drummer still appeared on Morning Glory, playing on Some Might Say?",
+    "options": [
+      "Zak Starkey",
+      "Alan White",
+      "Chris Sharrock",
+      "Tony McCarroll"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony McCarroll",
+      "Some Might Say"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "seven-inch",
+    "category": "albums-singles",
+    "difficulty": 2,
+    "question": "In NME's 2006 readers' poll, which Oasis album was voted the greatest ever?",
+    "options": [
+      "Be Here Now",
+      "Definitely Maybe",
+      "The Masterplan",
+      "Morning Glory"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "NME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Screamadelica released in the UK?",
+    "options": [
+      "29 August 1994",
+      "4 November 1991",
+      "23 September 1991",
+      "2 October 1995"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which house DJ besides Weatherall was enlisted to produce on Screamadelica?",
+    "options": [
+      "Carl Cox",
+      "Paul Oakenfold",
+      "Terry Farley",
+      "Danny Rampling"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica",
+      "Terry Farley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On which EP did the track called Screamadelica appear, since it wasn't on the album?",
+    "options": [
+      "If They Move, Kill 'Em",
+      "Glider",
+      "Dixie-Narco",
+      "Tremolo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica (song)",
+      "Dixie-Narco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Creation in-house artist painted the Screamadelica cover?",
+    "options": [
+      "Peter Saville",
+      "Pete Fowler",
+      "Brian Cannon",
+      "Paul Cannell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "artwork",
+      "Paul Cannell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "What inspired the Screamadelica cover painting?",
+    "options": [
+      "A flyer for a rave",
+      "A child's drawing",
+      "A sunset in Ibiza",
+      "A damp spot on the Creation office ceiling"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "artwork",
+      "myths"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which organisation featured Screamadelica on a 2010 stamp?",
+    "options": [
+      "Royal Mail",
+      "The National Trust",
+      "The BBC",
+      "The Post Office of Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Screamadelica",
+      "Royal Mail",
+      "stamps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Screamadelica single was Primal Scream's breakthrough in the US?",
+    "options": [
+      "Higher Than the Sun",
+      "Movin' On Up",
+      "Loaded",
+      "Come Together"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Movin' On Up",
+      "US"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Beach Boys album influenced Screamadelica?",
+    "options": [
+      "Today!",
+      "Pet Sounds",
+      "Surf's Up",
+      "Smile"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Screamadelica",
+      "Pet Sounds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which magazine named Screamadelica the number 1 album of the 1990s in 1996?",
+    "options": [
+      "Q",
+      "NME",
+      "Select",
+      "Melody Maker"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica",
+      "Select"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which newspaper's 2003 list of best Scottish albums did Screamadelica top?",
+    "options": [
+      "The Scotsman",
+      "The Daily Record",
+      "The Herald",
+      "The Sunday Post"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Screamadelica",
+      "The Scotsman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which magazine named Screamadelica its album of the year in 1991 alongside Select?",
+    "options": [
+      "Vox",
+      "Q",
+      "NME",
+      "Melody Maker"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "Melody Maker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "On what date was Loveless released in the UK?",
+    "options": [
+      "1 January 1992",
+      "23 September 1991",
+      "14 August 1990",
+      "4 November 1991"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Loveless",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "How many different studios were used to record Loveless?",
+    "options": [
+      "Forty",
+      "Nineteen",
+      "Six",
+      "Two"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Loveless",
+      "studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Glider track later closed Loveless?",
+    "options": [
+      "Soon",
+      "Only Shallow",
+      "Sometimes",
+      "To Here Knows When"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Soon",
+      "Glider",
+      "Loveless"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Tremolo track later appeared on Loveless?",
+    "options": [
+      "When You Sleep",
+      "Soon",
+      "Only Shallow",
+      "To Here Knows When"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "To Here Knows When",
+      "Tremolo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Which Creation executive had a breakdown and phoned Shields in tears over Loveless?",
+    "options": [
+      "Joe Foster",
+      "Dick Green",
+      "Alan McGee",
+      "Tim Abbot"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dick Green",
+      "Loveless"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which US label released Loveless?",
+    "options": [
+      "Sub Pop",
+      "Island",
+      "Sire Records",
+      "Geffen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "Sire Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Why did McGee drop My Bloody Valentine after Loveless?",
+    "options": [
+      "He found Shields too difficult to work with",
+      "They wanted to go solo",
+      "They signed to Sony",
+      "They split up"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Loveless",
+      "Alan McGee",
+      "Kevin Shields"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which year did recording of Definitely Maybe begin?",
+    "options": [
+      "1993",
+      "1992",
+      "1994",
+      "1995"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Definitely Maybe",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which Welsh studio near Rockfield hosted the first Definitely Maybe sessions?",
+    "options": [
+      "Sawmills",
+      "Loco Studios",
+      "Rockfield",
+      "Monnow Valley"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe",
+      "Monnow Valley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who produced the abandoned first sessions for Definitely Maybe?",
+    "options": [
+      "Dave Batchelor",
+      "Owen Morris",
+      "Mark Coyle",
+      "Stephen Street"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Definitely Maybe",
+      "Dave Batchelor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "In which county is Sawmills Studios, where Oasis re-recorded Definitely Maybe?",
+    "options": [
+      "Dorset",
+      "Somerset",
+      "Devon",
+      "Cornwall"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sawmills",
+      "Cornwall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Who was Oasis's manager who called in Owen Morris to save Definitely Maybe?",
+    "options": [
+      "Marcus Russell",
+      "Tim Abbot",
+      "Alan McGee",
+      "Mark Coyle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Marcus Russell",
+      "Owen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Whose Manchester studio was Definitely Maybe mastered at?",
+    "options": [
+      "Peter Hook",
+      "Johnny Marr",
+      "Mani",
+      "Ian Brown"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "Johnny Marr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Definitely Maybe is the only Oasis album to feature which line-up in full?",
+    "options": [
+      "Zak Starkey",
+      "All five original members",
+      "Alan White",
+      "Gem Archer and Andy Bell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "original line-up"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "How many copies did Morning Glory sell in its first week in the UK?",
+    "options": [
+      "145,000",
+      "1 million",
+      "345,000",
+      "45,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "first week"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "How many consecutive weeks did Wonderwall spend on the UK chart?",
+    "options": [
+      "30",
+      "3",
+      "10",
+      "52"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wonderwall",
+      "UK chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which song did Noel write on a train for his friend Richard Ashcroft?",
+    "options": [
+      "She's Electric",
+      "Cast No Shadow",
+      "Talk Tonight",
+      "Hello"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cast No Shadow",
+      "Richard Ashcroft"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "According to Owen Morris, how many days did it take to record Morning Glory?",
+    "options": [
+      "100",
+      "50",
+      "5",
+      "15"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "recording"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "What instrument did Paul Weller play on the untitled tracks known as The Swamp Song?",
+    "options": [
+      "Piano",
+      "Harmonica",
+      "Sitar",
+      "Drums"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Swamp Song",
+      "Paul Weller"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "indie-chart",
+    "category": "albums-singles",
+    "difficulty": 3,
+    "question": "Which 1990s mastering battle has Morning Glory been blamed for starting?",
+    "options": [
+      "The vinyl revival",
+      "The CD price war",
+      "The format war",
+      "The loudness war"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Morning Glory",
+      "loudness war"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "music-press",
+    "category": "myths-stories",
+    "difficulty": 3,
+    "question": "Who answered the phone with the words that became Morning Glory's title?",
+    "options": [
+      "Peggy Gallagher",
+      "Meg Mathews",
+      "Melissa Lim",
+      "Kate Moss"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "title",
+      "Melissa Lim"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "On which date did Screamadelica come out in the US?",
+    "options": [
+      "23 September 1991",
+      "4 November 1991",
+      "1 January 1992",
+      "8 October 1991"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "US"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Roughly how many copies has Screamadelica sold worldwide?",
+    "options": [
+      "Around one million",
+      "Around 300,000",
+      "Over three million",
+      "Over ten million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Nico album did Gillespie say he listened to all the time while making Screamadelica?",
+    "options": [
+      "Desertshore",
+      "The Marble Index",
+      "Chelsea Girl",
+      "The End"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Screamadelica",
+      "Nico",
+      "The Marble Index"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which three post-punk bands did Gillespie call the last great rock bands?",
+    "options": [
+      "The Clash, The Jam and The Damned",
+      "The Cure, The Smiths and New Order",
+      "Wire, Magazine and The Fall",
+      "Siouxsie and the Banshees, the Buzzcocks and Joy Division"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "post-punk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which guitar was made to mark Screamadelica's 30th anniversary?",
+    "options": [
+      "A Gretsch White Falcon",
+      "A Rickenbacker 360",
+      "A Gibson Les Paul",
+      "A Fender Stratocaster"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "Fender Stratocaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "What peak did Movin' On Up reach on the Billboard Modern Rock Tracks chart?",
+    "options": [
+      "20",
+      "50",
+      "2",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Movin' On Up",
+      "Billboard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which critic called Screamadelica totally mind-blowing in Spin?",
+    "options": [
+      "Simon Price",
+      "Robert Christgau",
+      "Simon Reynolds",
+      "Stephen Thomas Erlewine"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Screamadelica",
+      "Simon Reynolds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Q place Screamadelica in its Best 50 Albums of Q's Lifetime list?",
+    "options": [
+      "Number 1",
+      "Number 18",
+      "Number 81",
+      "Number 2"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "Q"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Between which dates was Loveless recorded?",
+    "options": [
+      "February 1989 to September 1991",
+      "1992 to 1995",
+      "January 1991 to March 1991",
+      "June 1987 to June 1988"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Loveless",
+      "recording"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "In which London area was the basement studio The Elephant, where the band spent eight weeks?",
+    "options": [
+      "Wapping",
+      "Camden",
+      "Soho",
+      "Brixton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Loveless",
+      "The Elephant",
+      "Wapping"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Holloway studio became the main base for Loveless in May 1990?",
+    "options": [
+      "Britannia Row",
+      "Eastcote",
+      "Protocol",
+      "Blackwing"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "Protocol"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "What was the working title of the Loveless song When You Sleep?",
+    "options": [
+      "Song 1",
+      "Song 12",
+      "Track Seven",
+      "Untitled"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "When You Sleep",
+      "Song 12"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "How did Shields and Butcher signal a good vocal take to engineers on Loveless?",
+    "options": [
+      "Flashing a torch",
+      "Ringing a bell",
+      "Opening a curtain and waving",
+      "Knocking on the glass"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "vocals",
+      "curtain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which studio kept the band's gear because Creation couldn't pay the bill?",
+    "options": [
+      "The Elephant",
+      "Protocol",
+      "Britannia Row",
+      "Woodcray"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "Britannia Row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Who left the Loveless sessions to work with Shakespears Sister and Ride?",
+    "options": [
+      "Nick Robbins",
+      "Anjali Dutt",
+      "Guy Fixsen",
+      "Alan Moulder"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Moulder",
+      "Loveless"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "In which Liverpool studio did Oasis record Supersonic in December 1993?",
+    "options": [
+      "The Pink Museum",
+      "The Picket",
+      "Parr Street",
+      "Amazon Studios"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Supersonic",
+      "The Pink Museum"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "How much a day were the failed Monnow Valley sessions costing?",
+    "options": [
+      "£800",
+      "£80",
+      "£8,000",
+      "£300"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Definitely Maybe",
+      "Monnow Valley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Definitely Maybe track was the only one kept from the Batchelor sessions?",
+    "options": [
+      "Supersonic",
+      "Slide Away",
+      "Live Forever",
+      "Columbia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Slide Away",
+      "Dave Batchelor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which Definitely Maybe song was built around a riff by Bonehead?",
+    "options": [
+      "Up in the Sky",
+      "Married with Children",
+      "Digsy's Dinner",
+      "Columbia"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Up in the Sky",
+      "Bonehead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Where did Owen Morris first work on mixing Definitely Maybe?",
+    "options": [
+      "Abbey Road",
+      "Loco Studios in Wales",
+      "The Pink Museum",
+      "Strawberry Studios"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "Owen Morris",
+      "Loco Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "What did Liam later claim haunted the Monnow Valley sessions?",
+    "options": [
+      "A stalker",
+      "A ghost",
+      "A dog",
+      "A curse"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Definitely Maybe",
+      "ghost",
+      "Liam Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Roughly how many copies has Definitely Maybe sold worldwide?",
+    "options": [
+      "Over 5 million",
+      "Over 50 million",
+      "Over 1 million",
+      "Over 15 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "On what date was Morning Glory released?",
+    "options": [
+      "14 August 1995",
+      "21 August 1997",
+      "2 October 1995",
+      "29 August 1994"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which was the first song recorded for Morning Glory, at Loco Studios in February 1995?",
+    "options": [
+      "Wonderwall",
+      "Roll with It",
+      "Some Might Say",
+      "Hello"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Some Might Say",
+      "Loco Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which song from the film Bye Bye Birdie inspired the phrase what's the story morning glory?",
+    "options": [
+      "A Lot of Livin' to Do",
+      "The Telephone Hour",
+      "Kids",
+      "Put on a Happy Face"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morning Glory",
+      "Bye Bye Birdie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "totp",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "Which two Morning Glory songs topped the Billboard Alternative Songs chart?",
+    "options": [
+      "Roll with It and Hello",
+      "Don't Look Back in Anger and She's Electric",
+      "Champagne Supernova and Wonderwall",
+      "Some Might Say and Cast No Shadow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Champagne Supernova",
+      "Wonderwall",
+      "Billboard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "mercury",
+    "category": "albums-singles",
+    "difficulty": 4,
+    "question": "McGee said Morning Glory would speak to working-class lads in a way which two bands could only dream of?",
+    "options": [
+      "Ride and Slowdive",
+      "Blur and Pulp",
+      "Suede and Radiohead",
+      "Elastica and Echobelly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morning Glory",
+      "Alan McGee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "How many copies had Screamadelica sold as of September 2020, per the article?",
+    "options": [
+      "1.5 million",
+      "71,500",
+      "7.15 million",
+      "715,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Screamadelica",
+      "sales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Where did Colin Larkin's All Time Top 1000 Albums place Screamadelica in 2000?",
+    "options": [
+      "13",
+      "135",
+      "335",
+      "35"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Screamadelica",
+      "Colin Larkin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "In which county was the Woodcray studio where Glider was made?",
+    "options": [
+      "Surrey",
+      "Essex",
+      "Kent",
+      "Berkshire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Glider",
+      "Woodcray",
+      "Berkshire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "At which studio was Soon from Glider mixed by Alan Moulder?",
+    "options": [
+      "Trident 2",
+      "Blackwing",
+      "Britannia Row",
+      "Protocol"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Soon",
+      "Trident 2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which in-house engineer at The Elephant was told he was just there to press the buttons?",
+    "options": [
+      "Alan Moulder",
+      "Guy Fixsen",
+      "Nick Robbins",
+      "Harold Burgon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Loveless",
+      "Nick Robbins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which Loveless engineer recalled having to watch tape meters during vocal takes?",
+    "options": [
+      "Anjali Dutt",
+      "Harold Burgon",
+      "Alan Moulder",
+      "Guy Fixsen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Loveless",
+      "Guy Fixsen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which studio did Loveless move to in July 1991 after Shields complained?",
+    "options": [
+      "Woodcray",
+      "Britannia Row",
+      "Protocol",
+      "Eastcote"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Loveless",
+      "Eastcote"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "Which engineer did Batchelor fire after clashes while recording Slide Away?",
+    "options": [
+      "Owen Morris",
+      "Mark Coyle",
+      "Nick Robbins",
+      "Dave Scott"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe",
+      "Dave Scott"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "In which London studio did Liam re-record some Definitely Maybe vocals?",
+    "options": [
+      "Abbey Road",
+      "Olympic",
+      "The Matrix",
+      "Konk"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Definitely Maybe",
+      "The Matrix"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "In which part of London did McGee, Noel and Tim Abbot listen to the failed tapes?",
+    "options": [
+      "Soho",
+      "Primrose Hill",
+      "Camden",
+      "Chiswick"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Definitely Maybe",
+      "Chiswick",
+      "Tim Abbot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "On which date was Some Might Say released as a single?",
+    "options": [
+      "14 August 1995",
+      "30 October 1995",
+      "24 April 1995",
+      "2 October 1995"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Some Might Say",
+      "1995"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "creation",
+    "stage": "number-one",
+    "category": "albums-singles",
+    "difficulty": 5,
+    "question": "By what date had Oasis found Alan White to replace Tony McCarroll?",
+    "options": [
+      "2 May 1995",
+      "14 August 1995",
+      "1 January 1995",
+      "10 August 1996"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alan White",
+      "1995"
+    ],
+    "source": "manual"
+  }
+]

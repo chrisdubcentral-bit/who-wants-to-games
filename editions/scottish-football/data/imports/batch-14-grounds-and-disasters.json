@@ -1,0 +1,1620 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "In which city is Hampden Park?",
+    "options": [
+      "Dundee",
+      "Aberdeen",
+      "Edinburgh",
+      "Glasgow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hampden Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "In which area of Glasgow is Hampden Park?",
+    "options": [
+      "Maryhill",
+      "Mount Florida",
+      "Parkhead",
+      "Govan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "Mount Florida"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "In which area of Glasgow is Celtic Park?",
+    "options": [
+      "Govan",
+      "Firhill",
+      "Mount Florida",
+      "Parkhead"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic Park",
+      "Parkhead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "On which side of the River Clyde is Ibrox Stadium?",
+    "options": [
+      "North",
+      "East",
+      "South",
+      "It straddles the river"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ibrox",
+      "River Clyde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "Which is the largest football stadium in Scotland?",
+    "options": [
+      "Celtic Park",
+      "Hampden Park",
+      "Ibrox Stadium",
+      "Murrayfield"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic Park",
+      "capacity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "In which area of Edinburgh is Tynecastle Park?",
+    "options": [
+      "Gorgie",
+      "Leith",
+      "Meadowbank",
+      "Morningside"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tynecastle",
+      "Gorgie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "Which Dundee grounds are the closest senior football grounds in the UK?",
+    "options": [
+      "Dens Park and Carolina Port",
+      "Tannadice and Dens Park",
+      "Tannadice and Gayfield",
+      "Dens Park and Station Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tannadice",
+      "Dens Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "Hampden Park was the largest stadium in the world from 1903 until which stadium overtook it?",
+    "options": [
+      "Camp Nou",
+      "Wembley",
+      "The Bernabéu",
+      "The Maracanã"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hampden Park",
+      "Maracanã"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "In which year did the present Hampden Park open?",
+    "options": [
+      "1903",
+      "1884",
+      "1927",
+      "1873"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1903"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Who owns Hampden Park?",
+    "options": [
+      "Queen's Park",
+      "Glasgow City Council",
+      "The SFA",
+      "The SPFL"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which club's ground was the first Hampden Park?",
+    "options": [
+      "Third Lanark",
+      "Queen's Park",
+      "Clyde",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "After whom was the terrace overlooking the first Hampden Park named?",
+    "options": [
+      "A Glasgow provost",
+      "A Covenanter",
+      "John Hampden, an English Civil War Roundhead",
+      "A Queen's Park founder"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "John Hampden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which club took over the second Hampden Park and renamed it Cathkin Park?",
+    "options": [
+      "Partick Thistle",
+      "Clyde",
+      "Queen's Park",
+      "Third Lanark"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cathkin Park",
+      "Third Lanark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Who beat Celtic 1–0 in the first match at the present Hampden in 1903?",
+    "options": [
+      "Third Lanark",
+      "Rangers",
+      "Clyde",
+      "Queen's Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hampden Park",
+      "1903",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What was the record crowd for the 1960 European Cup Final at Hampden?",
+    "options": [
+      "97,621",
+      "149,415",
+      "127,621",
+      "107,621"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "1960 European Cup Final",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which two clubs played in the 1960 European Cup Final at Hampden?",
+    "options": [
+      "Real Madrid and Reims",
+      "Real Madrid and Eintracht Frankfurt",
+      "Benfica and Barcelona",
+      "AC Milan and Benfica"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1960 European Cup Final",
+      "Hampden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Hampden hosted football at which Olympic Games?",
+    "options": [
+      "Moscow 1980",
+      "London 2012",
+      "London 1948",
+      "Barcelona 1992"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "2012 Olympics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Hampden hosted which round of matches at Euro 2020?",
+    "options": [
+      "Semi-finals",
+      "Quarter-finals",
+      "Round of 16",
+      "The final"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "Euro 2020"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which European Championship will Hampden host matches at, with Scotland a co-host?",
+    "options": [
+      "Euro 2024",
+      "Euro 2028",
+      "Euro 2036",
+      "Euro 2032"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "Euro 2028"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "To what was Hampden's capacity cut in 1977 because of tighter safety rules?",
+    "options": [
+      "52,000",
+      "100,000",
+      "65,000",
+      "81,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hampden Park",
+      "capacity",
+      "1977"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In which year was Hampden's most recent major rebuild completed?",
+    "options": [
+      "1999",
+      "1989",
+      "1994",
+      "2004"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "After the 1909 riot, what did the SFA decide about Hampden?",
+    "options": [
+      "To stop using it for the Scottish Cup Final",
+      "To make it all-seater",
+      "To close it for a year",
+      "To hand it to the SFA"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1909 riot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was the crowd at the first Scotland v England match at the current Hampden in 1906?",
+    "options": [
+      "121,452",
+      "102,741",
+      "82,741",
+      "64,672"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "1906",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "What happened to Hampden's pavilion in 1914?",
+    "options": [
+      "It was destroyed by fire",
+      "It collapsed",
+      "It was bombed",
+      "It was moved to Cathkin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "1914 fire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In 1933, which country became the first foreign national side to play at Hampden?",
+    "options": [
+      "Hungary",
+      "Italy",
+      "Austria",
+      "Germany"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "Austria",
+      "1933"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which wartime volunteer force set up a post at Lesser Hampden in 1940?",
+    "options": [
+      "The Home Guard",
+      "The Parashots",
+      "The Special Constabulary",
+      "The Observer Corps"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lesser Hampden",
+      "Parashots"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "By what score did Scotland beat England in a wartime international at Hampden in 1942?",
+    "options": [
+      "2–1",
+      "5–4",
+      "4–0",
+      "3–2"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "1942",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What was the official theoretical capacity of Hampden after it was enlarged in 1937?",
+    "options": [
+      "120,000",
+      "210,000",
+      "183,388",
+      "150,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hampden Park",
+      "capacity",
+      "1937"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is Hampden Park's sponsored name?",
+    "options": [
+      "Barclays Hampden",
+      "Tennent's Hampden",
+      "Scottish Gas Hampden",
+      "Virgin Hampden"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hampden Park",
+      "Barclays"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "During which match did part of an Ibrox stand collapse in 1902?",
+    "options": [
+      "Rangers v Celtic",
+      "Rangers v Hearts",
+      "Scotland v Wales",
+      "Scotland v England"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1902 Ibrox disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which stand collapsed at Ibrox in the 1902 disaster?",
+    "options": [
+      "The Copland Road Stand",
+      "The Main Stand",
+      "The Broomloan Stand",
+      "The West Tribune Stand"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1902 Ibrox disaster",
+      "West Tribune Stand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Roughly how many people were injured in the 1902 Ibrox disaster?",
+    "options": [
+      "2,000",
+      "50",
+      "500",
+      "100"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1902 Ibrox disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "The 1902 Scotland v England match was declared void and replayed at which ground?",
+    "options": [
+      "Bramall Lane",
+      "Hampden Park",
+      "Villa Park",
+      "Wembley"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1902 Ibrox disaster",
+      "Villa Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which Scotland debutant's dribbling was said to have caused a surge just before the 1902 collapse?",
+    "options": [
+      "Bobby Templeton",
+      "Alex Raisbeck",
+      "Jacky Robertson",
+      "R. S. McColl"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1902 Ibrox disaster",
+      "Bobby Templeton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Who designed the Ibrox stand that collapsed in 1902, free of charge?",
+    "options": [
+      "Archibald Leitch",
+      "Charles Rennie Mackintosh",
+      "Alexander Thomson",
+      "James Miller"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1902 Ibrox disaster",
+      "Archibald Leitch"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "What replaced wooden terraces after the 1902 Ibrox disaster?",
+    "options": [
+      "Steel stands",
+      "All-seater stands",
+      "Brick stands",
+      "Earth or concrete banks"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1902 Ibrox disaster",
+      "stadium design"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "The 1971 Ibrox disaster happened on which stairway?",
+    "options": [
+      "The Copland Road steps",
+      "Stairway 7",
+      "Stairway 13",
+      "Stairway 21"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Stairway 13"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Who scored Celtic's goal in the Old Firm match before the 1971 Ibrox disaster?",
+    "options": [
+      "Lou Macari",
+      "Jimmy Johnstone",
+      "Kenny Dalglish",
+      "Bobby Lennox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Jimmy Johnstone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Who scored Rangers' late equaliser just before the 1971 Ibrox disaster?",
+    "options": [
+      "Colin Stein",
+      "Willie Johnston",
+      "Alex MacDonald",
+      "John Greig"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Colin Stein"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Until which disaster was the 1971 Ibrox disaster the worst in British football?",
+    "options": [
+      "Burnden Park, 1946",
+      "Bradford, 1985",
+      "Heysel, 1985",
+      "Hillsborough, 1989"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Hillsborough"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Five of the 1971 Ibrox victims were schoolmates from which Fife town?",
+    "options": [
+      "Methil",
+      "Leven",
+      "Glenrothes",
+      "Markinch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Markinch"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which judge led the inquiry into the 1971 Ibrox disaster, leading to the \"Green Guide\"?",
+    "options": [
+      "Lord Popplewell",
+      "Lord Cullen",
+      "Lord Wheatley",
+      "Lord Taylor"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Lord Wheatley",
+      "Green Guide"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which Celtic player, later at Heysel and Hillsborough, was in the stand during the 1971 Ibrox disaster?",
+    "options": [
+      "Danny McGrain",
+      "Kenny Dalglish",
+      "David Hay",
+      "Lou Macari"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1971 Ibrox disaster",
+      "Kenny Dalglish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which manager led Ibrox's rebuild after 1971, inspired by Dortmund's Westfalenstadion?",
+    "options": [
+      "Scot Symon",
+      "John Greig",
+      "Jock Wallace",
+      "Willie Waddell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ibrox",
+      "Willie Waddell",
+      "Westfalenstadion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Whose statue stands on the Ibrox disaster memorial, unveiled in 2001?",
+    "options": [
+      "Willie Waddell",
+      "John Greig",
+      "Bill Struth",
+      "Sandy Jardine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ibrox disaster",
+      "memorial",
+      "John Greig"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which folk singer wrote the song \"The Ibrox Disaster\"?",
+    "options": [
+      "Matt McGinn",
+      "Ewan MacColl",
+      "Billy Connolly",
+      "Hamish Imlach"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ibrox disaster",
+      "Matt McGinn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "In which year were two fans killed in an earlier crush on Ibrox's Stairway 13?",
+    "options": [
+      "1955",
+      "1969",
+      "1967",
+      "1961"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ibrox",
+      "Stairway 13",
+      "1961"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Rangers' first match at the first Ibrox in 1887 was an 8–1 defeat by which English club?",
+    "options": [
+      "Everton",
+      "Blackburn Rovers",
+      "Preston North End",
+      "Aston Villa"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ibrox",
+      "Preston North End",
+      "1887"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In which year was Ibrox Park renamed Ibrox Stadium?",
+    "options": [
+      "1997",
+      "1981",
+      "1971",
+      "1929"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ibrox",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which event did Ibrox host at the 2014 Commonwealth Games?",
+    "options": [
+      "Rugby sevens",
+      "Netball",
+      "Athletics",
+      "Boxing"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ibrox",
+      "2014 Commonwealth Games"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the all-seated capacity of Ibrox Stadium?",
+    "options": [
+      "51,700",
+      "60,411",
+      "67,000",
+      "45,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ibrox",
+      "capacity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Pittodrie is the largest stadium in Scotland outside where?",
+    "options": [
+      "Edinburgh",
+      "Glasgow",
+      "The Lowlands",
+      "The Central Belt"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What had the land Pittodrie was built on been used as before 1899?",
+    "options": [
+      "A cattle market",
+      "A dung hill for police horses",
+      "A quarry",
+      "A golf course"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Pittodrie",
+      "history"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What is Pittodrie's record attendance, set against Hearts in 1954?",
+    "options": [
+      "52,000",
+      "35,061",
+      "41,000",
+      "45,061"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which English club did Aberdeen beat 3–2 when Pittodrie's floodlights were switched on in 1959?",
+    "options": [
+      "Everton",
+      "Arsenal",
+      "Newcastle United",
+      "Luton Town"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie",
+      "floodlights",
+      "Luton Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "What did firemen rescue from the fire at Pittodrie in 1971?",
+    "options": [
+      "The Scottish Cup",
+      "The Aberdeen team",
+      "The club records",
+      "The dug-out"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Pittodrie",
+      "fire",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "In which year did Pittodrie become the first all-seater stadium in Great Britain?",
+    "options": [
+      "1989",
+      "1968",
+      "1994",
+      "1978"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie",
+      "all-seater",
+      "1978"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which club temporarily shared Pittodrie in 2004–05?",
+    "options": [
+      "Peterhead",
+      "Cove Rangers",
+      "Inverness Caledonian Thistle",
+      "Ross County"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Pittodrie",
+      "Inverness CT"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which English club did Hearts play to open the present Tynecastle in 1886?",
+    "options": [
+      "Bolton Wanderers",
+      "Aston Villa",
+      "Sunderland",
+      "Preston North End"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tynecastle",
+      "Bolton",
+      "1886"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Why did only 1,200 fans see Scotland beat Wales 6–1 at Tynecastle in 1892?",
+    "options": [
+      "A snowstorm made fans think it was off",
+      "Ticket prices were too high",
+      "A clash with the Old Firm",
+      "A rail strike"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tynecastle",
+      "1892"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What is Tynecastle's record attendance, against Rangers in 1932?",
+    "options": [
+      "43,396",
+      "61,784",
+      "38,000",
+      "53,396"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tynecastle",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which Hearts player was sold to Blackburn in 1914 for a British record £2,500 to help pay for a stand?",
+    "options": [
+      "Harry Wattie",
+      "Tom Gracie",
+      "Percy Dawson",
+      "Bobby Walker"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tynecastle",
+      "Percy Dawson",
+      "transfer record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In 1927 Hearts gave which organisation permission to commentate from Tynecastle?",
+    "options": [
+      "The BBC",
+      "STV",
+      "Radio Clyde",
+      "The Scotsman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tynecastle",
+      "BBC",
+      "1927"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What do Hibs fans call Easter Road?",
+    "options": [
+      "Paradise",
+      "The Fortress",
+      "The Holy Ground or the Leith San Siro",
+      "The Cauldron"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Easter Road",
+      "Leith San Siro"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Easter Road was the first British ground to host which competition?",
+    "options": [
+      "The European Cup",
+      "The Fairs Cup",
+      "The Commonwealth Games",
+      "The World Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Easter Road",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What was Easter Road's site called when Hibs leased it in 1892?",
+    "options": [
+      "Drum Park",
+      "Powderhall",
+      "Hibernian Park",
+      "Bank Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Easter Road",
+      "Drum Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which railway company won a court order in 1909 that stopped Hibs moving to Piershill?",
+    "options": [
+      "North British Railway",
+      "London and North Eastern",
+      "Edinburgh and Glasgow Railway",
+      "Caledonian Railway"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hibernian",
+      "Piershill",
+      "North British Railway"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is Dens Park's record attendance, against Rangers in 1953?",
+    "options": [
+      "43,024",
+      "24,000",
+      "33,024",
+      "53,024"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dens Park",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In how many days were two new stands built at Dens Park in 1998?",
+    "options": [
+      "82",
+      "150",
+      "200",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dens Park",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Dens Park's two 1998 stands are named after Bob Shankly and which player?",
+    "options": [
+      "Bobby Cox",
+      "Alan Gilzean",
+      "Billy Steel",
+      "Doug Cowie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dens Park",
+      "Bobby Cox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "From which ground did Dundee move to Dens Park in 1899?",
+    "options": [
+      "Pitkerro Park",
+      "Carolina Port",
+      "Clepington Park",
+      "West Craigie Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dens Park",
+      "Carolina Port"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Where was a shared Dundee stadium planned for Scotland's Euro 2008 bid?",
+    "options": [
+      "Caird Park",
+      "Camperdown Park",
+      "The Dundee Waterfront",
+      "Baxter Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee",
+      "Caird Park",
+      "Euro 2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which club played at Clepington Park, later Tannadice, in their single league season in 1894–95?",
+    "options": [
+      "Dundee Wanderers",
+      "Dundee Harp",
+      "Dundee East End",
+      "Dundee Our Boys"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tannadice",
+      "Dundee Wanderers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Tannadice gets its name from which family that owned the land?",
+    "options": [
+      "The Baxter family",
+      "The Neish family",
+      "The Keiller family",
+      "The Cox family"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tannadice",
+      "Neish family"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Why did Celtic leave the first Celtic Park in 1892?",
+    "options": [
+      "The rent went up from £50 to £450",
+      "The railway bought it",
+      "It burned down",
+      "It was too small"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic Park",
+      "1892"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "A journalist said Celtic's 1892 move was like \"leaving the graveyard to enter\" where?",
+    "options": [
+      "Paradise",
+      "Heaven",
+      "The Promised Land",
+      "Eden"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic Park",
+      "Paradise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which Irish patriot laid the first turf at the new Celtic Park in 1892?",
+    "options": [
+      "Charles Stewart Parnell",
+      "Daniel O'Connell",
+      "Patrick Pearse",
+      "Michael Davitt"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic Park",
+      "Michael Davitt"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What happened to the shamrock turf laid at Celtic Park in 1892?",
+    "options": [
+      "It died",
+      "It is still there",
+      "It was moved to Croke Park",
+      "It was stolen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic Park",
+      "turf",
+      "shamrock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Celtic Park was built in 1892 on the site of a disused what?",
+    "options": [
+      "Cemetery",
+      "Brickyard",
+      "Quarry",
+      "Railway yard"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic Park",
+      "brickyard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "grounds",
+    "difficulty": 5,
+    "question": "On which day in 1893 was an experimental floodlit match played at Celtic Park?",
+    "options": [
+      "St Andrew's Day",
+      "New Year's Day",
+      "Christmas Day",
+      "St Patrick's Day"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic Park",
+      "floodlights",
+      "1893"
+    ],
+    "source": "manual"
+  }
+]

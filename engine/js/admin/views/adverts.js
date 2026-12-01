@@ -1,5 +1,5 @@
 // Admin "Adverts" tab: switch adverts on and off, give them start/end dates, edit their link and button,
-// change the stage they play after and the order they take turns in (or have them picked at random). Saves data/adverts.json.
+// and the order they take turns in (or have them picked at random). Saves data/adverts.json. Every edition has the same breaks: after round 2, then every 4 rounds (core/adverts.js).
 // Unsaved changes are kept in this browser (like the question working copy) until saved or discarded.
 
 import { esc, on, mount } from '../../ui/dom.js';
@@ -7,7 +7,7 @@ import { toast } from '../../ui/components/toast.js';
 import { openModal, confirmModal } from '../../ui/components/modal.js';
 import { local, KEYS } from '../../core/storage.js';
 import { fetchJson, PATHS } from '../../core/config.js';
-import { advertStatus, advertProblems, dayKey, isDay, setAdverts, ORDERS } from '../../core/adverts.js';
+import { advertStatus, advertProblems, dayKey, isDay, setAdverts, ORDERS, isBreakAfter } from '../../core/adverts.js';
 import { saveAdvertsFile, advertsPath, supportsDirectSave, secureAddressHint } from '../../data-sources/publishers.js';
 
 const VIDEO_DIR = '../../media/ads/';
@@ -68,14 +68,13 @@ function videoPath(value) {
   return v.includes('/') || /^https?:/i.test(v) ? v : VIDEO_DIR + v;
 }
 
-function newAdvert(stageKey) {
+function newAdvert() {
   return {
     id: `advert-${Date.now().toString(36)}`,
     name: 'New advert',
     enabled: false,
     from: null,
     until: null,
-    after: stageKey,
     label: '',
     url: '',
     linkText: 'Find out more',
@@ -87,8 +86,6 @@ function newAdvert(stageKey) {
 
 export function render(root, ctx) {
   const { meta } = ctx;
-  const stageKeys = meta.stages.map((s) => s.key);
-  const stageLabel = (key) => meta.stageByKey[key]?.label ?? key;
   let today = dayKey();
   const shapes = {}; // advert id -> 'landscape' | 'portrait' shown in the preview
 
@@ -105,21 +102,19 @@ export function render(root, ctx) {
   }
 
   function problemsHtml(ad) {
-    const list = advertProblems(ad, stageKeys);
+    const list = advertProblems(ad);
     return list.length ? `<ul class="adproblems">${list.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
   }
 
   function summaryHtml() {
     const showing = draft.filter((a) => advertStatus(a, today) === 'showing');
-    const byStage = stageKeys
-      .map((k) => ({ k, ads: showing.filter((a) => a.after === k) }))
-      .filter((g) => g.ads.length);
+    const breaks = meta.stages.slice(0, -1).filter((s) => isBreakAfter(s.order)).map((s) => `<strong>${esc(s.label)}</strong>`);
     const list = (items) => (items.length > 1 ? `${items.slice(0, -1).join(', ')} and ${items.at(-1)}` : items.join(''));
-    const lines = order === 'random' && showing.length > 1
-      ? [`<span>After the ${list(byStage.map((g) => `<strong>${esc(stageLabel(g.k))}</strong>`))}: one of ${showing.map((a) => esc(a.name)).join(', ')}, picked at random</span>`]
-      : byStage.map((g) => g.ads.length === 1
-      ? `<span>After the <strong>${esc(stageLabel(g.k))}</strong>: ${esc(g.ads[0].name)}</span>`
-      : `<span>After the <strong>${esc(stageLabel(g.k))}</strong>, taking turns: ${g.ads.map((a) => esc(a.name)).join(', ')}</span>`);
+    const names = showing.map((a) => esc(a.name)).join(', ');
+    const lines = !showing.length || !breaks.length ? []
+      : showing.length === 1 ? [`<span>After the ${list(breaks)}: ${names}</span>`]
+      : order === 'random' ? [`<span>After the ${list(breaks)}: one of ${names}, picked at random</span>`]
+      : [`<span>After the ${list(breaks)}, taking turns: ${names}</span>`];
     return `
       <p class="ad-today"><span class="eyebrow">Today · ${esc(pretty(today))}</span>
         ${lines.length ? lines.join('') : '<span>No adverts are showing today, so the game plays straight through.</span>'}
@@ -178,12 +173,6 @@ export function render(root, ctx) {
               <input class="input" type="date" id="${esc(ad.id)}-until" data-f="until" value="${esc(ad.until ?? '')}">
             </div>
             <div class="field">
-              <label for="${esc(ad.id)}-after">Plays after</label>
-              <select class="select" id="${esc(ad.id)}-after" data-f="after">
-                ${meta.stages.slice(0, -1).map((s) => `<option value="${esc(s.key)}" ${s.key === ad.after ? 'selected' : ''}>${esc(s.label)}</option>`).join('')}
-              </select>
-            </div>
-            <div class="field">
               <label for="${esc(ad.id)}-skip">Skip button after (seconds)</label>
               <input class="input" type="number" min="0" max="20" step="1" id="${esc(ad.id)}-skip" data-f="skip" value="${Number.isFinite(ad.skipAfterMs) ? ad.skipAfterMs / 1000 : DEFAULT_SKIP_MS / 1000}">
             </div>
@@ -219,8 +208,8 @@ export function render(root, ctx) {
         <header class="page-head">
           <span class="eyebrow">Admin</span>
           <h1>Adverts</h1>
-          <p class="muted">Adverts play between stages. Switch them on or off, or give them dates so a time-limited advert
-            starts and stops by itself. Adverts after the same stage take turns, one per game, in the order below,
+          <p class="muted">Adverts play after round 2, then after every 4 rounds. Switch them on or off, or give them dates so a time-limited advert
+            starts and stops by itself. The adverts showing take turns, one per break, in the order below,
             unless the order is set to random.
             Dates use the player's own date and include the end day. Save here, then push to <code>live</code> to update the game.</p>
         </header>
@@ -233,7 +222,7 @@ export function render(root, ctx) {
         <div class="field ad-order">
           <label for="ad-order">Order</label>
           <select class="select" id="ad-order" data-order>
-            <option value="turns" ${order === 'turns' ? 'selected' : ''}>Take turns: each advert plays after its own stage</option>
+            <option value="turns" ${order === 'turns' ? 'selected' : ''}>Take turns: one advert per break, in the order listed</option>
             <option value="random" ${order === 'random' ? 'selected' : ''}>Random: any advert can play in any break, none twice in a game</option>
           </select>
         </div>
@@ -290,9 +279,9 @@ export function render(root, ctx) {
   }
 
   async function save() {
-    const bad = draft.find((a) => advertProblems(a, stageKeys).length);
+    const bad = draft.find((a) => advertProblems(a).length);
     if (bad) {
-      toast({ message: `Fix "${bad.name || 'an advert'}" first: ${advertProblems(bad, stageKeys)[0]}`, tone: 'danger', duration: 7000 });
+      toast({ message: `Fix "${bad.name || 'an advert'}" first: ${advertProblems(bad)[0]}`, tone: 'danger', duration: 7000 });
       root.querySelector(`.adcard[data-id="${CSS.escape(bad.id)}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
     }
@@ -366,7 +355,7 @@ export function render(root, ctx) {
         return;
       }
       if (a === 'add') {
-        const ad = newAdvert(draft.at(-1)?.after ?? stageKeys[Math.min(3, stageKeys.length - 2)]);
+        const ad = newAdvert();
         draft.push(ad);
         keepDraft();
         draw();

@@ -1,0 +1,109 @@
+/* Britpop edition colours and design tokens: "Wall of colour", taken from the pop-art collage behind every
+   screen (assets/img/collage.jpg). Poster blue, brick red, mustard, old-paper cream and ink navy. Every edition
+   has its own theme.css with these same names. Loaded before the engine's stylesheets (engine/css). Extra
+   Britpop-only styling (the collage, torn paper, lettering) is in edition.css. */
+:root {
+  /* The five collage colours. edition.css uses these names too. */
+  --c-blue: #17639c;
+  --c-red: #c3202a;
+  --c-mustard: #e8a51c;
+  --c-cream: #f1e6cc;
+  --c-ink: #0a1230;
+
+  /* Game show look (used by engine/css/chrome.css): flat, like printed paper, with cream edges */
+  --studio-bg: #0a1230;
+  --studio-glow-top: transparent;
+  --studio-glow-bottom: transparent;
+  --chrome: linear-gradient(180deg, #f1e6cc, #dcc79c);
+  --chrome-text: linear-gradient(180deg, #fff8e6, #f1e6cc);
+  --plate: linear-gradient(180deg, #1a6ba8 0%, #145788 100%);
+  --plate-hover: linear-gradient(180deg, #2079b9 0%, #17639c 100%);
+  --plate-panel: linear-gradient(180deg, #10294f 0%, #0a1a38 100%);
+  --plate-dull: linear-gradient(180deg, #16294a 0%, #101f3b 100%);
+  /* "Gold" here is mustard: the accent colour (chosen answer, 50:50, current stage) */
+  --gold-plate: linear-gradient(180deg, #f3b835 0%, #e8a51c 100%);
+  --gold-plate-hover: linear-gradient(180deg, #fac653 0%, #f0b02a 100%);
+  --gold-rim: linear-gradient(180deg, #f1e6cc, #dcc79c);
+  --ink-gold: #0a1230;
+  --gold-pale: #ffe0a0;
+  --studio-beam: transparent;
+  --topbar-bg: rgba(10, 18, 48, 0.88);
+  --chrome-rule: linear-gradient(90deg, #17639c 0 25%, #c3202a 25% 50%, #e8a51c 50% 75%, #f1e6cc 75%);
+  --question-plate: linear-gradient(180deg, #f7eed8 0%, #ecdfbf 100%);
+  --chrome-disc: #e8a51c;
+  --chrome-disc-ink: #0a1230;
+  --rim-dull: #3b5378;
+  --tick: #f5bd3c;
+  --kbd-hint: #f1e6cc;
+  --emerald-plate: linear-gradient(180deg, #1a6ba8 0%, #145788 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(10, 18, 48, 0.82), rgba(10, 18, 48, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #0a1230;
+  --bg-panel: #0b1a38;
+  --card: #10294f;
+  --card-hover: #173a6b;
+
+  /* "Emerald" slots: poster blue in this edition (--emerald-ink is for lettering on dark panels) */
+  --emerald-dark: #0f4a77;
+  --emerald: #17639c;
+  --emerald-bright: #3b8fc9;
+
+  /* "Gold" slots: mustard in this edition */
+  --gold: #e8a51c;
+  --gold-bright: #f5bd3c;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 232, 165, 28;
+  --gold-bright-rgb: 245, 189, 60;
+  --emerald-rgb: 23, 99, 156;
+  --emerald-bright-rgb: 59, 143, 201;
+  --emerald-ink: #9ccbea;
+
+  /* Neutrals: slightly cream, to match the paper */
+  --white: #FFFFFF;
+  --grey-light: #efe6d2;
+  --grey-muted: #bcb9b0;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(241, 230, 204, 0.14);
+  --line-strong: rgba(241, 230, 204, 0.28);
+  --glow-gold: 0 0 0 1px rgba(245, 189, 60, 0.6), 0 0 24px rgba(245, 189, 60, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(59, 143, 201, 0.5), 0 0 22px rgba(59, 143, 201, 0.22);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape: squarer corners, like record sleeves and fly-posters */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

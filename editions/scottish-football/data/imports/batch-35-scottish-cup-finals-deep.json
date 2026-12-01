@@ -1,0 +1,1460 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "scottish-cup",
+    "difficulty": 2,
+    "question": "Which club did Celtic beat 3–0 in the 2013 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Aberdeen",
+      "Motherwell",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2013",
+      "Celtic",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "scottish-cup",
+    "difficulty": 2,
+    "question": "Which club did Celtic beat 3–0 in the 2011 Scottish Cup Final?",
+    "options": [
+      "Dundee United",
+      "Kilmarnock",
+      "Hibernian",
+      "Motherwell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2011",
+      "Celtic",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "scottish-cup",
+    "difficulty": 2,
+    "question": "Which club did Celtic beat 2–1 in the 2019 Scottish Cup Final for a \"treble treble\"?",
+    "options": [
+      "Aberdeen",
+      "Motherwell",
+      "Rangers",
+      "Hearts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2019",
+      "Celtic",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "scottish-cup",
+    "difficulty": 2,
+    "question": "Which club did Rangers beat 1–0 in the 2009 Scottish Cup Final?",
+    "options": [
+      "Dundee United",
+      "Queen of the South",
+      "Hearts",
+      "Falkirk"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2009",
+      "Rangers",
+      "Falkirk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "derbies",
+    "difficulty": 2,
+    "question": "Who won the 2002 Old Firm Scottish Cup Final, 3–2?",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "It was abandoned",
+      "It went to penalties"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 2002",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1999 Old Firm Scottish Cup Final, 1–0?",
+    "options": [
+      "It was replayed",
+      "It went to penalties",
+      "Rangers",
+      "Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1999",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Rangers beat 4–0 in the 2000 Scottish Cup Final?",
+    "options": [
+      "Celtic",
+      "Aberdeen",
+      "Hearts",
+      "Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 2000",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Celtic beat 3–0 in the 2001 Scottish Cup Final, completing a treble?",
+    "options": [
+      "Dundee United",
+      "Rangers",
+      "Aberdeen",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2001",
+      "Celtic",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Celtic beat 3–1 in the 2004 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Hibernian",
+      "Dunfermline Athletic",
+      "Dundee United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 2004",
+      "Celtic",
+      "Dunfermline"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Celtic beat 1–0 in the 2007 Scottish Cup Final?",
+    "options": [
+      "Dunfermline Athletic",
+      "Kilmarnock",
+      "Hibernian",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 2007",
+      "Celtic",
+      "Dunfermline"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Celtic beat 1–0 in the 2005 Scottish Cup Final?",
+    "options": [
+      "Motherwell",
+      "Hearts",
+      "Hibernian",
+      "Dundee United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 2005",
+      "Celtic",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club did Celtic beat 2–0 in the 2018 Scottish Cup Final?",
+    "options": [
+      "Hibernian",
+      "Aberdeen",
+      "Motherwell",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 2018",
+      "Celtic",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "At which ground was the 1993 Scottish Cup Final, Rangers v Aberdeen, played?",
+    "options": [
+      "Celtic Park",
+      "Hampden Park",
+      "Pittodrie",
+      "Ibrox"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1993",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Aberdeen beat which club 4–1 after extra time in the 1982 Scottish Cup Final?",
+    "options": [
+      "St Mirren",
+      "Celtic",
+      "Dundee United",
+      "Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1982",
+      "Aberdeen",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Aberdeen beat which club 2–1 after extra time in the 1984 Scottish Cup Final?",
+    "options": [
+      "Dundee United",
+      "Rangers",
+      "Celtic",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1984",
+      "Aberdeen",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2–1 in the 1985 Scottish Cup Final?",
+    "options": [
+      "Rangers",
+      "Hearts",
+      "Dundee United",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1985",
+      "Celtic",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2–1 in the 1988 Scottish Cup Final, completing a centenary double?",
+    "options": [
+      "Rangers",
+      "Hearts",
+      "Aberdeen",
+      "Dundee United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1988",
+      "Celtic",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1989 Old Firm Scottish Cup Final, 1–0?",
+    "options": [
+      "Rangers",
+      "Celtic",
+      "It went to penalties",
+      "It was replayed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1989",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1977 Old Firm Scottish Cup Final, 1–0?",
+    "options": [
+      "Rangers",
+      "It was a draw",
+      "It was abandoned",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1977",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 3–1 in the 1976 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Aberdeen",
+      "Motherwell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1976",
+      "Rangers",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–1 in the 1978 Scottish Cup Final?",
+    "options": [
+      "Aberdeen",
+      "Celtic",
+      "Dundee United",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1978",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 3–0 in the 1974 Scottish Cup Final?",
+    "options": [
+      "Airdrieonians",
+      "Dundee",
+      "Dundee United",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1974",
+      "Celtic",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Who won the 1973 Scottish Cup Final, Rangers' centenary year, 3–2 against Celtic?",
+    "options": [
+      "Rangers",
+      "It went to a replay",
+      "It was abandoned",
+      "Celtic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1973",
+      "Rangers",
+      "centenary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Celtic beat which club 2–0 in the 1967 Scottish Cup Final?",
+    "options": [
+      "Aberdeen",
+      "Rangers",
+      "Dunfermline",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1967",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 3–1 in the 1964 Scottish Cup Final?",
+    "options": [
+      "Dundee",
+      "Kilmarnock",
+      "Celtic",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1964",
+      "Rangers",
+      "Dundee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–0 in the 1960 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Kilmarnock",
+      "Celtic",
+      "Clyde"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1960",
+      "Rangers",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Rangers beat which club 2–0 in the 1962 Scottish Cup Final?",
+    "options": [
+      "St Mirren",
+      "Celtic",
+      "Kilmarnock",
+      "Dundee"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1962",
+      "Rangers",
+      "St Mirren"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Rangers beat Celtic 3–0 in a replay to win which year's Scottish Cup?",
+    "options": [
+      "1963",
+      "1966",
+      "1957",
+      "1971"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1963",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Rangers beat Celtic 1–0 in a replay to win which year's Scottish Cup?",
+    "options": [
+      "1973",
+      "1979",
+      "1963",
+      "1966"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1966",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Celtic beat Rangers 2–1 in a replay to win which year's Scottish Cup?",
+    "options": [
+      "1963",
+      "1980",
+      "1966",
+      "1971"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1971",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat Dundee United 4–1 in a replay to win which year's Scottish Cup?",
+    "options": [
+      "1981",
+      "1985",
+      "1994",
+      "1974"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1981",
+      "Rangers",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Clyde beat which club 1–0 in the 1958 Scottish Cup Final?",
+    "options": [
+      "Aberdeen",
+      "Celtic",
+      "Hearts",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1958",
+      "Clyde",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2–1 in the 1954 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Aberdeen",
+      "Clyde",
+      "Motherwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1954",
+      "Celtic",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 1–0 in a replay to win the 1953 Scottish Cup?",
+    "options": [
+      "Celtic",
+      "Hibernian",
+      "Aberdeen",
+      "Motherwell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1953",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1–0 in the 1951 Scottish Cup Final?",
+    "options": [
+      "Motherwell",
+      "Rangers",
+      "Hibernian",
+      "Clyde"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1951",
+      "Celtic",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 4–1 in the 1949 Scottish Cup Final?",
+    "options": [
+      "Hibernian",
+      "Clyde",
+      "East Fife",
+      "Morton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1949",
+      "Rangers",
+      "Clyde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 1–0 in the 1936 Scottish Cup Final?",
+    "options": [
+      "St Mirren",
+      "Hamilton",
+      "Celtic",
+      "Third Lanark"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1936",
+      "Rangers",
+      "Third Lanark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 5–0 in the 1934 Scottish Cup Final?",
+    "options": [
+      "St Mirren",
+      "Hamilton",
+      "Kilmarnock",
+      "Motherwell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1934",
+      "Rangers",
+      "St Mirren"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1–0 in the 1933 Scottish Cup Final?",
+    "options": [
+      "Rangers",
+      "Kilmarnock",
+      "Motherwell",
+      "St Mirren"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1933",
+      "Celtic",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 3–0 in a replay in the 1932 Scottish Cup Final?",
+    "options": [
+      "Partick Thistle",
+      "Kilmarnock",
+      "Motherwell",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1932",
+      "Rangers",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4–2 in a replay in the 1931 Scottish Cup Final?",
+    "options": [
+      "Partick Thistle",
+      "Rangers",
+      "Motherwell",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1931",
+      "Celtic",
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 2–1 in a replay in the 1930 Scottish Cup Final?",
+    "options": [
+      "Motherwell",
+      "Celtic",
+      "Partick Thistle",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1930",
+      "Rangers",
+      "Partick Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Which club won the 1926 Scottish Cup, beating Celtic 2–0 for their first win?",
+    "options": [
+      "Morton",
+      "Airdrieonians",
+      "Partick Thistle",
+      "St Mirren"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1926",
+      "St Mirren",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2–1 in the 1925 Scottish Cup Final?",
+    "options": [
+      "Airdrieonians",
+      "Rangers",
+      "Hibernian",
+      "Dundee"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1925",
+      "Celtic",
+      "Dundee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 1–0 in the 1923 Scottish Cup Final?",
+    "options": [
+      "Hibernian",
+      "Hearts",
+      "Motherwell",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1923",
+      "Celtic",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4–1 in a replay in the 1914 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Hibernian",
+      "Third Lanark",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1914",
+      "Celtic",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 2–0 in the 1912 Scottish Cup Final?",
+    "options": [
+      "Hamilton",
+      "Third Lanark",
+      "Clyde",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1912",
+      "Celtic",
+      "Clyde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 3–0 in the 1907 Scottish Cup Final, completing the first double?",
+    "options": [
+      "Hearts",
+      "Third Lanark",
+      "St Mirren",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1907",
+      "Celtic",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Hearts beat which club 1–0 in the 1906 Scottish Cup Final?",
+    "options": [
+      "Celtic",
+      "Hibernian",
+      "Rangers",
+      "Third Lanark"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1906",
+      "Hearts",
+      "Third Lanark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Third Lanark beat which club 3–1 in a replay to win the 1905 Scottish Cup?",
+    "options": [
+      "Dundee",
+      "Celtic",
+      "Rangers",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1905",
+      "Third Lanark",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Which Old Firm final in 1904 was the first Scottish Cup Final at the current Hampden?",
+    "options": [
+      "Celtic 1–0 Rangers",
+      "Rangers 3–1 Celtic",
+      "Celtic 3–2 Rangers",
+      "Rangers 2–0 Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1904",
+      "Hampden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club after two replays to win the 1903 Scottish Cup?",
+    "options": [
+      "Celtic",
+      "Third Lanark",
+      "Hibernian",
+      "Hearts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1903",
+      "Rangers",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Hibernian beat which club 1–0 in the 1902 Scottish Cup Final, at their opponents' own ground?",
+    "options": [
+      "Hearts",
+      "Rangers",
+      "Celtic",
+      "Queen's Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1902",
+      "Hibernian",
+      "Celtic Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Hearts beat which club 4–3 in the 1901 Scottish Cup Final?",
+    "options": [
+      "Queen's Park",
+      "Rangers",
+      "Celtic",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1901",
+      "Hearts",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Celtic beat which club 4–3 in the 1900 Scottish Cup Final?",
+    "options": [
+      "Hearts",
+      "Third Lanark",
+      "Rangers",
+      "Queen's Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1900",
+      "Celtic",
+      "Queen's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Who won the 1899 Scottish Cup Final, the first Old Firm cup final win for Celtic?",
+    "options": [
+      "Celtic, 2–0",
+      "Rangers, 2–1",
+      "Celtic, 1–0 after a replay",
+      "Rangers, 3–1"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1899",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 5–1 in the 1897 Scottish Cup Final?",
+    "options": [
+      "Dumbarton",
+      "Queen's Park",
+      "Kilmarnock",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1897",
+      "Rangers",
+      "Dumbarton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Rangers beat which club 2–0 in the 1898 Scottish Cup Final?",
+    "options": [
+      "Third Lanark",
+      "Dumbarton",
+      "Kilmarnock",
+      "Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1898",
+      "Rangers",
+      "Kilmarnock"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Hearts won their first Scottish Cup in 1891 by beating which club 1–0?",
+    "options": [
+      "Celtic",
+      "Dumbarton",
+      "Queen's Park",
+      "Vale of Leven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1891",
+      "Hearts",
+      "Dumbarton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Queen's Park beat which club in a replay at the first Ibrox to win the 1890 Scottish Cup?",
+    "options": [
+      "Vale of Leven",
+      "Renton",
+      "Dumbarton",
+      "Third Lanark"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1890",
+      "Queen's Park",
+      "Vale of Leven"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Hibernian beat which club 2–1 in the 1887 Scottish Cup Final?",
+    "options": [
+      "Vale of Leven",
+      "Dumbarton",
+      "Renton",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1887",
+      "Hibernian",
+      "Dumbarton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Queen's Park beat which club 3–1 in the 1886 Scottish Cup Final?",
+    "options": [
+      "Renton",
+      "Dumbarton",
+      "Vale of Leven",
+      "Hibernian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1886",
+      "Queen's Park",
+      "Renton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Renton won the 1885 Scottish Cup in a replay against which local rivals?",
+    "options": [
+      "Dumbarton",
+      "Vale of Leven",
+      "Queen's Park",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Cup Final 1885",
+      "Renton",
+      "Vale of Leven"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Dumbarton beat which club in a replay to win the 1883 Scottish Cup?",
+    "options": [
+      "Vale of Leven",
+      "Third Lanark",
+      "Queen's Park",
+      "Renton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1883",
+      "Dumbarton",
+      "Vale of Leven"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Why was the 1881 Scottish Cup Final replayed after Queen's Park won 2–1?",
+    "options": [
+      "The referee was injured",
+      "The ball burst",
+      "Fog",
+      "Dumbarton appealed that the crowd had encroached"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1881",
+      "replay",
+      "crowd"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Vale of Leven beat which club 1–0 in the 1878 Scottish Cup Final?",
+    "options": [
+      "Rangers",
+      "Renton",
+      "Third Lanark",
+      "Queen's Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1878",
+      "Vale of Leven",
+      "Third Lanark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Queen's Park beat which club in a replay at Hamilton Crescent to win the 1876 Scottish Cup?",
+    "options": [
+      "Third Lanark",
+      "Vale of Leven",
+      "Renton",
+      "Clydesdale"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1876",
+      "Queen's Park",
+      "Third Lanark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Queen's Park beat which club 3–0 in the 1875 Scottish Cup Final?",
+    "options": [
+      "Vale of Leven",
+      "Clydesdale",
+      "Third Lanark",
+      "Renton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1875",
+      "Queen's Park",
+      "Renton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was the crowd at the first Scottish Cup Final in 1874?",
+    "options": [
+      "2,500",
+      "10,000",
+      "250",
+      "25,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup Final 1874",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was the crowd at the 1904 Scottish Cup Final, a Scottish record at the time?",
+    "options": [
+      "34,472",
+      "94,472",
+      "104,000",
+      "64,472"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1904",
+      "attendance"
+    ],
+    "source": "manual"
+  }
+]

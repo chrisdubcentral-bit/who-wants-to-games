@@ -1,0 +1,1841 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "club-culture",
+    "difficulty": 1,
+    "question": "In which English city are Manchester United based?",
+    "options": [
+      "Birmingham",
+      "Leeds",
+      "Liverpool",
+      "Manchester"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Manchester United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "league",
+    "difficulty": 1,
+    "question": "Which league do Manchester United play in?",
+    "options": [
+      "The Championship",
+      "The Scottish Premiership",
+      "La Liga",
+      "The Premier League"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Premier League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who was United's manager when they won the Treble in 1999?",
+    "options": [
+      "Ron Atkinson",
+      "Matt Busby",
+      "Alex Ferguson",
+      "Brian Kidd"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Treble",
+      "Alex Ferguson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who managed United to their first European Cup in 1968?",
+    "options": [
+      "Jimmy Murphy",
+      "Tommy Docherty",
+      "Matt Busby",
+      "Alex Ferguson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968 European Cup",
+      "Matt Busby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which year did United first win the European Cup?",
+    "options": [
+      "1999",
+      "1958",
+      "1968",
+      "1977"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "European Cup",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which year did United win the Champions League in Moscow?",
+    "options": [
+      "2009",
+      "2008",
+      "1999",
+      "2011"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which year did United win the Champions League in Barcelona?",
+    "options": [
+      "1999",
+      "2008",
+      "1994",
+      "1968"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Champions League final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "In which year did United win the FIFA Club World Cup?",
+    "options": [
+      "2009",
+      "2008",
+      "2017",
+      "1999"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "2008 Club World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "In which year did the Munich air disaster happen?",
+    "options": [
+      "1952",
+      "1963",
+      "1968",
+      "1958"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich air disaster",
+      "1958"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did Peter Schmeichel play?",
+    "options": [
+      "Striker",
+      "Midfielder",
+      "Goalkeeper",
+      "Centre-back"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Schmeichel",
+      "goalkeeper"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did Edwin van der Sar play?",
+    "options": [
+      "Defender",
+      "Goalkeeper",
+      "Striker",
+      "Midfielder"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Edwin van der Sar",
+      "goalkeeper"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did David de Gea play for United?",
+    "options": [
+      "Striker",
+      "Goalkeeper",
+      "Winger",
+      "Left-back"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David de Gea",
+      "goalkeeper"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did Gary Neville play?",
+    "options": [
+      "Goalkeeper",
+      "Right-back",
+      "Striker",
+      "Left winger"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gary Neville",
+      "right-back"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did Nemanja Vidić play?",
+    "options": [
+      "Striker",
+      "Centre-back",
+      "Goalkeeper",
+      "Winger"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nemanja Vidić",
+      "centre-back"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did George Best mainly play?",
+    "options": [
+      "Centre-back",
+      "Winger",
+      "Full-back",
+      "Goalkeeper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "George Best",
+      "winger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What position did Ryan Giggs mainly play?",
+    "options": [
+      "Centre-back",
+      "Left winger",
+      "Right-back",
+      "Goalkeeper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ryan Giggs",
+      "winger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality was Eric Cantona?",
+    "options": [
+      "Belgian",
+      "Swiss",
+      "French",
+      "Italian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Eric Cantona",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is Ruud van Nistelrooy?",
+    "options": [
+      "German",
+      "Belgian",
+      "Danish",
+      "Dutch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ruud van Nistelrooy",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is Nemanja Vidić?",
+    "options": [
+      "Croatian",
+      "Slovenian",
+      "Bosnian",
+      "Serbian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nemanja Vidić",
+      "Serbia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is Ole Gunnar Solskjær?",
+    "options": [
+      "Norwegian",
+      "Danish",
+      "Swedish",
+      "Finnish"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "Norway"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is David de Gea?",
+    "options": [
+      "Argentine",
+      "Mexican",
+      "Spanish",
+      "Portuguese"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "David de Gea",
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is Javier Hernández?",
+    "options": [
+      "Colombian",
+      "Spanish",
+      "Argentine",
+      "Mexican"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Javier Hernández",
+      "Mexico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "What nationality is Patrice Evra?",
+    "options": [
+      "French",
+      "Brazilian",
+      "Senegalese",
+      "Belgian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Patrice Evra",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country did Bobby Charlton play for?",
+    "options": [
+      "Republic of Ireland",
+      "England",
+      "Scotland",
+      "Wales"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bobby Charlton",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country did Duncan Edwards represent?",
+    "options": [
+      "England",
+      "Wales",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country did Mark Hughes play for?",
+    "options": [
+      "Wales",
+      "England",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mark Hughes",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which country did Norman Whiteside play for?",
+    "options": [
+      "Republic of Ireland",
+      "Northern Ireland",
+      "Scotland",
+      "Wales"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Norman Whiteside",
+      "Northern Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Portuguese winger, nicknamed CR7, won the Ballon d'Or while at United?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Bruno Fernandes",
+      "Luís Figo",
+      "Nani"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cristiano Ronaldo",
+      "CR7"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which famous United number 7 later played for Real Madrid, LA Galaxy and AC Milan?",
+    "options": [
+      "Cristiano Ronaldo",
+      "David Beckham",
+      "Eric Cantona",
+      "George Best"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Beckham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Republic of Ireland midfielder captained United from 1997 to 2005?",
+    "options": [
+      "Paul McGrath",
+      "Denis Irwin",
+      "Roy Keane",
+      "John O'Shea"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Roy Keane",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which club did Roy Keane join United from?",
+    "options": [
+      "Celtic",
+      "Nottingham Forest",
+      "Leeds United",
+      "Cobh Ramblers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Roy Keane",
+      "Nottingham Forest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Welsh winger won 13 Premier League titles with United?",
+    "options": [
+      "Mark Hughes",
+      "Ryan Giggs",
+      "Clayton Blackmore",
+      "Lee Sharpe"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ryan Giggs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which midfielder, scorer of over 150 United goals, was one of Fergie's Fledglings?",
+    "options": [
+      "Paul Scholes",
+      "Nicky Butt",
+      "Darren Fletcher",
+      "Michael Carrick"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Scholes",
+      "Fergie's Fledglings"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Everton teenager became United's record goalscorer?",
+    "options": [
+      "Michael Owen",
+      "Tim Howard",
+      "Wayne Rooney",
+      "Phil Neville"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wayne Rooney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which United striker joined from Newcastle and formed a deadly partnership with Dwight Yorke?",
+    "options": [
+      "Andy Cole",
+      "Les Ferdinand",
+      "Teddy Sheringham",
+      "Alan Shearer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Cole",
+      "Dwight Yorke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which centre-back partnered Nemanja Vidić after joining from Leeds in 2002?",
+    "options": [
+      "Jaap Stam",
+      "Jonny Evans",
+      "Rio Ferdinand",
+      "Wes Brown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rio Ferdinand",
+      "Leeds United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Dutch striker joined United from Arsenal and won the title in 2013?",
+    "options": [
+      "Ruud van Nistelrooy",
+      "Marc Overmars",
+      "Robin van Persie",
+      "Dennis Bergkamp"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Robin van Persie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which Argentine striker joined Manchester City from United in 2009?",
+    "options": [
+      "Juan Sebastián Verón",
+      "Gabriel Heinze",
+      "Sergio Agüero",
+      "Carlos Tevez"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Carlos Tevez"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which Portuguese manager won the Europa League with United in 2017?",
+    "options": [
+      "José Mourinho",
+      "Ruben Amorim",
+      "André Villas-Boas",
+      "Carlos Queiroz"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "José Mourinho",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which Dutch manager won the FA Cup with United in 2016?",
+    "options": [
+      "Ronald Koeman",
+      "Louis van Gaal",
+      "Erik ten Hag",
+      "Guus Hiddink"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Louis van Gaal",
+      "2016 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which Dutch manager won the League Cup in 2023 and FA Cup in 2024 with United?",
+    "options": [
+      "Louis van Gaal",
+      "Erik ten Hag",
+      "Frank de Boer",
+      "Ruud van Nistelrooy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Erik ten Hag"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which former United striker managed the club from 2018 to 2021?",
+    "options": [
+      "Ryan Giggs",
+      "Teddy Sheringham",
+      "Mark Hughes",
+      "Ole Gunnar Solskjær"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which German was United's interim manager in 2021–22?",
+    "options": [
+      "Jürgen Klopp",
+      "Julian Nagelsmann",
+      "Thomas Tuchel",
+      "Ralf Rangnick"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ralf Rangnick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which Portuguese head coach joined United from Sporting CP in November 2024?",
+    "options": [
+      "Paulo Fonseca",
+      "Marco Silva",
+      "Ruben Amorim",
+      "José Mourinho"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ruben Amorim"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Which Scottish manager succeeded Alex Ferguson in 2013?",
+    "options": [
+      "Steve Clarke",
+      "David Moyes",
+      "Owen Coyle",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Moyes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "fa-cup",
+    "difficulty": 1,
+    "question": "Which competition did United win in 1909, 1948 and 1963?",
+    "options": [
+      "The FA Cup",
+      "The League Cup",
+      "The European Cup",
+      "The Cup Winners' Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "league-cup",
+    "difficulty": 1,
+    "question": "Which club did United beat in the 2023 League Cup final at Wembley?",
+    "options": [
+      "Newcastle United",
+      "Manchester City",
+      "Liverpool",
+      "Chelsea"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2023 League Cup final",
+      "Newcastle United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "fa-cup",
+    "difficulty": 1,
+    "question": "Which club did United beat in both the 1977 FA Cup final and the 1996 FA Cup final?",
+    "options": [
+      "Chelsea",
+      "Liverpool",
+      "Everton",
+      "Arsenal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "FA Cup",
+      "Liverpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "fa-cup",
+    "difficulty": 1,
+    "question": "Which London club beat United in the 2005 FA Cup final shoot-out?",
+    "options": [
+      "Millwall",
+      "Chelsea",
+      "Tottenham Hotspur",
+      "Arsenal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2005 FA Cup final",
+      "Arsenal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which Spanish club beat United in the 2009 and 2011 Champions League finals?",
+    "options": [
+      "Atlético Madrid",
+      "Barcelona",
+      "Real Madrid",
+      "Valencia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Barcelona",
+      "2009",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which German club did United famously beat in the 1999 Champions League final?",
+    "options": [
+      "Bayer Leverkusen",
+      "Borussia Dortmund",
+      "Bayern Munich",
+      "Schalke 04"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bayern Munich",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which London club did United beat in the 2008 Champions League final?",
+    "options": [
+      "Arsenal",
+      "West Ham United",
+      "Tottenham Hotspur",
+      "Chelsea"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chelsea",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "rivalries",
+    "difficulty": 1,
+    "question": "Which club are United's closest neighbours and derby rivals?",
+    "options": [
+      "Bolton Wanderers",
+      "Manchester City",
+      "Oldham Athletic",
+      "Stockport County"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester City",
+      "Manchester derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "rivalries",
+    "difficulty": 1,
+    "question": "Which Yorkshire club are United's rivals in the \"Roses\" fixture?",
+    "options": [
+      "Huddersfield Town",
+      "Sheffield United",
+      "Leeds United",
+      "Bradford City"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Leeds United",
+      "Roses Rivalry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "rivalries",
+    "difficulty": 1,
+    "question": "Which London club battled United for titles under Arsène Wenger?",
+    "options": [
+      "Chelsea",
+      "Tottenham Hotspur",
+      "West Ham United",
+      "Arsenal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Arsenal",
+      "Arsène Wenger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "old-trafford",
+    "difficulty": 1,
+    "question": "Since which year have Manchester United played at Old Trafford?",
+    "options": [
+      "1945",
+      "1966",
+      "1910",
+      "1878"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Old Trafford",
+      "1910"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "old-trafford",
+    "difficulty": 1,
+    "question": "Whose statue stands opposite the United Trinity statue outside Old Trafford?",
+    "options": [
+      "Matt Busby",
+      "Alex Ferguson",
+      "Jimmy Murphy",
+      "Duncan Edwards"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Matt Busby",
+      "statue"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "club-culture",
+    "difficulty": 1,
+    "question": "What colour shorts do United traditionally wear with their home kit?",
+    "options": [
+      "White",
+      "Black",
+      "Blue",
+      "Red"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "kit",
+      "home kit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "club-culture",
+    "difficulty": 1,
+    "question": "What creature appears on Manchester United's club crest?",
+    "options": [
+      "A bee",
+      "An eagle",
+      "A devil",
+      "A lion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "crest",
+      "Red Devils"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "club-culture",
+    "difficulty": 1,
+    "question": "What name is given to the young players Alex Ferguson brought through in the 1990s?",
+    "options": [
+      "The Class of '99",
+      "The Babes of '94",
+      "The Kids of '96",
+      "The Class of '92"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Class of '92"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "ownership",
+    "difficulty": 1,
+    "question": "Which American family took over Manchester United in 2005?",
+    "options": [
+      "The Kroenkes",
+      "The Henrys",
+      "The Glazers",
+      "The Lerners"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Glazer family",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Who holds United's record for most appearances, with 963?",
+    "options": [
+      "Gary Neville",
+      "Bobby Charlton",
+      "Ryan Giggs",
+      "Paul Scholes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ryan Giggs",
+      "appearances record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "busby-era",
+    "difficulty": 1,
+    "question": "Which team of young United players won the league in 1956 and 1957?",
+    "options": [
+      "The Busby Babes",
+      "The Class of '92",
+      "Fergie's Fledglings",
+      "The Lisbon Lions"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Busby Babes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "Which United manager was seriously injured in the Munich air disaster?",
+    "options": [
+      "Wilf McGuinness",
+      "Matt Busby",
+      "Walter Crickmer",
+      "Jimmy Murphy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Matt Busby",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "ferguson-era",
+    "difficulty": 1,
+    "question": "What was the famous 1998–99 achievement of winning the league, FA Cup and Champions League called?",
+    "options": [
+      "The Double",
+      "The Grand Slam",
+      "The Triple Crown",
+      "The Treble"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Treble",
+      "1998–99"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "modern-era",
+    "difficulty": 1,
+    "question": "Which United academy forward has played for England and campaigns on child food poverty?",
+    "options": [
+      "Jesse Lingard",
+      "Marcus Rashford",
+      "Danny Welbeck",
+      "Mason Mount"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Marcus Rashford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which future United manager scored the winner in the 1999 Champions League final?",
+    "options": [
+      "Ryan Giggs",
+      "Roy Keane",
+      "Teddy Sheringham",
+      "Ole Gunnar Solskjær"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Danish goalkeeper played for United and later Manchester City?",
+    "options": [
+      "Peter Schmeichel",
+      "Thomas Sørensen",
+      "Kasper Schmeichel",
+      "Anders Lindegaard"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Schmeichel",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which United player became England's most capped player when he retired from international football in 1970?",
+    "options": [
+      "Bobby Moore",
+      "Nobby Stiles",
+      "Bobby Charlton",
+      "Duncan Edwards"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bobby Charlton",
+      "England caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Scottish striker was the only Scot to win the Ballon d'Or?",
+    "options": [
+      "Jimmy Johnstone",
+      "Kenny Dalglish",
+      "Billy Bremner",
+      "Denis Law"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Denis Law",
+      "Ballon d'Or"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Northern Irish winger played 37 times for his country but never at a World Cup?",
+    "options": [
+      "Norman Whiteside",
+      "George Best",
+      "Jimmy Nicholl",
+      "Sammy McIlroy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "George Best",
+      "Northern Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which United captain won the Cup Winners' Cup in 1991 and two Premier Leagues?",
+    "options": [
+      "Roy Keane",
+      "Eric Cantona",
+      "Bryan Robson",
+      "Steve Bruce"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bryan Robson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which midfielder was the third-highest appearance maker in United's history?",
+    "options": [
+      "Bill Foulkes",
+      "Paul Scholes",
+      "Gary Neville",
+      "Roy Keane"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Scholes",
+      "appearances"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which French striker turned up his collar?",
+    "options": [
+      "Patrice Evra",
+      "Eric Cantona",
+      "David Ginola",
+      "Thierry Henry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Eric Cantona",
+      "collar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Dutch goalkeeper won the Premier League aged 40?",
+    "options": [
+      "Raimond van der Gouw",
+      "Edwin van der Sar",
+      "Maarten Stekelenburg",
+      "Michel Vorm"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Edwin van der Sar",
+      "oldest champion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which United captain retired in 2016 after joining Inter Milan from United?",
+    "options": [
+      "Rio Ferdinand",
+      "Patrice Evra",
+      "Nemanja Vidić",
+      "Michael Carrick"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nemanja Vidić",
+      "Inter Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which United midfielder was used as an emergency centre-back by Ferguson, Moyes, Van Gaal and Mourinho?",
+    "options": [
+      "Michael Carrick",
+      "Paul Scholes",
+      "Ryan Giggs",
+      "Darren Fletcher"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Michael Carrick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which United winger later co-owned Salford City and managed Wales?",
+    "options": [
+      "Ryan Giggs",
+      "Clayton Blackmore",
+      "Mark Hughes",
+      "Lee Sharpe"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ryan Giggs",
+      "Wales",
+      "Salford City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which United manager retired as the most decorated manager in football history?",
+    "options": [
+      "Alex Ferguson",
+      "Louis van Gaal",
+      "José Mourinho",
+      "Matt Busby"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Ferguson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which United manager, a Scot, had played for Liverpool and Manchester City?",
+    "options": [
+      "Matt Busby",
+      "Tommy Docherty",
+      "Alex Ferguson",
+      "David Moyes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Matt Busby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who was in charge when United were relegated in 1974?",
+    "options": [
+      "Frank O'Farrell",
+      "Wilf McGuinness",
+      "Dave Sexton",
+      "Tommy Docherty"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tommy Docherty",
+      "relegation",
+      "1974"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which former Middlesbrough head coach returned to United as head coach in January 2026?",
+    "options": [
+      "Wayne Rooney",
+      "Ryan Giggs",
+      "Darren Fletcher",
+      "Michael Carrick"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Michael Carrick",
+      "2026"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "league",
+    "difficulty": 2,
+    "question": "In which decade did United win five league titles, four FA Cups and the Champions League under Ferguson?",
+    "options": [
+      "The 2010s",
+      "The 1990s",
+      "The 1980s",
+      "The 2000s"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1990s",
+      "Alex Ferguson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club did United overtake with their record 19th league title in 2011?",
+    "options": [
+      "Aston Villa",
+      "Liverpool",
+      "Arsenal",
+      "Everton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "19th title",
+      "Liverpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "league",
+    "difficulty": 2,
+    "question": "In which division did United play in 1974–75 after relegation?",
+    "options": [
+      "The Conference",
+      "The Third Division",
+      "The Southern League",
+      "The Second Division"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1974–75",
+      "Second Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "How many times have United won the Europa League?",
+    "options": [
+      "Three times",
+      "Never",
+      "Once",
+      "Twice"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Europa League",
+      "honours"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "How many times have United won the Cup Winners' Cup?",
+    "options": [
+      "Once",
+      "Never",
+      "Twice",
+      "Three times"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cup Winners' Cup",
+      "honours"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which competition did United win in Tokyo in 1999?",
+    "options": [
+      "The Intercontinental Cup",
+      "The Club World Cup",
+      "The Super Cup",
+      "The Asia Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1999 Intercontinental Cup",
+      "Tokyo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Which club beat United in the 1958 FA Cup final, months after Munich?",
+    "options": [
+      "Bolton Wanderers",
+      "Blackpool",
+      "Aston Villa",
+      "Leicester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1958 FA Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Which Second Division club beat United in the 1976 FA Cup final?",
+    "options": [
+      "Southampton",
+      "Sunderland",
+      "West Ham United",
+      "Fulham"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1976 FA Cup final",
+      "Southampton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "fa-cup",
+    "difficulty": 2,
+    "question": "Who did United beat in the 1990 FA Cup final after a replay?",
+    "options": [
+      "Oldham Athletic",
+      "Everton",
+      "Brighton",
+      "Crystal Palace"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1990 FA Cup final",
+      "Crystal Palace"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "club-culture",
+    "difficulty": 2,
+    "question": "Which colour was the dropped 1995–96 away kit that players said made it hard to see each other?",
+    "options": [
+      "Yellow",
+      "Grey",
+      "Blue",
+      "Black"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "grey kit",
+      "1995–96"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "club-culture",
+    "difficulty": 2,
+    "question": "What is United's club magazine called?",
+    "options": [
+      "Devils Monthly",
+      "Red News",
+      "United Review",
+      "Inside United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Inside United"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Eliminated">
+  <!-- Solid red disc with a cream cross: it sits on the cream paper sheet on the results page -->
+  <circle cx="50" cy="50" r="47" fill="#c3202a" stroke="#141414" stroke-width="3"/>
+  <g stroke="#f1e6cc" stroke-width="11" stroke-linecap="round">
+    <line x1="32" y1="32" x2="68" y2="68"/>
+    <line x1="68" y1="32" x2="32" y2="68"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "label-history", "label": "Rise & Fall of Creation", "club": "creation", "active": true },
+    { "key": "alan-mcgee", "label": "Alan McGee", "club": "creation", "active": true },
+    { "key": "key-people", "label": "Main Characters", "club": "creation", "active": true },
+    { "key": "primal-scream", "label": "Primal Scream", "club": "creation", "active": true },
+    { "key": "my-bloody-valentine", "label": "My Bloody Valentine", "club": "creation", "active": true },
+    { "key": "oasis", "label": "Oasis", "club": "creation", "active": true },
+    { "key": "jesus-and-mary-chain", "label": "The Jesus and Mary Chain", "club": "creation", "active": true },
+    { "key": "teenage-fanclub", "label": "Teenage Fanclub", "club": "creation", "active": true },
+    { "key": "ride-and-shoegaze", "label": "Ride, Slowdive & Shoegaze", "club": "creation", "active": true },
+    { "key": "super-furry-animals", "label": "Super Furry Animals", "club": "creation", "active": true },
+    { "key": "creation-bands", "label": "The Creation Roster", "club": "creation", "active": true },
+    { "key": "albums-singles", "label": "Albums & Singles", "club": "creation", "active": true },
+    { "key": "sub-labels", "label": "Sub-labels & Spin-offs", "club": "creation", "active": true },
+    { "key": "myths-stories", "label": "Myths & Stories", "club": "creation", "active": true },
+    { "key": "after-creation", "label": "After Creation", "club": "creation", "active": true }
+  ]
+}

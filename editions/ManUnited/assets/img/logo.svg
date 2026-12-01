@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Golden globe on a red roundel">
+  <circle cx="32" cy="32" r="30" fill="#da291c" stroke="#f2c230" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="17" fill="#f2c230"/>
+  <g fill="none" stroke="#8a6508" stroke-width="1.6">
+    <ellipse cx="32" cy="32" rx="17" ry="6"/>
+    <ellipse cx="32" cy="32" rx="7" ry="17"/>
+  </g>
+</svg>

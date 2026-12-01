@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "early-years",   "label": "The Early Years",          "club": "scottish-football", "active": true },
+    { "key": "clubs",         "label": "The Clubs",                "club": "scottish-football", "active": true },
+    { "key": "players",       "label": "Players",                  "club": "scottish-football", "active": true },
+    { "key": "managers",      "label": "Managers",                 "club": "scottish-football", "active": true },
+    { "key": "grounds",       "label": "Grounds",                  "club": "scottish-football", "active": true },
+    { "key": "league",        "label": "League Champions",         "club": "scottish-football", "active": true },
+    { "key": "scottish-cup",  "label": "The Scottish Cup",         "club": "scottish-football", "active": true },
+    { "key": "league-cup",    "label": "The League Cup",           "club": "scottish-football", "active": true },
+    { "key": "derbies",       "label": "Derbies & Rivalries",      "club": "scottish-football", "active": true },
+    { "key": "national-team", "label": "Scotland",                 "club": "scottish-football", "active": true },
+    { "key": "tournaments",   "label": "World Cups & Euros",       "club": "scottish-football", "active": true },
+    { "key": "europe",        "label": "Scottish Clubs in Europe", "club": "scottish-football", "active": true },
+    { "key": "governance",    "label": "The SFA & the Leagues",    "club": "scottish-football", "active": true },
+    { "key": "scandal",       "label": "Scandal & Controversy",    "club": "scottish-football", "active": true },
+    { "key": "humour",        "label": "Laughs & Oddities",        "club": "scottish-football", "active": true },
+    { "key": "heartbreak",    "label": "Tragedy & Heartbreak",     "club": "scottish-football", "active": true },
+    { "key": "records",       "label": "Records",                  "club": "scottish-football", "active": true },
+    { "key": "womens",        "label": "Women's Football",         "club": "scottish-football", "active": true }
+  ]
+}

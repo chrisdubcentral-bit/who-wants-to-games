@@ -1,0 +1,4173 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "Which United goalkeeper helped pull survivors from the wreckage at Munich?",
+    "options": [
+      "Alex Stepney",
+      "Les Olive",
+      "Ray Wood",
+      "Harry Gregg"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harry Gregg",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "Which future World Cup winner survived the Munich air disaster as a 20-year-old?",
+    "options": [
+      "George Best",
+      "Nobby Stiles",
+      "Denis Law",
+      "Bobby Charlton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bobby Charlton",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "At which stadium did United win the 1968 European Cup final?",
+    "options": [
+      "Wembley Stadium",
+      "Stade de France",
+      "Hampden Park",
+      "Old Trafford"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 European Cup final",
+      "Wembley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "players",
+    "difficulty": 1,
+    "question": "Which United forward scored twice in the 1968 European Cup final?",
+    "options": [
+      "Brian Kidd",
+      "Bobby Charlton",
+      "Denis Law",
+      "George Best"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1968 European Cup final",
+      "Bobby Charlton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "busby-era",
+    "difficulty": 1,
+    "question": "Which young winger made his debut in September 1963 and completed the trio with Law and Charlton?",
+    "options": [
+      "Willie Morgan",
+      "Steve Coppell",
+      "George Best",
+      "John Aston"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "George Best",
+      "1963"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "busby-era",
+    "difficulty": 1,
+    "question": "Which two United players were in England's 1966 World Cup final team?",
+    "options": [
+      "Nobby Stiles and John Connelly",
+      "Bill Foulkes and Bobby Charlton",
+      "Bobby Charlton and Denis Law",
+      "Bobby Charlton and Nobby Stiles"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1966 World Cup",
+      "Bobby Charlton",
+      "Nobby Stiles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "What were the young 1950s United team killed or injured at Munich nicknamed?",
+    "options": [
+      "Fergie's Fledglings",
+      "The Busby Babes",
+      "The Class of '58",
+      "The Red Army"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Busby Babes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "munich",
+    "difficulty": 1,
+    "question": "Which United half-back, a teenage prodigy, died in hospital 15 days after the Munich crash?",
+    "options": [
+      "Eddie Colman",
+      "Mark Jones",
+      "Duncan Edwards",
+      "Roger Byrne"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Duncan Edwards",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "busby-era",
+    "difficulty": 1,
+    "question": "Which club did Busby's United beat 4–2 in the 1948 FA Cup final?",
+    "options": [
+      "Aston Villa",
+      "Leicester City",
+      "Blackpool",
+      "Bolton Wanderers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1948 FA Cup final",
+      "Blackpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 1,
+    "question": "What honour did Matt Busby receive after winning the European Cup?",
+    "options": [
+      "The George Cross",
+      "A peerage",
+      "A knighthood",
+      "A Nobel Prize"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "knighthood"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "What type of aircraft crashed at Munich in 1958?",
+    "options": [
+      "Douglas DC-3",
+      "Vickers Viscount",
+      "Avro Lancastrian",
+      "Airspeed Ambassador"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich air disaster",
+      "Airspeed Ambassador"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which airline operated the flight that crashed at Munich?",
+    "options": [
+      "British European Airways",
+      "BOAC",
+      "Aer Lingus",
+      "Lufthansa"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich air disaster",
+      "British European Airways"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Why did the United flight from Belgrade stop at Munich?",
+    "options": [
+      "Because of an engine fire",
+      "To refuel",
+      "To pick up journalists",
+      "Because of fog in Manchester"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "What did the final inquiry decide caused the Munich crash?",
+    "options": [
+      "Engine failure",
+      "Ice on the wings",
+      "Slush on the runway",
+      "Pilot fatigue"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster",
+      "slush"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Who was the pilot of the plane that crashed at Munich?",
+    "options": [
+      "Kenneth Rayment",
+      "Bill Rodgers",
+      "James Thain",
+      "Bill Black"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster",
+      "James Thain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "What was the score in Belgrade in United's last match before the Munich crash?",
+    "options": [
+      "2–2",
+      "3–3",
+      "2–1",
+      "1–1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Red Star Belgrade",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which United centre-forward, signed from Barnsley, died at Munich?",
+    "options": [
+      "Johnny Berry",
+      "Tommy Taylor",
+      "Liam Whelan",
+      "Dennis Viollet"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tommy Taylor",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which United wing-half from Salford died at Munich?",
+    "options": [
+      "Jackie Blanchflower",
+      "Wilf McGuinness",
+      "Eddie Colman",
+      "Mark Jones"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Eddie Colman",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which Irish inside forward died at Munich, later honoured with a Dublin bridge?",
+    "options": [
+      "Johnny Carey",
+      "Noel Cantwell",
+      "Billy Whelan",
+      "Jackie Blanchflower"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Billy Whelan",
+      "Liam Whelan",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which tunnel at Old Trafford was renamed the \"Munich Tunnel\" in 2008?",
+    "options": [
+      "The North Stand tunnel",
+      "The Stretford End tunnel",
+      "The East Stand tunnel",
+      "The South Stand tunnel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich Tunnel",
+      "Old Trafford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "On which corner of Old Trafford is the Munich clock?",
+    "options": [
+      "North-east",
+      "South-east",
+      "South-west",
+      "North-west"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich clock",
+      "Old Trafford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "Which actor played Jimmy Murphy in the 2011 TV film \"United\"?",
+    "options": [
+      "John Simm",
+      "Matt Smith",
+      "David Tennant",
+      "Christopher Eccleston"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "United film",
+      "Jimmy Murphy",
+      "David Tennant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Matt Busby had played for Liverpool and which other club before managing United?",
+    "options": [
+      "Celtic",
+      "Blackburn Rovers",
+      "Manchester City",
+      "Everton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which country did Matt Busby play for?",
+    "options": [
+      "Wales",
+      "England",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which national team was Jimmy Murphy managing when the Munich crash happened?",
+    "options": [
+      "Scotland",
+      "Republic of Ireland",
+      "Northern Ireland",
+      "Wales"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy Murphy",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which Irishman was United's club captain when they won the 1948 FA Cup?",
+    "options": [
+      "Jackie Blanchflower",
+      "Shay Brennan",
+      "Johnny Carey",
+      "Noel Cantwell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Johnny Carey",
+      "1948 FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which club did United beat 3–1 in the 1963 FA Cup final?",
+    "options": [
+      "Everton",
+      "Tottenham Hotspur",
+      "Bolton Wanderers",
+      "Leicester City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1963 FA Cup final",
+      "Leicester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Who scored a header on his 19th birthday in the 1968 European Cup final?",
+    "options": [
+      "John Aston",
+      "George Best",
+      "David Sadler",
+      "Brian Kidd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brian Kidd",
+      "1968 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which United goalkeeper made a vital late save from Eusébio in the 1968 final?",
+    "options": [
+      "Alex Stepney",
+      "Pat Dunne",
+      "Harry Gregg",
+      "Jimmy Rimmer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Stepney",
+      "Eusébio",
+      "1968 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which club did United beat in the 1968 European Cup semi-final?",
+    "options": [
+      "Real Madrid",
+      "Górnik Zabrze",
+      "AC Milan",
+      "Juventus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 European Cup",
+      "Real Madrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which veteran defender scored the decisive goal for United in Madrid in the 1968 semi-final?",
+    "options": [
+      "Bill Foulkes",
+      "Shay Brennan",
+      "Tony Dunne",
+      "Nobby Stiles"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bill Foulkes",
+      "Real Madrid",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which club knocked holders United out in the 1968–69 European Cup semi-final?",
+    "options": [
+      "Benfica",
+      "Real Madrid",
+      "AC Milan",
+      "Ajax"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968–69 European Cup",
+      "AC Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which Argentine club won the 1968 Intercontinental Cup, beating United?",
+    "options": [
+      "Estudiantes de La Plata",
+      "Independiente",
+      "River Plate",
+      "Boca Juniors"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 Intercontinental Cup",
+      "Estudiantes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which journalist's report first called the young United side \"United's Babes\"?",
+    "options": [
+      "Frank Swift",
+      "Tom Jackson",
+      "Frank Taylor",
+      "Donny Davies"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Busby Babes",
+      "Tom Jackson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which player is described as Busby's final signing, \"the last of the Busby Babes\"?",
+    "options": [
+      "Steve Coppell",
+      "Sammy McIlroy",
+      "Brian Kidd",
+      "George Best"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sammy McIlroy",
+      "last Busby Babe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "From which club did Busby sign Alex Stepney?",
+    "options": [
+      "West Ham United",
+      "Tottenham Hotspur",
+      "Millwall",
+      "Chelsea"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Stepney",
+      "Chelsea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which country did Duncan Edwards play for?",
+    "options": [
+      "Scotland",
+      "England",
+      "Northern Ireland",
+      "Wales"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "In which town was Duncan Edwards born?",
+    "options": [
+      "Wolverhampton",
+      "Walsall",
+      "Dudley",
+      "West Bromwich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Duncan Edwards",
+      "Dudley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "munich",
+    "difficulty": 2,
+    "question": "In which country is Munich, where United's plane crashed in 1958?",
+    "options": [
+      "East Germany",
+      "Austria",
+      "West Germany",
+      "Switzerland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which club did United beat 6–1 to make sure of the 1966–67 league title?",
+    "options": [
+      "Nottingham Forest",
+      "West Ham United",
+      "Leeds United",
+      "Tottenham Hotspur"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1966–67",
+      "West Ham United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 2,
+    "question": "Which newly promoted club did United pip to the 1964–65 title on goal average?",
+    "options": [
+      "Tottenham Hotspur",
+      "Chelsea",
+      "Liverpool",
+      "Leeds United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1964–65",
+      "Leeds United",
+      "goal average"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "How many people were on board the plane that crashed at Munich?",
+    "options": [
+      "44",
+      "38",
+      "31",
+      "52"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "How many people survived the Munich air disaster?",
+    "options": [
+      "19",
+      "15",
+      "21",
+      "23"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Who was the co-pilot of the Munich flight, who died in hospital weeks later?",
+    "options": [
+      "James Thain",
+      "Bill Rodgers",
+      "Kenneth Rayment",
+      "Tommy Cable"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kenneth Rayment",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What was the name of the Munich airport where the crash happened?",
+    "options": [
+      "Munich-Erding",
+      "Munich-Riem",
+      "Oberwiesenfeld",
+      "Fürstenfeldbruck"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich-Riem",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "In which Munich hospital were the injured treated?",
+    "options": [
+      "Großhadern",
+      "Rechts der Isar",
+      "Schwabing",
+      "Bogenhausen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rechts der Isar",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What did Duncan Edwards' famous telegram from Munich say?",
+    "options": [
+      "Snowed in, all safe",
+      "Won 5–4, home tomorrow",
+      "Delayed in Munich, home soon",
+      "All flights cancelled, flying tomorrow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Duncan Edwards",
+      "telegram"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which United winger's lost passport delayed the take-off from Belgrade by an hour?",
+    "options": [
+      "David Pegg",
+      "Albert Scanlon",
+      "Kenny Morgans",
+      "Johnny Berry"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Johnny Berry",
+      "Belgrade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which two United players were injured so badly at Munich that they never played again?",
+    "options": [
+      "Ray Wood and Dennis Viollet",
+      "Johnny Berry and Jackie Blanchflower",
+      "Kenny Morgans and Albert Scanlon",
+      "Bill Foulkes and Harry Gregg"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Johnny Berry",
+      "Jackie Blanchflower"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which former England goalkeeper, then a journalist, died after the Munich crash?",
+    "options": [
+      "Ted Ditchburn",
+      "Frank Swift",
+      "Sam Bartram",
+      "Bert Trautmann"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frank Swift",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which United club secretary died at Munich?",
+    "options": [
+      "Walter Crickmer",
+      "Bert Whalley",
+      "Les Olive",
+      "Tom Curry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Walter Crickmer",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which goalkeeper retired from playing to replace Walter Crickmer as club secretary?",
+    "options": [
+      "Harry Gregg",
+      "Ray Wood",
+      "Jack Crompton",
+      "Les Olive"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Les Olive",
+      "club secretary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Who beat a threadbare United 3–0 in the first match after the Munich disaster?",
+    "options": [
+      "Fulham",
+      "Bolton Wanderers",
+      "Sheffield Wednesday",
+      "West Bromwich Albion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sheffield Wednesday",
+      "1958"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What did the programme show where each United player's name should be, in the first match after Munich?",
+    "options": [
+      "The word \"Babes\"",
+      "A blank space",
+      "A red rose",
+      "A black cross"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich air disaster",
+      "programme"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which two Munich survivors were the only ones fit to play straight after the crash?",
+    "options": [
+      "Bobby Charlton and Dennis Viollet",
+      "Ray Wood and Albert Scanlon",
+      "Harry Gregg and Bill Foulkes",
+      "Kenny Morgans and Bobby Charlton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Harry Gregg",
+      "Bill Foulkes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which non-League club loaned three players to United after Munich?",
+    "options": [
+      "Wycombe Wanderers",
+      "Pegasus",
+      "Corinthian-Casuals",
+      "Bishop Auckland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bishop Auckland",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which inside forward did Jimmy Murphy sign from Blackpool after Munich?",
+    "options": [
+      "Stan Mortensen",
+      "Jackie Mudie",
+      "Ernie Taylor",
+      "Bill Perry"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ernie Taylor",
+      "Blackpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which player did Jimmy Murphy sign from Aston Villa after Munich?",
+    "options": [
+      "Peter McParland",
+      "Pat Saward",
+      "Johnny Dixon",
+      "Stan Crowther"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stan Crowther",
+      "Aston Villa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which rival club offered United five loan players after Munich?",
+    "options": [
+      "Liverpool",
+      "Everton",
+      "Manchester City",
+      "Leeds United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Liverpool",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Where did United finish in the league in 1957–58 after the Munich disaster?",
+    "options": [
+      "14th",
+      "Second",
+      "Fifth",
+      "Ninth"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1957–58",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which club beat United 4–0 in the San Siro in the 1958 European Cup semi-final?",
+    "options": [
+      "AC Milan",
+      "Inter Milan",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1958 European Cup",
+      "AC Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which club suggested United be awarded the 1958 European Cup after Munich?",
+    "options": [
+      "AC Milan",
+      "Real Madrid",
+      "Red Star Belgrade",
+      "Barcelona"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Real Madrid",
+      "1958"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which Real Madrid star did the club offer to loan United after Munich?",
+    "options": [
+      "Alfredo Di Stéfano",
+      "Francisco Gento",
+      "Raymond Kopa",
+      "Ferenc Puskás"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alfredo Di Stéfano",
+      "Real Madrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which two Munich survivors played in the 1968 European Cup final?",
+    "options": [
+      "Bobby Charlton and Bill Foulkes",
+      "Harry Gregg and Albert Scanlon",
+      "Bill Foulkes and Dennis Viollet",
+      "Bobby Charlton and Harry Gregg"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 European Cup final",
+      "Munich survivors"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "In which year was pilot James Thain cleared of blame for the Munich crash?",
+    "options": [
+      "1958",
+      "1975",
+      "1969",
+      "1960"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James Thain",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What is the square in Munich named after the club, set up in 2008?",
+    "options": [
+      "Busbyplatz",
+      "Rotteufelplatz",
+      "Unitedplatz",
+      "Manchesterplatz"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Manchesterplatz",
+      "Munich"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which Liverpool folk band first recorded \"The Flowers of Manchester\"?",
+    "options": [
+      "The Spinners",
+      "The Merseybeats",
+      "The Dubliners",
+      "The Searchers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Flowers of Manchester",
+      "The Spinners"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which Manchester-born singer released \"Munich Air Disaster, 1958\" in 2004?",
+    "options": [
+      "Morrissey",
+      "Ian Brown",
+      "Liam Gallagher",
+      "Johnny Marr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morrissey",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which author wrote the 2024 novel \"Munichs\"?",
+    "options": [
+      "Hunter Davies",
+      "David Peace",
+      "Nick Hornby",
+      "Irvine Welsh"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munichs",
+      "David Peace"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which band named their album \"News and Tributes\" in honour of the Munich victims?",
+    "options": [
+      "The Futureheads",
+      "Doves",
+      "Elbow",
+      "Editors"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Futureheads",
+      "News and Tributes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Who did United beat 8–4 in the 1998 testimonial for the Munich victims?",
+    "options": [
+      "Red Star Belgrade",
+      "Bayern Munich",
+      "An England XI",
+      "A European XI"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich testimonial",
+      "Eric Cantona",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which retired United star chose the opposition for the 1998 Munich testimonial?",
+    "options": [
+      "Steve Bruce",
+      "Bryan Robson",
+      "Mark Hughes",
+      "Eric Cantona"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich testimonial",
+      "Eric Cantona"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which City manager laid a wreath with Ferguson before the 2008 Munich anniversary derby?",
+    "options": [
+      "Kevin Keegan",
+      "Stuart Pearce",
+      "Mark Hughes",
+      "Sven-Göran Eriksson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sven-Göran Eriksson",
+      "2008 Manchester derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What was the result of the Manchester derby on the 50th anniversary weekend of Munich?",
+    "options": [
+      "1–1",
+      "United won 2–1",
+      "City won 2–1",
+      "United won 1–0"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester derby",
+      "2008",
+      "Munich anniversary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "Which university named a hall of residence after Eddie Colman?",
+    "options": [
+      "University of Salford",
+      "Lancaster University",
+      "Manchester Metropolitan",
+      "University of Manchester"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Eddie Colman",
+      "University of Salford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "munich",
+    "difficulty": 3,
+    "question": "What was Dudley's southern bypass renamed in 2008?",
+    "options": [
+      "Edwards Avenue",
+      "Busby Way",
+      "Babes Way",
+      "Duncan Edwards Way"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Duncan Edwards",
+      "Dudley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Who became United's captain in 1953 and died at Munich?",
+    "options": [
+      "Johnny Carey",
+      "Tommy Taylor",
+      "Roger Byrne",
+      "Mark Jones"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Roger Byrne",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How much did Harry Gregg cost from Doncaster Rovers, a world record for a goalkeeper?",
+    "options": [
+      "£15,000",
+      "£23,500",
+      "£29,999",
+      "£45,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Harry Gregg",
+      "Doncaster Rovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How much did United pay Barnsley for Tommy Taylor in 1953?",
+    "options": [
+      "£29,999",
+      "£23,500",
+      "£30,000",
+      "£25,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Taylor",
+      "Barnsley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "From which club did United sign goalkeeper Ray Wood in 1949?",
+    "options": [
+      "Darlington",
+      "Barnsley",
+      "Hartlepool",
+      "Doncaster Rovers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ray Wood",
+      "Darlington"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "From which club did United sign winger Johnny Berry in 1951?",
+    "options": [
+      "Aston Villa",
+      "Wolverhampton Wanderers",
+      "West Bromwich Albion",
+      "Birmingham City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Johnny Berry",
+      "Birmingham City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which United chief scout helped recruit the Busby Babes?",
+    "options": [
+      "Joe Armstrong",
+      "Jack O'Brien",
+      "Billy Behan",
+      "Bob Bishop"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joe Armstrong",
+      "Busby Babes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Who did Matt Busby appoint as reserve-team coach in his first act as manager?",
+    "options": [
+      "Johnny Carey",
+      "Bert Whalley",
+      "Jimmy Murphy",
+      "Tom Curry"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jimmy Murphy",
+      "Matt Busby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which United president offered Matt Busby the manager's job in 1945?",
+    "options": [
+      "Louis Edwards",
+      "Harold Hardman",
+      "John Henry Davies",
+      "James W. Gibson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James W. Gibson",
+      "Matt Busby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How old was Matt Busby when he was appointed United manager?",
+    "options": [
+      "45",
+      "42",
+      "36",
+      "31"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "1945"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which winger did Busby sign from Celtic soon after taking over?",
+    "options": [
+      "Charlie Mitten",
+      "Johnny Morris",
+      "Jack Rowley",
+      "Jimmy Delaney"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jimmy Delaney",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which club did United beat 6–1 on the last day to win the 1952 title?",
+    "options": [
+      "Arsenal",
+      "Preston North End",
+      "Tottenham Hotspur",
+      "Newcastle United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1952",
+      "Arsenal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which club beat United 2–1 in the 1957 FA Cup final, denying them the Double?",
+    "options": [
+      "Bolton Wanderers",
+      "Blackpool",
+      "Newcastle United",
+      "Aston Villa"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1957 FA Cup final",
+      "Aston Villa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which United goalkeeper was injured for much of the 1957 FA Cup final?",
+    "options": [
+      "Harry Gregg",
+      "Reg Allen",
+      "Jack Crompton",
+      "Ray Wood"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ray Wood",
+      "1957 FA Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Where did United play the 10–0 win over Anderlecht because Old Trafford had no floodlights?",
+    "options": [
+      "Maine Road",
+      "Ewood Park",
+      "Goodison Park",
+      "Burnden Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Anderlecht",
+      "Maine Road",
+      "floodlights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which German club did United knock out of the 1956–57 European Cup?",
+    "options": [
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Hamburg",
+      "Eintracht Frankfurt"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1956–57 European Cup",
+      "Borussia Dortmund"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Spanish club did United come back against in the 1956–57 European Cup quarter-final?",
+    "options": [
+      "Athletic Bilbao",
+      "Real Madrid",
+      "Sevilla",
+      "Barcelona"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1956–57 European Cup",
+      "Athletic Bilbao"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How many goals did Denis Law score in all competitions in 1963–64?",
+    "options": [
+      "30",
+      "52",
+      "39",
+      "46"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Denis Law",
+      "1963–64"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Where did United finish in 1962–63, the season they won the FA Cup?",
+    "options": [
+      "19th",
+      "Fourth",
+      "10th",
+      "15th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1962–63",
+      "FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which United winger was in England's 1966 World Cup squad but missed the final?",
+    "options": [
+      "John Connelly",
+      "John Aston",
+      "Willie Morgan",
+      "Ian Moir"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Connelly",
+      "1966 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Old Trafford stand was rebuilt with a cantilever for the 1966 World Cup?",
+    "options": [
+      "The South Stand",
+      "The East Stand",
+      "The North Stand",
+      "The Stretford End"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Old Trafford",
+      "1966 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How many of their last league games did United go unbeaten in to win the 1966–67 title?",
+    "options": [
+      "25",
+      "12",
+      "20",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1966–67",
+      "unbeaten run"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Maltese club did United beat in the first round of the 1967–68 European Cup?",
+    "options": [
+      "Sliema Wanderers",
+      "Hibernians",
+      "Floriana",
+      "Valletta"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1967–68 European Cup",
+      "Hibernians"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Polish champions did United beat in the 1968 European Cup quarter-final?",
+    "options": [
+      "Wisła Kraków",
+      "Górnik Zabrze",
+      "Legia Warsaw",
+      "Ruch Chorzów"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1967–68 European Cup",
+      "Górnik Zabrze"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Yugoslav club did United play in the second round of the 1967–68 European Cup?",
+    "options": [
+      "Partizan Belgrade",
+      "Sarajevo",
+      "Dinamo Zagreb",
+      "Red Star Belgrade"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1967–68 European Cup",
+      "Sarajevo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Who scored Benfica's equaliser in the 1968 European Cup final?",
+    "options": [
+      "José Torres",
+      "Jaime Graça",
+      "Eusébio",
+      "Mário Coluna"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jaime Graça",
+      "1968 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which United striker missed the 1968 European Cup final after knee surgery?",
+    "options": [
+      "Denis Law",
+      "David Herd",
+      "Brian Kidd",
+      "David Sadler"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Denis Law",
+      "1968 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Who scored United's second goal at the Bernabéu to level the 1968 semi-final on aggregate?",
+    "options": [
+      "David Sadler",
+      "Brian Kidd",
+      "George Best",
+      "Bill Foulkes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "David Sadler",
+      "Real Madrid",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "In which stadium did Estudiantes beat United 1–0 in the 1968 Intercontinental Cup first leg?",
+    "options": [
+      "Estadio Jorge Luis Hirschi",
+      "Estadio Centenario",
+      "La Bombonera",
+      "El Monumental"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968 Intercontinental Cup",
+      "La Bombonera"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which winger did United sign from Burnley just after the 1968 European Cup win?",
+    "options": [
+      "Ralph Coates",
+      "Willie Morgan",
+      "John Connelly",
+      "Steve Kindon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Morgan",
+      "Burnley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which Munich survivor did United sell to Stoke City in 1962?",
+    "options": [
+      "Dennis Viollet",
+      "Ray Wood",
+      "Albert Scanlon",
+      "Kenny Morgans"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dennis Viollet",
+      "Stoke City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which club did Harry Gregg join when he left United in 1966–67?",
+    "options": [
+      "Stoke City",
+      "Shrewsbury Town",
+      "Huddersfield Town",
+      "Swansea Town"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Harry Gregg",
+      "Stoke City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which club did Bobby Charlton manage as player-manager after leaving United?",
+    "options": [
+      "Bury",
+      "Preston North End",
+      "Blackburn Rovers",
+      "Wigan Athletic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bobby Charlton",
+      "Preston North End"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How many England caps did Duncan Edwards win?",
+    "options": [
+      "9",
+      "24",
+      "30",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Duncan Edwards",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "How many matches did Duncan Edwards play for Manchester United?",
+    "options": [
+      "151",
+      "177",
+      "203",
+      "129"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which youth competition did United win for the first time in 1953, with Duncan Edwards in the team?",
+    "options": [
+      "The Manchester Senior Cup",
+      "The FA Youth Cup",
+      "The Lancashire Cup",
+      "The Blue Stars Cup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "FA Youth Cup",
+      "1953",
+      "Duncan Edwards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "busby-era",
+    "difficulty": 3,
+    "question": "Which player broke Duncan Edwards' record as England's youngest post-war debutant in 1998?",
+    "options": [
+      "Theo Walcott",
+      "Wayne Rooney",
+      "Michael Owen",
+      "Joe Cole"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Michael Owen",
+      "Duncan Edwards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "What was the registration of the aircraft that crashed at Munich?",
+    "options": [
+      "G-ANBE",
+      "G-ALZS",
+      "G-AMAD",
+      "G-ALZU"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich air disaster",
+      "G-ALZU"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "What was the flight number of the Munich crash?",
+    "options": [
+      "BEA 548",
+      "BEA 609",
+      "BEA 706",
+      "BEA 112"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich air disaster",
+      "Flight 609"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "On which take-off attempt did the Munich plane crash?",
+    "options": [
+      "The third",
+      "The fourth",
+      "The first",
+      "The second"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "What problem in the left engine caused the first two take-offs to be abandoned?",
+    "options": [
+      "Boost surging",
+      "Bird strike",
+      "Fuel leak",
+      "Oil pressure failure"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich air disaster",
+      "boost surging"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "How many people died at the scene of the Munich crash?",
+    "options": [
+      "17",
+      "20",
+      "21",
+      "23"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "What message did the radio officer send as the Munich plane began its final take-off?",
+    "options": [
+      "\"Flight 609 departing\"",
+      "\"Charlie Golf go\"",
+      "\"Elizabethan away\"",
+      "\"Zulu Uniform rolling\""
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich air disaster",
+      "Bill Rodgers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "On what date did Duncan Edwards die?",
+    "options": [
+      "6 February 1958",
+      "14 February 1958",
+      "21 February 1958",
+      "1 March 1958"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Duncan Edwards",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which United trainer died at Munich?",
+    "options": [
+      "Bert Whalley",
+      "Tom Curry",
+      "Jack Crompton",
+      "Jimmy Murphy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tom Curry",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which United chief coach died at Munich?",
+    "options": [
+      "Bert Whalley",
+      "Walter Crickmer",
+      "Tom Curry",
+      "Joe Armstrong"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bert Whalley",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which United left-back died at Munich?",
+    "options": [
+      "Shay Brennan",
+      "Geoff Bent",
+      "Roger Byrne",
+      "Tony Dunne"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Geoff Bent",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which United outside left died at Munich?",
+    "options": [
+      "Kenny Morgans",
+      "David Pegg",
+      "John Aston",
+      "Albert Scanlon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Pegg",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which United centre-half died at Munich?",
+    "options": [
+      "Jackie Blanchflower",
+      "Allenby Chilton",
+      "Bill Foulkes",
+      "Mark Jones"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mark Jones",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Munich survivor goalkeeper was sold to Huddersfield within a year?",
+    "options": [
+      "Les Olive",
+      "Harry Gregg",
+      "Jack Crompton",
+      "Ray Wood"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ray Wood",
+      "Huddersfield Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Munich survivor winger joined Swansea City in 1961?",
+    "options": [
+      "Albert Scanlon",
+      "David Pegg",
+      "Johnny Berry",
+      "Kenny Morgans"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Kenny Morgans",
+      "Swansea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Munich survivor winger was sold to Newcastle United in 1960?",
+    "options": [
+      "Albert Scanlon",
+      "Kenny Morgans",
+      "Johnny Berry",
+      "Colin Webster"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Albert Scanlon",
+      "Newcastle United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Where did Matt Busby recuperate after leaving hospital following Munich?",
+    "options": [
+      "Zurich",
+      "Lucerne",
+      "Davos",
+      "Interlaken"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Matt Busby",
+      "Interlaken"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "What was the name of Matt Busby's wife, who persuaded him to carry on after Munich?",
+    "options": [
+      "Mary",
+      "Margaret",
+      "Ann",
+      "Jean"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Matt Busby",
+      "Jean Busby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which former United goalkeeper became coach after Munich, released by Luton Town?",
+    "options": [
+      "Jack Crompton",
+      "Ray Wood",
+      "Reg Allen",
+      "Les Olive"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jack Crompton",
+      "Luton Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "When were the first Munich memorials at Old Trafford unveiled?",
+    "options": [
+      "1 May 1960",
+      "6 February 1968",
+      "25 February 1960",
+      "6 February 1959"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich memorial",
+      "Old Trafford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Bishop Auckland loan player was the only one to play for United's first team?",
+    "options": [
+      "Seamus O'Connell",
+      "Derek Lewin",
+      "Warren Bradley",
+      "Bob Hardisty"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Warren Bradley",
+      "Bishop Auckland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which crash survivor journalist unveiled the Munich press memorial plaque?",
+    "options": [
+      "Frank Swift",
+      "Tom Jackson",
+      "Donny Davies",
+      "Frank Taylor"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Frank Taylor",
+      "press memorial"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "At which Belgrade hotel did the team stay before the crash?",
+    "options": [
+      "Hotel Moskva",
+      "Majestic Hotel",
+      "Hotel Metropol",
+      "Palace Hotel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Belgrade",
+      "Majestic Hotel"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Munich victim played the piano at the Belgrade hotel the night before the crash?",
+    "options": [
+      "Mark Jones",
+      "Eddie Colman",
+      "Tommy Taylor",
+      "Duncan Edwards"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mark Jones",
+      "Belgrade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Who chaired the fund set up for dependants of the Munich victims?",
+    "options": [
+      "Arthur Drewry",
+      "Harold Hardman",
+      "Alan Hardaker",
+      "Stanley Rous"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich fund",
+      "Arthur Drewry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Who wrote the 2011 TV drama \"United\" about Munich?",
+    "options": [
+      "Chris Chibnall",
+      "Russell T Davies",
+      "Jimmy McGovern",
+      "Peter Morgan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "United film",
+      "Chris Chibnall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Bolton legend helped lead the teams out at Old Trafford on the 40th anniversary of Munich?",
+    "options": [
+      "Sam Allardyce",
+      "Frank Worthington",
+      "Peter Reid",
+      "Nat Lofthouse"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nat Lofthouse",
+      "Munich anniversary",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Munich survivor later complained about the club's lack of recognition, saying \"we helped to build Manchester United\"?",
+    "options": [
+      "Harry Gregg",
+      "Bill Foulkes",
+      "Ray Wood",
+      "Kenny Morgans"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ray Wood",
+      "Munich survivors"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which Football League secretary refused to let Chelsea enter the first European Cup?",
+    "options": [
+      "Alan Hardaker",
+      "Stanley Rous",
+      "Arthur Drewry",
+      "Harold Hardman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alan Hardaker",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "munich",
+    "difficulty": 4,
+    "question": "Which FA chairman helped Busby defy the Football League to enter the European Cup?",
+    "options": [
+      "Stanley Rous",
+      "Joe Richards",
+      "Alan Hardaker",
+      "Arthur Drewry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stanley Rous",
+      "European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which club did United beat 2–1 at Old Trafford in the first leg before the Munich trip?",
+    "options": [
+      "Partizan",
+      "Dukla Prague",
+      "Shamrock Rovers",
+      "Red Star Belgrade"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Red Star Belgrade",
+      "1958"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which two clubs did United beat in the 1957–58 European Cup before Red Star Belgrade?",
+    "options": [
+      "Bohemians and Sparta Prague",
+      "Anderlecht and Dortmund",
+      "Shamrock Rovers and Dukla Prague",
+      "Shamrock Rovers and Dinamo Zagreb"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1957–58 European Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What was United's score in their first ever European match, away to Anderlecht?",
+    "options": [
+      "2–0",
+      "1–0",
+      "0–0",
+      "3–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Anderlecht",
+      "first European match"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Who scored 26 goals as United retained the title in 1956–57?",
+    "options": [
+      "Tommy Taylor",
+      "Bobby Charlton",
+      "Liam Whelan",
+      "Dennis Viollet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Liam Whelan",
+      "1956–57"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "By how many points did United win the 1955–56 title?",
+    "options": [
+      "Four",
+      "Seven",
+      "11",
+      "14"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1955–56",
+      "Busby Babes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which club finished runners-up to United in 1955–56?",
+    "options": [
+      "Blackpool",
+      "Tottenham Hotspur",
+      "Wolverhampton Wanderers",
+      "Manchester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1955–56",
+      "Blackpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which two players won medals in both the 1952 and 1956 title campaigns?",
+    "options": [
+      "Roger Byrne and Johnny Berry",
+      "Johnny Carey and Jack Rowley",
+      "Johnny Berry and Allenby Chilton",
+      "Roger Byrne and Ray Wood"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1952",
+      "1956",
+      "Roger Byrne",
+      "Johnny Berry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Against which club did Jackie Blanchflower and Roger Byrne make their debuts in November 1951?",
+    "options": [
+      "Burnley",
+      "Liverpool",
+      "Everton",
+      "Arsenal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Busby Babes",
+      "Liverpool",
+      "1951"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What was the Manchester United Junior Athletic Club, set up in 1938, usually called?",
+    "options": [
+      "MUYAC",
+      "MUJAC",
+      "The Cliff Club",
+      "United Juniors"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "MUJAC",
+      "James W. Gibson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which scout found players in Belfast for Busby's United?",
+    "options": [
+      "Bob Bishop",
+      "Bob Harper",
+      "Billy Behan",
+      "Joe Armstrong"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bob Bishop",
+      "scouting"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which scout found players in Dublin for Busby's United?",
+    "options": [
+      "Joe Armstrong",
+      "Jack O'Brien",
+      "Bob Bishop",
+      "Billy Behan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Billy Behan",
+      "scouting"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which United player played in every position except right wing during his career?",
+    "options": [
+      "Jack Rowley",
+      "Henry Cockburn",
+      "Allenby Chilton",
+      "Johnny Carey"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Johnny Carey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which three players did Busby sign between 1958 and 1962 along with Law and Crerand?",
+    "options": [
+      "Morgan, Kidd and Sadler",
+      "Connelly, Aston and Brennan",
+      "Herd, Stiles and Dunne",
+      "Quixall, Setters and Cantwell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Albert Quixall",
+      "Maurice Setters",
+      "Noel Cantwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "How many wins did United manage in their last 14 league matches of 1957–58?",
+    "options": [
+      "None",
+      "Five",
+      "One",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1957–58",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "How many wins in 15 games did United put together from September to December 1964?",
+    "options": [
+      "13",
+      "15",
+      "11",
+      "10"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1964–65"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which club knocked United out of the 1966–67 League Cup with a 5–1 win?",
+    "options": [
+      "Bolton Wanderers",
+      "Burnley",
+      "Blackpool",
+      "Bury"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1966–67 League Cup",
+      "Blackpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What was the aggregate score when United beat Benfica in the 1965–66 European Cup quarter-final?",
+    "options": [
+      "7–2",
+      "8–3",
+      "5–1",
+      "6–4"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Benfica",
+      "1965–66"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What was the crowd at the 1968 European Cup final?",
+    "options": [
+      "92,225",
+      "85,514",
+      "100,000",
+      "76,962"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 European Cup final",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "On what date was the 1968 European Cup final played?",
+    "options": [
+      "25 May 1968",
+      "29 May 1968",
+      "22 May 1968",
+      "1 June 1968"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1968 European Cup final"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "For how many of the 1968 final team had United paid a transfer fee?",
+    "options": [
+      "Four",
+      "None",
+      "Five",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1968 European Cup final",
+      "transfers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "In which minute did Bobby Charlton score United's fourth goal in the 1968 final?",
+    "options": [
+      "105th",
+      "93rd",
+      "118th",
+      "99th"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1968 European Cup final",
+      "Bobby Charlton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Who scored United's first-leg winner against Real Madrid in the 1968 semi-final?",
+    "options": [
+      "Denis Law",
+      "Brian Kidd",
+      "George Best",
+      "Bobby Charlton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968 European Cup",
+      "Real Madrid",
+      "George Best"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What was the aggregate score when United beat Real Madrid in the 1968 semi-final?",
+    "options": [
+      "4–3",
+      "2–1",
+      "5–4",
+      "3–2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1968 European Cup",
+      "Real Madrid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "When did Matt Busby announce he would step down as team manager?",
+    "options": [
+      "6 February 1969",
+      "29 May 1968",
+      "1 June 1969",
+      "14 January 1969"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Matt Busby",
+      "1969"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "What role did Matt Busby take on after stepping down as manager in 1969?",
+    "options": [
+      "Director of youth",
+      "General manager",
+      "Chairman",
+      "Club president"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Matt Busby",
+      "general manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "How old was Bill Foulkes when he played in the 1968 European Cup semi-final in Madrid?",
+    "options": [
+      "31",
+      "36",
+      "38",
+      "33"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bill Foulkes",
+      "Real Madrid",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "How many goals did Bill Foulkes score for United in nearly 700 appearances?",
+    "options": [
+      "Nine",
+      "Three",
+      "21",
+      "15"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bill Foulkes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Against which club did Duncan Edwards make his United debut aged 16?",
+    "options": [
+      "Arsenal",
+      "Cardiff City",
+      "Burnley",
+      "Huddersfield Town"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards",
+      "Cardiff City",
+      "debut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Against which country did Duncan Edwards make his England debut in 1955?",
+    "options": [
+      "Denmark",
+      "France",
+      "Scotland",
+      "Wales"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Duncan Edwards",
+      "England",
+      "debut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which United scout first reported on a 12-year-old Duncan Edwards in 1948?",
+    "options": [
+      "Jack O'Brien",
+      "Joe Armstrong",
+      "Billy Behan",
+      "Bob Bishop"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "Jack O'Brien"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which club's manager, Stan Cullis, was angry at losing Duncan Edwards to United?",
+    "options": [
+      "West Bromwich Albion",
+      "Wolverhampton Wanderers",
+      "Aston Villa",
+      "Birmingham City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards",
+      "Stan Cullis",
+      "Wolves"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which trade did Duncan Edwards begin an apprenticeship in, just in case football failed?",
+    "options": [
+      "Carpentry",
+      "Engineering",
+      "Plumbing",
+      "Bricklaying"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "carpenter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "Which army corps did Duncan Edwards serve in during national service?",
+    "options": [
+      "Royal Army Ordnance Corps",
+      "Royal Signals",
+      "Parachute Regiment",
+      "Royal Engineers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "national service"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "busby-era",
+    "difficulty": 4,
+    "question": "In which year was Duncan Edwards on British stamps in a \"Football Legends\" set?",
+    "options": [
+      "2008",
+      "1966",
+      "1998",
+      "1996"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Duncan Edwards",
+      "stamps",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "At what speed in knots did the Munich pilot call \"V1\"?",
+    "options": [
+      "105",
+      "125",
+      "117",
+      "119"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster",
+      "V1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "To what speed did the Munich plane slow after hitting the slush?",
+    "options": [
+      "117 knots",
+      "90 knots",
+      "112 knots",
+      "105 knots"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "What was the name of the BEA station engineer who suggested the plane stay overnight in Munich?",
+    "options": [
+      "Tommy Cable",
+      "Bill Rodgers",
+      "Bill Black",
+      "Frank Taylor"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster",
+      "Bill Black"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Which two stewardesses on the Munich flight escaped through a galley window?",
+    "options": [
+      "Rosemary Cheverton and Jean Busby",
+      "Mary Smith and Joan Hall",
+      "Rosemary Cheverton and Margaret Bellis",
+      "Margaret Bellis and Vera Lukić"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich air disaster",
+      "stewardesses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Which United player said \"This may be death, but I'm ready\" before the final take-off?",
+    "options": [
+      "Roger Byrne",
+      "Duncan Edwards",
+      "Tommy Taylor",
+      "Billy Whelan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Billy Whelan",
+      "Munich air disaster"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "In which year did James Thain, the Munich pilot, die?",
+    "options": [
+      "1969",
+      "1961",
+      "1975",
+      "1981"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James Thain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "How much had the Munich dependants' fund raised by October 1958?",
+    "options": [
+      "£25,000",
+      "£47,000",
+      "£52,000",
+      "£100,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich fund"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "How much did the original 1960 Munich memorial plaque at Old Trafford cost?",
+    "options": [
+      "£800",
+      "£2,100",
+      "£10,500",
+      "£5,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Munich memorial",
+      "Old Trafford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Who unveiled the Munich clock at Old Trafford in 1960?",
+    "options": [
+      "Harold Hardman",
+      "Louis Edwards",
+      "Dan Marsden",
+      "Matt Busby"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Munich clock",
+      "Dan Marsden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "In which year was the third version of the Munich memorial plaque installed at Old Trafford?",
+    "options": [
+      "2000",
+      "1976",
+      "2008",
+      "1996"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich memorial",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "When was the granite memorial near the old Munich airport unveiled?",
+    "options": [
+      "6 February 1998",
+      "6 February 2008",
+      "24 April 2008",
+      "22 September 2004"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Munich memorial",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "In which Munich suburb is the wooden memorial to the crash victims?",
+    "options": [
+      "Trudering",
+      "Riem",
+      "Schwabing",
+      "Pasing"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich memorial",
+      "Trudering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Who wrote \"The Flowers of Manchester\", once anonymous?",
+    "options": [
+      "Eric Winter",
+      "Mike Harding",
+      "Bert Jansch",
+      "Ewan MacColl"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Flowers of Manchester",
+      "Eric Winter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Who was the mother rescued by Harry Gregg at Munich, whom he met again in a BBC documentary?",
+    "options": [
+      "Vera Lukić",
+      "Jean Busby",
+      "Margaret Bellis",
+      "Rosemary Cheverton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Harry Gregg",
+      "Vera Lukić"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "How much did each Munich victim's family receive from the 1998 testimonial?",
+    "options": [
+      "£47,000",
+      "£90,000",
+      "£25,000",
+      "£52,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Munich testimonial",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Which former United player, sold just before Munich, asked for the 1998 testimonial?",
+    "options": [
+      "Eddie Lewis",
+      "Colin Webster",
+      "Jeff Whitefoot",
+      "John Doherty"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Doherty",
+      "Munich testimonial"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Who scored twice for United in the 8–4 Munich testimonial in 1998?",
+    "options": [
+      "Alex Notman",
+      "Jordi Cruyff",
+      "Ryan Giggs",
+      "Paul Scholes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Notman",
+      "Munich testimonial"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "munich",
+    "difficulty": 5,
+    "question": "Which City debutant scored in the 2–1 derby win on the 50th anniversary weekend of Munich?",
+    "options": [
+      "Martin Petrov",
+      "Elano",
+      "Benjani",
+      "Darius Vassell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Benjani",
+      "Manchester derby",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "What was Matt Busby's original contract length offer, which he insisted be lengthened to five years?",
+    "options": [
+      "Two years",
+      "One year",
+      "Three years",
+      "Four years"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "1945"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "How much did Busby pay Birmingham City for Johnny Berry?",
+    "options": [
+      "£15,000",
+      "£25,000",
+      "£29,999",
+      "£12,500"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Johnny Berry",
+      "Birmingham City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "In which month and year was the \"Busby Babes\" phrase first used?",
+    "options": [
+      "February 1950",
+      "November 1951",
+      "May 1952",
+      "August 1953"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Busby Babes",
+      "Tom Jackson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Where did United finish in 1953–54, as the Busby Babes came through?",
+    "options": [
+      "Eighth",
+      "Second",
+      "13th",
+      "Fifth"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1953–54"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Who scored 22 league goals as United retained the title in 1956–57?",
+    "options": [
+      "Dennis Viollet",
+      "Liam Whelan",
+      "Tommy Taylor",
+      "Bobby Charlton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tommy Taylor",
+      "1956–57"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Which club did United beat in the 1956 Charity Shield?",
+    "options": [
+      "Aston Villa",
+      "Newcastle United",
+      "Blackpool",
+      "Manchester City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1956 Charity Shield",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Which Górnik Zabrze defender put through his own goal at Old Trafford in the 1968 quarter-final?",
+    "options": [
+      "Jerzy Gorgoń",
+      "Włodzimierz Lubański",
+      "Zygfryd Szołtysik",
+      "Stefan Florenski"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Górnik Zabrze",
+      "own goal",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Which Real Madrid player scored an own goal for United in the 1968 semi-final second leg?",
+    "options": [
+      "Pirri",
+      "Ignacio Zoco",
+      "Francisco Gento",
+      "Amancio"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Real Madrid",
+      "own goal",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "How many tickets did Benfica request for the 1968 European Cup final?",
+    "options": [
+      "20,000",
+      "30,000",
+      "10,000",
+      "5,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968 European Cup final",
+      "tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Where in Essex did Benfica stay before the 1968 European Cup final?",
+    "options": [
+      "Chelmsford",
+      "Harlow",
+      "Epping",
+      "Brentwood"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1968 European Cup final",
+      "Benfica",
+      "Harlow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Who wrote in The Observer that some of United's 1968 side were \"undeniably ordinary players\"?",
+    "options": [
+      "Albert Barham",
+      "David Lacey",
+      "Hugh McIlvanney",
+      "Brian Glanville"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1968 European Cup final",
+      "Hugh McIlvanney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "At what age did Duncan Edwards make his United first-team debut?",
+    "options": [
+      "18 years and 183 days",
+      "16 years and 185 days",
+      "16 years and 30 days",
+      "17 years and 8 days"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards",
+      "debut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Against which country did Duncan Edwards score twice in a 5–2 World Cup qualifier in 1956?",
+    "options": [
+      "Denmark",
+      "Spain",
+      "Republic of Ireland",
+      "Wales"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "Denmark",
+      "1956"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Which dance did Duncan Edwards represent his school at?",
+    "options": [
+      "Ballroom dancing",
+      "Morris dancing",
+      "Tap dancing",
+      "Irish dancing"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duncan Edwards",
+      "morris dancing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "busby-era",
+    "difficulty": 5,
+    "question": "Where was Duncan Edwards stationed during national service, along with Bobby Charlton?",
+    "options": [
+      "Nesscliffe",
+      "Aldershot",
+      "Colchester",
+      "Catterick"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duncan Edwards",
+      "Bobby Charlton",
+      "Nesscliffe"
+    ],
+    "source": "manual"
+  }
+]

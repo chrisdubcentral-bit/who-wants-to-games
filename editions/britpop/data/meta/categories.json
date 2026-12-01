@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "britpop-scene", "label": "The Britpop Scene", "club": "britpop", "active": true },
+    { "key": "blur", "label": "Blur", "club": "britpop", "active": true },
+    { "key": "oasis", "label": "Oasis", "club": "britpop", "active": true },
+    { "key": "pulp", "label": "Pulp", "club": "britpop", "active": true },
+    { "key": "suede", "label": "Suede", "club": "britpop", "active": true },
+    { "key": "women-of-britpop", "label": "Elastica, Sleeper & Co", "club": "britpop", "active": true },
+    { "key": "class-of-95", "label": "The Class of '95", "club": "britpop", "active": true },
+    { "key": "supporting-cast", "label": "The Supporting Cast", "club": "britpop", "active": true },
+    { "key": "hits", "label": "Hits & Singles", "club": "britpop", "active": true },
+    { "key": "albums", "label": "The Albums", "club": "britpop", "active": true },
+    { "key": "magazines-media", "label": "Magazines, Radio & TV", "club": "britpop", "active": true },
+    { "key": "cool-britannia", "label": "Cool Britannia", "club": "britpop", "active": true },
+    { "key": "hangers-on", "label": "Celebrity Hangers-On", "club": "britpop", "active": true },
+    { "key": "myths-stories", "label": "Myths, Feuds & Stories", "club": "britpop", "active": true },
+    { "key": "labels-producers", "label": "Labels & Producers", "club": "britpop", "active": true },
+    { "key": "before-after", "label": "Before & After Britpop", "club": "britpop", "active": true }
+  ]
+}

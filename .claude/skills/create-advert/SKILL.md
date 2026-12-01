@@ -129,7 +129,6 @@ if the user wants social media versions.
 {
   "id": "<slug>", "name": "<Product name>", "enabled": true,
   "from": "<ISO from>", "until": <ISO to or null>,
-  "after": "<stage key>",
   "label": "<Short name shown in the game>", "url": "<affiliate link>", "linkText": "Order Now",
   "landscape": "../../media/ads/<file>-landscape-1280x720.mp4",
   "portrait": "../../media/ads/<file>-portrait-720x1280.mp4",
@@ -137,9 +136,9 @@ if the user wants social media versions.
 }
 ```
 
-- **`after` must be a `key` from that edition's `data/meta/stages.json`.** Stage keys differ between editions
-  (Celtic: `round-1`; Beatles: `royal-albert-hall`; Glasgow: `qmu`). Unless the user named a break, use the stage the admin page
-  defaults to: the 4th stage (index `min(3, stages - 2)`). Adverts sharing a break take turns, one per game.
+- Breaks are the same in every edition: after round 2, then every 4 rounds (set in `engine/js/core/adverts.js`), so
+  there is no stage to choose. The adverts showing take turns, one per break, in the order listed (or at random when
+  the file says `"order": "random"`).
 - If there is no affiliate link yet, add the entry with `"enabled": false` and say so.
 - If the edition isn't live, skip this step and say the videos are ready for when it is.
 - Add the two files and a source line to the tables in `Game/media/ads/README.md`.

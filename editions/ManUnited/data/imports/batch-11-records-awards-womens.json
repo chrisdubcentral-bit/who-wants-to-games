@@ -1,0 +1,2947 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which United player holds the club record for most goals in a season, with 46?",
+    "options": [
+      "Ruud van Nistelrooy",
+      "Denis Law",
+      "Cristiano Ronaldo",
+      "George Best"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Denis Law",
+      "goals record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Who is United's record signing, bought from Juventus in 2016?",
+    "options": [
+      "Paul Pogba",
+      "Romelu Lukaku",
+      "Ángel Di María",
+      "Harry Maguire"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Pogba",
+      "record signing",
+      "Juventus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which United defender cost a world record £80 million in 2019?",
+    "options": [
+      "Lisandro Martínez",
+      "Victor Lindelöf",
+      "Raphaël Varane",
+      "Harry Maguire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harry Maguire",
+      "transfer fee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which four United players have won the Ballon d'Or while at the club?",
+    "options": [
+      "Charlton, Best, Giggs and Ronaldo",
+      "Edwards, Law, Charlton and Best",
+      "Law, Best, Cantona and Ronaldo",
+      "Law, Charlton, Best and Ronaldo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ballon d'Or",
+      "Denis Law",
+      "Bobby Charlton",
+      "George Best",
+      "Cristiano Ronaldo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which three United players won the 1966 World Cup with England?",
+    "options": [
+      "Bobby Charlton, Denis Law and Nobby Stiles",
+      "Bobby Charlton, Bill Foulkes and Nobby Stiles",
+      "Nobby Stiles, John Connelly and Alex Stepney",
+      "Bobby Charlton, Nobby Stiles and John Connelly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1966 World Cup",
+      "Bobby Charlton",
+      "Nobby Stiles",
+      "John Connelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which French United midfielder won the World Cup in 2018?",
+    "options": [
+      "Morgan Schneiderlin",
+      "Paul Pogba",
+      "Raphaël Varane",
+      "Anthony Martial"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Pogba",
+      "2018 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Which Argentine United defender won the 2022 World Cup?",
+    "options": [
+      "Alejandro Garnacho",
+      "Gabriel Heinze",
+      "Lisandro Martínez",
+      "Marcos Rojo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lisandro Martínez",
+      "2022 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "womens",
+    "difficulty": 1,
+    "question": "Who was the first head coach of the current Manchester United Women team in 2018?",
+    "options": [
+      "Casey Stoney",
+      "Marc Skinner",
+      "Phil Neville",
+      "Emma Hayes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Casey Stoney",
+      "Manchester United Women"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "relegation-fodder",
+    "category": "womens",
+    "difficulty": 1,
+    "question": "In which league do Manchester United Women play?",
+    "options": [
+      "The Northern Premier League",
+      "The Women's Super League",
+      "The National League North",
+      "The Women's Championship"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Women's Super League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United player scored six goals against Northampton Town in 1970?",
+    "options": [
+      "George Best",
+      "Denis Law",
+      "Brian Kidd",
+      "Bobby Charlton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George Best",
+      "Northampton Town",
+      "six goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United goalkeeper holds the club record for most clean sheets, with 190?",
+    "options": [
+      "Alex Stepney",
+      "David de Gea",
+      "Edwin van der Sar",
+      "Peter Schmeichel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David de Gea",
+      "clean sheets record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "How many consecutive clean sheets did Edwin van der Sar keep in 2008–09, a club record?",
+    "options": [
+      "Ten",
+      "12",
+      "15",
+      "Eight"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Edwin van der Sar",
+      "clean sheets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Who scored a club record 31 league goals in a 38-game season, in 2007–08?",
+    "options": [
+      "Wayne Rooney",
+      "Ruud van Nistelrooy",
+      "Cristiano Ronaldo",
+      "Robin van Persie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cristiano Ronaldo",
+      "2007–08"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which award did Cristiano Ronaldo win in 2008 for scoring 31 league goals?",
+    "options": [
+      "The Golden Boy",
+      "The Golden Ball",
+      "The European Golden Shoe",
+      "The Puskás Award"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cristiano Ronaldo",
+      "European Golden Shoe",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United player won FIFA's first Puskás Award in 2009?",
+    "options": [
+      "Nani",
+      "Cristiano Ronaldo",
+      "Ryan Giggs",
+      "Wayne Rooney"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cristiano Ronaldo",
+      "Puskás Award",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which young United winger won the FIFA Puskás Award in 2024?",
+    "options": [
+      "Kobbie Mainoo",
+      "Amad Diallo",
+      "Marcus Rashford",
+      "Alejandro Garnacho"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alejandro Garnacho",
+      "Puskás Award"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Against which club did Alejandro Garnacho score his 2023 Goal of the Season?",
+    "options": [
+      "Everton",
+      "Liverpool",
+      "Aston Villa",
+      "Chelsea"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alejandro Garnacho",
+      "Goal of the Season",
+      "Everton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Against which club did David Beckham score from his own half in August 1996, the Goal of the Decade?",
+    "options": [
+      "Coventry City",
+      "Derby County",
+      "Wimbledon",
+      "Southampton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "David Beckham",
+      "Wimbledon",
+      "Goal of the Decade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United player was voted Best Player at the Premier League 20 Seasons Awards?",
+    "options": [
+      "Paul Scholes",
+      "Wayne Rooney",
+      "Cristiano Ronaldo",
+      "Ryan Giggs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ryan Giggs",
+      "Premier League 20 Seasons Awards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United goalkeeper won the Premier League Golden Glove in 2017–18 and 2022–23?",
+    "options": [
+      "Dean Henderson",
+      "Sergio Romero",
+      "David de Gea",
+      "Edwin van der Sar"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "David de Gea",
+      "Golden Glove"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Bulgarian won the Premier League Golden Boot with United in 2010–11?",
+    "options": [
+      "Dimitar Berbatov",
+      "Hristo Stoichkov",
+      "Stiliyan Petrov",
+      "Martin Petrov"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dimitar Berbatov",
+      "Golden Boot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Trinidadian won the Premier League Golden Boot and Player of the Season in 1998–99?",
+    "options": [
+      "Stern John",
+      "Kenwyne Jones",
+      "Russell Latapy",
+      "Dwight Yorke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dwight Yorke",
+      "Golden Boot",
+      "1998–99"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United forward won the Golden Boy award in 2015?",
+    "options": [
+      "Memphis Depay",
+      "Marcus Rashford",
+      "Anthony Martial",
+      "Adnan Januzaj"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Anthony Martial",
+      "Golden Boy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Brazilian United midfielder won the Golden Boy in 2008?",
+    "options": [
+      "Fred",
+      "Kléberson",
+      "Rafael",
+      "Anderson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Anderson",
+      "Golden Boy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Danish United midfielder won the Laureus Comeback of the Year award in 2023?",
+    "options": [
+      "Anders Lindegaard",
+      "Jesper Olsen",
+      "Christian Eriksen",
+      "Jesper Blomqvist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christian Eriksen",
+      "Laureus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "In which year did United win the BBC Sports Team of the Year award, along with 1999?",
+    "options": [
+      "1958",
+      "2008",
+      "1977",
+      "1968"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "BBC Sports Team of the Year",
+      "1968"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United forward won the FIFA Foundation Award in 2020?",
+    "options": [
+      "Mason Greenwood",
+      "Marcus Rashford",
+      "Bruno Fernandes",
+      "Juan Mata"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Marcus Rashford",
+      "FIFA Foundation Award"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which royal honour was Marcus Rashford awarded in 2020?",
+    "options": [
+      "CBE",
+      "OBE",
+      "Knighthood",
+      "MBE"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Marcus Rashford",
+      "MBE"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United player won BBC Sports Personality of the Year in 2001?",
+    "options": [
+      "David Beckham",
+      "Paul Scholes",
+      "Roy Keane",
+      "Ryan Giggs"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "David Beckham",
+      "BBC Sports Personality of the Year",
+      "2001"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Mexican United striker won the Golden Ball and Golden Boot at the 2011 Gold Cup?",
+    "options": [
+      "Giovani dos Santos",
+      "Carlos Vela",
+      "Javier Hernández",
+      "Andrés Guardado"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Javier Hernández",
+      "Gold Cup",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which Japanese United player was AFC Asian International Player of the Year in 2012?",
+    "options": [
+      "Shinji Okazaki",
+      "Shinji Kagawa",
+      "Hidetoshi Nakata",
+      "Keisuke Honda"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Shinji Kagawa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which United defender won UEFA Club Defender of the Year twice, in 1999 and 2000?",
+    "options": [
+      "Gary Neville",
+      "Ronny Johnsen",
+      "Denis Irwin",
+      "Jaap Stam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jaap Stam",
+      "UEFA Club Defender of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "records",
+    "difficulty": 2,
+    "question": "To which club did United sell Jaap Stam for £15.25 million in 2001?",
+    "options": [
+      "Lazio",
+      "Juventus",
+      "AC Milan",
+      "Ajax"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jaap Stam",
+      "Lazio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "records",
+    "difficulty": 2,
+    "question": "How many Premier League Manager of the Season awards did Alex Ferguson win?",
+    "options": [
+      "Seven",
+      "13",
+      "Nine",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Ferguson",
+      "Manager of the Season"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "In which town do Manchester United Women play their home games?",
+    "options": [
+      "Stretford",
+      "Salford",
+      "Altrincham",
+      "Leigh"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Manchester United Women",
+      "Leigh Sports Village"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "Which manager replaced Casey Stoney as Manchester United Women's head coach in 2021?",
+    "options": [
+      "Gareth Taylor",
+      "Emma Hayes",
+      "Marc Skinner",
+      "Jonas Eidevall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Marc Skinner",
+      "Manchester United Women"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "Which club beat Manchester United Women 1–0 in the 2023 Women's FA Cup final?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Tottenham Hotspur"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "2023 Women's FA Cup final",
+      "Chelsea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "Which league did Manchester United Women win in their first season, 2018–19?",
+    "options": [
+      "The Women's Super League",
+      "The Women's Championship",
+      "The National League",
+      "The North West League"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "2018–19"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "european-qualification",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "Which French club knocked Manchester United Women out of their first Champions League campaign?",
+    "options": [
+      "Paris FC",
+      "Paris Saint-Germain",
+      "Montpellier",
+      "Lyon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Champions League",
+      "Paris Saint-Germain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "mid-table",
+    "category": "womens",
+    "difficulty": 2,
+    "question": "Which club did Manchester United Women beat 12–0 in their first Championship match in 2018?",
+    "options": [
+      "Crystal Palace",
+      "Aston Villa",
+      "Durham",
+      "Lewes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Aston Villa",
+      "12–0"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who is the youngest player to play for United's first team, aged 16 years 19 days?",
+    "options": [
+      "David Gaskell",
+      "Duncan Edwards",
+      "Jeff Whitefoot",
+      "Norman Whiteside"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "David Gaskell",
+      "youngest player"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who is the oldest player to play for United, aged 46 in 1921?",
+    "options": [
+      "Billy Meredith",
+      "Charlie Roberts",
+      "Edwin van der Sar",
+      "Jack Silcock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Billy Meredith",
+      "oldest player"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United player made 206 consecutive league appearances, a club record?",
+    "options": [
+      "Martin Buchan",
+      "Arthur Albiston",
+      "Bill Foulkes",
+      "Steve Coppell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steve Coppell",
+      "consecutive appearances"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which goalkeeper made the shortest United appearance, just two seconds against Arsenal in 1999?",
+    "options": [
+      "Raimond van der Gouw",
+      "Massimo Taibi",
+      "Mark Bosnich",
+      "Nick Culkin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nick Culkin",
+      "shortest appearance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who scored a club record 32 league goals in 1959–60?",
+    "options": [
+      "Bobby Charlton",
+      "Dennis Viollet",
+      "Albert Quixall",
+      "Denis Law"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dennis Viollet",
+      "1959–60"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United player scored in 10 consecutive league matches in 2003?",
+    "options": [
+      "Paul Scholes",
+      "Diego Forlán",
+      "Ruud van Nistelrooy",
+      "Ole Gunnar Solskjær"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ruud van Nistelrooy",
+      "consecutive goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who scored United's fastest goal, after 12 seconds against Burnley in 1984?",
+    "options": [
+      "Frank Stapleton",
+      "Bryan Robson",
+      "Mark Hughes",
+      "Norman Whiteside"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bryan Robson",
+      "fastest goal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who scored four goals in 13 minutes as a substitute against Nottingham Forest in 1999?",
+    "options": [
+      "Dwight Yorke",
+      "Ole Gunnar Solskjær",
+      "Teddy Sheringham",
+      "Andy Cole"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "Nottingham Forest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who holds the United record for most hat-tricks, with 18?",
+    "options": [
+      "Denis Law",
+      "Bobby Charlton",
+      "Wayne Rooney",
+      "Jack Rowley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Denis Law",
+      "hat-tricks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How much did United pay for Anthony Martial in 2015, a world record for a teenager?",
+    "options": [
+      "£50 million",
+      "£25 million",
+      "£36 million",
+      "£58 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Anthony Martial",
+      "transfer fee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which winger did United sign for a British record fee in August 2014?",
+    "options": [
+      "Ángel Di María",
+      "Juan Mata",
+      "Memphis Depay",
+      "Wilfried Zaha"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ángel Di María",
+      "British record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "From which club did United buy Juan Sebastián Verón in 2001?",
+    "options": [
+      "Inter Milan",
+      "Lazio",
+      "Parma",
+      "Estudiantes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Juan Sebastián Verón",
+      "Lazio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United player was the first non-Welshman capped while at the club, for England in 1905?",
+    "options": [
+      "Billy Meredith",
+      "Dick Duckworth",
+      "Charlie Roberts",
+      "Sandy Turnbull"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Charlie Roberts",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "What nationality were all nine of Newton Heath's international players?",
+    "options": [
+      "Irish",
+      "Welsh",
+      "English",
+      "Scottish"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Newton Heath",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many caps did Bobby Charlton win as a United player, the club record?",
+    "options": [
+      "82",
+      "106",
+      "90",
+      "115"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bobby Charlton",
+      "caps record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United player won an Olympic football gold medal in 1908?",
+    "options": [
+      "Billy Meredith",
+      "Sandy Turnbull",
+      "Charlie Roberts",
+      "Harold Hardman"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harold Hardman",
+      "Olympics",
+      "1908"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United defender won Olympic gold in 2004?",
+    "options": [
+      "Wes Brown",
+      "Mikaël Silvestre",
+      "Gabriel Heinze",
+      "Gary Neville"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gabriel Heinze",
+      "Olympics",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which two Argentine United players won the Copa América in 2024?",
+    "options": [
+      "Lisandro Martínez and Marcos Rojo",
+      "Alejandro Garnacho and Lisandro Martínez",
+      "Gabriel Heinze and Carlos Tevez",
+      "Alejandro Garnacho and Facundo Pellistri"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Copa América",
+      "2024",
+      "Alejandro Garnacho",
+      "Lisandro Martínez"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which goalkeeper won Euro 2000 with France while a United player?",
+    "options": [
+      "Lionel Charbonnier",
+      "Bernard Lama",
+      "Fabien Barthez",
+      "Grégory Coupet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fabien Barthez",
+      "Euro 2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United goalkeeper was voted IFFHS World's Best Goalkeeper in 2000?",
+    "options": [
+      "Raimond van der Gouw",
+      "Peter Schmeichel",
+      "Mark Bosnich",
+      "Fabien Barthez"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fabien Barthez",
+      "IFFHS"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which two United players won PFA Players' Player of the Year twice while at the club?",
+    "options": [
+      "Ryan Giggs and Wayne Rooney",
+      "Mark Hughes and Cristiano Ronaldo",
+      "Eric Cantona and Roy Keane",
+      "Cristiano Ronaldo and Wayne Rooney"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "PFA Players' Player of the Year",
+      "Mark Hughes",
+      "Cristiano Ronaldo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United defender won PFA Players' Player of the Year in 1991–92?",
+    "options": [
+      "Paul Parker",
+      "Steve Bruce",
+      "Denis Irwin",
+      "Gary Pallister"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gary Pallister",
+      "PFA Players' Player of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United winger won PFA Young Player of the Year in 1990–91?",
+    "options": [
+      "Lee Sharpe",
+      "Andrei Kanchelskis",
+      "Danny Wallace",
+      "Ryan Giggs"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lee Sharpe",
+      "PFA Young Player of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United player won the PFA Young Player of the Year in 1996–97?",
+    "options": [
+      "David Beckham",
+      "Gary Neville",
+      "Paul Scholes",
+      "Nicky Butt"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "David Beckham",
+      "PFA Young Player of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United captain was FWA Footballer of the Year in 1948–49?",
+    "options": [
+      "Johnny Carey",
+      "Jack Rowley",
+      "Charlie Mitten",
+      "Allenby Chilton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Johnny Carey",
+      "FWA Footballer of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United goalkeeper won the Premier League Player of the Season in 1995–96?",
+    "options": [
+      "Mark Bosnich",
+      "Fabien Barthez",
+      "Peter Schmeichel",
+      "Edwin van der Sar"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Schmeichel",
+      "Player of the Season"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Premier League 20 Seasons award did Eric Cantona's celebration against Sunderland win?",
+    "options": [
+      "Best Goal",
+      "Best Player",
+      "Moment of the Decade",
+      "Best Goal Celebration"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Eric Cantona",
+      "Sunderland",
+      "celebration"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Against which club did Peter Schmeichel make the Save of the Decade in 1997?",
+    "options": [
+      "Liverpool",
+      "Newcastle United",
+      "Arsenal",
+      "Tottenham Hotspur"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peter Schmeichel",
+      "Save of the Decade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Against which club did Wayne Rooney score his 2007 Goal of the Season?",
+    "options": [
+      "Portsmouth",
+      "Newcastle United",
+      "Arsenal",
+      "Bolton Wanderers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wayne Rooney",
+      "Goal of the Season",
+      "Bolton Wanderers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which three United players were inducted into the first Premier League Hall of Fame in 2021?",
+    "options": [
+      "Beckham, Cantona and Keane",
+      "Cantona, Schmeichel and Beckham",
+      "Giggs, Scholes and Keane",
+      "Rooney, Keane and Cantona"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Premier League Hall of Fame",
+      "2021"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In which year was Andy Cole inducted into the Premier League Hall of Fame?",
+    "options": [
+      "2022",
+      "2023",
+      "2021",
+      "2024"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Andy Cole",
+      "Premier League Hall of Fame"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who was United's first full-time manager, appointed in 1914?",
+    "options": [
+      "J. J. Bentley",
+      "Jack Robson",
+      "John Chapman",
+      "Ernest Mangnall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jack Robson",
+      "first manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many matches did Alex Ferguson manage United for?",
+    "options": [
+      "1,750",
+      "1,500",
+      "1,250",
+      "1,111"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Ferguson",
+      "matches"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In which year was Matt Busby knighted?",
+    "options": [
+      "1968",
+      "1958",
+      "1970",
+      "1966"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Matt Busby",
+      "knighthood"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which United manager won UEFA Manager of the Year for 1998–99?",
+    "options": [
+      "Alex Ferguson",
+      "Brian Kidd",
+      "Matt Busby",
+      "Ron Atkinson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Ferguson",
+      "UEFA Manager of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who won the Premier League Transfer of the Season for 2025–26 with United?",
+    "options": [
+      "Senne Lammens",
+      "Bryan Mbeumo",
+      "Benjamin Šeško",
+      "Matheus Cunha"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Senne Lammens",
+      "Transfer of the Season"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In which decade did United win the most trophies?",
+    "options": [
+      "The 1990s",
+      "The 1960s",
+      "The 2000s",
+      "The 1950s"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "honours",
+      "1990s"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many Manchester Senior Cups have United won?",
+    "options": [
+      "30",
+      "23",
+      "13",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester Senior Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "In which year did the unofficial Manchester United Supporters Club Ladies play their first game?",
+    "options": [
+      "1977",
+      "1970",
+      "1989",
+      "1985"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Manchester United Supporters Club Ladies",
+      "1977"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "On what date was Manchester United Women founded?",
+    "options": [
+      "1 July 2018",
+      "19 August 2018",
+      "8 June 2018",
+      "28 May 2018"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Manchester United Women",
+      "2018"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Who scored Manchester United Women's first competitive goal in 13 years, against Liverpool in 2018?",
+    "options": [
+      "Ella Toone",
+      "Lizzie Arnot",
+      "Katie Zelem",
+      "Leah Galton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Lizzie Arnot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Which club did Manchester United Women beat 7–0 to clinch the 2018–19 Championship title?",
+    "options": [
+      "Aston Villa",
+      "Crystal Palace",
+      "Sheffield United",
+      "Lewes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Crystal Palace"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Where did Manchester United Women play their first WSL game, a 1–0 derby defeat in 2019?",
+    "options": [
+      "City of Manchester Stadium",
+      "Academy Stadium",
+      "Leigh Sports Village",
+      "Old Trafford"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Manchester United Women",
+      "Manchester derby",
+      "2019"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Where were Manchester United Women placed in their first WSL season, decided on points per game?",
+    "options": [
+      "Third",
+      "Fourth",
+      "Second",
+      "Sixth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "2019–20"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Which two academy products came through United's Centre of Excellence, before the 2018 relaunch?",
+    "options": [
+      "Leah Galton and Lizzie Arnot",
+      "Izzy Christiansen and Katie Zelem",
+      "Alessia Russo and Lauren James",
+      "Ella Toone and Mary Earps"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Izzy Christiansen",
+      "Katie Zelem"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "title-contenders",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "What was the name of the unofficial women's team formed by Stretford Enders around 1970?",
+    "options": [
+      "United Ladies of Manchester",
+      "Old Trafford Belles",
+      "Stretford Ladies",
+      "Red Devils Ladies"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "United Ladies of Manchester"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "league-champions",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "At which training ground did the early United women's teams train?",
+    "options": [
+      "The Cliff",
+      "Platt Lane",
+      "Littleton Road",
+      "Carrington"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Cliff",
+      "Manchester United Women"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 3,
+    "question": "Where did Manchester United Women finish in the WSL in 2022–23, qualifying for the Champions League?",
+    "options": [
+      "Fourth",
+      "Champions",
+      "Runners-up",
+      "Third"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester United Women",
+      "2022–23"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "When did David Gaskell make his record-breaking debut as United's youngest player?",
+    "options": [
+      "6 February 1958",
+      "24 October 1956",
+      "4 April 1953",
+      "14 September 1963"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "David Gaskell",
+      "1956"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Against which club did Billy Meredith play his last game for United, aged 46?",
+    "options": [
+      "Derby County",
+      "Burnley",
+      "Aston Villa",
+      "Manchester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Billy Meredith",
+      "Derby County"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How old was Edwin van der Sar when he played in the 2011 Champions League final, United's oldest post-war player?",
+    "options": [
+      "39 years and 300 days",
+      "40 years and 25 days",
+      "41 years and 2 days",
+      "40 years and 211 days"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Edwin van der Sar",
+      "oldest player"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who scored six goals against Swindon Town in 1911?",
+    "options": [
+      "George Wall",
+      "Harold Halse",
+      "Enoch West",
+      "Sandy Turnbull"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Harold Halse",
+      "Swindon Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which two United players were top league scorers with just six goals in a season?",
+    "options": [
+      "George Best and Lou Macari",
+      "Brian Kidd and Willie Morgan",
+      "Bobby Charlton and Sammy McIlroy",
+      "Denis Law and Sammy McIlroy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "top scorer",
+      "Bobby Charlton",
+      "Sammy McIlroy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who scored United's fastest hat-trick, in four minutes against Notts County in 1923?",
+    "options": [
+      "Tom Reid",
+      "Ernie Goldthorpe",
+      "Frank Barson",
+      "Joe Spence"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ernie Goldthorpe",
+      "hat-trick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many consecutive league clean sheets did Edwin van der Sar keep, a club record?",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Edwin van der Sar",
+      "clean sheets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many league clean sheets did David de Gea keep, a club record?",
+    "options": [
+      "190",
+      "120",
+      "165",
+      "147"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "David de Gea",
+      "clean sheets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who was Newton Heath's first signing for a fee, bought from Ashford for £40 in 1900?",
+    "options": [
+      "Gilbert Godsmark",
+      "Harry Stafford",
+      "Joe Cassidy",
+      "William Bryant"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gilbert Godsmark",
+      "first transfer fee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who was United's first £1,000 signing, from Glossop in 1910?",
+    "options": [
+      "Enoch West",
+      "Leslie Hofton",
+      "Harold Halse",
+      "George Hunter"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leslie Hofton",
+      "Glossop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who did Matt Busby give the extra pound to after signing Tommy Taylor for £29,999?",
+    "options": [
+      "The Barnsley chairman",
+      "The tea lady",
+      "Tommy Taylor",
+      "A charity collector"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tommy Taylor",
+      "£29,999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which player made United's first sale for a fee, to Blackburn Rovers for £50 in 1900?",
+    "options": [
+      "Joe Cassidy",
+      "Bob Donaldson",
+      "William Bryant",
+      "Gilbert Godsmark"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "William Bryant",
+      "first sale"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which forward did Manchester City buy from Newton Heath in 1900 for five times the fee of William Bryant?",
+    "options": [
+      "Harry Stafford",
+      "Joe Cassidy",
+      "Billy Meredith",
+      "Bob Donaldson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Joe Cassidy",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who was United's first £1,000 sale, to Aston Villa in 1912?",
+    "options": [
+      "Charlie Roberts",
+      "Sandy Turnbull",
+      "Harold Halse",
+      "Billy Meredith"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Harold Halse",
+      "Aston Villa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which player did Derby County buy from United in 1949 for a British record £24,500?",
+    "options": [
+      "Stan Pearson",
+      "Jack Rowley",
+      "Charlie Mitten",
+      "Johnny Morris"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Johnny Morris",
+      "Derby County"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Who was the first United goalkeeper to keep a clean sheet, in the 1890–91 FA Cup?",
+    "options": [
+      "John F. Slater",
+      "Jimmy Warner",
+      "Frank Barrett",
+      "Jack Powell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John F. Slater",
+      "clean sheet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which two Newton Heath players were the club's first internationals, for Wales in 1887?",
+    "options": [
+      "Jack Powell and Jack Doughty",
+      "Tom Burke and Joe Davies",
+      "Jack Powell and Tom Burke",
+      "Jack Doughty and Roger Doughty"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jack Powell",
+      "Tom Burke",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which United player won the Confederations Cup in both 2001 and 2003?",
+    "options": [
+      "Laurent Blanc",
+      "Mikaël Silvestre",
+      "Fabien Barthez",
+      "Louis Saha"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mikaël Silvestre",
+      "Confederations Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which Brazilian United midfielder won the 2004 Copa América?",
+    "options": [
+      "Kléberson",
+      "Rafael",
+      "Fred",
+      "Anderson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kléberson",
+      "Copa América"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which United defender was picked for the CAF Team of the Year three years running from 2016?",
+    "options": [
+      "Aaron Wan-Bissaka",
+      "André Onana",
+      "Axel Tuanzebe",
+      "Eric Bailly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Eric Bailly",
+      "CAF Team of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which illness forced United's first manager, Jack Robson, to retire in 1921?",
+    "options": [
+      "Pneumonia",
+      "Influenza",
+      "Tuberculosis",
+      "Heart disease"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jack Robson",
+      "pneumonia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How long did Alex Ferguson manage United, to the day?",
+    "options": [
+      "27 years and 6 days",
+      "26 years and 194 days",
+      "26 years and 31 days",
+      "25 years and 300 days"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Ferguson",
+      "longest-serving"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which year was Bryan Robson made an OBE while a United player?",
+    "options": [
+      "1985",
+      "1983",
+      "1990",
+      "1994"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bryan Robson",
+      "OBE"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which year did Alex Ferguson receive the CBE?",
+    "options": [
+      "1999",
+      "1990",
+      "1993",
+      "1995"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Ferguson",
+      "CBE"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which year did Matt Busby receive the CBE?",
+    "options": [
+      "1952",
+      "1968",
+      "1958",
+      "1963"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Matt Busby",
+      "CBE"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which FIFA award did Alex Ferguson receive in 2011?",
+    "options": [
+      "The FIFA Fair Play Award",
+      "The FIFA Presidential Award",
+      "The FIFA Coach of the Century",
+      "The FIFA Order of Merit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Ferguson",
+      "FIFA Presidential Award"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "In which year did Alex Ferguson win the BBC Sports Personality Lifetime Achievement Award?",
+    "options": [
+      "2008",
+      "2001",
+      "2013",
+      "1999"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Ferguson",
+      "Lifetime Achievement Award"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which award did United win in 2000 as World Team of the Year?",
+    "options": [
+      "The FIFA Fair Play Award",
+      "The Laureus World Team of the Year",
+      "The BBC Overseas Team",
+      "The IFFHS Team of the Century"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Laureus World Team of the Year",
+      "2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many international caps did Cristiano Ronaldo win while with United?",
+    "options": [
+      "49",
+      "106",
+      "82",
+      "64"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cristiano Ronaldo",
+      "caps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "Which league did Manchester United Supporters Club Ladies join in 1979?",
+    "options": [
+      "The North West League",
+      "The Manchester & District League",
+      "The Women's National League",
+      "The Three Counties League"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Manchester United Supporters Club Ladies",
+      "Three Counties League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "Which league did Manchester United Supporters Club Ladies help found in 1982 and win three times?",
+    "options": [
+      "The Manchester & District League",
+      "The Three Counties League",
+      "The Northern Combination",
+      "The North West Women's League"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Manchester & District League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "How many players were in Manchester United Women's first squad in 2018?",
+    "options": [
+      "23",
+      "21",
+      "25",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "2018"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "What was the attendance for the first WSL Manchester derby in 2019, a league record at the time?",
+    "options": [
+      "20,241",
+      "38,262",
+      "31,213",
+      "24,564"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester United Women",
+      "Manchester derby",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "Who scored twice for Manchester United Women at Everton's Walton Hall Park in February 2020?",
+    "options": [
+      "Lauren James",
+      "Jessica Sigsworth",
+      "Leah Galton",
+      "Ella Toone"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Leah Galton",
+      "Manchester United Women"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "Which club knocked Manchester United Women out of the 2019–20 League Cup semi-final?",
+    "options": [
+      "Manchester City",
+      "Chelsea",
+      "Reading",
+      "Arsenal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Chelsea",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "champions-league-final",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "By what score did Manchester United Women beat West Ham in their first game at Old Trafford?",
+    "options": [
+      "1–0",
+      "2–0",
+      "4–0",
+      "3–1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Old Trafford",
+      "West Ham United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "euro-semis",
+    "category": "womens",
+    "difficulty": 4,
+    "question": "Which ground hosted Manchester United Women's FA Cup tie against London Bees in 2019?",
+    "options": [
+      "The Cliff",
+      "Ewen Fields",
+      "Leigh Sports Village",
+      "Moss Lane"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Manchester United Women",
+      "Ewen Fields"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Nick Culkin make his two-second debut against Arsenal?",
+    "options": [
+      "29 August 1999",
+      "16 August 1999",
+      "11 September 1999",
+      "22 August 1999"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nick Culkin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did George Best score six goals against Northampton Town?",
+    "options": [
+      "7 March 1970",
+      "17 January 1970",
+      "7 February 1970",
+      "14 February 1970"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "George Best",
+      "Northampton Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Harold Halse score six against Swindon Town?",
+    "options": [
+      "25 December 1911",
+      "2 September 1911",
+      "25 September 1911",
+      "14 October 1911"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Harold Halse",
+      "Swindon Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Bryan Robson score after 12 seconds against Burnley?",
+    "options": [
+      "26 September 1984",
+      "1 October 1983",
+      "26 December 1984",
+      "12 September 1984"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bryan Robson",
+      "fastest goal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Ole Gunnar Solskjær score four against Nottingham Forest?",
+    "options": [
+      "6 March 1999",
+      "6 February 1999",
+      "13 February 1999",
+      "30 January 1999"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ole Gunnar Solskjær",
+      "Nottingham Forest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Billy Meredith play his last game for United?",
+    "options": [
+      "30 April 1921",
+      "7 May 1923",
+      "7 May 1921",
+      "1 May 1920"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Billy Meredith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Charlie Roberts win his England cap, the first United player capped by England?",
+    "options": [
+      "25 February 1908",
+      "26 February 1887",
+      "1 April 1905",
+      "25 February 1905"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Charlie Roberts",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "On what date did Jack Powell and Tom Burke play for Wales against England?",
+    "options": [
+      "25 February 1905",
+      "26 February 1887",
+      "26 February 1890",
+      "1 March 1887"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jack Powell",
+      "Tom Burke",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "When did Edwin van der Sar's run of 14 consecutive league clean sheets begin?",
+    "options": [
+      "1 December 2008",
+      "15 November 2008",
+      "8 November 2008",
+      "21 December 2008"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Edwin van der Sar",
+      "clean sheets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Between which dates did Steve Coppell make 206 consecutive league appearances?",
+    "options": [
+      "January 1978 and November 1982",
+      "January 1977 and November 1981",
+      "September 1976 and April 1981",
+      "August 1975 and May 1980"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steve Coppell",
+      "consecutive appearances"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Between which dates did Ruud van Nistelrooy score in 10 consecutive league matches?",
+    "options": [
+      "1 March and 10 May 2003",
+      "22 March and 11 May 2002",
+      "22 March and 23 August 2003",
+      "15 February and 23 August 2003"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ruud van Nistelrooy",
+      "consecutive goals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Between which years did Denis Law score his 18 United hat-tricks?",
+    "options": [
+      "1960 and 1970",
+      "1963 and 1973",
+      "1962 and 1968",
+      "1962 and 1971"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Denis Law",
+      "hat-tricks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Who did John F. Slater keep United's first clean sheet against in 1890?",
+    "options": [
+      "Darwen",
+      "Higher Walton",
+      "Blackburn Olympic",
+      "Bootle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John F. Slater",
+      "Higher Walton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "In which two years did United win the PFA Merit Award as a club?",
+    "options": [
+      "1993 and 2013",
+      "1968 and 1999",
+      "1993 and 2008",
+      "1999 and 2008"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "PFA Merit Award"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "In which two years did United win the IFFHS World Club Team of the Year?",
+    "options": [
+      "2008 and 2011",
+      "1993 and 1999",
+      "1968 and 1999",
+      "1999 and 2008"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "IFFHS World Club Team of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "How many LMA Manager of the Year awards did Alex Ferguson win at United?",
+    "options": [
+      "Three",
+      "Five",
+      "Eight",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Ferguson",
+      "LMA Manager of the Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "In which year was Alex Ferguson inducted into the Premier League Hall of Fame?",
+    "options": [
+      "2023",
+      "2025",
+      "2013",
+      "2021"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Ferguson",
+      "Premier League Hall of Fame"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Which award did Alex Ferguson win at the Premier League 20 Seasons Awards?",
+    "options": [
+      "Lifetime Achievement",
+      "Manager of the Century",
+      "Manager of the Decade",
+      "Best Manager"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alex Ferguson",
+      "Premier League 20 Seasons Awards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "womens",
+    "difficulty": 5,
+    "question": "Which manager led Manchester United Women's under-21 team in the 2019–20 Academy League?",
+    "options": [
+      "Mo Marley",
+      "Willie Kirk",
+      "Charlotte Healy",
+      "Casey Stoney"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester United Women",
+      "Charlotte Healy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "womens",
+    "difficulty": 5,
+    "question": "On what date did Manchester United Women secure promotion to the WSL with a 5–0 win over Aston Villa?",
+    "options": [
+      "20 April 2019",
+      "30 March 2019",
+      "17 April 2019",
+      "12 May 2019"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester United Women",
+      "promotion",
+      "2019"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "ManUnited",
+    "stage": "world-club",
+    "category": "womens",
+    "difficulty": 5,
+    "question": "Which ground served as a back-up venue for Manchester United Women in their early years?",
+    "options": [
+      "Moss Lane",
+      "Gigg Lane",
+      "Edgeley Park",
+      "Ewen Fields"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Manchester United Women",
+      "Moss Lane"
+    ],
+    "source": "manual"
+  }
+]

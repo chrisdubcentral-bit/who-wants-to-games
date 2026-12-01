@@ -1,0 +1,2476 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "Which country are Scotland's oldest and fiercest football rivals?",
+    "options": [
+      "Wales",
+      "France",
+      "England",
+      "Ireland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "England",
+      "rivalry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "In which city do Scotland play most of their home matches?",
+    "options": [
+      "Edinburgh",
+      "Dundee",
+      "Aberdeen",
+      "Glasgow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hampden Park",
+      "Glasgow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "tournaments",
+    "difficulty": 1,
+    "question": "In which country was Euro 96 held?",
+    "options": [
+      "Scotland",
+      "Netherlands",
+      "England",
+      "Germany"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 96"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "national-team",
+    "difficulty": 1,
+    "question": "Which Scotland manager is famous for saying his side would \"defend it\" after the 1978 World Cup?",
+    "options": [
+      "Andy Roxburgh",
+      "Ally MacLeod",
+      "Craig Brown",
+      "Jock Stein"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ally MacLeod",
+      "1978 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "In which year did the SFA join FIFA?",
+    "options": [
+      "1928",
+      "1910",
+      "1904",
+      "1946"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SFA",
+      "FIFA",
+      "1910"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "In which year did the home nations withdraw from FIFA in a dispute over amateur payments?",
+    "options": [
+      "1910",
+      "1932",
+      "1920",
+      "1928"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FIFA",
+      "1928",
+      "home nations"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Which country did Scotland first play in 1876, winning 4–0?",
+    "options": [
+      "Wales",
+      "Norway",
+      "Canada",
+      "Ireland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wales",
+      "1876"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "On what date did Scotland first play Wales?",
+    "options": [
+      "14 March 1874",
+      "25 March 1876",
+      "1 April 1880",
+      "30 November 1872"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wales",
+      "1876"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Scotland's 7–2 win over England in 1878 stood as England's record defeat until when?",
+    "options": [
+      "1901",
+      "1954",
+      "1966",
+      "1928"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "England",
+      "1878",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "How many \"Anglos\" played in the 1928 Wembley Wizards side?",
+    "options": [
+      "Eleven",
+      "Eight",
+      "Five",
+      "Three"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wembley Wizards",
+      "Anglos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "How many of the 51 British Home Championships before the Second World War did Scotland win, outright or shared?",
+    "options": [
+      "9",
+      "26",
+      "41",
+      "33"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "British Home Championship",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "By what score did Austria's Wunderteam beat Scotland in 1931?",
+    "options": [
+      "5–0",
+      "2–1",
+      "3–0",
+      "4–2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wunderteam",
+      "Austria",
+      "1931"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scottish-born players helped which country reach the semi-finals of the 1930 World Cup?",
+    "options": [
+      "Uruguay",
+      "Canada",
+      "Argentina",
+      "United States"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1930 World Cup",
+      "United States"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "tournaments",
+    "difficulty": 5,
+    "question": "Which Scottish-born player scored for the USA in their 1930 World Cup semi-final defeat by Argentina?",
+    "options": [
+      "Ed McIlvenny",
+      "Jim Brown",
+      "Archie Stark",
+      "Bert Patenaude"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1930 World Cup",
+      "Jim Brown",
+      "United States"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "tournaments",
+    "difficulty": 5,
+    "question": "Which Scottish-born player was in the USA side that beat England 1–0 at the 1950 World Cup?",
+    "options": [
+      "Walter Bahr",
+      "Jim Brown",
+      "Ed McIlvenny",
+      "Joe Gaetjens"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1950 World Cup",
+      "Ed McIlvenny",
+      "United States"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Scotland's first ever manager, appointed in 1954?",
+    "options": [
+      "Bobby Brown",
+      "Andy Beattie",
+      "Ian McColl",
+      "Matt Busby"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Beattie",
+      "1954"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Andy Beattie managed Scotland part-time while also managing which English club?",
+    "options": [
+      "Stockport County",
+      "Nottingham Forest",
+      "Huddersfield Town",
+      "Carlisle United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Beattie",
+      "Huddersfield Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland qualified for the 1958 World Cup ahead of which country?",
+    "options": [
+      "Spain",
+      "Wales",
+      "Italy",
+      "Switzerland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1958 World Cup",
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Where did Scotland earn their first ever World Cup point?",
+    "options": [
+      "A 1–1 draw with Yugoslavia in 1958",
+      "A 0–0 draw with Austria in 1954",
+      "A 2–2 draw with France in 1958",
+      "A 1–1 draw with Paraguay in 1958"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1958 World Cup",
+      "Yugoslavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "In 1958 Scotland won a friendly away to which World Cup holders?",
+    "options": [
+      "Uruguay",
+      "Italy",
+      "Brazil",
+      "West Germany"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1958",
+      "West Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Scotland winger famously played keepie-uppie against England at Wembley in 1967?",
+    "options": [
+      "Jimmy Johnstone",
+      "Jim Baxter",
+      "Willie Henderson",
+      "Bobby Lennox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jim Baxter",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Before Scotland beat them in 1967, how many internationals had England gone unbeaten?",
+    "options": [
+      "12",
+      "9",
+      "19",
+      "26"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wembley 1967",
+      "England"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Jim McCalliog scored against England at Wembley in 1967 in what was his what?",
+    "options": [
+      "Only game as captain",
+      "Debut",
+      "50th cap",
+      "Last match"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jim McCalliog",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "How many Lisbon Lions played for Scotland at Wembley in 1967?",
+    "options": [
+      "Eight",
+      "One",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lisbon Lions",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which England midfielder was bobbing in front of Jim Baxter as he juggled the ball at Wembley in 1967?",
+    "options": [
+      "Nobby Stiles",
+      "Martin Peters",
+      "Bobby Charlton",
+      "Alan Ball"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jim Baxter",
+      "Nobby Stiles",
+      "Wembley 1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland missed a Euro 68 quarter-final against which team, finishing a point behind England?",
+    "options": [
+      "Yugoslavia",
+      "Italy",
+      "Soviet Union",
+      "Spain"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 68",
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Tommy Docherty resigned as Scotland manager to take which job?",
+    "options": [
+      "Rangers manager",
+      "Manchester United manager",
+      "Aston Villa manager",
+      "Chelsea manager"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tommy Docherty",
+      "Manchester United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "In which year was Tommy Docherty appointed Scotland manager?",
+    "options": [
+      "1971",
+      "1973",
+      "1969",
+      "1967"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Docherty",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "England's 5–0 win over Scotland in 1973 was played to celebrate what?",
+    "options": [
+      "Hampden's reopening",
+      "Wembley's 50th birthday",
+      "The SFA's centenary",
+      "The Queen's jubilee"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SFA Centenary Match",
+      "1973",
+      "Willie Ormond"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "By what score did Scotland beat Zaire at the 1974 World Cup?",
+    "options": [
+      "2–0",
+      "1–0",
+      "4–1",
+      "3–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1974 World Cup",
+      "Zaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "What was the score when Scotland played Brazil at the 1974 World Cup?",
+    "options": [
+      "2–1 to Brazil",
+      "1–0 to Brazil",
+      "1–1",
+      "0–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1974 World Cup",
+      "Brazil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland qualified for the 1974 World Cup from a group with Czechoslovakia and which country?",
+    "options": [
+      "Austria",
+      "Wales",
+      "Denmark",
+      "Sweden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1974 World Cup",
+      "Denmark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Why did Willie Ormond resign as Scotland manager in 1977?",
+    "options": [
+      "To manage Hearts",
+      "Breaches of player discipline",
+      "A row over pay",
+      "Ill health"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Ormond",
+      "1977"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "In which month and year was Ally MacLeod appointed Scotland manager?",
+    "options": [
+      "May 1977",
+      "May 1978",
+      "October 1977",
+      "January 1976"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ally MacLeod",
+      "1977"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "At which ground did Scotland beat Wales in 1977 to qualify for the 1978 World Cup?",
+    "options": [
+      "Ninian Park",
+      "Anfield",
+      "Wrexham",
+      "Old Trafford"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wales 1977",
+      "Anfield",
+      "1978 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Which Scotland player was thought to have actually handled the ball for the penalty against Wales at Anfield in 1977?",
+    "options": [
+      "Kenny Dalglish",
+      "Asa Hartford",
+      "Joe Jordan",
+      "Don Masson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Wales 1977",
+      "Joe Jordan",
+      "handball"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who sealed Scotland's win over Wales at Anfield in 1977 with a diving header?",
+    "options": [
+      "Lou Macari",
+      "Kenny Dalglish",
+      "Derek Johnstone",
+      "Joe Jordan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wales 1977",
+      "Kenny Dalglish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "How was the Scotland squad paraded around Hampden before leaving for the 1978 World Cup?",
+    "options": [
+      "In vintage cars",
+      "On an open-top bus",
+      "On a lorry",
+      "On horseback"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "Hampden",
+      "send-off"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "scandal",
+    "difficulty": 2,
+    "question": "Which Scotland winger was sent home from the 1978 World Cup after failing a drugs test?",
+    "options": [
+      "Willie Donachie",
+      "Willie Johnston",
+      "Asa Hartford",
+      "Archie Gemmill"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Willie Johnston",
+      "1978 World Cup",
+      "drugs test"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who scored Scotland's goal in their 3–1 defeat by Peru at the 1978 World Cup?",
+    "options": [
+      "Archie Gemmill",
+      "Don Masson",
+      "Kenny Dalglish",
+      "Joe Jordan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Peru",
+      "Joe Jordan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Scotland player missed a penalty against Peru at the 1978 World Cup?",
+    "options": [
+      "Archie Gemmill",
+      "Bruce Rioch",
+      "Don Masson",
+      "Kenny Dalglish"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1978 World Cup",
+      "Don Masson",
+      "penalty"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Peru player scored twice to beat Scotland at the 1978 World Cup?",
+    "options": [
+      "César Cueto",
+      "Juan Carlos Oblitas",
+      "Teófilo Cubillas",
+      "Héctor Chumpitaz"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1978 World Cup",
+      "Teófilo Cubillas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "heartbreak",
+    "difficulty": 5,
+    "question": "Who scored Iran's equaliser against Scotland at the 1978 World Cup?",
+    "options": [
+      "Hassan Rowshan",
+      "Ali Parvin",
+      "Andranik Eskandarian",
+      "Iraj Danaeifard"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Iran",
+      "Iraj Danaeifard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Dutch striker scored three minutes after Archie Gemmill's famous goal in 1978?",
+    "options": [
+      "Rob Rensenbrink",
+      "Johan Neeskens",
+      "Ruud Krol",
+      "Johnny Rep"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1978 World Cup",
+      "Johnny Rep"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "By how many clear goals did Scotland need to beat the Netherlands at the 1978 World Cup to go through?",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1978 World Cup",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "What was Ally MacLeod's last match as Scotland manager?",
+    "options": [
+      "A 3–2 win over the Netherlands",
+      "A 2–0 defeat by Wales",
+      "A 3–2 defeat by Austria",
+      "A 1–1 draw with Iran"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally MacLeod",
+      "Austria"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "In which year was Jock Stein appointed Scotland manager?",
+    "options": [
+      "1982",
+      "1974",
+      "1972",
+      "1978"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jock Stein",
+      "1978"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which Scotland player scored against Brazil at the 1982 World Cup with a shot Jimmy Hill called a \"toe poke\"?",
+    "options": [
+      "Steve Archibald",
+      "John Robertson",
+      "David Narey",
+      "Joe Jordan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1982 World Cup",
+      "David Narey",
+      "toe poke",
+      "Jimmy Hill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "A mix-up between Willie Miller and which defender let in a goal against the Soviet Union in 1982?",
+    "options": [
+      "Allan Evans",
+      "Alan Hansen",
+      "Danny McGrain",
+      "Frank Gray"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1982 World Cup",
+      "Alan Hansen",
+      "Willie Miller"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Alex Ferguson managed Scotland at the 1986 World Cup while also managing which club?",
+    "options": [
+      "Aberdeen",
+      "East Stirlingshire",
+      "St Mirren",
+      "Manchester United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex Ferguson",
+      "Aberdeen",
+      "1986 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "SFA chief Ernie Walker described which 1986 World Cup opponents as \"animals\"?",
+    "options": [
+      "Argentina",
+      "Uruguay",
+      "West Germany",
+      "Denmark"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1986 World Cup",
+      "Uruguay",
+      "Ernie Walker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland lost to Denmark and which other team at the 1986 World Cup?",
+    "options": [
+      "Argentina",
+      "Mexico",
+      "Uruguay",
+      "West Germany"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "1986 World Cup",
+      "West Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored twice when Scotland beat France 2–0 in heavy rain at Hampden in 1990 World Cup qualifying?",
+    "options": [
+      "Gordon Durie",
+      "Mo Johnston",
+      "Murdo MacLeod",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1990 World Cup qualifying",
+      "Mo Johnston",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which goalkeeper's error let Norway equalise at Hampden in Scotland's last 1990 World Cup qualifier?",
+    "options": [
+      "Andy Goram",
+      "Jim Leighton",
+      "Bryan Gunn",
+      "Alan Rough"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jim Leighton",
+      "Norway",
+      "1990 World Cup qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Before the 1990 World Cup, Scotland beat which holders 1–0 in a friendly?",
+    "options": [
+      "Argentina",
+      "Italy",
+      "Brazil",
+      "West Germany"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Argentina",
+      "friendly",
+      "1990"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Who scored Scotland's winner against Argentina in their 1990 friendly?",
+    "options": [
+      "Ally McCoist",
+      "Murdo MacLeod",
+      "Stewart McKimmie",
+      "Mo Johnston"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Argentina",
+      "Stewart McKimmie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who scored Scotland's goals against Sweden at the 1990 World Cup?",
+    "options": [
+      "Gordon Durie and Paul McStay",
+      "Stuart McCall and Mo Johnston",
+      "Stuart McCall and Robert Fleck",
+      "Ally McCoist and Mo Johnston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1990 World Cup",
+      "Sweden",
+      "Stuart McCall",
+      "Mo Johnston"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which Brazil striker scored late to beat Scotland at the 1990 World Cup?",
+    "options": [
+      "Bebeto",
+      "Careca",
+      "Romário",
+      "Müller"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1990 World Cup",
+      "Brazil",
+      "Careca"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "By what score did Scotland beat the CIS at Euro 92?",
+    "options": [
+      "3–0",
+      "1–0",
+      "4–0",
+      "2–1"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 92",
+      "CIS"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "By what score did Portugal beat Scotland in Lisbon in April 1993?",
+    "options": [
+      "4–1",
+      "6–0",
+      "5–0",
+      "3–0"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Portugal 1993",
+      "Lisbon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Scotland striker broke his leg in the 5–0 defeat by Portugal in 1993?",
+    "options": [
+      "Gordon Durie",
+      "Eoin Jess",
+      "Ally McCoist",
+      "Kevin Gallacher"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally McCoist",
+      "Portugal 1993",
+      "broken leg"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "After the 5–0 defeat by Portugal in 1993, who said \"a team died out there\"?",
+    "options": [
+      "Craig Brown",
+      "Richard Gough",
+      "Andy Roxburgh",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Roxburgh",
+      "Portugal 1993"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which Scotland captain was sent off for deliberate handball in Switzerland in 1992?",
+    "options": [
+      "Dave McPherson",
+      "Richard Gough",
+      "Paul McStay",
+      "Gary McAllister"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Richard Gough",
+      "Switzerland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "During Hampden's rebuild, at which ground did Scotland draw 0–0 with Italy and Portugal in 1992?",
+    "options": [
+      "Celtic Park",
+      "Pittodrie",
+      "Tynecastle",
+      "Ibrox"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ibrox",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Andy Roxburgh's last match in charge was a 1–1 draw with Switzerland at which ground?",
+    "options": [
+      "Pittodrie",
+      "Celtic Park",
+      "Rugby Park",
+      "Ibrox"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Roxburgh",
+      "Pittodrie",
+      "Switzerland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Scotland missing the 1994 World Cup meant they missed the finals for the first time since when?",
+    "options": [
+      "1970",
+      "1958",
+      "1966",
+      "1962"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1994 World Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Craig Brown's first match in charge was a 3–1 defeat by Italy at which stadium?",
+    "options": [
+      "Stadio Olimpico",
+      "San Siro",
+      "Stadio delle Alpi",
+      "Stadio San Paolo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Craig Brown",
+      "Italy",
+      "Stadio Olimpico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Ally McCoist's goal against which team in 1995 came in his first Scotland game since breaking his leg?",
+    "options": [
+      "Greece",
+      "Finland",
+      "San Marino",
+      "Russia"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ally McCoist",
+      "Greece",
+      "Euro 96 qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "At which ground did Scotland play the Netherlands and Switzerland at Euro 96?",
+    "options": [
+      "Old Trafford",
+      "Villa Park",
+      "Wembley",
+      "Elland Road"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 96",
+      "Villa Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which England goalkeeper saved Gary McAllister's penalty at Euro 96?",
+    "options": [
+      "Tim Flowers",
+      "Ian Walker",
+      "Nigel Martyn",
+      "David Seaman"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 96",
+      "David Seaman",
+      "Gary McAllister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who headed England's first goal against Scotland at Euro 96?",
+    "options": [
+      "Gary Neville",
+      "Tony Adams",
+      "Teddy Sheringham",
+      "Alan Shearer"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 96",
+      "Alan Shearer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Whose late goal for the Netherlands knocked Scotland out of Euro 96 on goals scored?",
+    "options": [
+      "Jordi Cruyff",
+      "Patrick Kluivert",
+      "Clarence Seedorf",
+      "Dennis Bergkamp"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Euro 96",
+      "Patrick Kluivert"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "In 1996 Scotland kicked off a World Cup qualifier against nobody when which team failed to turn up?",
+    "options": [
+      "Estonia",
+      "Belarus",
+      "Latvia",
+      "San Marino"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Estonia",
+      "Tallinn",
+      "game that never was"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "What did the Tartan Army sing when Estonia failed to turn up in Tallinn in 1996?",
+    "options": [
+      "Easy, easy",
+      "There's only one team in Tallinn",
+      "Where's your team gone?",
+      "We'll take the points"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Estonia",
+      "Tallinn",
+      "Tartan Army"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Which Scotland player kicked off the \"game that never was\" in Tallinn in 1996?",
+    "options": [
+      "Colin Hendry",
+      "Gary McAllister",
+      "John Collins",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Estonia",
+      "John Collins",
+      "Tallinn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Why was the kick-off of Estonia v Scotland in Tallinn moved forward in 1996?",
+    "options": [
+      "A clash with a concert",
+      "Snow",
+      "Poor floodlights",
+      "A waterlogged pitch"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Estonia",
+      "Tallinn",
+      "floodlights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Where was the abandoned Estonia v Scotland match eventually replayed?",
+    "options": [
+      "Tallinn",
+      "Luxembourg",
+      "Malta",
+      "Monaco"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Estonia",
+      "Monaco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Scotland sealed qualification for the 1998 World Cup by beating which team 2–0?",
+    "options": [
+      "Sweden",
+      "Austria",
+      "Latvia",
+      "Estonia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "1998 World Cup",
+      "Latvia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Who scored Brazil's early goal against Scotland at the 1998 World Cup?",
+    "options": [
+      "César Sampaio",
+      "Rivaldo",
+      "Ronaldo",
+      "Bebeto"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "1998 World Cup",
+      "César Sampaio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Who scored Scotland's goal in the 1–1 draw with Norway at the 1998 World Cup?",
+    "options": [
+      "Darren Jackson",
+      "Craig Burley",
+      "Kevin Gallacher",
+      "John Collins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "1998 World Cup",
+      "Norway",
+      "Craig Burley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which substitute scored two late goals as Scotland beat Estonia 3–2 at Tynecastle in 1998?",
+    "options": [
+      "Neil McCann",
+      "Scott Booth",
+      "Billy Dodds",
+      "Eoin Jess"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Billy Dodds",
+      "Estonia",
+      "Tynecastle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Scotland captain retired from internationals after being booed at Celtic Park in 1999?",
+    "options": [
+      "John Collins",
+      "Paul Lambert",
+      "Gary McAllister",
+      "Colin Hendry"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gary McAllister",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored both England goals at Hampden in the first leg of the Euro 2000 play-off?",
+    "options": [
+      "Paul Scholes",
+      "Teddy Sheringham",
+      "Michael Owen",
+      "Alan Shearer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Euro 2000",
+      "Paul Scholes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Paul Lambert, Billy Dodds and Tom Boyd all retired from Scotland duty after a 2–0 defeat in which city?",
+    "options": [
+      "Seville",
+      "Riga",
+      "Zagreb",
+      "Brussels"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Brussels",
+      "Belgium",
+      "2001"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "By what score did France beat Scotland in Berti Vogts's first match in charge?",
+    "options": [
+      "3–0",
+      "4–1",
+      "5–0",
+      "2–0"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Berti Vogts",
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which team went 2–0 up against Scotland in 2002, both goals from a schoolteacher?",
+    "options": [
+      "Iceland",
+      "Faroe Islands",
+      "Lithuania",
+      "Estonia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Faroe Islands",
+      "Berti Vogts",
+      "schoolteacher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "What was the name of the Faroese schoolteacher who scored twice against Scotland in 2002?",
+    "options": [
+      "Jens Martin Knudsen",
+      "Todi Jónsson",
+      "John Petersen",
+      "Rógvi Jacobsen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Faroe Islands",
+      "John Petersen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which defender retired from Scotland duty after Berti Vogts criticised him following the Faroes draw?",
+    "options": [
+      "Colin Hendry",
+      "Christian Dailly",
+      "Steven Pressley",
+      "David Weir"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "David Weir",
+      "Faroe Islands",
+      "Berti Vogts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Whose deflected goal gave Scotland a 1–0 win over the Netherlands at Hampden in 2003?",
+    "options": [
+      "Darren Fletcher",
+      "Kenny Miller",
+      "Paul Dickov",
+      "James McFadden"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James McFadden",
+      "Netherlands",
+      "Euro 2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which Dutch striker scored a hat-trick against Scotland in the 6–0 Euro 2004 play-off?",
+    "options": [
+      "Patrick Kluivert",
+      "Roy Makaay",
+      "Ruud van Nistelrooy",
+      "Pierre van Hooijdonk"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ruud van Nistelrooy",
+      "Euro 2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Who scored Scotland's winner against Lithuania in 2003 to reach the Euro 2004 play-offs?",
+    "options": [
+      "Darren Fletcher",
+      "Paul Dickov",
+      "Neil McCann",
+      "James McFadden"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Darren Fletcher",
+      "Lithuania"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "By what score did Wales beat Scotland in a friendly at the Millennium Stadium in 2004?",
+    "options": [
+      "4–0",
+      "5–2",
+      "2–0",
+      "3–1"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wales",
+      "Millennium Stadium",
+      "Berti Vogts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Why was Scotland's friendly against Spain in 2004 abandoned at 1–1?",
+    "options": [
+      "The floodlights failed",
+      "Fog",
+      "A pitch invasion",
+      "A waterlogged pitch"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Spain",
+      "floodlights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "How many debutants did Berti Vogts hand out as Scotland manager?",
+    "options": [
+      "55",
+      "12",
+      "25",
+      "40"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Berti Vogts",
+      "debutants"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who was Berti Vogts's assistant, taking charge of one friendly after he left?",
+    "options": [
+      "Tommy Craig",
+      "Tommy Burns",
+      "Ally McCoist",
+      "Andy Watson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tommy Burns",
+      "Berti Vogts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Walter Smith's assistant when he became Scotland manager in 2004?",
+    "options": [
+      "Tommy Burns",
+      "Ally McCoist",
+      "Archie Knox",
+      "Kenny McDowall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Walter Smith",
+      "Ally McCoist"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Walter Smith's first game as Scotland manager was against Italy at which ground?",
+    "options": [
+      "Stadio Artemio Franchi",
+      "San Siro",
+      "Stadio Olimpico",
+      "Stadio San Nicola"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Walter Smith",
+      "San Siro",
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which Italian scored two free kicks to beat Scotland in Walter Smith's first game in 2005?",
+    "options": [
+      "Andrea Pirlo",
+      "Francesco Totti",
+      "Alessandro Del Piero",
+      "Christian Vieri"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andrea Pirlo",
+      "Walter Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which two debutants scored twice each as Scotland beat Bulgaria 5–1 at the 2006 Kirin Cup?",
+    "options": [
+      "Chris Burke and Kris Boyd",
+      "Chris Burke and Shaun Maloney",
+      "Kenny Miller and Kris Boyd",
+      "Kris Boyd and Garry O'Connor"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kirin Cup",
+      "Chris Burke",
+      "Kris Boyd"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored the only goal when Scotland beat France at Hampden in October 2006?",
+    "options": [
+      "James McFadden",
+      "Kenny Miller",
+      "Darren Fletcher",
+      "Gary Caldwell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gary Caldwell",
+      "France",
+      "Euro 2008 qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "national-team",
+    "difficulty": 2,
+    "question": "Whose long-range strike beat France in Paris in 2007?",
+    "options": [
+      "Darren Fletcher",
+      "Gary Caldwell",
+      "Barry Ferguson",
+      "James McFadden"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James McFadden",
+      "France",
+      "Paris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "By what score did Scotland beat the Faroe Islands at Celtic Park in 2006?",
+    "options": [
+      "4–0",
+      "3–0",
+      "5–1",
+      "6–0"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Faroe Islands",
+      "Celtic Park",
+      "Euro 2008 qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Walter Smith left the Scotland job in 2007 to return to which club?",
+    "options": [
+      "Everton",
+      "Celtic",
+      "Rangers",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Walter Smith",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who resigned as Scotland assistant manager after not being interviewed for the job in 2007?",
+    "options": [
+      "Tommy Burns",
+      "Ally McCoist",
+      "Roy Aitken",
+      "Andy Watson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Burns",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "On what date was Alex McLeish appointed Scotland manager?",
+    "options": [
+      "1 May 2007",
+      "12 December 2006",
+      "29 January 2007",
+      "16 February 2007"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alex McLeish",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Who scored a late winner for Scotland against Georgia in McLeish's first game in 2007?",
+    "options": [
+      "Garry O'Connor",
+      "Kris Boyd",
+      "Kenny Miller",
+      "Craig Beattie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Craig Beattie",
+      "Georgia",
+      "Alex McLeish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which former Rangers striker scored for Georgia against Scotland in March 2007?",
+    "options": [
+      "Kakha Kaladze",
+      "Shota Arveladze",
+      "Temur Ketsbaia",
+      "Georgi Kinkladze"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Shota Arveladze",
+      "Georgia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who scored Scotland's equaliser against Italy at Hampden in November 2007?",
+    "options": [
+      "James McFadden",
+      "Lee McCulloch",
+      "Barry Ferguson",
+      "Kenny Miller"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Barry Ferguson",
+      "Italy",
+      "Euro 2008 qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Scotland's Euro 2008 hopes ended with a late Italy winner from what?",
+    "options": [
+      "A controversial free kick",
+      "A corner",
+      "A penalty",
+      "An own goal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Italy",
+      "Euro 2008 qualifying",
+      "free kick"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Which Scotland debutant missed an open goal from three yards against Norway in 2008?",
+    "options": [
+      "Kris Boyd",
+      "Ross McCormack",
+      "Steven Fletcher",
+      "Chris Iwelumo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chris Iwelumo",
+      "Norway",
+      "open goal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "By what score did Norway beat Scotland in 2010 World Cup qualifying?",
+    "options": [
+      "3–0",
+      "4–0",
+      "5–1",
+      "2–1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Norway",
+      "George Burley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Scotland's 3–0 friendly defeat by which country led to George Burley's sacking?",
+    "options": [
+      "Norway",
+      "Northern Ireland",
+      "Japan",
+      "Wales"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "George Burley",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "On what date did the SFA sack George Burley?",
+    "options": [
+      "1 January 2010",
+      "16 November 2009",
+      "30 November 2009",
+      "9 September 2009"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "George Burley",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which Scotland striker called the fixture list for the 2010 qualifiers a \"shambles\"?",
+    "options": [
+      "Kris Boyd",
+      "Steven Fletcher",
+      "Kenny Miller",
+      "James McFadden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kenny Miller",
+      "2010 qualifiers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Scotland beat which team home and away in 2014 World Cup qualifying, despite being eliminated?",
+    "options": [
+      "Belgium",
+      "Serbia",
+      "Macedonia",
+      "Croatia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Croatia",
+      "Gordon Strachan",
+      "2014 World Cup qualifying"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Whose late scrambled goal for Poland effectively ended Scotland's Euro 2016 hopes?",
+    "options": [
+      "Robert Lewandowski",
+      "Kamil Grosicki",
+      "Arkadiusz Milik",
+      "Jakub Błaszczykowski"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Robert Lewandowski",
+      "Poland",
+      "Euro 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "By what score did England beat Scotland at Wembley in November 2016?",
+    "options": [
+      "3–0",
+      "2–0",
+      "4–1",
+      "2–1"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "England",
+      "Wembley",
+      "2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "tournaments",
+    "difficulty": 4,
+    "question": "Which two teams finished above Scotland in their Euro 2020 qualifying group?",
+    "options": [
+      "Netherlands and Russia",
+      "Belgium and Cyprus",
+      "Russia and Kazakhstan",
+      "Belgium and Russia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2020 qualifying",
+      "Belgium",
+      "Russia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Which two teams beat Scotland at Euro 2020?",
+    "options": [
+      "England and Croatia",
+      "Croatia and Spain",
+      "Czech Republic and Croatia",
+      "Czech Republic and England"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Euro 2020",
+      "Czech Republic",
+      "Croatia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "How many consecutive wins did Scotland record at the start of Euro 2024 qualifying, a record run?",
+    "options": [
+      "Seven",
+      "Four",
+      "Six",
+      "Five"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024 qualifying",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "tournaments",
+    "difficulty": 3,
+    "question": "Scotland's only point at Euro 2024 came from a draw with which team?",
+    "options": [
+      "Hungary",
+      "Spain",
+      "Germany",
+      "Switzerland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Euro 2024",
+      "Switzerland"
+    ],
+    "source": "manual"
+  }
+]

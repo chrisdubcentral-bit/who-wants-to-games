@@ -1,0 +1,1961 @@
+{
+  "schemaVersion": 1,
+  "collection": "approved",
+  "updatedAt": "2026-11-29T23:59:49.642Z",
+  "questions": [
+    {
+      "id": "q_000067",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "before-after",
+      "difficulty": 3,
+      "question": "Whose 1991 song \"Sit Down\" reached number two and saw festival crowds sit down in the chorus?",
+      "options": [
+        "The Charlatans",
+        "James",
+        "Inspiral Carpets",
+        "The Farm"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "James",
+        "Sit Down",
+        "1991"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000066",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "before-after",
+      "difficulty": 3,
+      "question": "Noel Gallagher once worked as a roadie for which Madchester band?",
+      "options": [
+        "Happy Mondays",
+        "Inspiral Carpets",
+        "James",
+        "The Stone Roses"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Noel Gallagher",
+        "Inspiral Carpets",
+        "roadie"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000065",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "britpop-scene",
+      "difficulty": 3,
+      "question": "On which London street was the weekly club Syndrome, hub of \"The Scene That Celebrates Itself\"?",
+      "options": [
+        "Camden High Street",
+        "Wardour Street",
+        "Oxford Street",
+        "Carnaby Street"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Syndrome",
+        "Oxford Street"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000064",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "Which paper dubbed London's early-1990s indie social scene \"The Scene That Celebrates Itself\"?",
+      "options": [
+        "Melody Maker",
+        "NME",
+        "Select",
+        "Sounds"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "The Scene That Celebrates Itself",
+        "Melody Maker"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000063",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "Which paper said \"Camden is to 1995 what Seattle was to 1992\"?",
+      "options": [
+        "NME",
+        "The Face",
+        "Select",
+        "Melody Maker"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Melody Maker",
+        "Camden",
+        "Seattle"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000062",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "class-of-95",
+      "difficulty": 3,
+      "question": "Which three bands does the Britpop article say scored pop hits at the start of 1995?",
+      "options": [
+        "Shed Seven, Space and Kula Shaker",
+        "Sleeper, Supergrass and Menswear",
+        "Echobelly, Dodgy and Mansun",
+        "Ash, Cast and Gene"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "1995",
+        "Sleeper",
+        "Supergrass",
+        "Menswear"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000061",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "women-of-britpop",
+      "difficulty": 3,
+      "question": "Elastica's debut album beat the first-week sales record of which earlier debut?",
+      "options": [
+        "Pablo Honey",
+        "Definitely Maybe",
+        "Suede",
+        "Parklife"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Elastica",
+        "Definitely Maybe",
+        "record"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.743Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000060",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "suede",
+      "difficulty": 3,
+      "question": "Which album was the fastest-selling debut album in UK history before Definitely Maybe?",
+      "options": [
+        "Elastica",
+        "Suede",
+        "His 'n' Hers",
+        "Leisure"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Suede",
+        "fastest-selling debut"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.743Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000059",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "britpop-scene",
+      "difficulty": 3,
+      "question": "According to John Harris, which two 1992 singles marked the start of Britpop?",
+      "options": [
+        "Babies and Connection",
+        "Popscene and The Drowners",
+        "Girls & Boys and Metal Mickey",
+        "Supersonic and Animal Nitrate"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "John Harris",
+        "Popscene",
+        "The Drowners"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000058",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "britpop-scene",
+      "difficulty": 3,
+      "question": "Which journalist said he had used the term \"Britpop\" in Sounds magazine in the late 1980s?",
+      "options": [
+        "Paul Morley",
+        "John Robb",
+        "John Harris",
+        "Stuart Maconie"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "John Robb",
+        "Sounds",
+        "Britpop term"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000057",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "britpop-scene",
+      "difficulty": 3,
+      "question": "Which journalist is credited with using the term \"Britpop\" in 1993?",
+      "options": [
+        "Steve Lamacq",
+        "John Harris",
+        "Stuart Maconie",
+        "Simon Reynolds"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Stuart Maconie",
+        "Britpop term"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000056",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "Which two songs did Noel Gallagher later say would have made a better chart battle?",
+      "options": [
+        "Cigarettes & Alcohol and Girls & Boys",
+        "Supersonic and Popscene",
+        "Wonderwall and The Universal",
+        "Live Forever and Parklife"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Noel Gallagher",
+        "Cigarettes & Alcohol",
+        "Girls & Boys"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000055",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "Which video won Oasis Best Video at the 1996 Brit Awards?",
+      "options": [
+        "Roll with It",
+        "Don't Look Back in Anger",
+        "Some Might Say",
+        "Wonderwall"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "1996 Brit Awards",
+        "Wonderwall"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000054",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "At the 1996 Brits, Oasis changed the words of which Blur song to mock them?",
+      "options": [
+        "The Universal",
+        "Parklife",
+        "Girls & Boys",
+        "Country House"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "1996 Brit Awards",
+        "Parklife"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000053",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "During the Battle of Britpop, what mocking name did Blur give Oasis?",
+      "options": [
+        "Oasis Quo",
+        "Oasis Beatles",
+        "Status Oasis",
+        "The Mancunian Monkees"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Battle of Britpop",
+        "Oasis Quo",
+        "Status Quo"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000052",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "During the Battle of Britpop, what did Oasis dismiss Blur's music as?",
+      "options": [
+        "Music hall nonsense",
+        "Art school pop",
+        "Chas & Dave chimney sweep music",
+        "Cockney karaoke"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Battle of Britpop",
+        "Chas & Dave"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000051",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "How many copies did Oasis's \"Roll with It\" sell in its Battle of Britpop week?",
+      "options": [
+        "310,000",
+        "216,000",
+        "150,000",
+        "274,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Roll with It",
+        "Battle of Britpop",
+        "sales"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000050",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "How many copies did Blur's \"Country House\" sell in its chart week in August 1995?",
+      "options": [
+        "180,000",
+        "350,000",
+        "274,000",
+        "216,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Country House",
+        "Battle of Britpop",
+        "sales"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000049",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "What did the NME call the Blur v Oasis chart battle on its 12 August 1995 cover?",
+      "options": [
+        "The Big Showdown",
+        "The Battle of the Bands",
+        "The British Heavyweight Championship",
+        "The Title Fight"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "NME",
+        "British Heavyweight Championship"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000048",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "On the cover of which magazine's 12 August 1995 issue was the \"British Heavyweight Championship\" billed?",
+      "options": [
+        "Smash Hits",
+        "NME",
+        "Select",
+        "Melody Maker"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "NME",
+        "Battle of Britpop",
+        "British Heavyweight Championship"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000047",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "What headline ran beside Brett Anderson and a Union Flag on Select's April 1993 cover?",
+      "options": [
+        "Britain Rules!",
+        "Brit Is Back!",
+        "Rule Britannia!",
+        "Yanks go home!"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Select",
+        "Yanks go home",
+        "1993"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000046",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "magazines-media",
+      "difficulty": 3,
+      "question": "Which magazine put Brett Anderson on its April 1993 cover with the headline \"Yanks go home!\"?",
+      "options": [
+        "Select",
+        "NME",
+        "Q",
+        "Melody Maker"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Select",
+        "Brett Anderson",
+        "Yanks go home"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000045",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "oasis",
+      "difficulty": 2,
+      "question": "In what year did Oasis announce they would reunite for a world tour?",
+      "options": [
+        "2024",
+        "2021",
+        "2025",
+        "2019"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Oasis",
+        "reunion",
+        "2024"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000044",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "magazines-media",
+      "difficulty": 2,
+      "question": "Which magazine is named as the example of the \"unabashed maleness\" of lad culture in the Britpop era?",
+      "options": [
+        "The Face",
+        "Q",
+        "Loaded",
+        "Mojo"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Loaded",
+        "lad culture"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000043",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "hits",
+      "difficulty": 2,
+      "question": "Which Manic Street Preachers single reached number two in 1996?",
+      "options": [
+        "Australia",
+        "If You Tolerate This Your Children Will Be Next",
+        "A Design for Life",
+        "Motorcycle Emptiness"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Manic Street Preachers",
+        "A Design for Life",
+        "1996"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000042",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "class-of-95",
+      "difficulty": 2,
+      "question": "Which Welsh band was the first major Britpop-era act to break through from the \"Cool Cymru\" scene?",
+      "options": [
+        "Catatonia",
+        "Stereophonics",
+        "Super Furry Animals",
+        "Manic Street Preachers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Manic Street Preachers",
+        "Cool Cymru"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000041",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which girl group's sudden popularity was seen as snatching the spirit of the age from Britpop?",
+      "options": [
+        "Eternal",
+        "The Spice Girls",
+        "Bananarama",
+        "All Saints"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Spice Girls",
+        "decline"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000040",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "hits",
+      "difficulty": 2,
+      "question": "Which Cornershop single, remixed by Fatboy Slim, reached number one in the UK?",
+      "options": [
+        "Lessons Learned from Rocky I to Rocky III",
+        "Good Shit",
+        "Sleep on the Left Side",
+        "Brimful of Asha"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Cornershop",
+        "Brimful of Asha",
+        "Fatboy Slim"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000039",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which album by the Verve, released in 1997, was widely acclaimed?",
+      "options": [
+        "Forth",
+        "A Northern Soul",
+        "Urban Hymns",
+        "A Storm in Heaven"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Verve",
+        "Urban Hymns",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000038",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which Radiohead album, released in 1997, was widely acclaimed as Britpop faded?",
+      "options": [
+        "OK Computer",
+        "Kid A",
+        "The Bends",
+        "Pablo Honey"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Radiohead",
+        "OK Computer",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000037",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which two post-Britpop bands does the Britpop article name as leading the late-1990s indie movement?",
+      "options": [
+        "The Strokes and The Libertines",
+        "Arctic Monkeys and Kaiser Chiefs",
+        "Travis and Coldplay",
+        "Keane and Snow Patrol"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "post-Britpop",
+        "Travis",
+        "Coldplay"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000036",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "cool-britannia",
+      "difficulty": 2,
+      "question": "Which wider cultural phenomenon was Britpop a key part of?",
+      "options": [
+        "Cool Britannia",
+        "New Romanticism",
+        "The Summer of Love",
+        "Swinging London"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Cool Britannia"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000035",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which 1980s Manchester band's influence is common to the majority of Britpop artists?",
+      "options": [
+        "New Order",
+        "Joy Division",
+        "The Fall",
+        "The Smiths"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Smiths",
+        "influences"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000034",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which Liverpool band's single \"There She Goes\" was called a founding piece of Britpop?",
+      "options": [
+        "The Farm",
+        "Cast",
+        "The La's",
+        "The Lightning Seeds"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The La's",
+        "There She Goes"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000033",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "before-after",
+      "difficulty": 2,
+      "question": "Which Manchester scene, fronted by the Stone Roses and Happy Mondays, was an immediate root of Britpop?",
+      "options": [
+        "Baggy Bristol",
+        "Shoegaze",
+        "Madchester",
+        "C86"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Madchester",
+        "Stone Roses",
+        "Happy Mondays"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000032",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "women-of-britpop",
+      "difficulty": 2,
+      "question": "Which band did Justine Frischmann lead after leaving Suede?",
+      "options": [
+        "Sleeper",
+        "Lush",
+        "Elastica",
+        "Echobelly"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Justine Frischmann",
+        "Elastica"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000031",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which album was the third in Blur's \"Life\" trilogy?",
+      "options": [
+        "Parklife",
+        "Modern Life Is Rubbish",
+        "13",
+        "The Great Escape"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Blur",
+        "Life trilogy",
+        "The Great Escape"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000030",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "blur",
+      "difficulty": 2,
+      "question": "Which Blur album, released in 1993, took on an Anglocentric look at British life?",
+      "options": [
+        "The Great Escape",
+        "Leisure",
+        "Modern Life Is Rubbish",
+        "Parklife"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Blur",
+        "Modern Life Is Rubbish",
+        "1993"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000029",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which 1994 Blur album made them arguably the most popular band in the UK?",
+      "options": [
+        "Leisure",
+        "Parklife",
+        "Think Tank",
+        "13"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Blur",
+        "Parklife",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000028",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Pulp album, released in 1995, reached number one?",
+      "options": [
+        "His 'n' Hers",
+        "This Is Hardcore",
+        "Different Class",
+        "Separations"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Pulp",
+        "Different Class"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000027",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "What was the title of Oasis's third album, released in 1997?",
+      "options": [
+        "Be Here Now",
+        "Heathen Chemistry",
+        "Standing on the Shoulder of Giants",
+        "Definitely Maybe"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Oasis",
+        "Be Here Now",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000026",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "What was the title of Oasis's debut album, released in 1994?",
+      "options": [
+        "Be Here Now",
+        "Morning Glory",
+        "Supersonic",
+        "Definitely Maybe"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Oasis",
+        "Definitely Maybe",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000025",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "blur",
+      "difficulty": 2,
+      "question": "How many awards did Blur win at the 1995 Brit Awards?",
+      "options": [
+        "Six",
+        "Four",
+        "Two",
+        "Three"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Blur",
+        "1995 Brit Awards"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000024",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Oasis album won Best British Album at the 1996 Brit Awards?",
+      "options": [
+        "Be Here Now",
+        "(What's the Story) Morning Glory?",
+        "Definitely Maybe",
+        "The Masterplan"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Morning Glory",
+        "1996 Brit Awards"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000023",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Blur album won Best British Album at the 1995 Brit Awards?",
+      "options": [
+        "Leisure",
+        "Parklife",
+        "The Great Escape",
+        "Modern Life Is Rubbish"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Parklife",
+        "1995 Brit Awards"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000022",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "albums",
+      "difficulty": 2,
+      "question": "Which Oasis album is among the UK's all-time best-selling albums?",
+      "options": [
+        "Be Here Now",
+        "Heathen Chemistry",
+        "(What's the Story) Morning Glory?",
+        "Standing on the Shoulder of Giants"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Morning Glory",
+        "best-selling"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000021",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "myths-stories",
+      "difficulty": 2,
+      "question": "Which Blur member wore an Oasis T-shirt when Blur played \"Country House\" on Top of the Pops?",
+      "options": [
+        "Alex James",
+        "Damon Albarn",
+        "Graham Coxon",
+        "Dave Rowntree"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Alex James",
+        "Top of the Pops",
+        "Country House"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000020",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "myths-stories",
+      "difficulty": 2,
+      "question": "In the Battle of Britpop, which part of England were Oasis taken to represent?",
+      "options": [
+        "The Midlands",
+        "The South",
+        "The North",
+        "The West Country"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Battle of Britpop",
+        "Oasis",
+        "North"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000019",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "myths-stories",
+      "difficulty": 2,
+      "question": "In which month of 1995 did \"Country House\" and \"Roll with It\" go head to head?",
+      "options": [
+        "October",
+        "August",
+        "March",
+        "June"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Battle of Britpop",
+        "August 1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000018",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "press-cover",
+      "category": "britpop-scene",
+      "difficulty": 2,
+      "question": "Which two years are considered the peak of Britpop?",
+      "options": [
+        "1993 and 1994",
+        "1995 and 1996",
+        "1997 and 1998",
+        "1991 and 1992"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Britpop",
+        "peak"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:59:40.742Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:59:40.742Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000017",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "radio-session",
+      "category": "britpop-scene",
+      "difficulty": 2,
+      "question": "Over which years is Britpop's period of popularity generally considered to have lasted?",
+      "options": [
+        "1989 to 1993",
+        "1993 to 1997",
+        "1991 to 1994",
+        "1996 to 2000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Britpop",
+        "timeline"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000016",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "britpop-scene",
+      "difficulty": 1,
+      "question": "Which London district did the music press treat as Britpop's musical centre?",
+      "options": [
+        "Camden Town",
+        "Shoreditch",
+        "Soho",
+        "Brixton"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Camden Town",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000015",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "hits",
+      "difficulty": 1,
+      "question": "Which Lightning Seeds single, written for Euro 96, has the refrain \"It's coming home\"?",
+      "options": [
+        "Pure",
+        "Three Lions",
+        "Lucky You",
+        "The Life of Riley"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Three Lions",
+        "Lightning Seeds",
+        "Euro 96"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000014",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "pulp",
+      "difficulty": 1,
+      "question": "Which 1995 Pulp single appeared on the album Different Class?",
+      "options": [
+        "Girls & Boys",
+        "Alright",
+        "Common People",
+        "Wonderwall"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Pulp",
+        "Different Class",
+        "Common People"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000013",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "suede",
+      "difficulty": 1,
+      "question": "Who was the lead singer of Suede?",
+      "options": [
+        "Brett Anderson",
+        "Bernard Butler",
+        "Jarvis Cocker",
+        "Richard Ashcroft"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Brett Anderson",
+        "Suede"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000012",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "pulp",
+      "difficulty": 1,
+      "question": "Who was the frontman of Pulp?",
+      "options": [
+        "Brett Anderson",
+        "Damon Albarn",
+        "Liam Gallagher",
+        "Jarvis Cocker"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Jarvis Cocker",
+        "Pulp"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000011",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "blur",
+      "difficulty": 1,
+      "question": "Who was the frontman of Blur?",
+      "options": [
+        "Graham Coxon",
+        "Alex James",
+        "Dave Rowntree",
+        "Damon Albarn"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Damon Albarn",
+        "Blur"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000010",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "before-after",
+      "difficulty": 1,
+      "question": "Which 1960s band did Oasis take inspiration from, according to the Britpop article?",
+      "options": [
+        "The Kinks",
+        "The Rolling Stones",
+        "The Who",
+        "The Beatles"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Oasis",
+        "The Beatles",
+        "influences"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000009",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "cool-britannia",
+      "difficulty": 1,
+      "question": "Which Prime Minister and his New Labour party aligned themselves with Britpop?",
+      "options": [
+        "John Major",
+        "Tony Blair",
+        "Gordon Brown",
+        "Margaret Thatcher"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Tony Blair",
+        "New Labour",
+        "Cool Britannia"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000005",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "myths-stories",
+      "difficulty": 1,
+      "question": "Which Oasis single lost the Battle of Britpop to Blur's \"Country House\"?",
+      "options": [
+        "Some Might Say",
+        "Roll with It",
+        "Supersonic",
+        "Wonderwall"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Battle of Britpop",
+        "Roll with It",
+        "Country House"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:56:09.830Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:56:09.830Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000008",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "britpop-scene",
+      "difficulty": 1,
+      "question": "Which American-led genre was Britpop seen as a reaction against?",
+      "options": [
+        "Grunge",
+        "Hip hop",
+        "Disco",
+        "Heavy metal"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "grunge",
+        "Britpop roots"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:55:36.550Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:55:36.550Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000006",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "myths-stories",
+      "difficulty": 1,
+      "question": "Which band won the Battle of Britpop by reaching number one?",
+      "options": [
+        "Suede",
+        "Blur",
+        "Oasis",
+        "Pulp"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Battle of Britpop",
+        "Blur",
+        "Country House"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:55:03.619Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:55:03.619Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000004",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "myths-stories",
+      "difficulty": 1,
+      "question": "Which Blur single went head to head with Oasis's \"Roll with It\" in August 1995?",
+      "options": [
+        "Charmless Man",
+        "Country House",
+        "Girls & Boys",
+        "Parklife"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Battle of Britpop",
+        "Country House",
+        "Roll with It"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:48:07.247Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:48:07.247Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000003",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "britpop-scene",
+      "difficulty": 1,
+      "question": "What was the 1995 chart rivalry between Blur and Oasis dubbed?",
+      "options": [
+        "The Battle of Britpop",
+        "The Clash of the Titans",
+        "The War of the Roses",
+        "The Cola Wars"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Battle of Britpop",
+        "Blur",
+        "Oasis",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T23:46:33.912Z",
+      "review": {
+        "reviewedAt": "2026-11-29T23:46:33.912Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000002",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "debut-single",
+      "category": "britpop-scene",
+      "difficulty": 1,
+      "question": "Which four bands were most often called Britpop's \"big four\"?",
+      "options": [
+        "Oasis, Blur, Suede and Pulp",
+        "Oasis, Blur, Supergrass and Ash",
+        "Blur, Pulp, Elastica and Sleeper",
+        "Oasis, Suede, The Verve and Cast"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "big four",
+        "Oasis",
+        "Blur",
+        "Suede",
+        "Pulp"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T11:07:08.057Z",
+      "review": {
+        "reviewedAt": "2026-11-29T11:07:08.057Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000001",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "camden-pub",
+      "category": "britpop-scene",
+      "difficulty": 1,
+      "question": "In which decade did the Britpop movement emerge?",
+      "options": [
+        "The 1970s",
+        "The 1980s",
+        "The 1990s",
+        "The 1960s"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Britpop",
+        "1990s"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-11-29T11:05:41.282Z",
+      "review": {
+        "reviewedAt": "2026-11-29T11:05:41.281Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    }
+  ]
+}

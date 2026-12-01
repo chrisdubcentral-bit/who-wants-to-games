@@ -1,0 +1,11 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   Hampden under the lights, white Anton lettering and "The Scottish Cup" in yellow, as on the game's home screen (no cup). */
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+.front.scottish-football .bg { background-image: linear-gradient(180deg, rgba(3,8,24,.25) 0%, rgba(3,8,24,.6) 40%, rgba(3,8,24,.65) 70%, rgba(3,8,24,.8) 100%), url("assets/img/hampden-under-the-lights.jpg"); }
+.front.scottish-football .prize { display: none; }
+.front.scottish-football .top { font: 400 9.6cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #ffffff; }
+.front.scottish-football .accent { font: 400 13cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; background: linear-gradient(180deg, #fff3b8 0%, #f5c518 55%, #d9a400 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.front.scottish-football .edition { padding-top: 3cqi; border-top: 1px solid rgba(245,197,24,.6); font: 400 4.2cqi/1 Anton, sans-serif; letter-spacing: .3em; color: #f5c518; }
+.front.scottish-football .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #d4dbe8; }
+.front.scottish-football .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #0a1430; background: linear-gradient(180deg, #ffe066 0%, #f5c518 50%, #d9a400 100%); }

@@ -1,0 +1,1158 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "Which body was the top level of Scottish football from 1890 until 1998?",
+    "options": [
+      "The Highland League",
+      "The Scottish Football League",
+      "The Scottish Premier League",
+      "The SFA"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "governance",
+    "difficulty": 2,
+    "question": "Which two Old Firm clubs were the only champions in the SPL's history, 1998–2013?",
+    "options": [
+      "Celtic and Motherwell",
+      "Celtic and Hearts",
+      "Rangers and Aberdeen",
+      "Celtic and Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "SPL",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club, in 2005–06, was the only one to split the Old Firm in the top two during the SPL era before 2012?",
+    "options": [
+      "Hibernian",
+      "Hearts",
+      "Aberdeen",
+      "Motherwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SPL",
+      "Hearts",
+      "2005–06"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which club's secretary wrote to other clubs in 1890 proposing a Scottish league?",
+    "options": [
+      "Renton",
+      "Third Lanark",
+      "Celtic",
+      "Queen's Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Football League",
+      "Renton",
+      "1890"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which two clubs declined Renton's 1890 invitation to discuss forming a league?",
+    "options": [
+      "Vale of Leven and Dumbarton",
+      "Queen's Park and Clyde",
+      "Celtic and Rangers",
+      "Hearts and Hibernian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League",
+      "Queen's Park",
+      "Clyde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "On what date was the Scottish Football League inaugurated?",
+    "options": [
+      "30 November 1889",
+      "30 April 1890",
+      "1 August 1890",
+      "13 March 1873"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League",
+      "1890"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "How many clubs played in the first Scottish League season, 1890–91?",
+    "options": [
+      "14",
+      "12",
+      "11",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "founder members"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which Edinburgh club was not elected to the first Scottish League in 1890?",
+    "options": [
+      "Leith Athletic",
+      "Hibernian",
+      "Hearts",
+      "St Bernard's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Football League",
+      "St Bernard's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Renton were expelled from the league in 1890 for playing which club, found guilty of concealed professionalism?",
+    "options": [
+      "St Bernard's",
+      "Third Lanark",
+      "Cowlairs",
+      "Abercorn"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Renton",
+      "St Bernard's",
+      "professionalism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "In which season was goal average introduced to separate teams in the Scottish League?",
+    "options": [
+      "1971–72",
+      "1921–22",
+      "1890–91",
+      "1946–47"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League",
+      "goal average"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "In which season did goal difference replace goal average in the Scottish League?",
+    "options": [
+      "1994–95",
+      "1975–76",
+      "1971–72",
+      "1965–66"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "goal difference"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "In which year was automatic promotion introduced in the Scottish League?",
+    "options": [
+      "1946",
+      "1922",
+      "1893",
+      "1975"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Football League",
+      "automatic promotion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "In 1947, what were league champions first given, replacing flags?",
+    "options": [
+      "Trophies",
+      "Medals",
+      "Cash prizes",
+      "Pennants"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Football League",
+      "trophies",
+      "1947"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "After the Second World War, what were the Scottish League divisions renamed?",
+    "options": [
+      "A, B and C",
+      "Gold, Silver and Bronze",
+      "North and South",
+      "Premier, First and Second"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Football League",
+      "A Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "In which year did the Scottish League adopt three points for a win?",
+    "options": [
+      "1981",
+      "1975",
+      "1994",
+      "1998"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "three points"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which club was elected to Division Two as the 20th club in 1966?",
+    "options": [
+      "Stranraer",
+      "Montrose",
+      "Clydebank",
+      "Meadowbank Thistle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "Clydebank",
+      "1966"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "What did the top clubs attempt in 1992, leading to league reform?",
+    "options": [
+      "A salary cap",
+      "A winter break",
+      "A breakaway \"Super League\"",
+      "Joining the English league"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "Super League",
+      "1992"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which two Highland League clubs joined the Scottish League in 2000?",
+    "options": [
+      "Ross County and Inverness CT",
+      "Peterhead and Fraserburgh",
+      "Elgin City and Peterhead",
+      "Cove Rangers and Elgin City"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Football League",
+      "Elgin City",
+      "Peterhead"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which club were the first Highland League champions promoted to the SPFL, in 2019?",
+    "options": [
+      "Buckie Thistle",
+      "Formartine United",
+      "Brora Rangers",
+      "Cove Rangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cove Rangers",
+      "2019"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "Which club did Cove Rangers replace in the SPFL in 2019?",
+    "options": [
+      "Berwick Rangers",
+      "Cowdenbeath",
+      "Brechin City",
+      "East Stirlingshire"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cove Rangers",
+      "Berwick Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which supermarket chain was the Scottish League's first title sponsor, from 1985?",
+    "options": [
+      "Safeway",
+      "Presto",
+      "Tesco",
+      "Fine Fare"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Football League",
+      "Fine Fare"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Which whisky sponsored the Scottish League in the late 1990s and early 2000s?",
+    "options": [
+      "Bell's",
+      "Johnnie Walker",
+      "Famous Grouse",
+      "Teacher's"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Football League",
+      "Bell's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Before 1979, apart from crowds, what was Scottish clubs' main source of revenue?",
+    "options": [
+      "The football pools",
+      "Shirt sponsorship",
+      "European prize money",
+      "TV rights"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Football League",
+      "football pools"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which insurance company sponsored the League Cup for 12 seasons until 2010–11?",
+    "options": [
+      "Scottish Widows",
+      "Standard Life",
+      "The Co-operative Insurance",
+      "Norwich Union"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup",
+      "Co-operative Insurance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Under what name did the Scottish Government sponsor the League Cup?",
+    "options": [
+      "Active Nation League Cup",
+      "Scotland's Cup",
+      "Scottish Communities League Cup",
+      "Homecoming League Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "League Cup",
+      "Scottish Communities"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "The SPL had 10 clubs at first. In which season did it expand to 12?",
+    "options": [
+      "1998–99",
+      "2002–03",
+      "2000–01",
+      "2005–06"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPL",
+      "12 clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "How many players under 21 did the SPL's \"Under-21 rule\" require in a matchday squad?",
+    "options": [
+      "Two",
+      "Five",
+      "Three",
+      "One"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPL",
+      "Under-21 rule"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "What did the SPL introduce in 1998–99 but scrap from 2000–01?",
+    "options": [
+      "Squad numbers",
+      "A winter break",
+      "Video replays",
+      "Play-offs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SPL",
+      "winter break"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "Which manager accused the SPL of taking Scottish football \"back to the Dark Ages\" by scrapping the winter break?",
+    "options": [
+      "Alex McLeish",
+      "Jim Jefferies",
+      "Walter Smith",
+      "Martin O'Neill"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SPL",
+      "winter break",
+      "Alex McLeish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "What was Scotland's highest UEFA coefficient ranking during the SPL era, reached in 2008?",
+    "options": [
+      "10th",
+      "20th",
+      "5th",
+      "15th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "SPL",
+      "UEFA coefficient"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "Inverness Caledonian Thistle were promoted to the SPL in 2004 on condition they ground-shared where?",
+    "options": [
+      "Victoria Park",
+      "Tannadice",
+      "Pittodrie",
+      "Dens Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Inverness CT",
+      "Pittodrie",
+      "2004"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "governance",
+    "difficulty": 5,
+    "question": "To what was the SPL's stadium capacity rule reduced in 2005?",
+    "options": [
+      "8,000",
+      "3,000",
+      "6,000",
+      "10,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPL",
+      "stadium criteria"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "governance",
+    "difficulty": 4,
+    "question": "In which season did Celtic and Rangers both reach the Champions League group stage for the first time?",
+    "options": [
+      "1999–2000",
+      "2007–08",
+      "2003–04",
+      "1992–93"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Celtic",
+      "Rangers",
+      "Champions League",
+      "2003–04"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who has captained Scotland the most times, 81 games as of November 2026?",
+    "options": [
+      "George Young",
+      "Gary McAllister",
+      "Billy Bremner",
+      "Andy Robertson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Andy Robertson",
+      "captain record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "Who was Scotland's first ever captain, in 1872?",
+    "options": [
+      "Robert Smith",
+      "William Ker",
+      "Robert Gardner",
+      "Joseph Taylor"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Robert Gardner",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Besides Andy Robertson, which four players have captained Scotland at least 30 times?",
+    "options": [
+      "George Young, Billy Bremner, Darren Fletcher and Gary McAllister",
+      "George Young, John Greig, Graeme Souness and Darren Fletcher",
+      "Billy McNeill, Billy Bremner, Gary McAllister and Barry Ferguson",
+      "Denis Law, Billy Bremner, Graeme Souness and Gary McAllister"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland captains"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "As of November 2026, how many different men had captained Scotland?",
+    "options": [
+      "101",
+      "157",
+      "257",
+      "57"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland captains"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Which two great managers captained Scotland in unofficial wartime internationals?",
+    "options": [
+      "Matt Busby and Jock Stein",
+      "Matt Busby and Bill Shankly",
+      "Bill Struth and Willie Maley",
+      "Jock Stein and Alex Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland captains",
+      "wartime",
+      "Matt Busby",
+      "Bill Shankly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Rangers' crowd of 118,567 at Ibrox in 1939 is a British record for what?",
+    "options": [
+      "A league match",
+      "A friendly",
+      "A cup final",
+      "An Old Firm cup tie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ibrox",
+      "attendance record",
+      "1939"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "The 1952 Scottish Cup Final crowd of 136,274 is a Scottish record for a match not involving whom?",
+    "options": [
+      "Any Glasgow club",
+      "The Edinburgh clubs",
+      "Celtic, Rangers or Scotland",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Cup Final 1952",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which 1989 final's crowd of 72,069 has not been approached in Scotland since stadiums were modernised?",
+    "options": [
+      "League Cup Final",
+      "Skol Cup Final",
+      "Scotland v England",
+      "Scottish Cup Final"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Cup Final 1989",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What crowd reportedly watched Great Britain v the Rest of the World at Hampden in 1947?",
+    "options": [
+      "About 90,000",
+      "Over 150,000",
+      "About 57,000",
+      "Up to 137,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Great Britain v Rest of the World",
+      "1947"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "The highest crowd at a European final involving a Scottish club was 80,000 at which match?",
+    "options": [
+      "Aberdeen v Real Madrid, 1983",
+      "Rangers v Fiorentina, 1961",
+      "Celtic v Inter, 1967",
+      "Rangers v Bayern, 1967"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Fiorentina",
+      "1961",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which club was the first in the world to win a continental treble, in May 1967?",
+    "options": [
+      "Real Madrid",
+      "Benfica",
+      "Inter Milan",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "continental treble",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "Which African club won a continental treble months after Celtic in 1967?",
+    "options": [
+      "Hearts of Oak",
+      "Al Ahly",
+      "Zamalek",
+      "TP Mazembe"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "continental treble",
+      "TP Mazembe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Which club has won the Scottish Junior Cup the most times?",
+    "options": [
+      "Auchinleck Talbot",
+      "Linlithgow Rose",
+      "Pollok",
+      "Cambuslang Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Junior Cup",
+      "Auchinleck Talbot"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which club won the first Scottish Junior Cup in 1886–87?",
+    "options": [
+      "Petershill",
+      "Auchinleck Talbot",
+      "Kilwinning Rangers",
+      "Fairfield Govan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Junior Cup",
+      "Fairfield Govan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "records",
+    "difficulty": 5,
+    "question": "What was the record crowd for a Scottish Junior Cup Final, in 1951?",
+    "options": [
+      "27,650",
+      "77,650",
+      "47,650",
+      "107,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scottish Junior Cup",
+      "attendance",
+      "1951"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which two clubs contested the record-crowd 1951 Scottish Junior Cup Final?",
+    "options": [
+      "Petershill and Irvine Meadow",
+      "Pollok and Cambuslang Rangers",
+      "Irvine Meadow and Kilwinning Rangers",
+      "Auchinleck Talbot and Petershill"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Junior Cup",
+      "1951"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which rum brand was so long associated with the Junior Cup that it was called the \"OVD Junior Cup\"?",
+    "options": [
+      "Lamb's",
+      "Bacardi",
+      "OVD",
+      "Captain Morgan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Junior Cup",
+      "OVD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "scottish-cup",
+    "difficulty": 5,
+    "question": "Which club won the first Scottish Qualifying Cup in 1895–96?",
+    "options": [
+      "Arthurlie",
+      "Abercorn",
+      "Annbank",
+      "East Stirlingshire"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scottish Qualifying Cup",
+      "Annbank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "In which year was the Scottish Qualifying Cup scrapped?",
+    "options": [
+      "1995",
+      "2013",
+      "1998",
+      "2007"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Qualifying Cup",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "national-team",
+    "difficulty": 3,
+    "question": "How many times have Scotland under-21s reached the last four of the European Under-21 Championship?",
+    "options": [
+      "Five",
+      "One",
+      "Never",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scotland under-21",
+      "semi-finals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "national-team",
+    "difficulty": 4,
+    "question": "Scotland under-21s qualified for which two Olympics, but could not compete?",
+    "options": [
+      "1992 and 1996",
+      "1984 and 1988",
+      "1976 and 1980",
+      "2000 and 2004"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland under-21",
+      "Olympics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "Which country knocked Scotland's under-23s out of the 1975–76 European tournament on penalties?",
+    "options": [
+      "England",
+      "Spain",
+      "Netherlands",
+      "Italy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland under-23",
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "managers",
+    "difficulty": 5,
+    "question": "Which manager left Queen's Park in 2008 to coach Scotland under-21s?",
+    "options": [
+      "Maurice Malpas",
+      "Archie Knox",
+      "Billy Stark",
+      "Ricky Sbragia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scotland under-21",
+      "Billy Stark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "national-team",
+    "difficulty": 5,
+    "question": "In 2018 Scotland under-21s won which award at the Toulon Tournament?",
+    "options": [
+      "The Fair Play Award",
+      "The trophy",
+      "The Golden Boot",
+      "Best Goal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland under-21",
+      "Toulon Tournament"
+    ],
+    "source": "manual"
+  }
+]

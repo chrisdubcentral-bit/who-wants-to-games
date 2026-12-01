@@ -1,0 +1,15 @@
+{
+  "name": "Who Wants To Win The Club World Cup · Manchester United Edition",
+  "short_name": "United Quiz",
+  "description": "From relegation fodder to champions of the world, 8 steps. One wrong answer and the season is over.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120a0b",
+  "theme_color": "#120a0b",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

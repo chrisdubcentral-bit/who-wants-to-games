@@ -1,0 +1,1279 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What is Heart of Midlothian commonly known as?",
+    "options": [
+      "Midlothian",
+      "The Hearts of Oak",
+      "Hearts",
+      "Edinburgh"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "derbies",
+    "difficulty": 1,
+    "question": "Which club are Hearts' local rivals?",
+    "options": [
+      "Rangers",
+      "Celtic",
+      "Dundee",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Hibernian",
+      "Edinburgh derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "derbies",
+    "difficulty": 1,
+    "question": "What is a match between Hearts and Hibernian called?",
+    "options": [
+      "The Leith derby",
+      "The Capital Clash",
+      "The Edinburgh derby",
+      "The Lothian derby"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Edinburgh derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Since which year have Hearts played at Tynecastle Park?",
+    "options": [
+      "1886",
+      "1874",
+      "1914",
+      "1903"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "Tynecastle",
+      "1886"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hearts were formed by friends from which kind of club?",
+    "options": [
+      "A dance club",
+      "A rugby club",
+      "A rowing club",
+      "A cricket club"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "Heart of Midlothian Quadrille Assembly Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "The Heart of Midlothian mosaic marks the entrance to which old building?",
+    "options": [
+      "The Old Tolbooth jail",
+      "St Giles' Cathedral",
+      "Holyrood Palace",
+      "The Canongate Kirk"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "Old Tolbooth",
+      "mosaic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Where in Edinburgh were Hearts directed to play by a local policeman?",
+    "options": [
+      "The Meadows",
+      "Leith Links",
+      "Calton Hill",
+      "Holyrood Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "The Meadows"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Who captained Hearts in their early days and claimed the club was formed in 1873?",
+    "options": [
+      "Tommy Walker",
+      "Bobby Walker",
+      "Isaac Begbie",
+      "Tom Purdie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Tom Purdie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Why were Hearts suspended by the SFA for two years in 1884–85, the first suspension of an SFA club?",
+    "options": [
+      "Unpaid debts",
+      "Crowd trouble",
+      "Fielding two professional players",
+      "Refusing to play a cup tie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "professionalism",
+      "suspension"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In which two seasons did Hearts win their first league titles?",
+    "options": [
+      "1896–97 and 1897–98",
+      "1894–95 and 1895–96",
+      "1900–01 and 1901–02",
+      "1890–91 and 1891–92"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "1895",
+      "1896"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Hearts beat which English club 3–1 at Tynecastle in 1902 to claim a \"World Championship\" title?",
+    "options": [
+      "Sheffield United",
+      "Tottenham Hotspur",
+      "Aston Villa",
+      "Sunderland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Tottenham",
+      "World Championship",
+      "1902"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "In November 1914, sixteen Hearts players enlisted in whose battalion?",
+    "options": [
+      "Sir Douglas Haig's",
+      "The Earl of Rosebery's",
+      "Lord Kitchener's",
+      "Sir George McCrae's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "McCrae's Battalion",
+      "1914"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "McCrae's Battalion became which regiment, the first \"footballers' battalion\"?",
+    "options": [
+      "2nd Gordon Highlanders",
+      "1st Black Watch",
+      "16th Royal Scots",
+      "10th Cameronians"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "McCrae's Battalion",
+      "16th Royal Scots"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "How many Hearts first-team players were killed in the First World War?",
+    "options": [
+      "Seven",
+      "Three",
+      "Sixteen",
+      "Eleven"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "First World War"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "In which French village is the McCrae's Battalion Great War Memorial?",
+    "options": [
+      "Verdun",
+      "Contalmaison",
+      "Arras",
+      "Ypres"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "McCrae's Battalion",
+      "Contalmaison"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Where in Edinburgh is the Heart of Midlothian War Memorial?",
+    "options": [
+      "The Grassmarket",
+      "Haymarket",
+      "Gorgie Road",
+      "Princes Street"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "war memorial",
+      "Haymarket"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Hearts led the league in 1914–15 but which club overtook them to win it?",
+    "options": [
+      "Rangers",
+      "Morton",
+      "Celtic",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "1914–15",
+      "Celtic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who was the manager in Hearts' most successful era, from the early 1950s to the mid-1960s?",
+    "options": [
+      "Tommy Walker",
+      "Jim Jefferies",
+      "Alex MacDonald",
+      "Davie McLean"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Walker",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Hearts forward line of Wardhaugh, Bauld and Conn was known as what?",
+    "options": [
+      "The Holy Trinity",
+      "The Terrible Trio",
+      "The Famous Five",
+      "The Three Musketeers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Terrible Trio",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Willie Bauld and Alfie Conn were two of the Terrible Trio. Who was the third?",
+    "options": [
+      "Dave Mackay",
+      "Alex Young",
+      "Jimmy Wardhaugh",
+      "Jimmy Murray"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Terrible Trio",
+      "Jimmy Wardhaugh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Roughly how many Hearts goals did the Terrible Trio score between them?",
+    "options": [
+      "Over 1,200",
+      "Over 900",
+      "About 400",
+      "About 650"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Terrible Trio",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many league goals did Hearts score in 1957–58, still the Scottish top-flight record?",
+    "options": [
+      "112",
+      "145",
+      "120",
+      "132"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "1957–58",
+      "132 goals",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was Hearts' goal difference in their 1957–58 title season, a Scottish top-flight record?",
+    "options": [
+      "+103",
+      "+112",
+      "+88",
+      "+95"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "1957–58",
+      "goal difference"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Hearts captain did Tottenham buy for £32,000 in 1959?",
+    "options": [
+      "Alex Young",
+      "John Cumming",
+      "Dave Mackay",
+      "Jimmy Wardhaugh"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dave Mackay",
+      "Tottenham",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Hearts player, nicknamed the \"Iron Man\", was never booked in his career?",
+    "options": [
+      "Bobby Parker",
+      "Dave Mackay",
+      "Freddie Glidden",
+      "John Cumming"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Cumming",
+      "Iron Man"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "\"Blood doesn't show on a maroon jersey\" is a famous quote from which Hearts player?",
+    "options": [
+      "Willie Bauld",
+      "John Cumming",
+      "Dave Mackay",
+      "Freddie Glidden"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Cumming",
+      "maroon jersey",
+      "1956"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scottish-cup",
+    "difficulty": 4,
+    "question": "Who scored twice for Hearts in the 1956 Scottish Cup Final win over Celtic?",
+    "options": [
+      "Jimmy Wardhaugh",
+      "Ian Crawford",
+      "Alfie Conn",
+      "Willie Bauld"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ian Crawford",
+      "Scottish Cup Final 1956"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Who scored a hat-trick for Hearts in the 1954 League Cup Final against Motherwell?",
+    "options": [
+      "Jimmy Wardhaugh",
+      "Alfie Conn",
+      "Willie Bauld",
+      "Ian Crawford"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Willie Bauld",
+      "League Cup Final 1954"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Hearts striker was known as \"The Golden Vision\" after joining Everton?",
+    "options": [
+      "Willie Bauld",
+      "Alex Young",
+      "George Thomson",
+      "Jimmy Murray"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex Young",
+      "Golden Vision",
+      "Everton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which former Hibernian winger won the league with Hearts in 1959–60, then with Dundee?",
+    "options": [
+      "Willie Ormond",
+      "Lawrie Reilly",
+      "Bobby Johnstone",
+      "Gordon Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gordon Smith",
+      "Hearts",
+      "Dundee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Gordon Smith won the league with Hibernian, Hearts and which other club?",
+    "options": [
+      "Aberdeen",
+      "Dundee",
+      "Rangers",
+      "Kilmarnock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gordon Smith",
+      "three clubs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Which club beat Hearts 2–0 at Tynecastle on the final day of 1964–65 to win the league?",
+    "options": [
+      "Rangers",
+      "Kilmarnock",
+      "Celtic",
+      "Dundee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Kilmarnock",
+      "1965"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "By what margin of goal average did Hearts lose the 1965 title to Kilmarnock?",
+    "options": [
+      "0.5",
+      "0.1",
+      "0.004",
+      "0.042"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Kilmarnock",
+      "goal average",
+      "1965"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "governance",
+    "difficulty": 3,
+    "question": "After losing the 1965 title on goal average, Hearts pushed through a switch to what?",
+    "options": [
+      "Play-offs",
+      "Goals scored",
+      "Goal difference",
+      "Head-to-head record"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "goal difference",
+      "Hearts",
+      "1965"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which Kilmarnock manager won the 1965 title at Tynecastle?",
+    "options": [
+      "Walter McCrae",
+      "Jimmy Sneddon",
+      "Malky MacDonald",
+      "Willie Waddell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Kilmarnock",
+      "Willie Waddell",
+      "1965"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Which Dundee substitute scored twice to deny Hearts the title on the last day of 1985–86?",
+    "options": [
+      "John Brown",
+      "Keith Wright",
+      "Tosh McKinlay",
+      "Albert Kidd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Albert Kidd",
+      "Hearts",
+      "Dundee",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "Hearts lost the 1986 title to which club on goal difference?",
+    "options": [
+      "Aberdeen",
+      "Dundee United",
+      "Rangers",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Celtic",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Celtic won the 1986 title by beating which club 5–0 on the final day?",
+    "options": [
+      "Motherwell",
+      "St Mirren",
+      "Clydebank",
+      "Dundee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "St Mirren",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which Hearts defender missed the 1986 title decider at Dens Park with a virus?",
+    "options": [
+      "Sandy Jardine",
+      "Dave McPherson",
+      "Craig Levein",
+      "Walter Kidd"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Levein",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "How many league games had Hearts gone unbeaten before losing at Dens Park in May 1986?",
+    "options": [
+      "27",
+      "20",
+      "15",
+      "31"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "unbeaten run",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "A week after losing the 1986 title, Hearts lost the Scottish Cup Final 3–0 to which club?",
+    "options": [
+      "Rangers",
+      "Dundee United",
+      "Aberdeen",
+      "Celtic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Aberdeen",
+      "1986"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which chairman bought control of Hearts in 1981 and later tried to merge them with Hibs?",
+    "options": [
+      "Leslie Deans",
+      "Wallace Mercer",
+      "Vladimir Romanov",
+      "Chris Robinson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wallace Mercer",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who was Hearts' player-manager in the 1980s?",
+    "options": [
+      "Jim Jefferies",
+      "Joe Jordan",
+      "Sandy Jardine",
+      "Alex MacDonald"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex MacDonald",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "derbies",
+    "difficulty": 2,
+    "question": "In which year did Wallace Mercer try to merge Hearts and Hibernian?",
+    "options": [
+      "2000",
+      "1990",
+      "1995",
+      "1980"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wallace Mercer",
+      "Hearts",
+      "Hibernian",
+      "merger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "From 1989 to 1994, how many Edinburgh derbies did Hearts go unbeaten?",
+    "options": [
+      "12",
+      "30",
+      "22",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Edinburgh derby",
+      "Hearts",
+      "unbeaten run"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which former Hearts player managed them to the 1998 Scottish Cup?",
+    "options": [
+      "Craig Levein",
+      "Alex MacDonald",
+      "John Robertson",
+      "Jim Jefferies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jim Jefferies",
+      "Hearts",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Who scored Hearts' first-minute penalty in the 1998 Scottish Cup Final?",
+    "options": [
+      "Colin Cameron",
+      "Stéphane Adam",
+      "Steve Fulton",
+      "Neil McCann"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Colin Cameron",
+      "Scottish Cup Final 1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scottish-cup",
+    "difficulty": 3,
+    "question": "Colin Cameron and which Frenchman scored for Hearts in the 1998 Scottish Cup Final?",
+    "options": [
+      "Stéphane Adam",
+      "Vincent Guérin",
+      "Gilles Rousset",
+      "Thomas Flögel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stéphane Adam",
+      "Scottish Cup Final 1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club knocked Hearts out of the 1988–89 UEFA Cup quarter-finals?",
+    "options": [
+      "Bayern Munich",
+      "Barcelona",
+      "Napoli",
+      "Juventus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "Bayern Munich",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which Russian-Lithuanian businessman took over Hearts in 2005?",
+    "options": [
+      "Boris Berezovsky",
+      "Vladimir Romanov",
+      "Roman Abramovich",
+      "Alisher Usmanov"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Vladimir Romanov",
+      "Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "In 2004 Hearts' chief executive planned to sell Tynecastle and move to which stadium?",
+    "options": [
+      "Hampden",
+      "Easter Road",
+      "Murrayfield",
+      "Meadowbank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Murrayfield",
+      "Tynecastle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which manager did Vladimir Romanov sack in 2005 while Hearts were top of the SPL?",
+    "options": [
+      "George Burley",
+      "Craig Levein",
+      "John Robertson",
+      "Graham Rix"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "George Burley",
+      "Hearts",
+      "Romanov"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many league games did Hearts win in a row at the start of 2005–06, equalling a 1914 club record?",
+    "options": [
+      "Ten",
+      "Six",
+      "Twelve",
+      "Eight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "2005–06"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which Lithuanian bank, controlled by Romanov, took over Hearts' debt?",
+    "options": [
+      "Snoras",
+      "SEB",
+      "Ūkio bankas",
+      "Swedbank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Ūkio bankas",
+      "Romanov"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Hearts' last league title came in which season?",
+    "options": [
+      "1985–86",
+      "1964–65",
+      "1957–58",
+      "1959–60"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "1959–60"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In 1959–60 Hearts became the only non-Old Firm club to win the league and which other trophy in the same season?",
+    "options": [
+      "The Fairs Cup",
+      "The Glasgow Cup",
+      "The League Cup",
+      "The Scottish Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "1959–60",
+      "double"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "How many League Cups did Hearts win under Tommy Walker?",
+    "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Four"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "League Cup",
+      "Tommy Walker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Where do Hearts train, at Scotland's national performance centre for sport?",
+    "options": [
+      "Inch Park",
+      "The Oriam",
+      "Toryglen",
+      "Ravenscraig"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Oriam"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What is Tynecastle's capacity following the rebuilt main stand in 2017?",
+    "options": [
+      "19,852",
+      "17,529",
+      "23,000",
+      "15,500"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tynecastle",
+      "capacity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Tommy Walker returned to Hearts in 1948 from which London club?",
+    "options": [
+      "Chelsea",
+      "Tottenham Hotspur",
+      "Fulham",
+      "Arsenal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tommy Walker",
+      "Chelsea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which junior club did Tommy Walker play for before he could sign for Hearts at 17?",
+    "options": [
+      "Newtongrange Star",
+      "Arniston Rangers",
+      "Linlithgow Rose",
+      "Bonnyrigg Rose"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tommy Walker",
+      "Linlithgow Rose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In 1958 Hearts became the third Scottish club to play in what?",
+    "options": [
+      "The Texaco Cup",
+      "The Anglo-Scottish Cup",
+      "European competition",
+      "The Coronation Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Europe",
+      "1958"
+    ],
+    "source": "manual"
+  }
+]

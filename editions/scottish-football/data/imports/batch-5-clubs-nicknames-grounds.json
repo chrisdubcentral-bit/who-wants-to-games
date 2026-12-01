@@ -1,0 +1,3324 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "What is the name of Aberdeen's home ground?",
+    "options": [
+      "Pittodrie Stadium",
+      "Fir Park",
+      "Tynecastle Park",
+      "Dens Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aberdeen",
+      "Pittodrie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "What is the name of Hearts' home ground?",
+    "options": [
+      "Almondvale",
+      "Tynecastle Park",
+      "Easter Road",
+      "Meadowbank"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "Tynecastle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which Edinburgh club plays at Easter Road?",
+    "options": [
+      "Edinburgh City",
+      "Hearts",
+      "Spartans",
+      "Hibernian"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hibernian",
+      "Easter Road"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Tannadice Park?",
+    "options": [
+      "Forfar Athletic",
+      "Dundee",
+      "Arbroath",
+      "Dundee United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee United",
+      "Tannadice"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Dens Park?",
+    "options": [
+      "Montrose",
+      "Dundee",
+      "Dundee United",
+      "St Johnstone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee",
+      "Dens Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Fir Park?",
+    "options": [
+      "Albion Rovers",
+      "Hamilton Academical",
+      "Airdrieonians",
+      "Motherwell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Motherwell",
+      "Fir Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Rugby Park?",
+    "options": [
+      "Kilmarnock",
+      "Ayr United",
+      "St Mirren",
+      "Queen of the South"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kilmarnock",
+      "Rugby Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at McDiarmid Park?",
+    "options": [
+      "Raith Rovers",
+      "St Johnstone",
+      "Dunfermline Athletic",
+      "Dundee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "McDiarmid Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which Glasgow club plays at Firhill Stadium?",
+    "options": [
+      "Partick Thistle",
+      "Queen's Park",
+      "Clyde",
+      "Third Lanark"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Partick Thistle",
+      "Firhill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Somerset Park?",
+    "options": [
+      "Stranraer",
+      "Queen of the South",
+      "Kilmarnock",
+      "Ayr United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ayr United",
+      "Somerset Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Palmerston Park?",
+    "options": [
+      "Queen of the South",
+      "Annan Athletic",
+      "Ayr United",
+      "Stranraer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Queen of the South",
+      "Palmerston Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at East End Park?",
+    "options": [
+      "Cowdenbeath",
+      "Dunfermline Athletic",
+      "Raith Rovers",
+      "East Fife"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dunfermline Athletic",
+      "East End Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Almondvale Stadium?",
+    "options": [
+      "Dunfermline Athletic",
+      "Falkirk",
+      "Livingston",
+      "Hearts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Livingston",
+      "Almondvale"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at Gayfield Park?",
+    "options": [
+      "Brechin City",
+      "Forfar Athletic",
+      "Montrose",
+      "Arbroath"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Arbroath",
+      "Gayfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "Which club plays at the Caledonian Stadium?",
+    "options": [
+      "Inverness Caledonian Thistle",
+      "Peterhead",
+      "Elgin City",
+      "Ross County"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inverness Caledonian Thistle",
+      "Caledonian Stadium"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which city do Hearts and Hibernian play?",
+    "options": [
+      "Glasgow",
+      "Aberdeen",
+      "Edinburgh",
+      "Dundee"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Edinburgh",
+      "Hearts",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which city do Dundee and Dundee United play?",
+    "options": [
+      "Arbroath",
+      "Aberdeen",
+      "Perth",
+      "Dundee"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee",
+      "Dundee United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which town are St Mirren based?",
+    "options": [
+      "Paisley",
+      "Greenock",
+      "Kilmarnock",
+      "Motherwell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "St Mirren",
+      "Paisley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which city are St Johnstone based?",
+    "options": [
+      "Dundee",
+      "Perth",
+      "Inverness",
+      "Stirling"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "Perth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which town are Ross County based?",
+    "options": [
+      "Inverness",
+      "Dingwall",
+      "Wick",
+      "Elgin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ross County",
+      "Dingwall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "In which town are Raith Rovers based?",
+    "options": [
+      "Kirkcaldy",
+      "Methil",
+      "Cowdenbeath",
+      "Dunfermline"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Raith Rovers",
+      "Kirkcaldy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What colour shirts do Dundee United wear?",
+    "options": [
+      "Claret",
+      "Maroon",
+      "Dark blue",
+      "Tangerine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee United",
+      "tangerine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What colour are Hearts' shirts?",
+    "options": [
+      "Claret",
+      "Maroon",
+      "Green",
+      "Red"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hearts",
+      "maroon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What colour shirts have Rangers always played in?",
+    "options": [
+      "Royal blue",
+      "Red",
+      "Sky blue",
+      "Navy blue"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "royal blue"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What pattern have Celtic's shirts had since 1903?",
+    "options": [
+      "Green halves",
+      "Green and white hoops",
+      "Green with white sleeves",
+      "Green and white stripes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "hoops"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What colour shirts with white sleeves do Hibernian traditionally wear?",
+    "options": [
+      "Black",
+      "Maroon",
+      "Blue",
+      "Green"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hibernian",
+      "green"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What are Motherwell's traditional colours?",
+    "options": [
+      "Maroon and white",
+      "Black and gold",
+      "Red and yellow",
+      "Claret and amber"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Motherwell",
+      "claret and amber"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What are Partick Thistle's colours since 1936?",
+    "options": [
+      "Claret and amber",
+      "Navy and sky blue",
+      "Red and yellow",
+      "Black and white"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Partick Thistle",
+      "red and yellow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Dark Blues\"?",
+    "options": [
+      "Dundee United",
+      "Dundee",
+      "St Johnstone",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee",
+      "Dark Blues"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club's nickname is \"the Terrors\" or \"the Tangerines\"?",
+    "options": [
+      "Dundee United",
+      "Forfar Athletic",
+      "Dundee",
+      "Arbroath"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee United",
+      "Terrors",
+      "Tangerines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Steelmen\"?",
+    "options": [
+      "Motherwell",
+      "Hamilton Academical",
+      "Albion Rovers",
+      "Airdrieonians"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Motherwell",
+      "Steelmen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Pars\"?",
+    "options": [
+      "Raith Rovers",
+      "East Fife",
+      "Dunfermline Athletic",
+      "Cowdenbeath"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dunfermline Athletic",
+      "Pars"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Bairns\"?",
+    "options": [
+      "Alloa Athletic",
+      "Stenhousemuir",
+      "Stirling Albion",
+      "Falkirk"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Falkirk",
+      "Bairns"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Buddies\"?",
+    "options": [
+      "Kilmarnock",
+      "St Mirren",
+      "Queen's Park",
+      "Morton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "Buddies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is known as \"Killie\"?",
+    "options": [
+      "Kilmarnock",
+      "Kirkintilloch Rob Roy",
+      "Kelty Hearts",
+      "Kilwinning Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kilmarnock",
+      "Killie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Staggies\"?",
+    "options": [
+      "Inverness Caledonian Thistle",
+      "Ross County",
+      "Brora Rangers",
+      "Elgin City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ross County",
+      "Staggies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Doonhamers\"?",
+    "options": [
+      "Gretna",
+      "Annan Athletic",
+      "Stranraer",
+      "Queen of the South"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Queen of the South",
+      "Doonhamers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Honest Men\"?",
+    "options": [
+      "St Mirren",
+      "Queen's Park",
+      "Kilmarnock",
+      "Ayr United"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ayr United",
+      "Honest Men"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Red Lichties\"?",
+    "options": [
+      "Arbroath",
+      "Brechin City",
+      "Montrose",
+      "Peterhead"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Arbroath",
+      "Red Lichties"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Wasps\"?",
+    "options": [
+      "East Stirlingshire",
+      "Alloa Athletic",
+      "Stenhousemuir",
+      "Berwick Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alloa Athletic",
+      "Wasps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Bully Wee\"?",
+    "options": [
+      "Albion Rovers",
+      "Partick Thistle",
+      "Clyde",
+      "Queen's Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Bully Wee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Sons\"?",
+    "options": [
+      "Renton",
+      "Vale of Leven",
+      "Morton",
+      "Dumbarton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dumbarton",
+      "Sons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Loons\"?",
+    "options": [
+      "Forfar Athletic",
+      "Brechin City",
+      "Montrose",
+      "Peterhead"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Forfar Athletic",
+      "Loons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"Accies\"?",
+    "options": [
+      "Hamilton Academical",
+      "Albion Rovers",
+      "Airdrieonians",
+      "Ayr United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hamilton Academical",
+      "Accies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Diamonds\"?",
+    "options": [
+      "Albion Rovers",
+      "Airdrieonians",
+      "Hamilton Academical",
+      "Motherwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Airdrieonians",
+      "Diamonds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"Caley Thistle\"?",
+    "options": [
+      "Clachnacuddin",
+      "Inverness Caledonian Thistle",
+      "Partick Thistle",
+      "Inverurie Loco Works"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Inverness Caledonian Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club is nicknamed \"the Saints\" and plays in Perth?",
+    "options": [
+      "St Mirren",
+      "St Cuthbert Wanderers",
+      "St Johnstone",
+      "St Bernard's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Johnstone",
+      "Saints"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What are Dundee United's fans known as?",
+    "options": [
+      "Honest Men",
+      "Buddies",
+      "Bairns",
+      "Arabs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee United",
+      "Arabs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club is often called \"the Hibees\"?",
+    "options": [
+      "Hibernian",
+      "Hearts",
+      "Hamilton Academical",
+      "Elgin City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hibernian",
+      "Hibees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club is also nicknamed \"the Dee\"?",
+    "options": [
+      "Clydebank",
+      "Dundee",
+      "Dundee United",
+      "Deveronvale"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee",
+      "Dee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club is nicknamed \"the Black and Whites\" and plays in Elgin?",
+    "options": [
+      "Forres Mechanics",
+      "Elgin City",
+      "Buckie Thistle",
+      "Lossiemouth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Elgin City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which Edinburgh club is the oldest in the city, formed in 1874?",
+    "options": [
+      "Hearts",
+      "St Bernard's",
+      "Hibernian",
+      "Leith Athletic"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hearts",
+      "1874"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hearts take their name from a novel by which writer?",
+    "options": [
+      "James Hogg",
+      "Robert Burns",
+      "Walter Scott",
+      "Robert Louis Stevenson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "Walter Scott",
+      "Heart of Midlothian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hearts' club crest is based on a mosaic on which Edinburgh street?",
+    "options": [
+      "George Street",
+      "Leith Walk",
+      "Princes Street",
+      "Royal Mile"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hearts",
+      "Royal Mile",
+      "crest"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hibernian take their name from the Latin name of which country?",
+    "options": [
+      "Ireland",
+      "Wales",
+      "Scotland",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hibernian",
+      "Hibernia",
+      "Ireland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hibernian were founded in 1875 by members of which Edinburgh community?",
+    "options": [
+      "Irish",
+      "Highland",
+      "Polish",
+      "Italian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hibernian",
+      "Irish community"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "In which area of Edinburgh are Hibernian based?",
+    "options": [
+      "Morningside",
+      "Gorgie",
+      "Leith",
+      "Portobello"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hibernian",
+      "Leith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Celtic were founded in 1887 to relieve poverty among which community in Glasgow's East End?",
+    "options": [
+      "Irish",
+      "Lithuanian",
+      "Highland",
+      "Italian"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Celtic",
+      "1887",
+      "Irish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Celtic played their first match in May 1888 against which club, winning 5–2?",
+    "options": [
+      "Clyde",
+      "Rangers",
+      "Third Lanark",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Celtic",
+      "Rangers",
+      "1888"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "In which year were Rangers founded?",
+    "options": [
+      "1887",
+      "1867",
+      "1873",
+      "1872"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "1872"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Rangers were founded by four teenage boys walking through which park?",
+    "options": [
+      "Bellahouston Park",
+      "West End Park",
+      "Glasgow Green",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "West End Park",
+      "Kelvingrove Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Rangers played their first match in 1872 against which club?",
+    "options": [
+      "Third Lanark",
+      "Callander",
+      "Clyde",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Callander",
+      "Glasgow Green"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Where on Glasgow Green did Rangers play their first match?",
+    "options": [
+      "Kinning Park",
+      "The People's Palace",
+      "Burnbank",
+      "Fleshers' Haugh"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Fleshers' Haugh",
+      "Glasgow Green"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which architect designed Ibrox Stadium?",
+    "options": [
+      "Alexander Thomson",
+      "Archibald Leitch",
+      "Charles Rennie Mackintosh",
+      "Robert Adam"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ibrox",
+      "Archibald Leitch"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which is the oldest football club in Scotland, founded in 1867?",
+    "options": [
+      "Queen's Park",
+      "Stranraer",
+      "Kilmarnock",
+      "Rangers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Queen's Park",
+      "1867"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What is Queen's Park's Latin motto, meaning \"To play for the sake of playing\"?",
+    "options": [
+      "Semper Fidelis",
+      "Nisi Dominus Frustra",
+      "Ludere Causa Ludendi",
+      "Dum Spiro Spero"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Queen's Park",
+      "motto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year did Queen's Park's members vote to end the club's amateur status?",
+    "options": [
+      "2001",
+      "2019",
+      "2012",
+      "1975"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Queen's Park",
+      "amateur status"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "For how long was Queen's Park a fully amateur club?",
+    "options": [
+      "100 years",
+      "152 years",
+      "130 years",
+      "75 years"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Queen's Park",
+      "amateur status"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which is the only Scottish club to have played in an FA Cup Final?",
+    "options": [
+      "Partick Thistle",
+      "Queen's Park",
+      "Rangers",
+      "Third Lanark"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Queen's Park",
+      "FA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club is the oldest in the Scottish Premiership?",
+    "options": [
+      "Kilmarnock",
+      "Aberdeen",
+      "St Mirren",
+      "Hearts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kilmarnock",
+      "1869"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year were Kilmarnock formed?",
+    "options": [
+      "1877",
+      "1869",
+      "1893",
+      "1884"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kilmarnock",
+      "1869"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club, founded in 1870, is the third-oldest in Scotland?",
+    "options": [
+      "Morton",
+      "Stranraer",
+      "Rangers",
+      "Dumbarton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stranraer",
+      "1870"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year was Aberdeen formed, from a merger of three local clubs?",
+    "options": [
+      "1893",
+      "1910",
+      "1881",
+      "1903"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Aberdeen",
+      "1903"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Aberdeen are the only Scottish club to have won how many European trophies?",
+    "options": [
+      "Four",
+      "One",
+      "Two",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Aberdeen",
+      "European trophies",
+      "1983"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club were the last outside the Old Firm to win the Scottish league, in 1984–85?",
+    "options": [
+      "Dundee United",
+      "Aberdeen",
+      "Hibernian",
+      "Hearts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Aberdeen",
+      "1984–85"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Pittodrie was the first stadium in the UK to be what?",
+    "options": [
+      "Owned by its fans",
+      "Built with an artificial pitch",
+      "All-seated and all-covered",
+      "Floodlit"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Pittodrie",
+      "firsts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which football invention, first used at Pittodrie, came from coach Donald Colman?",
+    "options": [
+      "The penalty spot",
+      "Floodlights",
+      "Goal nets",
+      "The dug-out"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Pittodrie",
+      "dug-out",
+      "Donald Colman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Since which year have Aberdeen played in the top division without ever being relegated?",
+    "options": [
+      "1975",
+      "1945",
+      "1890",
+      "1905"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Aberdeen",
+      "never relegated"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Dundee United were originally called what?",
+    "options": [
+      "Dundee Harp",
+      "Dundee Hibernian",
+      "Dundee Wanderers",
+      "Dundee Our Boys"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee United",
+      "Dundee Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year did Dundee Hibernian change their name to Dundee United?",
+    "options": [
+      "1923",
+      "1909",
+      "1946",
+      "1969"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee United",
+      "1923"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Since which year have Dundee United worn tangerine shirts?",
+    "options": [
+      "1969",
+      "1923",
+      "1955",
+      "1983"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dundee United",
+      "tangerine",
+      "1969"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Dundee were formed in 1893 from a merger of Dundee East End and which club?",
+    "options": [
+      "Dundee Wanderers",
+      "Dundee Harp",
+      "Dundee Our Boys",
+      "Dundee Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dundee",
+      "Dundee Our Boys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "league",
+    "difficulty": 2,
+    "question": "Which club won the Scottish league title in 1962 under Bob Shankly?",
+    "options": [
+      "Dundee United",
+      "Dundee",
+      "Kilmarnock",
+      "Hearts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dundee",
+      "1962",
+      "Bob Shankly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In which season did Dundee United win their only league title?",
+    "options": [
+      "1979–80",
+      "1983–84",
+      "1986–87",
+      "1982–83"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dundee United",
+      "1982–83"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Motherwell's nickname \"the Steelmen\" comes from the town's history of what?",
+    "options": [
+      "Coal mining",
+      "Shipbuilding",
+      "Railways",
+      "Steel production"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Motherwell",
+      "Steelmen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "What are matches between Motherwell, Hamilton and Airdrie known as?",
+    "options": [
+      "The Lanarkshire derby",
+      "The Clydeside derby",
+      "The Monklands derby",
+      "The Central derby"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lanarkshire derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In which season did Motherwell win their only league title?",
+    "options": [
+      "1951–52",
+      "1931–32",
+      "1927–28",
+      "1990–91"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Motherwell",
+      "1931–32"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Since which year have Motherwell been in the top flight without dropping out?",
+    "options": [
+      "1998",
+      "1975",
+      "1960",
+      "1985"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Motherwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Despite their name, in which area of Glasgow are Partick Thistle based?",
+    "options": [
+      "Govan",
+      "Springburn",
+      "Maryhill",
+      "Partick"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Partick Thistle",
+      "Maryhill",
+      "Firhill"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Partick Thistle haven't played in Partick since which year?",
+    "options": [
+      "1950",
+      "1908",
+      "1874",
+      "1936"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Partick Thistle",
+      "Firhill",
+      "1908"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "St Johnstone's name comes from an old name for which city?",
+    "options": [
+      "Perth",
+      "St Andrews",
+      "Dundee",
+      "Stirling"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "St Johnstone",
+      "Perth",
+      "St John's Toun"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Where did St Johnstone play from 1924 to 1989?",
+    "options": [
+      "Station Park",
+      "Dens Park",
+      "Muirton Park",
+      "Perth Recreation Grounds"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Johnstone",
+      "Muirton Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Matches between St Johnstone and the Dundee clubs are called what?",
+    "options": [
+      "Perthshire derbies",
+      "Tay Bridge derbies",
+      "Angus derbies",
+      "Tayside derbies"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tayside derby",
+      "St Johnstone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In 2020–21, St Johnstone became the fourth team to win which pair of cups in the same season?",
+    "options": [
+      "League and Scottish Cup",
+      "Scottish Cup and League Cup",
+      "Scottish Cup and Challenge Cup",
+      "League Cup and Challenge Cup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Johnstone",
+      "cup double"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "St Mirren have two nicknames: the Buddies and what?",
+    "options": [
+      "The Abbey",
+      "The Black and Whites",
+      "The Paisley Pirates",
+      "The Saints"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Mirren",
+      "Saints"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What was St Mirren's old ground, used until 2009, commonly known as?",
+    "options": [
+      "Cappielow",
+      "Greenhill Road",
+      "Underwood Park",
+      "Love Street"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Mirren",
+      "Love Street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "St Mirren are the only Scottish winners of which cup, beating Bristol City in 1979–80?",
+    "options": [
+      "Texaco Cup",
+      "Anglo-Scottish Cup",
+      "Coronation Cup",
+      "Empire Exhibition Trophy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Mirren",
+      "Anglo-Scottish Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Kilmarnock's longest-standing rivals are which Ayrshire club?",
+    "options": [
+      "Stranraer",
+      "Morton",
+      "Ayr United",
+      "Queen of the South"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ayrshire derby",
+      "Kilmarnock",
+      "Ayr United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which competition did Kilmarnock reach the semi-finals in 1966–67, losing to Leeds United?",
+    "options": [
+      "UEFA Cup",
+      "European Cup",
+      "Fairs Cup",
+      "Cup Winners' Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Kilmarnock",
+      "Fairs Cup",
+      "Leeds United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Ayr United's nickname comes from a line in which Robert Burns poem?",
+    "options": [
+      "Tam o' Shanter",
+      "Auld Lang Syne",
+      "To a Mouse",
+      "Holy Willie's Prayer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ayr United",
+      "Honest Men",
+      "Tam o' Shanter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which former Ayr United manager, their most successful, went on to manage Scotland?",
+    "options": [
+      "Tommy Docherty",
+      "Willie Ormond",
+      "Craig Brown",
+      "Ally MacLeod"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ayr United",
+      "Ally MacLeod"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Ayr United were formed in 1910 by merging Ayr FC and which club?",
+    "options": [
+      "Ayr Parkhouse",
+      "Ayr Rovers",
+      "Ayr Thistle",
+      "Ayr Academicals"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ayr United",
+      "Ayr Parkhouse"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club, based in England, played in the Scottish league until 2019?",
+    "options": [
+      "Berwick Rangers",
+      "Workington",
+      "Gretna",
+      "Carlisle United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Berwick Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "In which English town are Berwick Rangers based?",
+    "options": [
+      "Berwick-upon-Tweed",
+      "Alnwick",
+      "Carlisle",
+      "Newcastle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Berwick Rangers",
+      "Berwick-upon-Tweed"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club reached the 2006 Scottish Cup Final and went out of existence two years later?",
+    "options": [
+      "Third Lanark",
+      "Gretna",
+      "Clydebank",
+      "Airdrieonians"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gretna",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which businessman's money took Gretna from the Third Division to the SPL?",
+    "options": [
+      "Craig Whyte",
+      "Brooks Mileson",
+      "Vladimir Romanov",
+      "Dave King"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gretna",
+      "Brooks Mileson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Gretna played in leagues in which country before joining the Scottish league in 2002?",
+    "options": [
+      "Wales",
+      "England",
+      "Ireland",
+      "Northern Ireland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gretna",
+      "English leagues"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Gretna's other nickname, besides the Black and Whites, was what?",
+    "options": [
+      "The Weddings",
+      "The Borderers",
+      "The Anvils",
+      "The Blacksmiths"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gretna",
+      "Anvils"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In which year was Gretna formally liquidated?",
+    "options": [
+      "2006",
+      "2010",
+      "2012",
+      "2008"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gretna",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which Glasgow club went out of business in 1967 because of mismanagement?",
+    "options": [
+      "Partick Thistle",
+      "Third Lanark",
+      "Clyde",
+      "Queen's Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Third Lanark",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which former ground of Third Lanark is still partly standing in Crosshill?",
+    "options": [
+      "Cathkin Park",
+      "Hampden Park (II)",
+      "Kinning Park",
+      "Shawfield"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Third Lanark",
+      "Cathkin Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "In which season did Third Lanark win their only league title?",
+    "options": [
+      "1913–14",
+      "1960–61",
+      "1890–91",
+      "1903–04"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Third Lanark",
+      "1903–04"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Third Lanark began as an offshoot of which organisation?",
+    "options": [
+      "A Lanark church",
+      "The 3rd Lanarkshire Rifle Volunteers",
+      "A railway works",
+      "Lanark Grammar School"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Third Lanark",
+      "Rifle Volunteers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club folded in 2002 despite finishing second in the First Division?",
+    "options": [
+      "Clydebank",
+      "Airdrieonians",
+      "Third Lanark",
+      "Gretna"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Airdrieonians",
+      "2002"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which Lanarkshire town did Airdrieonians play?",
+    "options": [
+      "Airdrie",
+      "Motherwell",
+      "Coatbridge",
+      "Hamilton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Airdrieonians",
+      "Airdrie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Clydebank were bought in 2002, moved to Airdrie and renamed what?",
+    "options": [
+      "Airdrie United",
+      "Airdrie Rovers",
+      "Monklands United",
+      "Airdrieonians"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clydebank",
+      "Airdrie United"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "What was the name of Clydebank's ground until it was sold in 1996?",
+    "options": [
+      "Kilbowie Park",
+      "Boghead",
+      "Cliftonhill",
+      "Holm Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clydebank",
+      "Kilbowie Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Livingston were founded in 1943 as which works team?",
+    "options": [
+      "Ferranti Thistle",
+      "Leyland United",
+      "Singer Thistle",
+      "Rolls-Royce Rovers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Livingston",
+      "Ferranti Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Before moving to Livingston in 1995, the club was called what?",
+    "options": [
+      "Lothian Thistle",
+      "Edinburgh City",
+      "Meadowbank Thistle",
+      "Ferranti Rovers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Livingston",
+      "Meadowbank Thistle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Livingston finished third in their first SPL season, which brought them a place in what?",
+    "options": [
+      "The UEFA Cup",
+      "The Intertoto Cup",
+      "The Champions League",
+      "The Cup Winners' Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Livingston",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Hamilton Academical are the only professional club in Britain to have come from what?",
+    "options": [
+      "A church team",
+      "A school team",
+      "A university team",
+      "A works team"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hamilton Academical",
+      "school team",
+      "Hamilton Academy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year were Hamilton Academical established?",
+    "options": [
+      "1901",
+      "1888",
+      "1923",
+      "1874"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hamilton Academical",
+      "1874"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Greenock Morton hold the record for the most what?",
+    "options": [
+      "League Cup final defeats",
+      "Promotions and relegations from the top flight",
+      "Second Division titles",
+      "Scottish Cup semi-finals"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Morton",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which year did Morton become \"Greenock Morton\"?",
+    "options": [
+      "1874",
+      "2000",
+      "1994",
+      "1922"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morton",
+      "Greenock Morton",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Clyde were formed in 1877 on the banks of the Clyde in Glasgow, but where do they play now?",
+    "options": [
+      "Hamilton",
+      "Paisley",
+      "Rutherglen",
+      "Cumbernauld"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clyde",
+      "Hamilton",
+      "New Douglas Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Where did Clyde play from 1898 to 1986?",
+    "options": [
+      "Broadwood Stadium",
+      "Barrowfield",
+      "Shawfield Stadium",
+      "Cathkin Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Clyde",
+      "Shawfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Clyde played at Broadwood Stadium, in which town, from 1994 to 2022?",
+    "options": [
+      "Cumbernauld",
+      "Airdrie",
+      "Hamilton",
+      "East Kilbride"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Clyde",
+      "Broadwood",
+      "Cumbernauld"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which Fife town is East Fife based?",
+    "options": [
+      "Glenrothes",
+      "Methil",
+      "Kirkcaldy",
+      "Leven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "East Fife",
+      "Methil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Which club was the first to win the Scottish League Cup three times?",
+    "options": [
+      "Dundee",
+      "East Fife",
+      "Hearts",
+      "Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "East Fife",
+      "League Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which ground has been the home of Cowdenbeath since 1917?",
+    "options": [
+      "East End Park",
+      "Stark's Park",
+      "Central Park",
+      "Bayview"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cowdenbeath",
+      "Central Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club beat Cowdenbeath 4–0 on aggregate in 2022 to replace them in League Two?",
+    "options": [
+      "Kelty Hearts",
+      "Spartans",
+      "Edinburgh City",
+      "Bonnyrigg Rose"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cowdenbeath",
+      "Bonnyrigg Rose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which club has played at The Rock, next to a castle, since 2000?",
+    "options": [
+      "Stirling Albion",
+      "Edinburgh City",
+      "Dumbarton",
+      "Stranraer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dumbarton",
+      "The Rock",
+      "Dumbarton Castle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "On what date were Dumbarton founded?",
+    "options": [
+      "23 December 1872",
+      "30 November 1872",
+      "1 January 1873",
+      "13 March 1873"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dumbarton",
+      "1872"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which club, formed in 1878 as Clackmannan County, plays in black and gold hoops?",
+    "options": [
+      "Alloa Athletic",
+      "Berwick Rangers",
+      "East Stirlingshire",
+      "Stenhousemuir"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alloa Athletic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which ground has been Alloa Athletic's home since 1895?",
+    "options": [
+      "Station Park",
+      "Recreation Park",
+      "Ochilview",
+      "Forthbank"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alloa Athletic",
+      "Recreation Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Which club has finished runners-up in the third tier a record nine times without ever winning it?",
+    "options": [
+      "Cowdenbeath",
+      "Stenhousemuir",
+      "Montrose",
+      "Alloa Athletic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alloa Athletic",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Arbroath's \"Red Lichties\" nickname refers to a red light that guided what?",
+    "options": [
+      "Lifeboats",
+      "Fishing boats",
+      "Trains",
+      "Aircraft"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Arbroath",
+      "Red Lichties"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "What colour do Arbroath play in?",
+    "options": [
+      "Maroon",
+      "Tangerine",
+      "Sky blue",
+      "Red and white"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Arbroath",
+      "maroon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "Which club are Arbroath's fiercest local rivals?",
+    "options": [
+      "Dundee",
+      "Brechin City",
+      "Forfar Athletic",
+      "Montrose"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Arbroath",
+      "Montrose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Brechin City's ground?",
+    "options": [
+      "Gayfield",
+      "Links Park",
+      "Glebe Park",
+      "Station Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brechin City",
+      "Glebe Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Brechin City were formed in 1906 by players from Brechin Harp and which club?",
+    "options": [
+      "Brechin Thistle",
+      "Brechin Hearts",
+      "Brechin Rovers",
+      "Brechin Victoria"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brechin City",
+      "Brechin Hearts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Forfar Athletic's ground?",
+    "options": [
+      "Links Park",
+      "Gayfield",
+      "Glebe Park",
+      "Station Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Forfar Athletic",
+      "Station Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What does \"loon\", in Forfar Athletic's nickname, mean in Northern Scots?",
+    "options": [
+      "A farmer",
+      "A fool",
+      "A bird",
+      "A young man"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Forfar Athletic",
+      "Loons"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Stirling Albion's ground, opened in 1993?",
+    "options": [
+      "Forthbank Stadium",
+      "Recreation Park",
+      "Ochilview",
+      "Annfield"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stirling Albion",
+      "Forthbank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Stirling Albion were founded in 1945 after the demise of which club?",
+    "options": [
+      "Camelon",
+      "Stirling Thistle",
+      "King's Park",
+      "Stirling United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stirling Albion",
+      "King's Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Stranraer's ground?",
+    "options": [
+      "Palmerston Park",
+      "Stair Park",
+      "Galabank",
+      "Somerset Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stranraer",
+      "Stair Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "What is the name of Annan Athletic's ground?",
+    "options": [
+      "Palmerston Park",
+      "Stair Park",
+      "Galabank",
+      "Raydale Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Annan Athletic",
+      "Galabank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Edinburgh club was formed in 1951 by ex-players of Edinburgh University?",
+    "options": [
+      "Edinburgh City",
+      "Spartans",
+      "Civil Service Strollers",
+      "Leith Athletic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Spartans",
+      "Edinburgh University"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 3,
+    "question": "Which club plays at Ainslie Park in Edinburgh?",
+    "options": [
+      "Leith Athletic",
+      "Edinburgh City",
+      "Civil Service Strollers",
+      "Spartans"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spartans",
+      "Ainslie Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "grounds",
+    "difficulty": 2,
+    "question": "Which club moved from Brockville Park to a new stadium in 2004?",
+    "options": [
+      "Dunfermline Athletic",
+      "Falkirk",
+      "Stirling Albion",
+      "Livingston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Falkirk",
+      "Brockville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Falkirk have won the second tier of Scottish football a record how many times?",
+    "options": [
+      "Eight",
+      "Six",
+      "Ten",
+      "Five"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "In which competition did Falkirk play in 2009–10, thanks to reaching the Scottish Cup Final?",
+    "options": [
+      "Europa League",
+      "Champions League",
+      "Intertoto Cup",
+      "UEFA Cup"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "Europa League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "What does \"bairns\", Falkirk's nickname, mean in Scots?",
+    "options": [
+      "Children",
+      "Strangers",
+      "Neighbours",
+      "Workers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Falkirk",
+      "Bairns"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Under which manager did Dunfermline win the 1961 Scottish Cup?",
+    "options": [
+      "Willie Cunningham",
+      "George Farm",
+      "Jim Leishman",
+      "Jock Stein"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dunfermline Athletic",
+      "Jock Stein",
+      "1961"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In which competition did Dunfermline reach the semi-finals in 1968–69?",
+    "options": [
+      "European Cup",
+      "Fairs Cup",
+      "Cup Winners' Cup",
+      "UEFA Cup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dunfermline Athletic",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Ross County won which league three times before joining the Scottish league in 1994?",
+    "options": [
+      "Lowland League",
+      "Highland Football League",
+      "East of Scotland League",
+      "North Caledonian League"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ross County",
+      "Highland League"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Inverness Caledonian Thistle's highest Premiership finish was third in which season?",
+    "options": [
+      "2004–05",
+      "2014–15",
+      "2016–17",
+      "2009–10"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Inverness Caledonian Thistle",
+      "2014–15"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Highland League club was granted Scottish league status in 2000 along with Peterhead?",
+    "options": [
+      "Inverness Caledonian Thistle",
+      "Elgin City",
+      "Ross County",
+      "Cove Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Elgin City",
+      "2000"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Annan Athletic joined the Scottish Football League in which year?",
+    "options": [
+      "2008",
+      "1994",
+      "2002",
+      "2013"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Annan Athletic",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Queen of the South led the top division until New Year in which season?",
+    "options": [
+      "1933–34",
+      "2008–09",
+      "1950–51",
+      "1953–54"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Queen of the South",
+      "1953–54"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Which club, playing in the Lowland League West since 2023, comes from Coatbridge?",
+    "options": [
+      "Airdrieonians",
+      "Clyde",
+      "East Stirlingshire",
+      "Albion Rovers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Albion Rovers",
+      "Coatbridge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Raith Rovers lost to which eventual champions in the second round of the 1995–96 UEFA Cup?",
+    "options": [
+      "Juventus",
+      "Borussia Dortmund",
+      "Bayern Munich",
+      "Ajax"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Raith Rovers",
+      "Bayern Munich",
+      "UEFA Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Renton beat which FA Cup holders in 1888 to be billed as football \"world champions\"?",
+    "options": [
+      "Blackburn Rovers",
+      "Preston North End",
+      "West Bromwich Albion",
+      "Aston Villa"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Renton",
+      "West Bromwich Albion",
+      "Football World Championship"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Why were Renton expelled from the Scottish League soon after its founding in 1890?",
+    "options": [
+      "Crowd trouble",
+      "Breaching rules against professionalism",
+      "Unpaid debts",
+      "Failing to fulfil fixtures"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Renton",
+      "professionalism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In which town is Vale of Leven FC based?",
+    "options": [
+      "Alexandria",
+      "Dumbarton",
+      "Renton",
+      "Balloch"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Vale of Leven",
+      "Alexandria"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,2393 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "grounds",
+    "difficulty": 1,
+    "question": "What is the name of Rangers' home ground?",
+    "options": [
+      "Ibrox Stadium",
+      "Firhill",
+      "Hampden Park",
+      "Celtic Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Ibrox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "Which club are Rangers' great Glasgow rivals?",
+    "options": [
+      "Clyde",
+      "Partick Thistle",
+      "Queen's Park",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Celtic",
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "derbies",
+    "difficulty": 1,
+    "question": "What are Rangers and Celtic collectively known as?",
+    "options": [
+      "The Big Two",
+      "The Old Firm",
+      "The Glasgow Giants",
+      "The Auld Firm"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Old Firm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "clubs",
+    "difficulty": 1,
+    "question": "What is the name of Rangers' bear mascot?",
+    "options": [
+      "Bluey Bear",
+      "Ibby Bear",
+      "Broxi Bear",
+      "Teddy Ger"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Broxi Bear"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "clubs",
+    "difficulty": 2,
+    "question": "Rangers' mascot Broxi Bear's name is an anagram of what?",
+    "options": [
+      "Brox Park",
+      "Rox Blue",
+      "Boxing",
+      "Ibrox"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Broxi Bear",
+      "Ibrox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which European trophy did Rangers win in 1972?",
+    "options": [
+      "European Cup",
+      "Fairs Cup",
+      "UEFA Cup",
+      "Cup Winners' Cup"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Cup Winners' Cup",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Rangers beat which Soviet side in the 1972 Cup Winners' Cup Final?",
+    "options": [
+      "Spartak Moscow",
+      "Dynamo Kyiv",
+      "CSKA Moscow",
+      "Dynamo Moscow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Dynamo Moscow",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which stadium did Rangers win the 1972 Cup Winners' Cup Final?",
+    "options": [
+      "De Kuip, Rotterdam",
+      "San Siro, Milan",
+      "Nou Camp, Barcelona",
+      "Bernabéu, Madrid"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Nou Camp",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Colin Stein and which player, with two goals, scored for Rangers in the 1972 Cup Winners' Cup Final?",
+    "options": [
+      "Tommy McLean",
+      "Willie Johnston",
+      "Alex MacDonald",
+      "Derek Johnstone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Willie Johnston",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which Rangers captain received the Cup Winners' Cup in a small room at the Nou Camp in 1972?",
+    "options": [
+      "Dave Smith",
+      "Derek Johnstone",
+      "John Greig",
+      "Sandy Jardine"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Greig",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Rangers' ban from Europe after the 1972 final pitch invasions was cut on appeal to how long?",
+    "options": [
+      "Six months",
+      "Three years",
+      "One year",
+      "Two years"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "European ban",
+      "1972"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Rangers lost the 2008 UEFA Cup Final to which Russian club?",
+    "options": [
+      "CSKA Moscow",
+      "Lokomotiv Moscow",
+      "Spartak Moscow",
+      "Zenit Saint Petersburg"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Zenit",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which English city was the 2008 UEFA Cup Final between Rangers and Zenit played?",
+    "options": [
+      "Birmingham",
+      "Manchester",
+      "Liverpool",
+      "London"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Manchester",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Which former Rangers manager was in charge of Zenit when they beat Rangers in the 2008 UEFA Cup Final?",
+    "options": [
+      "Ronald Koeman",
+      "Guus Hiddink",
+      "Dick Advocaat",
+      "Paul Le Guen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dick Advocaat",
+      "Zenit",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Roughly how many Rangers fans travelled to Manchester for the 2008 UEFA Cup Final?",
+    "options": [
+      "50,000",
+      "200,000",
+      "100,000",
+      "30,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Manchester",
+      "2008"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Rangers lost the 2022 Europa League Final to which German club?",
+    "options": [
+      "Borussia Dortmund",
+      "Eintracht Frankfurt",
+      "RB Leipzig",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Eintracht Frankfurt",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "In which city was the 2022 Europa League Final between Rangers and Eintracht Frankfurt played?",
+    "options": [
+      "Madrid",
+      "Seville",
+      "Lisbon",
+      "Barcelona"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Seville",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "In 1961 Rangers became the first British club to reach a European final, losing to which Italian side?",
+    "options": [
+      "Juventus",
+      "Roma",
+      "AC Milan",
+      "Fiorentina"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Fiorentina",
+      "1961"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Rangers lost the 1967 Cup Winners' Cup Final after extra time to which club?",
+    "options": [
+      "Real Zaragoza",
+      "Hamburg",
+      "Bayern Munich",
+      "Fiorentina"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Bayern Munich",
+      "1967"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which German club beat Rangers 12–4 on aggregate in the 1960 European Cup semi-finals?",
+    "options": [
+      "Eintracht Frankfurt",
+      "Hamburg",
+      "Bayern Munich",
+      "Borussia Dortmund"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Eintracht Frankfurt",
+      "1960"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club beat Rangers 6–3 on aggregate in the first European Super Cup in 1973?",
+    "options": [
+      "AC Milan",
+      "Bayern Munich",
+      "Ajax",
+      "Feyenoord"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Ajax",
+      "Super Cup",
+      "1973"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "europe",
+    "difficulty": 5,
+    "question": "Rangers' 1973 Super Cup tie with Ajax was officially recognised as what, because of their European ban?",
+    "options": [
+      "The Scotland v Holland challenge",
+      "Rangers' centenary match",
+      "The Ibrox Charity Cup",
+      "A friendly"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Ajax",
+      "centenary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "league",
+    "difficulty": 1,
+    "question": "How many consecutive league titles did Rangers win from 1988–89 to 1996–97?",
+    "options": [
+      "Seven",
+      "Nine",
+      "Ten",
+      "Eight"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "nine-in-a-row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who managed Rangers for the last six titles of their nine-in-a-row?",
+    "options": [
+      "Graeme Souness",
+      "Walter Smith",
+      "Dick Advocaat",
+      "Jock Wallace"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Walter Smith",
+      "nine-in-a-row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who managed Rangers for the first three titles of nine-in-a-row?",
+    "options": [
+      "Walter Smith",
+      "Graeme Souness",
+      "Jock Wallace",
+      "John Greig"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Graeme Souness",
+      "nine-in-a-row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "At which ground did Rangers clinch their ninth successive title in May 1997?",
+    "options": [
+      "Tynecastle",
+      "Pittodrie",
+      "Ibrox",
+      "Tannadice Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "nine-in-a-row",
+      "Tannadice",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Which club needed only a draw at Ibrox on the last day of 1990–91 but lost 2–0 to Rangers?",
+    "options": [
+      "Dundee United",
+      "Aberdeen",
+      "Hearts",
+      "Celtic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Aberdeen",
+      "1990–91"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Rangers' first foreign manager, appointed in 1998?",
+    "options": [
+      "Pedro Caixinha",
+      "Dick Advocaat",
+      "Paul Le Guen",
+      "Giovanni van Bronckhorst"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dick Advocaat",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Rangers won the 1998–99 title with a 3–0 win at which ground?",
+    "options": [
+      "Tynecastle",
+      "Celtic Park",
+      "Easter Road",
+      "Pittodrie"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Celtic Park",
+      "1999"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Which Norwegian striker joined Rangers for a club-record £12 million?",
+    "options": [
+      "John Carew",
+      "Ole Gunnar Solskjær",
+      "Steffen Iversen",
+      "Tore André Flo"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tore André Flo",
+      "Rangers",
+      "transfer record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Rangers became the first club in the world to win how many league titles, in 2003?",
+    "options": [
+      "50",
+      "40",
+      "60",
+      "45"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "50th title",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Rangers won the 2002–03 title on goal difference with a 6–1 final-day win over which club?",
+    "options": [
+      "Dundee",
+      "Hibernian",
+      "Kilmarnock",
+      "Dunfermline Athletic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Dunfermline",
+      "2003"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "In 2005 a helicopter carrying the SPL trophy had to change direction to deliver it to which ground?",
+    "options": [
+      "Fir Park",
+      "Ibrox",
+      "Hampden",
+      "Easter Road"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Helicopter Sunday",
+      "Easter Road",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Celtic lost the 2005 title by conceding late goals at which ground?",
+    "options": [
+      "Tynecastle",
+      "Rugby Park",
+      "Fir Park",
+      "Easter Road"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Helicopter Sunday",
+      "Fir Park",
+      "Motherwell",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Frenchman managed Rangers for half a season in 2006–07?",
+    "options": [
+      "Philippe Clement",
+      "Arsène Wenger",
+      "Paul Le Guen",
+      "Gérard Houllier"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paul Le Guen",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Paul Le Guen left Rangers amid reports of disharmony with which captain?",
+    "options": [
+      "Lorenzo Amoruso",
+      "David Weir",
+      "Barry Ferguson",
+      "Steven Davis"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paul Le Guen",
+      "Barry Ferguson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "Rangers reached the last 16 of the Champions League in 2005–06 after a draw with which club?",
+    "options": [
+      "Artmedia Bratislava",
+      "Porto",
+      "Inter Milan",
+      "Villarreal"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Champions League",
+      "Inter Milan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "Which club knocked Rangers out of the 2005–06 Champions League on away goals?",
+    "options": [
+      "Bayern Munich",
+      "Porto",
+      "Inter Milan",
+      "Villarreal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Villarreal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which Lithuanian club knocked Rangers out of the Champions League in 2008?",
+    "options": [
+      "Sūduva",
+      "Žalgiris",
+      "Ekranas",
+      "FBK Kaunas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "FBK Kaunas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Despite having two men sent off, Rangers beat St Mirren in the 2010 League Cup Final thanks to whose goal?",
+    "options": [
+      "Kris Boyd",
+      "Nacho Novo",
+      "Steven Naismith",
+      "Kenny Miller"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Kenny Miller",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league-cup",
+    "difficulty": 4,
+    "question": "Whose extra-time goal beat Celtic in the 2011 League Cup Final?",
+    "options": [
+      "Kenny Miller",
+      "Nikica Jelavić",
+      "Steven Naismith",
+      "Kyle Lafferty"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Nikica Jelavić",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who took over from Walter Smith as Rangers manager in June 2011?",
+    "options": [
+      "Stuart McCall",
+      "Kenny McDowall",
+      "Ally McCoist",
+      "Mark Warburton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ally McCoist",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "scandal",
+    "difficulty": 2,
+    "question": "In which year did Rangers enter administration?",
+    "options": [
+      "2010",
+      "2014",
+      "2008",
+      "2012"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "How many points were Rangers deducted for entering administration in February 2012?",
+    "options": [
+      "15",
+      "25",
+      "3",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "administration",
+      "points deduction"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Who bought David Murray's Rangers shares for £1 in 2011?",
+    "options": [
+      "Mike Ashley",
+      "Charles Green",
+      "Dave King",
+      "Craig Whyte"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Craig Whyte",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 3,
+    "question": "Unpaid taxes of how much led Rangers into administration in 2012?",
+    "options": [
+      "£1 million",
+      "£90 million",
+      "£9 million",
+      "£25 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "administration",
+      "HMRC"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "Which businessman's consortium bought the business and assets of Rangers in 2012?",
+    "options": [
+      "Dave King",
+      "Bill Miller",
+      "Charles Green",
+      "Craig Whyte"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Charles Green",
+      "Sevco",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "What was the name of the new company that bought Rangers' business and assets in 2012?",
+    "options": [
+      "Newco Rangers Ltd",
+      "Glasgow Blue Ltd",
+      "Ibrox Holdings Ltd",
+      "Sevco Scotland Ltd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sevco",
+      "Rangers",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "scandal",
+    "difficulty": 2,
+    "question": "In which division did Rangers start the 2012–13 season after the club's insolvency?",
+    "options": [
+      "Highland League",
+      "First Division",
+      "Third Division",
+      "Second Division"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Third Division",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "scandal",
+    "difficulty": 4,
+    "question": "By what vote did SPL clubs reject the new Rangers company's application in 2012?",
+    "options": [
+      "11–0",
+      "9–2",
+      "7–4",
+      "10–1"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "SPL vote",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Rangers' 2012 match against East Stirlingshire drew 49,118, a world record for what?",
+    "options": [
+      "A Scottish cup tie",
+      "A women's match",
+      "A fourth-tier league match",
+      "A friendly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "East Stirlingshire",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "humour",
+    "difficulty": 3,
+    "question": "Which club, bottom of the whole Scottish league at the time, beat Rangers 1–0 in 2012?",
+    "options": [
+      "Annan Athletic",
+      "Stirling Albion",
+      "Elgin City",
+      "Berwick Rangers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Stirling Albion",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "league",
+    "difficulty": 3,
+    "question": "Rangers clinched the 2012–13 Third Division title with a draw away to which club?",
+    "options": [
+      "Stirling Albion",
+      "Montrose",
+      "Berwick Rangers",
+      "Annan Athletic"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Montrose",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "Which club beat Rangers in the 2014 Challenge Cup Final?",
+    "options": [
+      "Alloa Athletic",
+      "Falkirk",
+      "Raith Rovers",
+      "Queen of the South"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Raith Rovers",
+      "Challenge Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "heartbreak",
+    "difficulty": 4,
+    "question": "Which club beat Rangers 6–1 on aggregate in the 2015 Premiership play-off final?",
+    "options": [
+      "Hibernian",
+      "Motherwell",
+      "Kilmarnock",
+      "Hearts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Motherwell",
+      "play-off"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Rangers manager when they won the Championship in 2015–16?",
+    "options": [
+      "Graeme Murty",
+      "Mark Warburton",
+      "Stuart McCall",
+      "Pedro Caixinha"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mark Warburton",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "humour",
+    "difficulty": 2,
+    "question": "Rangers were knocked out of Europe in 2017 by which club from Luxembourg?",
+    "options": [
+      "Jeunesse Esch",
+      "Fola Esch",
+      "Progrès Niederkorn",
+      "F91 Dudelange"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Progrès Niederkorn",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Portuguese manager's Rangers reign was called \"a desperate mess from start to finish\"?",
+    "options": [
+      "Carlos Carvalhal",
+      "Pedro Caixinha",
+      "André Villas-Boas",
+      "Paulo Bento"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Pedro Caixinha",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which former Liverpool and England captain became Rangers manager in 2018?",
+    "options": [
+      "Steven Gerrard",
+      "Wayne Rooney",
+      "Frank Lampard",
+      "John Terry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steven Gerrard",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-1",
+    "category": "league",
+    "difficulty": 1,
+    "question": "In which season did Rangers win the league without losing a game, ending Celtic's run?",
+    "options": [
+      "2020–21",
+      "2018–19",
+      "2016–17",
+      "2021–22"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "2020–21",
+      "unbeaten"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many points did Rangers record in their unbeaten 2020–21 league season?",
+    "options": [
+      "95",
+      "106",
+      "99",
+      "102"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "102 points",
+      "2020–21"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Which club did Steven Gerrard leave Rangers to manage in 2021?",
+    "options": [
+      "Aston Villa",
+      "Liverpool",
+      "Everton",
+      "Leicester City"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steven Gerrard",
+      "Aston Villa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which former Rangers midfielder took the club to the 2022 Europa League Final as manager?",
+    "options": [
+      "Giovanni van Bronckhorst",
+      "Philippe Clement",
+      "Michael Beale",
+      "Barry Ferguson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Giovanni van Bronckhorst",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was Rangers' goal difference in their 2022–23 Champions League group, a record low?",
+    "options": [
+      "−18",
+      "−20",
+      "−12",
+      "−15"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Champions League",
+      "2022–23"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which Belgian was appointed Rangers manager in October 2023?",
+    "options": [
+      "Vincent Kompany",
+      "Michel Preud'homme",
+      "Roberto Martínez",
+      "Philippe Clement"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Philippe Clement",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "The investment arm of which American sports team led a takeover of Rangers in 2025?",
+    "options": [
+      "New York Yankees",
+      "San Francisco 49ers",
+      "Dallas Cowboys",
+      "Boston Red Sox"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "49ers",
+      "2025"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who became the shortest-serving manager in Rangers' history in 2025, after 123 days?",
+    "options": [
+      "Michael Beale",
+      "Russell Martin",
+      "Danny Röhl",
+      "Kenny McDowall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Russell Martin",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Which former Rangers midfielder was appointed manager in June 2026?",
+    "options": [
+      "Ian Ferguson",
+      "Derek McInnes",
+      "Steven Davis",
+      "Barry Ferguson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Derek McInnes",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which brothers were among the four founders of Rangers in 1872?",
+    "options": [
+      "Moses and Peter McNeil",
+      "William and James McBeath",
+      "Tom and John Vallance",
+      "Peter and David Campbell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "founders",
+      "McNeil"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Who was Rangers' first international player, capped against Wales in 1876?",
+    "options": [
+      "Peter Campbell",
+      "Moses McNeil",
+      "William McBeath",
+      "Tom Vallance"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Moses McNeil",
+      "Rangers",
+      "1876"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "league",
+    "difficulty": 3,
+    "question": "With which club did Rangers share the first Scottish league title in 1890–91?",
+    "options": [
+      "Hearts",
+      "Queen's Park",
+      "Celtic",
+      "Dumbarton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Dumbarton",
+      "1890–91",
+      "shared title"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "league",
+    "difficulty": 4,
+    "question": "Rangers' first league match, on 16 August 1890, was a 5–2 win over which club?",
+    "options": [
+      "Hearts",
+      "Celtic",
+      "Third Lanark",
+      "Dumbarton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Hearts",
+      "1890"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Rangers' longest-serving manager, in charge for 34 years?",
+    "options": [
+      "Scot Symon",
+      "Walter Smith",
+      "Bill Struth",
+      "William Wilton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bill Struth",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "How many league titles did Bill Struth win as Rangers manager?",
+    "options": [
+      "14",
+      "18",
+      "22",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bill Struth",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "managers",
+    "difficulty": 4,
+    "question": "Who was Rangers' first full-time manager, appointed in 1899?",
+    "options": [
+      "William Wilton",
+      "Scot Symon",
+      "Tom Vallance",
+      "Bill Struth"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "William Wilton",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was the crowd for Rangers v Celtic on 2 January 1939, a British league record?",
+    "options": [
+      "149,415",
+      "135,000",
+      "118,567",
+      "98,567"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Celtic",
+      "1939",
+      "attendance record"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "What was Rangers' biggest ever win over Celtic, in a wartime league match?",
+    "options": [
+      "8–1",
+      "7–1",
+      "5–1",
+      "6–0"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Celtic",
+      "8–1"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which manager led Rangers to the domestic treble in 1963–64?",
+    "options": [
+      "Jock Wallace",
+      "Scot Symon",
+      "Bill Struth",
+      "Willie Waddell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scot Symon",
+      "treble",
+      "1963–64"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which Rangers manager won the Cup Winners' Cup in 1972?",
+    "options": [
+      "John Greig",
+      "Jock Wallace",
+      "Scot Symon",
+      "Willie Waddell"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Willie Waddell",
+      "Cup Winners' Cup"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Which manager led Rangers to trebles in 1975–76 and 1977–78?",
+    "options": [
+      "Willie Waddell",
+      "John Greig",
+      "Jock Wallace",
+      "Scot Symon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jock Wallace",
+      "treble"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "On what date did the second Ibrox disaster happen, at the end of an Old Firm match?",
+    "options": [
+      "5 April 1971",
+      "1 January 1902",
+      "2 January 1939",
+      "2 January 1971"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ibrox disaster",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "heartbreak",
+    "difficulty": 2,
+    "question": "How many people died in the 1971 Ibrox disaster?",
+    "options": [
+      "96",
+      "39",
+      "25",
+      "66"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ibrox disaster",
+      "1971"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "heartbreak",
+    "difficulty": 3,
+    "question": "A benefit match for the 1971 Ibrox disaster pitted a Rangers–Celtic select against whom?",
+    "options": [
+      "England",
+      "A Rest of the World XI",
+      "A Scotland XI",
+      "Manchester United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ibrox disaster",
+      "benefit match"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "How many domestic trebles have Rangers won?",
+    "options": [
+      "Five",
+      "Four",
+      "Nine",
+      "Seven"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "treble"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "Who was Rangers' only player-manager?",
+    "options": [
+      "Walter Smith",
+      "John Greig",
+      "Graeme Souness",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Graeme Souness",
+      "player-manager"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-3",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Who was voted Rangers' greatest ever player in 1999?",
+    "options": [
+      "Jim Baxter",
+      "John Greig",
+      "Ally McCoist",
+      "Brian Laudrup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Greig",
+      "greatest Ranger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was voted Rangers' greatest ever foreign player in 1999?",
+    "options": [
+      "Brian Laudrup",
+      "Lorenzo Amoruso",
+      "Jörg Albertz",
+      "Paul Gascoigne"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Brian Laudrup",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Who was voted Rangers' second greatest ever player in 1999?",
+    "options": [
+      "Sandy Jardine",
+      "Jim Baxter",
+      "Davie Cooper",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ally McCoist",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who was the goalkeeper in Rangers' greatest ever team, voted in 1999?",
+    "options": [
+      "Peter McCloy",
+      "Andy Goram",
+      "Stefan Klos",
+      "Chris Woods"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andy Goram",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which English striker played up front in Rangers' greatest ever team alongside McCoist?",
+    "options": [
+      "Kevin Drinkell",
+      "Gary Lineker",
+      "Mark Hateley",
+      "Trevor Francis"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark Hateley",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which English centre-half was in Rangers' greatest ever team?",
+    "options": [
+      "Graham Roberts",
+      "Mark Walters",
+      "Chris Woods",
+      "Terry Butcher"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Terry Butcher",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-2",
+    "category": "scandal",
+    "difficulty": 2,
+    "question": "In which year did Rangers sign Mo Johnston, their first major Catholic signing?",
+    "options": [
+      "1985",
+      "1989",
+      "1979",
+      "1995"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mo Johnston",
+      "Rangers",
+      "1989"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Italian became Rangers' first Catholic captain in 1999?",
+    "options": [
+      "Sergio Porrini",
+      "Lorenzo Amoruso",
+      "Marco Negri",
+      "Gennaro Gattuso"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lorenzo Amoruso",
+      "Rangers",
+      "captain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What is Rangers' motto, shortened from the Scots \"Aye Ready\"?",
+    "options": [
+      "Forward",
+      "Ready",
+      "Follow",
+      "Always"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "motto",
+      "Aye Ready"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Since 2003, how many stars appear above Rangers' scroll crest?",
+    "options": [
+      "Five",
+      "Three",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "crest",
+      "stars"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "What do the five stars above Rangers' crest represent?",
+    "options": [
+      "Five trebles",
+      "Five European finals",
+      "One for every ten league titles",
+      "Five founders"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "crest",
+      "stars"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In which year did Rangers switch from a lighter blue to royal blue shirts?",
+    "options": [
+      "1946",
+      "1872",
+      "1921",
+      "1899"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "royal blue",
+      "1921"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which hymn tune is the basis of Rangers' club song \"Follow Follow\"?",
+    "options": [
+      "Follow On",
+      "The Old Rugged Cross",
+      "Abide With Me",
+      "Amazing Grace"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Follow Follow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 3,
+    "question": "Which Tina Turner song do Rangers play as the teams come out?",
+    "options": [
+      "What's Love Got to Do with It",
+      "Private Dancer",
+      "The Best",
+      "Proud Mary"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "The Best",
+      "Tina Turner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Which ground did Rangers use for about ten years from the mid-1870s?",
+    "options": [
+      "Burnbank Park",
+      "Kinning Park",
+      "Hampden Park",
+      "Cathkin Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Kinning Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "In which area of Milngavie is Rangers' training centre?",
+    "options": [
+      "Bearsden",
+      "Lennoxtown",
+      "Mugdock",
+      "Auchenhowie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "training centre",
+      "Auchenhowie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "grounds",
+    "difficulty": 4,
+    "question": "Rangers' training centre was first named after which chairman?",
+    "options": [
+      "Sir David Murray",
+      "John Lawrence",
+      "Dave King",
+      "Charles Green"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Murray Park",
+      "David Murray"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "What was the crowd at the 1948 Scottish Cup semi-final between Rangers and Hibernian, Rangers' record attendance?",
+    "options": [
+      "118,567",
+      "143,570",
+      "133,750",
+      "127,940"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Hibernian",
+      "1948",
+      "attendance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-4",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Roughly how many Rangers fans travelled to Seville for the 2022 Europa League Final?",
+    "options": [
+      "200,000",
+      "50,000",
+      "100,000",
+      "30,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Seville",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Which Rangers player's alleged dive in the 1979 League Cup Final began the rivalry with Aberdeen?",
+    "options": [
+      "Davie Cooper",
+      "Willie Johnston",
+      "Tommy McLean",
+      "Derek Johnstone"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers",
+      "Aberdeen",
+      "Derek Johnstone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Which Aberdeen player's 1988 tackle injured Ian Durrant for two years?",
+    "options": [
+      "Doug Rougvie",
+      "Neil Simpson",
+      "Alex McLeish",
+      "Willie Miller"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ian Durrant",
+      "Neil Simpson",
+      "Aberdeen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "derbies",
+    "difficulty": 4,
+    "question": "Matches between Rangers and which club were billed as the \"Original Glasgow derby\"?",
+    "options": [
+      "Clyde",
+      "Queen's Park",
+      "Third Lanark",
+      "Partick Thistle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rangers",
+      "Queen's Park",
+      "Original Glasgow derby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Rangers fans have had a friendship since 1920 with which Northern Irish club?",
+    "options": [
+      "Crusaders",
+      "Glentoran",
+      "Linfield",
+      "Portadown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Linfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "Rangers have a fan friendship with which German club, formalised as a partnership in 2021?",
+    "options": [
+      "Hamburger SV",
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Schalke 04"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers",
+      "Hamburger SV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "Which K-pop group went viral in 2023 for wearing Rangers shirts at a concert in Dallas?",
+    "options": [
+      "TWICE",
+      "NewJeans",
+      "STAYC",
+      "BLACKPINK"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "STAYC"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Which celebrity chef, a former Rangers youth player, taught the team to cook on TV in 2008?",
+    "options": [
+      "Jamie Oliver",
+      "Nick Nairn",
+      "Tom Kitchin",
+      "Gordon Ramsay"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gordon Ramsay",
+      "Rangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "humour",
+    "difficulty": 4,
+    "question": "Which Rangers striker starred in Robert Duvall's 2002 film \"A Shot at Glory\"?",
+    "options": [
+      "Ally McCoist",
+      "Derek Johnstone",
+      "Mark Hateley",
+      "Kris Boyd"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ally McCoist",
+      "A Shot at Glory"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "final",
+    "category": "humour",
+    "difficulty": 5,
+    "question": "Which BBC Scotland comedy show featured a famous Rangers sketch with Rikki Fulton in 1979?",
+    "options": [
+      "Scotch and Wry",
+      "Naked Video",
+      "Only an Excuse?",
+      "Rab C. Nesbitt"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotch and Wry",
+      "Rikki Fulton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "semi-final",
+    "category": "clubs",
+    "difficulty": 4,
+    "question": "In which year did Rangers run a charity match for former player Fernando Ricksen?",
+    "options": [
+      "2010",
+      "2005",
+      "2015",
+      "2019"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fernando Ricksen",
+      "charity match"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "quarter-final",
+    "category": "records",
+    "difficulty": 4,
+    "question": "Rangers' 2012–13 League Cup run ended at home to which club in the quarter-finals?",
+    "options": [
+      "Dundee United",
+      "Queen of the South",
+      "Inverness Caledonian Thistle",
+      "Motherwell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Inverness CT",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "scottish-football",
+    "stage": "round-5",
+    "category": "derbies",
+    "difficulty": 3,
+    "question": "In which year did Rangers beat Celtic in the Scottish Cup semi-final before losing the final to Hibernian?",
+    "options": [
+      "2014",
+      "2018",
+      "2016",
+      "2012"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers",
+      "Celtic",
+      "2016 semi-final"
+    ],
+    "source": "manual"
+  }
+]
