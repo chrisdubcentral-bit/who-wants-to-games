@@ -38,6 +38,12 @@ Use the compressed 720p copies, not the 1080p masters:
 | `glasgow-cookery-book-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `glasgow-get-around-glasgow-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `glasgow-get-around-glasgow-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `scottish-football-big-quiz-book-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `scottish-football-big-quiz-book-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `scottish-football-99-iconic-moments-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `scottish-football-99-iconic-moments-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `scottish-football-games-of-my-life-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `scottish-football-games-of-my-life-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -67,5 +73,14 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
   photo book, links to Amazon UK via https://link.amazon/B08I0c4DY, which carries the whowantstowin-21 affiliate tag).
 - The Glasgow Cookery Book (Glasgow edition): `…/editions/glasgow/Adverts/glasgow-cookery-book/output/` (9 seconds,
   links to Amazon UK via https://link.amazon/B075Nwu09, which carries the whowantstowin-21 affiliate tag).
-- Get Around Glasgow t-shirt shop (Glasgow edition): `…/editions/glasgow/Adverts/get-around-glasgow/output/` (9 seconds,
+- Get Around Glasgow t-shirt shop (Glasgow and Scottish Football editions): `…/editions/glasgow/Adverts/get-around-glasgow/output/` (9 seconds,
   links to the shop at getaroundglasgow.myspreadshop.co.uk).
+- The Big Scottish Football Quiz Book (Scottish Football edition):
+  `…/editions/scottish-football/Adverts/big-quiz-book/output/` (9 seconds, Gavin Noon's book, links to Amazon UK via
+  https://link.amazon/B0eRE0ePW, which carries the whowantstowin-21 affiliate tag).
+- 99 Iconic Moments in Scottish Football (Scottish Football edition):
+  `…/editions/scottish-football/Adverts/99-iconic-moments/output/` (9 seconds, Mark Poole's book, links to Amazon UK via
+  https://link.amazon/B02coJSKS, which carries the whowantstowin-21 affiliate tag).
+- Games of My Life (Scottish Football edition): `…/editions/scottish-football/Adverts/games-of-my-life/output/`
+  (9 seconds, Alex Ferguson's memoir with Michael Moritz, links to Amazon UK via https://link.amazon/B0ec3qnBo, which
+  carries the whowantstowin-21 affiliate tag).

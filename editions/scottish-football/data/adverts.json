@@ -1,6 +1,59 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-01T20:40:25.706Z",
   "order": "turns",
-  "adverts": []
+  "adverts": [
+    {
+      "id": "big-quiz-book",
+      "name": "The Big Scottish Football Quiz Book",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "The Big Scottish Football Quiz Book",
+      "url": "https://link.amazon/B0eRE0ePW",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/scottish-football-big-quiz-book-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/scottish-football-big-quiz-book-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "99-iconic-moments",
+      "name": "99 Iconic Moments in Scottish Football",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "99 Iconic Moments in Scottish Football",
+      "url": "https://link.amazon/B02coJSKS",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/scottish-football-99-iconic-moments-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/scottish-football-99-iconic-moments-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "get-around-glasgow",
+      "name": "Get Around Glasgow t-shirt shop",
+      "enabled": true,
+      "from": "2026-11-25",
+      "until": null,
+      "label": "Get Around Glasgow",
+      "url": "https://getaroundglasgow.myspreadshop.co.uk/",
+      "linkText": "Shop Now",
+      "landscape": "../../media/ads/glasgow-get-around-glasgow-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/glasgow-get-around-glasgow-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "games-of-my-life",
+      "name": "Games of My Life by Alex Ferguson",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "Games of My Life",
+      "url": "https://link.amazon/B0ec3qnBo",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/scottish-football-games-of-my-life-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/scottish-football-games-of-my-life-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
 }
