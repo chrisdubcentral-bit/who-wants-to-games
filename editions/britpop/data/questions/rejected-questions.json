@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "collection": "rejected",
-  "updatedAt": "2026-11-29T23:59:49.642Z",
+  "updatedAt": "2026-12-02T17:35:59.245Z",
   "questions": [
     {
       "id": "q_000007",
@@ -30,6 +30,65 @@
         "reviewedAt": "2026-11-29T23:55:27.458Z",
         "rejectionReason": "Other",
         "rejectionNote": "Don't like the Union Jack"
+      }
+    },
+    {
+      "id": "q_000060",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "totp",
+      "category": "suede",
+      "difficulty": 3,
+      "question": "Which album was the fastest-selling debut album in UK history before Definitely Maybe?",
+      "options": [
+        "Elastica",
+        "Suede",
+        "His 'n' Hers",
+        "Leisure"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Suede",
+        "fastest-selling debut"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-12-02T17:35:59.245Z",
+      "review": {
+        "reviewedAt": "2026-12-02T17:35:59.245Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Wikipedia articles disagree on this fact"
+      }
+    },
+    {
+      "id": "q_000061",
+      "schemaVersion": 1,
+      "club": "britpop",
+      "stage": "festival",
+      "category": "women-of-britpop",
+      "difficulty": 3,
+      "question": "Elastica's debut album beat the first-week sales record of which earlier debut?",
+      "options": [
+        "Pablo Honey",
+        "Definitely Maybe",
+        "Suede",
+        "Parklife"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Elastica",
+        "Definitely Maybe",
+        "record"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T13:56:42.139Z",
+      "updatedAt": "2026-12-02T17:35:59.245Z",
+      "review": {
+        "reviewedAt": "2026-12-02T17:35:59.245Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Wikipedia articles disagree on this fact"
       }
     }
   ]

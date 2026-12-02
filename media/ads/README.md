@@ -44,6 +44,20 @@ Use the compressed 720p copies, not the 1080p masters:
 | `scottish-football-99-iconic-moments-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `scottish-football-games-of-my-life-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `scottish-football-games-of-my-life-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-john-harris-book-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-john-harris-book-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-modern-life-is-rubbish-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-modern-life-is-rubbish-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-definitely-maybe-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-definitely-maybe-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-while-we-were-getting-high-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-while-we-were-getting-high-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-uncommon-people-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-uncommon-people-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-pulp-hardcore-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-pulp-hardcore-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `britpop-suede-drowners-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `britpop-suede-drowners-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -84,3 +98,19 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
 - Games of My Life (Scottish Football edition): `…/editions/scottish-football/Adverts/games-of-my-life/output/`
   (9 seconds, Alex Ferguson's memoir with Michael Moritz, links to Amazon UK via https://link.amazon/B0ec3qnBo, which
   carries the whowantstowin-21 affiliate tag).
+- Britpop! by John Harris (Britpop edition): `…/editions/britpop/Adverts/john-harris-book/output/` (9 seconds, the
+  "Cool Britannia and the Spectacular Demise of English Rock" book, links to Amazon UK via
+  https://link.amazon/B0dUOAWaV, which carries the whowantstowin-21 affiliate tag).
+- Blur, Modern Life Is Rubbish orange vinyl (Britpop edition):
+  `…/editions/britpop/Adverts/modern-life-is-rubbish/output/` (9 seconds, links to Amazon UK via
+  https://link.amazon/B00yXgJaX, which carries the whowantstowin-21 affiliate tag). Limited edition: check it is
+  still on sale.
+- Oasis, Definitely Maybe vinyl (Britpop edition): `…/editions/britpop/Adverts/definitely-maybe/output/`
+  (9 seconds, links to Amazon UK via https://link.amazon/B08EHOM3v, which carries the whowantstowin-21 affiliate
+  tag).
+- While We Were Getting High by Kevin Cummins (Britpop edition):
+  `…/editions/britpop/Adverts/while-we-were-getting-high/output/` (9 seconds, photo book, links to Amazon UK via
+  https://link.amazon/B0aHhqi2C, which carries the whowantstowin-21 affiliate tag). Low stock: check it is still on sale.
+- Uncommon People by Miranda Sawyer (Britpop edition): `…/editions/britpop/Adverts/uncommon-people/output/` (9 seconds,\n  links to the Kindle edition on Amazon UK via https://link.amazon/B0bgChQRc, which carries the whowantstowin-21\n  affiliate tag).
+- Hardcore: The Cinematic World of Pulp (Britpop edition): `…/editions/britpop/Adverts/pulp-hardcore/output/` (9 seconds,\n  links to Amazon UK via https://link.amazon/B0azNDfhF, which carries the whowantstowin-21 affiliate tag). Low stock:\n  check it is still on sale.
+- Suede, The Drowners 30th anniversary picture disc (Britpop edition): `…/editions/britpop/Adverts/suede-drowners/output/`\n  (9 seconds, links to Amazon UK via https://link.amazon/B0azO0xAr, which carries the whowantstowin-21 affiliate tag).\n  Limited edition of 1000: check it is still on sale.

@@ -1,6 +1,98 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-12-02T07:14:17.026Z",
   "order": "turns",
-  "adverts": []
+  "adverts": [
+    {
+      "id": "john-harris-book",
+      "name": "Britpop! by John Harris",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "Britpop! by John Harris",
+      "url": "https://link.amazon/B0dUOAWaV",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-john-harris-book-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-john-harris-book-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "modern-life-is-rubbish",
+      "name": "Blur: Modern Life Is Rubbish (orange vinyl)",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "Blur: Modern Life Is Rubbish",
+      "url": "https://link.amazon/B00yXgJaX",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-modern-life-is-rubbish-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-modern-life-is-rubbish-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "definitely-maybe",
+      "name": "Oasis: Definitely Maybe (vinyl)",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "Oasis: Definitely Maybe",
+      "url": "https://link.amazon/B08EHOM3v",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-definitely-maybe-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-definitely-maybe-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "while-we-were-getting-high",
+      "name": "While We Were Getting High by Kevin Cummins",
+      "enabled": true,
+      "from": "2026-12-01",
+      "until": null,
+      "label": "While We Were Getting High",
+      "url": "https://link.amazon/B0aHhqi2C",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-while-we-were-getting-high-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-while-we-were-getting-high-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "uncommon-people",
+      "name": "Uncommon People by Miranda Sawyer (Kindle)",
+      "enabled": true,
+      "from": "2026-12-02",
+      "until": null,
+      "label": "Uncommon People",
+      "url": "https://link.amazon/B0bgChQRc",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-uncommon-people-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-uncommon-people-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "pulp-hardcore",
+      "name": "Hardcore: The Cinematic World of Pulp",
+      "enabled": true,
+      "from": "2026-12-02",
+      "until": null,
+      "label": "Hardcore: The Cinematic World of Pulp",
+      "url": "https://link.amazon/B0azNDfhF",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-pulp-hardcore-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-pulp-hardcore-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "suede-drowners",
+      "name": "Suede: The Drowners (30th anniversary picture disc)",
+      "enabled": true,
+      "from": "2026-12-02",
+      "until": null,
+      "label": "Suede: The Drowners",
+      "url": "https://link.amazon/B0azO0xAr",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-suede-drowners-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-suede-drowners-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
 }

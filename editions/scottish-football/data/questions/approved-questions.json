@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "collection": "approved",
-  "updatedAt": "2026-12-01T18:56:39.515Z",
+  "updatedAt": "2026-12-01T21:27:40.763Z",
   "questions": [
     {
       "id": "q_003002",
@@ -859,7 +859,7 @@
       "stage": "semi-final",
       "category": "tournaments",
       "difficulty": 4,
-      "question": "John Robertson scored Scotland's goal against which team at the 1982 World Cup?",
+      "question": "Which team did John Robertson score against for Scotland at the 1982 World Cup?",
       "options": [
         "Brazil",
         "Soviet Union",
@@ -875,7 +875,7 @@
       "source": "manual",
       "status": "approved",
       "createdAt": "2026-11-27T20:10:54.734Z",
-      "updatedAt": "2026-12-01T18:56:28.641Z",
+      "updatedAt": "2026-12-01T21:27:40.763Z",
       "review": {
         "reviewedAt": "2026-12-01T18:56:28.641Z",
         "rejectionReason": null,
@@ -56173,7 +56173,7 @@
       "stage": "semi-final",
       "category": "heartbreak",
       "difficulty": 4,
-      "question": "Jim Goodwin was sacked by Aberdeen after a Scottish Cup defeat by which non-league club?",
+      "question": "Days before sacking Jim Goodwin in January 2023, Aberdeen lost a Scottish Cup tie to which non-league club?",
       "options": [
         "Brora Rangers",
         "Linlithgow Rose",
@@ -56189,7 +56189,7 @@
       "source": "manual",
       "status": "approved",
       "createdAt": "2026-11-27T19:20:06.037Z",
-      "updatedAt": "2026-12-01T18:09:31.189Z",
+      "updatedAt": "2026-12-01T21:27:40.763Z",
       "review": {
         "reviewedAt": "2026-12-01T18:09:31.189Z",
         "rejectionReason": null,
@@ -78516,7 +78516,7 @@
       "stage": "round-5",
       "category": "records",
       "difficulty": 3,
-      "question": "What was the crowd for the 1937 Scottish Cup Final, still a European record?",
+      "question": "What was the crowd for the 1937 Scottish Cup Final, still the European record for a club match?",
       "options": [
         "149,415",
         "118,115",
@@ -78531,7 +78531,7 @@
       "source": "manual",
       "status": "approved",
       "createdAt": "2026-11-27T19:09:27.886Z",
-      "updatedAt": "2026-12-01T17:52:31.711Z",
+      "updatedAt": "2026-12-01T21:27:40.763Z",
       "review": {
         "reviewedAt": "2026-12-01T17:52:31.711Z",
         "rejectionReason": null,
