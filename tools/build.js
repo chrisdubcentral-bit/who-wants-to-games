@@ -121,6 +121,25 @@ function writeRedirects(ids) {
   fs.writeFileSync(path.join(DIST, '_redirects'), `# Short address for each edition, written by tools/build.js\n${lines.join('\n')}\n`);
 }
 
+/** The live address, used for the sitemap when the build isn't run by Netlify (which sets URL). */
+const LIVE_SITE = 'https://whowantstowin.netlify.app';
+
+/**
+ * Search engines: robots.txt and sitemap.xml list the public pages, and _headers (read by Netlify) keeps the
+ * admin pages and the contact form's thank-you page out of search results.
+ */
+function writeSearchFiles(ids) {
+  const site = siteAddress() || LIVE_SITE;
+  const pages = ['/', '/about.html', '/contact.html', ...ids.map((id) => `/editions/${encodeURIComponent(id)}/`)];
+  const urls = pages.map((p) => `  <url><loc>${esc(site + p)}</loc></url>`).join('\n');
+  fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+  fs.writeFileSync(path.join(DIST, 'robots.txt'),
+    `User-agent: *\nDisallow: /admin/\n\nSitemap: ${site}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(DIST, '_headers'),
+    '/admin/*\n  X-Robots-Tag: noindex, nofollow\n\n/thanks.html\n  X-Robots-Tag: noindex\n');
+}
+
 /**
  * Link previews need full addresses: turns the relative og:image in an edition's index.html into one and adds
  * og:url. Netlify sets URL (the site's main address) during its builds; SITE_URL overrides it.
@@ -247,8 +266,7 @@ function writeLandingPage(editions) {
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">`;
+  <meta name="viewport" content="width=device-width, initial-scale=1">`;
 
   const html = editions.length === 1
     ? `${head}${previewTags(editions[0].id)}
@@ -341,8 +359,7 @@ function build() {
   writeSitePages(editions);
   writeRedirects(ids);
 
-  // Netlify reads this file: keep the test site out of search engines.
-  fs.writeFileSync(path.join(DIST, '_headers'), '/*\n  X-Robots-Tag: noindex\n');
+  writeSearchFiles(ids);
 
   const files = listFiles(DIST);
   const bytes = files.reduce((sum, f) => sum + fs.statSync(f).size, 0);
