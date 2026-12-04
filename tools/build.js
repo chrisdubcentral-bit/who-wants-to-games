@@ -224,7 +224,7 @@ function aboutCard(e) {
  * notifications).
  */
 const SITE_PAGES = ['about.html', 'about.js', 'contact.html', 'thanks.html', 'site.css',
-  'google00518cfe901410b4.html']; // last one: Google Search Console's ownership check, must stay on the site
+  'google00518cfe901410b4.html', 'BingSiteAuth.xml']; // last two: Google and Bing ownership checks, must stay on the site
 
 function writeSitePages(editions) {
   for (const file of SITE_PAGES) {
