@@ -223,7 +223,8 @@ function aboutCard(e) {
  * Netlify form, which Netlify finds when it deploys dist/ and emails out (set the address under Forms → Form
  * notifications).
  */
-const SITE_PAGES = ['about.html', 'about.js', 'contact.html', 'thanks.html', 'site.css'];
+const SITE_PAGES = ['about.html', 'about.js', 'contact.html', 'thanks.html', 'site.css',
+  'google00518cfe901410b4.html']; // last one: Google Search Console's ownership check, must stay on the site
 
 function writeSitePages(editions) {
   for (const file of SITE_PAGES) {
