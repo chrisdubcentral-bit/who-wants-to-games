@@ -7,7 +7,8 @@ import { createHash, createHmac, randomUUID, timingSafeEqual } from 'node:crypto
 import { compareEntries, LIMIT } from '../../engine/js/game/ranking.js';
 import { checkResult, cleanName, cleanTown, MIN_MS_PER_ROUND } from './validate.js';
 
-// Change this to start a fresh, empty board. Older boards stay in storage under their old name.
+// The board every edition starts on. To give one edition a fresh, empty board, set "top100": { "board": "<new name>" }
+// in its data/edition.json (read by server/top100/editions.js). Older boards stay in storage under their old name.
 export const BOARD = 'launch';
 
 const HOUR = 3600 * 1000;
@@ -96,8 +97,11 @@ export function createHandlers({ store, wordFilter, editions, adminKey = '', ipS
     .sort(compareEntries)
     .slice(0, LIMIT);
 
+  /** The board this edition uses now. */
+  const boardOf = (edition) => editions[edition]?.board ?? BOARD;
+
   async function visibleBoard(edition) {
-    const { data } = await store.readBoard(edition, BOARD);
+    const { data } = await store.readBoard(edition, boardOf(edition));
     return visibleRows(data.entries, edition);
   }
 
@@ -107,11 +111,11 @@ export function createHandlers({ store, wordFilter, editions, adminKey = '', ipS
    */
   async function updateBoard(edition, change) {
     for (let attempt = 0; attempt < LIMITS.saveAttempts; attempt++) {
-      const { data, etag } = await store.readBoard(edition, BOARD);
+      const { data, etag } = await store.readBoard(edition, boardOf(edition));
       const result = change(data.entries, data);
       if (!result) return { data, saved: false };
       const next = { ...data, ...result, entries: trim(result.entries) };
-      if (await store.saveBoard(edition, BOARD, next, etag)) return { data: next, saved: true };
+      if (await store.saveBoard(edition, boardOf(edition), next, etag)) return { data: next, saved: true };
     }
     return null;
   }
@@ -218,11 +222,11 @@ export function createHandlers({ store, wordFilter, editions, adminKey = '', ipS
       const edition = query.edition;
       const ed = editions[edition];
       if (!ed) return fail(400, 'edition');
-      const { data } = await store.readBoard(edition, BOARD);
+      const { data } = await store.readBoard(edition, boardOf(edition));
       const entries = data.entries
         .map((row) => ({ ...toPublic(row, ed), hidden: row.hidden, blocked: nameProblem(row, edition)?.reason ?? null }))
         .sort(compareEntries);
-      return ok({ board: BOARD, entries });
+      return ok({ board: boardOf(edition), entries });
     },
   };
 }

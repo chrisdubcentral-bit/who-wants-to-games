@@ -1,8 +1,1319 @@
 {
   "schemaVersion": 1,
   "collection": "rejected",
-  "updatedAt": "2026-11-30T13:17:58.179Z",
+  "updatedAt": "2026-12-05T09:17:22.287Z",
   "questions": [
+    {
+      "id": "q_002752",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "players",
+      "difficulty": 4,
+      "question": "How many major winner's medals had Billy McNeill won as a Celtic player by May 1975?",
+      "options": [
+        "19",
+        "27",
+        "15",
+        "23"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Billy McNeill",
+        "1975"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002751",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Billy McNeill announced his retirement just before which match in May 1975?",
+      "options": [
+        "The Scottish Cup final against Airdrieonians",
+        "A friendly against Real Madrid",
+        "The last league game at Ibrox",
+        "The League Cup final against Hibernian"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Billy McNeill",
+        "1975",
+        "Airdrieonians"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002750",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "players",
+      "difficulty": 3,
+      "question": "What nickname did Billy McNeill's team-mates give him?",
+      "options": [
+        "Cesar",
+        "The Rock",
+        "Big Billy",
+        "The Captain"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Billy McNeill",
+        "Cesar"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002744",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "european-nights",
+      "difficulty": 4,
+      "question": "Which world record did Celtic equal by winning nine league titles in a row in 1974?",
+      "options": [
+        "One held by Benfica",
+        "One shared by MTK Budapest and CSKA Sofia",
+        "One shared by Ajax and Bayern Munich",
+        "One held by Real Madrid"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "nine in a row",
+        "MTK Budapest",
+        "CSKA Sofia"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002731",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "celtic-history",
+      "difficulty": 4,
+      "question": "Who came up with and first edited The Celtic View?",
+      "options": [
+        "Kevin Kelly",
+        "Jack McGinn",
+        "Desmond White",
+        "Robert Kelly"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Celtic View",
+        "Jack McGinn"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002730",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "celtic-history",
+      "difficulty": 3,
+      "question": "In which year did The Celtic View, the first newspaper produced by a British club, first appear?",
+      "options": [
+        "1958",
+        "1965",
+        "1968",
+        "1972"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Celtic View",
+        "1965"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002729",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "european-campaigns",
+      "difficulty": 4,
+      "question": "Who scored for Celtic in the 3-0 first-leg win over MTK Budapest in the 1964 Cup Winners' Cup semi-final?",
+      "options": [
+        "Bobby Lennox and John Hughes",
+        "Bobby Murdoch and Paddy Crerand",
+        "Billy McNeill and Charlie Gallagher",
+        "Jimmy Johnstone and Stevie Chalmers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "MTK Budapest",
+        "1964",
+        "Cup Winners' Cup"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002727",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "celtic-history",
+      "difficulty": 4,
+      "question": "Before shirt numbers were added to the hoops, where did Celtic players wear their numbers?",
+      "options": [
+        "On their backs in a white patch",
+        "On their socks",
+        "On their shorts",
+        "On their sleeves"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "shirt numbers",
+        "Robert Kelly"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002717",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Around how many mourners attended John Thomson's funeral in Cardenden in 1931?",
+      "options": [
+        "60,000",
+        "12,000",
+        "5,000",
+        "30,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "John Thomson",
+        "Cardenden",
+        "1931"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002715",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "players",
+      "difficulty": 2,
+      "question": "Which Celtic goalkeeper died after a collision with Rangers' Sam English in September 1931?",
+      "options": [
+        "Joe Kennaway",
+        "Charlie Shaw",
+        "Peter Shevlin",
+        "John Thomson"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "John Thomson",
+        "1931"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002702",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "celtic-history",
+      "difficulty": 4,
+      "question": "What colour were the shirts in Celtic's first kit in 1888?",
+      "options": [
+        "Green and white hoops",
+        "Green with white sleeves",
+        "White with a green collar",
+        "Green and white stripes"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "first kit",
+        "1888"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:17:15.116Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:17:15.116Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002699",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "celtic-park",
+      "difficulty": 4,
+      "question": "In 2016, Celtic became the first British club to unveil what at their stadium?",
+      "options": [
+        "Undersoil heating",
+        "A hybrid grass pitch",
+        "A retractable roof",
+        "A rail seating section"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Celtic Park",
+        "rail seating",
+        "2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:12:17.737Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:12:17.737Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002686",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "celtic-park",
+      "difficulty": 4,
+      "question": "Which club did Celtic play when the rebuilt Celtic Park reopened in August 1995?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Celtic Park",
+        "1995",
+        "Newcastle United"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:12:17.737Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:12:17.737Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002684",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "celtic-park",
+      "difficulty": 4,
+      "question": "Which English club provided the opposition when the Celtic Park floodlights were first switched on?",
+      "options": [
+        "Arsenal",
+        "Wolves",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Celtic Park",
+        "floodlights",
+        "Wolves",
+        "1959"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-05T09:12:17.737Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:12:17.737Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002596",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Celtic signed Jota in 2025 from which club?",
+      "options": [
+        "Stade Rennais",
+        "West Ham United",
+        "Benfica",
+        "Royal Antwerp"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Jota",
+        "transfer",
+        "Stade Rennais"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:56.327Z",
+      "updatedAt": "2026-12-05T09:07:49.337Z",
+      "review": {
+        "reviewedAt": "2026-12-05T09:07:49.337Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002317",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 2010-11 League Cup final after extra time?",
+      "options": [
+        "4-1",
+        "2-1",
+        "3-1",
+        "4-2"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "2010-11",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:42:51.816Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:42:51.816Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002316",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 2-1 after extra time in the 2010-11 League Cup final?",
+      "options": [
+        "Clyde",
+        "Rangers",
+        "Dundee United",
+        "St Johnstone"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "2010-11",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:42:51.816Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:42:51.816Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002312",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 2002-03 League Cup final?",
+      "options": [
+        "3-2",
+        "4-1",
+        "2-1",
+        "4-2"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "League Cup final",
+        "2002-03",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:42:20.864Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:42:20.864Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002311",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 2-1 in the 2002-03 League Cup final?",
+      "options": [
+        "Dundee United",
+        "Livingston",
+        "Rangers",
+        "Ross County"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "League Cup final",
+        "2002-03",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:42:20.864Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:42:20.864Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002306",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1990-91 League Cup final after extra time?",
+      "options": [
+        "2-0",
+        "2-1",
+        "3-1",
+        "4-2"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "1990-91",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002305",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "qualifier-2",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 2-1 after extra time in the 1990-91 League Cup final?",
+      "options": [
+        "Aberdeen",
+        "Hamilton Academical",
+        "Airdrieonians",
+        "Rangers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1990-91",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002304",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1986-87 League Cup final?",
+      "options": [
+        "4-1",
+        "2-0",
+        "3-1",
+        "2-1"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1986-87",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002303",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 2-1 in the 1986-87 League Cup final?",
+      "options": [
+        "Falkirk",
+        "Partick Thistle",
+        "St Mirren",
+        "Rangers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1986-87",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002302",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1983-84 League Cup final after extra time?",
+      "options": [
+        "4-2",
+        "3-2",
+        "3-1",
+        "4-3"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "1983-84",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002301",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Which club beat Celtic 3-2 after extra time in the 1983-84 League Cup final?",
+      "options": [
+        "St Mirren",
+        "Rangers",
+        "Hamilton Academical",
+        "Hibernian"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "1983-84",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:41:30.550Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:41:30.550Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002295",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1975-76 League Cup final?",
+      "options": [
+        "3-0",
+        "2-0",
+        "2-1",
+        "1-0"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1975-76",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002293",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "What was the score when Celtic beat Hibernian in the 1974-75 League Cup final?",
+      "options": [
+        "6-3",
+        "7-4",
+        "6-4",
+        "6-2"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "League Cup final",
+        "1974-75",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002294",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "qualifier-2",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 1-0 in the 1975-76 League Cup final?",
+      "options": [
+        "Dundee United",
+        "Hamilton Academical",
+        "Kilmarnock",
+        "Rangers"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1975-76",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002292",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Celtic beat which club 6-3 in the 1974-75 League Cup final?",
+      "options": [
+        "Raith Rovers",
+        "Dundee",
+        "Airdrieonians",
+        "Hibernian"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1974-75",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002291",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "By what score did Dundee beat Celtic in the 1973-74 League Cup final?",
+      "options": [
+        "3-0",
+        "2-1",
+        "2-0",
+        "1-0"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1973-74",
+        "Dundee"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002290",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Which club beat Celtic 1-0 in the 1973-74 League Cup final?",
+      "options": [
+        "Dundee",
+        "Kilmarnock",
+        "Aberdeen",
+        "Dundee United"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "League Cup final",
+        "1973-74",
+        "Dundee"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002289",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "By what score did Hibernian beat Celtic in the 1972-73 League Cup final?",
+      "options": [
+        "3-2",
+        "2-1",
+        "4-2",
+        "4-1"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "1972-73",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002288",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Which club beat Celtic 2-1 in the 1972-73 League Cup final?",
+      "options": [
+        "Clyde",
+        "Dundee",
+        "Falkirk",
+        "Hibernian"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1972-73",
+        "Hibernian"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:39:55.393Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:39:55.393Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002287",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "By what score did Partick Thistle beat Celtic in the 1971-72 League Cup final?",
+      "options": [
+        "5-1",
+        "5-2",
+        "4-2",
+        "4-1"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "League Cup final",
+        "1971-72",
+        "Partick Thistle"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:01:17.988Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:01:17.988Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002286",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Which club beat Celtic 4-1 in the 1971-72 League Cup final?",
+      "options": [
+        "Partick Thistle",
+        "Hibernian",
+        "Dunfermline Athletic",
+        "Dundee United"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "League Cup final",
+        "1971-72",
+        "Partick Thistle"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:01:17.988Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:01:17.988Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002284",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1970-71 League Cup final?",
+      "options": [
+        "3-0",
+        "2-0",
+        "1-0",
+        "3-1"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "League Cup final",
+        "1970-71",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:01:17.988Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:01:17.988Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002283",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 1-0 in the 1970-71 League Cup final?",
+      "options": [
+        "Partick Thistle",
+        "St Johnstone",
+        "Rangers",
+        "East Fife"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "League Cup final",
+        "1970-71",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T10:01:17.988Z",
+      "review": {
+        "reviewedAt": "2026-12-04T10:01:17.988Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002270",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Celtic beat which club 7-1 in the 1957-58 League Cup final?",
+      "options": [
+        "East Fife",
+        "Rangers",
+        "Raith Rovers",
+        "Partick Thistle"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "League Cup final",
+        "1957-58",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T09:40:44.012Z",
+      "review": {
+        "reviewedAt": "2026-12-04T09:40:44.012Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002251",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-2",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 2001-02 Scottish Cup final?",
+      "options": [
+        "3-2",
+        "4-3",
+        "4-2",
+        "5-2"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Scottish Cup final",
+        "2001-02",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T08:55:38.097Z",
+      "review": {
+        "reviewedAt": "2026-12-04T08:55:38.097Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002248",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "By what score did Rangers beat Celtic in the 1998-99 Scottish Cup final?",
+      "options": [
+        "3-0",
+        "2-1",
+        "1-0",
+        "2-0"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Scottish Cup final",
+        "1998-99",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T08:54:49.225Z",
+      "review": {
+        "reviewedAt": "2026-12-04T08:54:49.225Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002247",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "playoff",
+      "category": "cup-finals",
+      "difficulty": 2,
+      "question": "Which club beat Celtic 1-0 in the 1998-99 Scottish Cup final?",
+      "options": [
+        "Ross County",
+        "Rangers",
+        "Livingston",
+        "Dunfermline Athletic"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1998-99",
+        "Rangers"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T08:54:49.225Z",
+      "review": {
+        "reviewedAt": "2026-12-04T08:54:49.225Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002246",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "quarter-final",
+      "category": "cup-finals",
+      "difficulty": 4,
+      "question": "What was the score when Celtic beat Airdrieonians in the 1994-95 Scottish Cup final?",
+      "options": [
+        "3-0",
+        "1-0",
+        "3-1",
+        "2-0"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Scottish Cup final",
+        "1994-95",
+        "Airdrieonians"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:48:47.417Z",
+      "updatedAt": "2026-12-04T08:54:49.225Z",
+      "review": {
+        "reviewedAt": "2026-12-04T08:54:49.225Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002786",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "round-1",
+      "category": "cup-finals",
+      "difficulty": 3,
+      "question": "Who scored both Celtic goals in the 1988 Scottish Cup final against Dundee United?",
+      "options": [
+        "Andy Walker",
+        "Frank McAvennie",
+        "Mark McGhee",
+        "Paul McStay"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Frank McAvennie",
+        "1988 Scottish Cup final"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-03T21:59:35.873Z",
+      "review": {
+        "reviewedAt": "2026-12-03T21:59:35.873Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002748",
+      "schemaVersion": 1,
+      "club": "celtic",
+      "stage": "semi-final",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Which group of young Celtic players of the early 1970s included Dalglish, McGrain, Hay and Macari?",
+      "options": [
+        "The Parkhead Babes",
+        "The Quality Street Gang",
+        "The Fabulous Five",
+        "The Kelly Kids"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Quality Street Gang"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T11:49:01.069Z",
+      "updatedAt": "2026-12-03T21:58:58.437Z",
+      "review": {
+        "reviewedAt": "2026-12-03T21:58:58.436Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
     {
       "id": "q_002245",
       "schemaVersion": 1,

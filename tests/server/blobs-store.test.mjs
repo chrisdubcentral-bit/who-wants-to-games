@@ -47,7 +47,9 @@ test('the old board is copied across once, keeping its ids, and new entries carr
     return edition !== 'celtic' ? [] : [{ id: 41, runToken: '11111111-1111-4111-8111-111111111111', ipHash: 'h', hidden: false, createdAt: '2026-11-01T10:00:00.000Z', ...entry, name: 'Henrik', town: 'Helsingborg', updatedAt: '2026-11-01T10:00:00.000Z' }];
   } };
   let clock = Date.parse('2026-11-20T12:00:00Z');
-  const h = createHandlers({ store: createBlobsStore({ legacy }), wordFilter: createWordFilter(bannedWords), editions: EDITIONS, adminKey: 'k', ipSalt: 'salt', now: () => clock });
+  // Celtic as it was before its fresh board: on the original 'launch' board.
+  const editions = { ...EDITIONS, celtic: { ...EDITIONS.celtic, board: undefined } };
+  const h = createHandlers({ store: createBlobsStore({ legacy }), wordFilter: createWordFilter(bannedWords), editions, adminKey: 'k', ipSalt: 'salt', now: () => clock });
 
   assert.deepEqual((await h.board({ query: { edition: 'celtic' } })).body.board.map((e) => e.name), ['Henrik']);
   const tokens = [];
@@ -69,6 +71,28 @@ test('the old board is copied across once, keeping its ids, and new entries carr
   const hide = await h.admin({ method: 'POST', body: { edition: 'celtic', id: 41, hidden: true }, query: {}, headers: { 'x-admin-key': 'k' } });
   assert.equal(hide.status, 200);
   assert.equal((await h.board({ query: { edition: 'celtic' } })).body.board.some((e) => e.id === 41), false);
+});
+
+test('a fresh board starts empty without reading the old database, and the old board is kept', async () => {
+  const { entry } = playRun([3]);
+  const asked = [];
+  const legacy = { async exportEntries(edition, board) {
+    asked.push(board);
+    return [{ id: 7, runToken: '22222222-2222-4222-8222-222222222222', ipHash: 'h', hidden: false, createdAt: '2026-11-01T10:00:00.000Z', ...entry, name: 'Lubo', town: 'Bratislava', updatedAt: '2026-11-01T10:00:00.000Z' }];
+  } };
+  const store = createBlobsStore({ legacy });
+  const fresh = { ...EDITIONS, beatles: { ...EDITIONS.beatles, board: 'fresh-test' } };
+  const h = createHandlers({ store, wordFilter: createWordFilter(bannedWords), editions: fresh, adminKey: 'k', ipSalt: 'salt' });
+  assert.deepEqual((await h.board({ query: { edition: 'beatles' } })).body.board, []);
+  assert.deepEqual(asked, [], 'the database is not asked about a board it never had');
+  assert.equal((await h.admin({ method: 'GET', query: { edition: 'beatles' }, headers: { 'x-admin-key': 'k' } })).body.board, 'fresh-test');
+  // The original board is still there under its old name.
+  assert.deepEqual((await store.readBoard('beatles', 'launch')).data.entries.map((e) => e.name), ['Lubo']);
+});
+
+test('Celtic is on its fresh board and the other editions stay on the original one', () => {
+  assert.equal(EDITIONS.celtic.board, 'chart-2');
+  for (const id of ['beatles', 'glasgow', 'scottish-football', 'britpop']) assert.equal(EDITIONS[id].board, undefined, id);
 });
 
 test('old submit counters are pruned', async () => {

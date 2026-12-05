@@ -75,6 +75,10 @@ function copyEdition(id) {
     }
     copy(src, path.join(to, item));
   }
+  // Frozen Top 40s from before a fresh board (tools/make-hall-of-fame.mjs), linked from the Top 40 screen.
+  for (const file of fs.readdirSync(from).filter((f) => /^hall-of-fame-[\w-]+\.html$/.test(f))) {
+    fs.copyFileSync(path.join(from, file), path.join(to, file));
+  }
 
   let manifest = {};
   try {

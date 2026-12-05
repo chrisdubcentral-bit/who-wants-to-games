@@ -80,10 +80,10 @@ function showBootError(err) {
 }
 
 async function boot() {
-  clearLocalBoard();
   let meta, loaded;
   try {
     meta = await loadMeta();
+    clearLocalBoard(); // after loadMeta: it needs the edition's board name
     loaded = await loadGameQuestions();
   } catch (err) {
     console.error(err);

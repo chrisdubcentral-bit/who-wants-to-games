@@ -361,6 +361,9 @@
 .board-note { width: min(100%, 760px); padding: var(--sp-5); display: grid; gap: var(--sp-2); text-align: left; }
 
 .board-rules { font-size: var(--fs-sm); max-width: 640px; }
+.board-new-chart { margin-top: var(--sp-3); font-size: var(--fs-sm); max-width: 640px; color: var(--gold-bright); font-weight: 600; }
+.board-past { width: 100%; margin-top: var(--sp-6); text-align: center; font-size: var(--fs-sm); }
+.board-past a { color: var(--gold-bright); font-weight: 600; }
 .board-wrap { padding: var(--sp-2) var(--sp-4); overflow-x: auto; }
 .board { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
 .board th {

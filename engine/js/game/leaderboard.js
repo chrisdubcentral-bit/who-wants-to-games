@@ -10,6 +10,7 @@
 
 import { local, session, KEYS } from '../core/storage.js';
 import { APP } from '../core/config.js';
+import { ed } from '../core/edition.js';
 import { cleanText, compareEntries, withOwnEntries, LIMIT, NAME_MAX, TOWN_MAX } from './ranking.js';
 
 export * from './ranking.js';
@@ -135,10 +136,16 @@ export function readPlayer() {
   return { name: cleanText(p?.name, NAME_MAX), town: cleanText(p?.town, TOWN_MAX) };
 }
 
-/** Clears the old per-device board left by earlier versions of the game. */
+/** Clears the old per-device board left by earlier versions of the game, and this device's entries when the
+    edition has started a fresh board: entry ids start again from 1, so old ones would mark the wrong players. */
 export function clearLocalBoard() {
   local.remove(KEYS.leaderboard);
   local.remove(KEYS.boardReset);
+  const board = ed('top100.board', 'launch');
+  if ((local.read(KEYS.boardName, null) ?? 'launch') !== board) {
+    local.remove(KEYS.boardMine);
+    local.write(KEYS.boardName, board);
+  }
 }
 
 /* ---------- Formatting ---------- */

@@ -63,6 +63,14 @@ function boardHtml(board, youId, meta) {
       </div>`;
 }
 
+/** Links to the edition's earlier, frozen boards (edition.json top100.pastCharts), shown under the buttons. */
+function pastChartsHtml() {
+  const past = ed('top100.pastCharts', []);
+  if (!Array.isArray(past) || !past.length) return '';
+  const links = past.map((p) => `<a href="${esc(p.href)}">${esc(p.label)} →</a>`).join(' · ');
+  return `<p class="board-past muted">${esc(t('top100.pastIntro'))} ${links}</p>`;
+}
+
 const statusCard = (text, retry = false) => `
   <div class="card card-pad board-empty">
     <p class="muted">${esc(text)}</p>
@@ -86,6 +94,7 @@ export function render(root, app) {
         <span class="eyebrow">${esc(t('top100.eyebrow'))}</span>
         <h1>Top ${LIMIT}</h1>
         <p class="muted board-rules">${esc(t('top100.rules'))}</p>
+        ${ed('text.top100.newChart') ? `<p class="board-new-chart">${esc(t('top100.newChart'))}</p>` : ''}
       </header>
       <div class="share-slot"></div>
       <div class="board-slot">${cached ? boardHtml(cached, ownId(cached), app.meta) : statusCard('Loading the board…')}</div>
@@ -95,6 +104,7 @@ export function render(root, app) {
           : `<button class="btn btn-primary" data-go="play">${esc(ed('vars.start'))}</button>`}
         <button class="btn btn-ghost btn-plate-phone" data-go="home">Home</button>
       </div>
+      ${pastChartsHtml()}
     </section>`);
 
   root.querySelector('[data-action="season"]')?.addEventListener('click', () => app.nextSeason());

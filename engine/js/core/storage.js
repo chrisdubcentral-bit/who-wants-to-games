@@ -53,6 +53,7 @@ export const KEYS = {
   boardReset: 'leaderboard:reset',   // old per-device board, cleared on start-up
   boardTokens: 'top100:tokens',      // session: run tokens for the online Top 100
   boardMine: 'top100:mine',          // this device's entries on the online Top 100
+  boardName: 'top100:board',         // which board boardMine belongs to (edition.json top100.board)
   player: 'player',
   advertTurns: 'adverts:turns',     // which advert plays next when several share a break
 };

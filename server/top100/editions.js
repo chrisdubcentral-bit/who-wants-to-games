@@ -19,6 +19,7 @@ export function describeEdition(stagesFile, edition) {
     stages,
     rounds: stages.length,                 // questions in a first season
     restartIndex: Math.max(0, restart),    // later seasons start at this stage
+    board: edition?.top100?.board,         // this edition's own fresh board, if it has one (else BOARD in handlers.js)
   };
 }
 

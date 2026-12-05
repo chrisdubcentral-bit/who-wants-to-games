@@ -5,7 +5,8 @@
 //   board/<edition>/<board>         { version, nextId, entries: [full rows, including the private runToken/ipHash] }
 //   submits/<YYYY-MM-DDTHH>/<ipHash>  { n }: entries saved from one connection in that hour (UTC)
 //
-// The first time a board is read it's copied from the old Netlify Database table, if `legacy` is given.
+// The first time the original board ('launch') is read it's copied from the old Netlify Database table, if `legacy`
+// is given. Newer boards never existed there, so they start empty without waking the database.
 
 import { getStore } from '@netlify/blobs';
 
@@ -13,7 +14,7 @@ const STORE = 'top-board';
 const boardKey = (edition, board) => `board/${edition}/${board}`;
 const empty = () => ({ version: 1, nextId: 1, entries: [] });
 
-export function createBlobsStore({ legacy = null, log = () => {} } = {}) {
+export function createBlobsStore({ legacy = null, legacyBoards = ['launch'], log = () => {} } = {}) {
   let store = null;
   // Strong consistency: a save made a moment ago is always seen, so the safe-save check below works.
   const blobs = () => (store ??= getStore({ name: STORE, consistency: 'strong' }));
@@ -42,7 +43,7 @@ export function createBlobsStore({ legacy = null, log = () => {} } = {}) {
     async readBoard(edition, board) {
       const key = boardKey(edition, board);
       let r = await readWithEtag(key);
-      if (!r && legacy) {
+      if (!r && legacy && legacyBoards.includes(board)) {
         await seedFromLegacy(edition, board);
         r = await readWithEtag(key);
       }
