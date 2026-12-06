@@ -1,11 +1,13 @@
 /* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
-   Midnight navy with sky blue stage lights, cream Anton lettering and the Knebworth ticket, as on the game's home screen. */
+   "Access All Areas": the user's mod-roundel collage behind, cream Anton lettering, "Knebworth" in sky blue with a navy
+   offset, and a red sticker button, as on the game's home screen. The collage has its own roundels, so no picture.
+   The card's class is the folder name, "Oasis". */
 @import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
 
-.front.oasis .bg { background: radial-gradient(ellipse 45% 55% at 20% -5%, rgba(140,196,236,.35), transparent 70%), radial-gradient(ellipse 45% 55% at 80% -5%, rgba(140,196,236,.28), transparent 70%), #070c12; }
-.front.oasis .prize { width: 66cqi; height: 33cqi; transform: rotate(-4deg); }
-.front.oasis .top { font: 400 9.6cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #f6efdc; }
-.front.oasis .accent { font: 400 16cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; background: linear-gradient(180deg, #dcefff 0%, #8cc4ec 55%, #5e9fd1 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.front.oasis .edition { padding-top: 3cqi; border-top: 1px solid rgba(140,196,236,.6); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .4em; color: #8cc4ec; }
-.front.oasis .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #d3dde6; }
-.front.oasis .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #0a1520; background: linear-gradient(180deg, #b4dbf6 0%, #8cc4ec 50%, #5e9fd1 100%); }
+.front.Oasis .bg { background-image: linear-gradient(180deg, rgba(13,23,53,.1) 0%, rgba(13,23,53,.5) 35%, rgba(13,23,53,.7) 70%, rgba(13,23,53,.85) 100%), url("assets/img/backdrop.webp"); background-size: cover; background-position: 50% 45%; }
+.front.Oasis .prize { display: none; }
+.front.Oasis .top { font: 400 9.6cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #efe3c4; text-shadow: .6cqi .6cqi 0 #13192e; }
+.front.Oasis .accent { font: 400 15cqi/1.05 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; color: #8cc4ec; -webkit-text-stroke: .3cqi #1f3d8c; text-shadow: 1cqi 1cqi 0 #1f3d8c; }
+.front.Oasis .edition { padding-top: 3cqi; border-top: 1px solid rgba(140,196,236,.7); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .4em; color: #8cc4ec; }
+.front.Oasis .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #efe3c4; }
+.front.Oasis .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 0; color: #ffffff; background: #d1302b; border: .7cqi solid #13192e; box-shadow: 1.4cqi 1.4cqi 0 #13192e; transform: rotate(-1.5deg); }

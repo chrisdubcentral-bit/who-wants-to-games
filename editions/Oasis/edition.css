@@ -2,21 +2,46 @@
    Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win.
    Colours come from theme.css. */
 
-/* ================= Stage lights and haze ================= */
-/* Sky blue stage lights from above, a warm glow from the crowd below, no photo */
-body {
-  background-image:
-    radial-gradient(ellipse 38% 60% at 22% -10%, rgba(140, 196, 236, 0.22), transparent 70%),
-    radial-gradient(ellipse 38% 60% at 78% -10%, rgba(140, 196, 236, 0.18), transparent 70%),
-    radial-gradient(ellipse 80% 40% at 50% 112%, rgba(246, 239, 220, 0.10), transparent 70%);
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+:root {
+  --backdrop: url("assets/img/backdrop.webp");   /* the user's mod-roundel collage (FinalBackdrop.webp, OneDrive/WhoWantsToWin/Oasis) */
+  --night: #0d1735;
+  --label: rgba(13, 23, 53, 0.86);
+  --o-red: #d1302b;
+  --o-cream: #efe3c4;
+  --o-ink: #13192e;
 }
-/* Film grain over the backdrop (behind the content) */
-html::before {
-  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  opacity: 0.06;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+
+/* ================= The collage, behind every screen ================= */
+/* Chosen from mockups/oasis-front-5 (design 5, "Laminate"), with a brighter backdrop. The engine's spotlight beams
+   (body::before and ::after) become the collage and a grain layer. On the home screen the collage drifts under a
+   light wash; everywhere else the wash is a little darker and it holds still, so nothing moves behind the questions. */
+body {
+  --wash: linear-gradient(rgba(13, 23, 53, 0.5), rgba(13, 23, 53, 0.5));
+  background: var(--night);
+}
+body:has(.screen.home) {
+  --wash: radial-gradient(ellipse 65% 60% at 50% 45%, rgba(13, 23, 53, 0.04), rgba(13, 23, 53, 0.38) 88%);
+}
+body::before {
+  left: -2%; top: -2%; right: -2%; bottom: -2%; width: auto; height: auto; transform: none;
+  /* One copy, just big enough to fill the screen, and the drift barely zooms, so as much of the design as possible shows */
+  background: var(--wash), var(--backdrop) 50% 45% / cover no-repeat, var(--night);
+  animation: backdropDrift 50s ease-in-out infinite alternate paused;
+}
+body:has(.screen.home)::before { animation-play-state: running; }
+body::after {
+  display: block;
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.1; mix-blend-mode: overlay;
+}
+@media (max-width: 640px) { body::after { display: block; } }
+@keyframes backdropDrift {
+  from { transform: scale(1) translate(-1%, 0.5%); }
+  to { transform: scale(1.03) translate(1%, -0.5%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body:has(.screen.home)::before { animation: none; }
 }
 
 /* ================= Lettering ================= */
@@ -42,20 +67,146 @@ html::before {
 /* ================= Round buttons: sky blue discs ================= */
 .answer .letter, .how-card .icon { background: #8cc4ec; color: #0a1520; }
 
-/* ================= Front page: a Knebworth ticket ================= */
-/* The image is set by images.home in data/edition.json; the prize elsewhere is the access pass. */
-.home { align-content: start; padding-top: clamp(14px, 3vh, 32px); }
-.home-trophy {
-  width: clamp(240px, 36vw, 380px); height: auto;
-  rotate: -4deg;
-  margin-bottom: clamp(28px, 6vh, 56px);
-  animation: none;
-  filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 34px rgba(140, 196, 236, 0.18));
+/* ================= Front page: an Access All Areas pass on a lanyard ================= */
+/* The whole front page is the pass (the prize is a Knebworth Pass). .home-inner is the card in its clear plastic
+   sleeve, hanging from the top bar on a navy lanyard and swinging gently. The ticket picture (images.home) isn't
+   shown: the top of the card is a red "Access All Areas" band and a slice of the collage instead. */
+.home { align-content: start; padding-top: clamp(56px, 10vh, 96px); }
+.home-trophy { display: none; }
+
+.home-inner {
+  position: relative;
+  width: min(440px, 100%);
+  gap: var(--sp-4);
+  padding: 0 0 22px;
+  border: 12px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  /* Cream card inside the sleeve, with the sleeve's dark punched slot at the top */
+  background:
+    linear-gradient(rgba(13, 23, 53, 0.72), rgba(13, 23, 53, 0.72)) center top 2px / 54px 8px no-repeat border-box,
+    radial-gradient(ellipse at 20% 10%, rgba(255, 255, 255, 0.5), transparent 50%) padding-box,
+    var(--o-cream) padding-box;
+  outline: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+  transform-origin: 50% -60px;
+  animation: passSwing 6s ease-in-out infinite;
 }
+.home-inner:hover { animation-play-state: paused; }
+@keyframes passSwing { 0%, 100% { rotate: -1.4deg; } 50% { rotate: 1.4deg; } }
+
+/* The lanyard: two striped navy straps running up behind the top bar, meeting at the pass */
+.home-inner::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: 50%; bottom: calc(100% + 4px); width: 160px; height: 420px; translate: -50% 0;
+  background: repeating-linear-gradient(180deg, #1f3d8c 0 10px, #8cc4ec 10px 12px);
+  clip-path: path("M 0 0 L 24 0 L 76 420 L 58 420 Z M 136 0 L 160 0 L 102 420 L 84 420 Z");
+}
+/* The metal clip */
+.home-inner::after {
+  content: ""; position: absolute; pointer-events: none;
+  left: 50%; top: -26px; width: 46px; height: 22px; translate: -50% 0; border-radius: 6px;
+  background: linear-gradient(#d9dde6, #8b93a6);
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* Top of the card: the red band, then a strip of the collage with a yellow star stuck on */
+.home .title-lockup { width: 100%; gap: var(--sp-2); }
+.home .title-lockup::before {
+  content: "Access All Areas"; order: -2;
+  padding: 10px; border-radius: 4px 4px 0 0;
+  background: var(--o-red); color: var(--o-cream);
+  font: 400 1.5rem/1 var(--font-title); letter-spacing: 0.2em; text-transform: uppercase;
+}
+.home .title-lockup::after {
+  content: ""; order: -1; height: 120px; margin-bottom: var(--sp-3);
+  border-bottom: 4px solid #1f3d8c;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35' fill='%23efb52c' transform='rotate(14 50 50)'/%3E%3C/svg%3E") left 16px bottom 10px / 34px 34px no-repeat,
+    var(--backdrop) 18% 18% / 260% no-repeat;
+}
+
+/* "Who Wants To Play" in navy, "Knebworth" in sky blue with a navy offset */
+.home .title-main { color: var(--o-ink); filter: none; text-shadow: none; padding: 0 14px; font-size: clamp(1.4rem, 6.4vw, 2.3rem); line-height: 1; }
+.home .title-main .accent {
+  font-size: 1.6em;
+  background: none; -webkit-background-clip: border-box; background-clip: border-box;
+  color: #5f9fd0; -webkit-text-stroke: 1px #1f3d8c; text-shadow: 3px 3px 0 #1f3d8c;
+}
+.home .title-edition { color: #12224f; font-family: "Special Elite", "Courier New", monospace; letter-spacing: 0.08em; }
+.home .title-edition.gold-rule::before { background: linear-gradient(90deg, transparent, #1f3d8c); }
+.home .title-edition.gold-rule::after { background: linear-gradient(90deg, #1f3d8c, transparent); }
+.home-tagline { color: #2b2b2b; font-weight: 600; font-size: var(--fs-md); padding: 0 18px; }
+.home-actions { margin-top: var(--sp-2); padding: 0 18px; width: 100%; gap: var(--sp-4); }
+.home-links { margin: 0; color: #4a4a4a; }
+.home-links a { color: var(--o-ink); font-weight: 600; text-decoration: none; border-bottom: 2px solid #5f9fd0; padding: 2px 2px 3px; }
+
+/* "Start The Tour": a red sticker with a hard ink shadow, as in the mockup */
+.home .btn.btn-primary {
+  --btn-color: #ffffff;
+  background: var(--o-red);
+  border: 3px solid var(--o-ink); border-radius: 0;
+  box-shadow: 5px 5px 0 var(--o-ink);
+  font-weight: 900; letter-spacing: 0.1em;
+  rotate: -1.5deg;
+  transition: translate 0.12s ease, box-shadow 0.12s ease;
+}
+.home .btn.btn-primary:hover:not(:disabled) {
+  background: #dc3a35; border-color: var(--o-ink);
+  transform: none; translate: -2px -2px; box-shadow: 7px 7px 0 var(--o-ink);
+}
+.home .btn.btn-primary:active:not(:disabled) { translate: 3px 3px; box-shadow: 2px 2px 0 var(--o-ink); }
+
 @media (max-width: 640px) {
-  .home { padding-top: 36px; }
-  .home-trophy { width: min(78vw, 300px); margin-bottom: 30px; }
+  .home { padding-top: 56px; }
+  .home-inner { border-width: 10px; }
+  .home .title-lockup::after { height: 96px; }
 }
+@media (prefers-reduced-motion: reduce) { .home-inner { animation: none; } }
+
+/* ================= Headings on dark labels, so they read clearly on the collage ================= */
+.page-head, .stage-head, .results-hero {
+  position: relative;
+  background: var(--label);
+  border-top: 3px solid #8cc4ec;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+.page-head { padding: 20px 22px; }
+.page-head.has-corner-action { padding-right: 130px; }
+.page-corner-action { top: 18px; right: 18px; }
+.stage-head { padding: 14px 18px; }
+.results-hero { padding: 28px clamp(18px, 5vw, 44px); }
+.kbd-hint, .season-note, .board-miss {
+  padding: 8px 14px; border-radius: var(--radius-sm);
+  background: var(--label); color: var(--o-cream);
+}
+.recent li { background: rgba(13, 23, 53, 0.72); }
+.page-actions .btn.btn-ghost { background: var(--label); }
+@media (max-width: 640px) {
+  .page-head { padding: 16px 16px; }
+  .page-head.has-corner-action { padding-right: 110px; }
+  .page-corner-action { top: 12px; right: 12px; }
+  .stage-head { padding: 12px 14px; }
+  .quiz-actions { background: none; }
+}
+
+/* Faded answers and the switched-off 50:50 are dull but solid, so the collage doesn't show through the words */
+.answer.is-dimmed, .answer.is-removed {
+  opacity: 1; color: #7f93a6;
+  background: var(--plate-dull) padding-box, linear-gradient(var(--rim-dull), var(--rim-dull)) border-box;
+}
+.answer.is-removed { color: #56697b; }
+.answer.is-dimmed .letter, .answer.is-removed .letter { background: var(--rim-dull); color: #0a1520; }
+.btn.lifeline:disabled:not(.is-used) { opacity: 1; background: #2c3c4c; border-color: var(--rim-dull); box-shadow: none; }
+
+/* ================= Between stages: newspaper and advert ================= */
+/* Solid, so the next question can't be seen behind them */
+.splash, .advert {
+  background: linear-gradient(rgba(13, 23, 53, 0.55), rgba(13, 23, 53, 0.55)), var(--backdrop) 50% 45% / cover no-repeat, var(--night);
+}
+.advert-bar .eyebrow { padding: 6px 10px; background: var(--label); }
 
 /* ================= Squarer corners ================= */
 .btn, .answer, .rung, .recent li { border-radius: var(--radius); }

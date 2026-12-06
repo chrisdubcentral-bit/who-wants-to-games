@@ -1,6 +1,36 @@
 {
   "schemaVersion": 1,
   "collection": "rejected",
-  "updatedAt": "2026-11-29T01:11:42.769Z",
-  "questions": []
+  "updatedAt": "2026-12-06T16:03:19.843Z",
+  "questions": [
+    {
+      "id": "q_000322",
+      "schemaVersion": 1,
+      "club": "oasis",
+      "stage": "knebworth",
+      "category": "records",
+      "difficulty": 5,
+      "question": "Where did Definitely Maybe rank in Colin Larkin's All Time Top 1000 Albums in 2000?",
+      "options": [
+        "44",
+        "144",
+        "14",
+        "4"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Definitely Maybe",
+        "Colin Larkin"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-27T16:16:13.788Z",
+      "updatedAt": "2026-12-06T00:00:37.536Z",
+      "review": {
+        "reviewedAt": "2026-12-06T00:00:37.536Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    }
+  ]
 }

@@ -6,6 +6,9 @@ import { LETTERS } from '../../core/utils.js';
 import { playCheer } from '../../core/sound.js';
 import { t, ed, prizeCount, seasonName } from '../../core/edition.js';
 import { breakAfter, preloadAdvert, showAdvert } from '../advert.js';
+import { createCountdown } from '../../ui/components/countdown.js';
+
+const timeUpText = () => ed('text.quiz.timeUp') || "Time's up";
 
 /** Identifies one game for advert turns: each new game, and each new season, gets the next advert. */
 const advertRun = (state) => `${state.sessionId}:${state.season ?? 1}`;
@@ -23,6 +26,7 @@ export function render(root, app) {
             <h1 data-ref="stage"></h1>
           </div>
           <div class="stage-meta" data-ref="meta"></div>
+          ${ctrl.answerMs ? '<div class="answer-clock" data-ref="clock" role="timer"></div>' : ''}
         </div>
         <div class="card question-panel" aria-live="polite">
           <span class="eyebrow" data-ref="cat"></span>
@@ -45,6 +49,11 @@ export function render(root, app) {
   let advert = null;       // the advert overlay while one is playing
   let preloaded = null;    // an advert video loading in the background
   let questionHeld = false; // the next question waits behind the newspaper, so the answered one stays on screen
+  let advertPending = false; // an advert is about to play or playing: the answer clock waits for it
+  const clockEl = ref('clock');
+  const clock = clockEl
+    ? createCountdown(clockEl, { totalMs: ctrl.answerMs, timeUpText: timeUpText(), onZero: () => ctrl.checkClock() })
+    : null;
 
   /** Removes the newspaper splash, if one is showing. Instant removal (leaving the screen) skips what was to follow. */
   function closeSplash(instant = false) {
@@ -54,9 +63,10 @@ export function render(root, app) {
     if (instant) { splashNext = null; questionHeld = false; el.remove(); return; }
     el.classList.add('is-leaving');
     splashTimers.push(setTimeout(() => el.remove(), 320));
+    const next = splashNext; splashNext = null;
+    advertPending = !!next;   // set before the question shows, so its clock waits for the advert
     // Only now does the next question appear, as the newspaper fades away.
     if (questionHeld) { questionHeld = false; renderQuestion(ctrl.state); update(ctrl.state); }
-    const next = splashNext; splashNext = null;
     if (next) next();
   }
 
@@ -68,7 +78,11 @@ export function render(root, app) {
     return () => {
       advert = showAdvert(brk, preloaded);
       preloaded = null;
-      advert.done.then((heldMs) => { advert = null; if (heldMs > 0) ctrl.creditPause(heldMs); });
+      advert.done.then((heldMs) => {
+        advert = null; advertPending = false;
+        if (heldMs > 0) ctrl.creditPause(heldMs);
+        update(ctrl.state);   // the question's clock starts now
+      });
     };
   }
 
@@ -123,6 +137,7 @@ export function render(root, app) {
         <span class="mark" aria-hidden="true"></span>
       </button>`).join('');
     const panel = root.querySelector('.question-panel');
+    panel.querySelector('.time-up')?.remove();
     [panel, ref('answers'), ref('stage')].forEach((el) => {
       el.classList.remove('screen-enter'); void el.offsetWidth; el.classList.add('screen-enter');
     });
@@ -188,9 +203,20 @@ export function render(root, app) {
           const brk = breakAfter(state.stages[state.stageIndex], advertRun(state));
           if (brk && preloaded?.dataset.after !== stageKey) { preloaded?.remove(); preloaded = preloadAdvert(brk); }
         }
-        announce(state.lastCorrect ? t('quiz.correct') : `Wrong. The correct answer was ${LETTERS[q.correctAnswer]}: ${q.options[q.correctAnswer]}`);
+        const timedOut = state.timedOut && state.selected === null;
+        if (timedOut) {
+          root.querySelector('.question-panel').insertAdjacentHTML('beforeend', `<div class="time-up" aria-hidden="true">${esc(timeUpText())}</div>`);
+        }
+        announce(state.lastCorrect ? t('quiz.correct')
+          : `${timedOut ? timeUpText() + '.' : 'Wrong.'} The correct answer was ${LETTERS[q.correctAnswer]}: ${q.options[q.correctAnswer]}`);
       }
       shownStatus = state.status;
+    }
+
+    // The answer clock: runs while the question is up, and starts once nothing (newspaper, advert) covers it.
+    if (clock) {
+      clock.update(state, { running: playing && !!state.deadline });
+      if (playing && !state.deadline && !advertPending) ctrl.startClock();   // last: this re-runs update
     }
   }
 
@@ -229,12 +255,17 @@ export function render(root, app) {
     else if (k === 'f') { e.preventDefault(); ctrl.useFiftyFifty(); }
   };
   document.addEventListener('keydown', onKey);
+  // Back from another tab or app: end the question at once if its clock ran out meanwhile.
+  const onVisible = () => { if (document.visibilityState === 'visible') ctrl.checkClock(); };
+  document.addEventListener('visibilitychange', onVisible);
 
   update(ctrl.state);
 
   return () => {
     offs.forEach((off) => off());
     document.removeEventListener('keydown', onKey);
+    document.removeEventListener('visibilitychange', onVisible);
+    clock?.destroy();
     document.querySelectorAll('.sheet-backdrop').forEach((n) => n.remove());
     closeSplash(true);
     advert?.close(); advert = null;

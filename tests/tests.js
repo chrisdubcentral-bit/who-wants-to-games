@@ -124,6 +124,51 @@ test('a pause credit is ignored unless a question is on screen, and must be a po
   ok(reduce(out, { type: 'PAUSE_CREDIT', ms: 1000 }) === out, 'eliminated');
 });
 
+group('Answer clock');
+const T0 = '2026-01-01T00:00:00.000Z';
+const after = (ms) => new Date(Date.parse(T0) + ms).toISOString();
+test('starting the clock sets the deadline, and starting it again changes nothing', () => {
+  const st = reduce(play([]), { type: 'CLOCK_START', ms: 30000, at: T0 });
+  eq(st.deadline, after(30000));
+  ok(reduce(st, { type: 'CLOCK_START', ms: 30000, at: after(20000) }) === st, 'restart refused');
+  ok(reduce(play([]), { type: 'CLOCK_START', ms: 0, at: T0 }).deadline === null, 'zero ms');
+  ok(reduce(play([1]), { type: 'CLOCK_START', ms: 30000, at: T0 }).deadline == null, 'not while finished');
+});
+test('an answer is accepted in time (and just after, within the grace) but refused once the clock is out', () => {
+  const st = reduce(play([]), { type: 'CLOCK_START', ms: 30000, at: T0 });
+  eq(reduce(st, { type: 'SELECT', index: 0, at: after(29999) }).status, STATUS.LOCKED);
+  eq(reduce(st, { type: 'SELECT', index: 0, at: after(30200) }).status, STATUS.LOCKED, 'grace');
+  ok(reduce(st, { type: 'SELECT', index: 0, at: after(31000) }) === st, 'too late');
+});
+test('time up only once the deadline has passed, and it counts as a wrong answer', () => {
+  const st = reduce(play([0, 0]), { type: 'CLOCK_START', ms: 30000, at: T0 });
+  ok(reduce(st, { type: 'TIME_UP', at: after(29000) }) === st, 'early');
+  ok(reduce(play([]), { type: 'TIME_UP', at: after(99999) }).status === STATUS.PLAYING, 'no clock running');
+  const up = reduce(st, { type: 'TIME_UP', at: after(30000) });
+  eq(up.status, STATUS.REVEALED);
+  eq(up.lastCorrect, false);
+  eq(up.selected, null);
+  eq(up.answers.at(-1).timedOut, true);
+  const out = reduce(up, { type: 'ADVANCE' });
+  eq(out.status, STATUS.ELIMINATED);
+  const s = summarise(out);
+  eq(s.timedOut, true);
+  eq(s.roundsPlayed, 3);
+  eq(s.correctCount, 2);
+  ok(s.finishLabel.startsWith('Ran out of time'), s.finishLabel);
+});
+test('time up is ignored once an answer is locked in', () => {
+  let st = reduce(play([]), { type: 'CLOCK_START', ms: 30000, at: T0 });
+  st = reduce(st, { type: 'SELECT', index: 0, at: after(5000) });
+  ok(reduce(st, { type: 'TIME_UP', at: after(40000) }) === st);
+});
+test('each new question starts with no clock running', () => {
+  let st = reduce(play([]), { type: 'CLOCK_START', ms: 30000, at: T0 });
+  st = reduce(st, { type: 'SELECT', index: 0, at: after(1000) }); st = reduce(st, { type: 'REVEAL' }); st = reduce(st, { type: 'ADVANCE' });
+  eq(st.deadline, null);
+  eq(st.status, STATUS.PLAYING);
+});
+
 /* ---------------- Picker ---------------- */
 group('Question picker');
 test('picks one unique question per stage from the seed data', () => {

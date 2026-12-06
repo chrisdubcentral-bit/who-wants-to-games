@@ -303,6 +303,13 @@
 /* The champion's season note lives in the actions so phones can put it under Start Season; elsewhere it sits above the buttons. */
 .results .page-actions .season-note { flex: 1 1 100%; order: -1; margin: 0; }
 .results-row { display: contents; }
+/* Knocked out: "Try More Quiz Games" on its own line under Top 40 · Stats · Home, as wide as those three together. */
+@media (min-width: 641px) {
+  /* Shrink to the button row's width and stretch Play Again to match it. */
+  .results.is-eliminated .page-actions { flex-direction: column; align-items: stretch; width: fit-content; margin-inline: auto; }
+  .results.is-eliminated .results-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-3); }
+}
+.results-row .results-more { grid-column: 1 / -1; }
 @media (max-width: 640px) {
   /* Phones: Play Again on its own line, then Top 100 · Stats · Home side by side */
   .results .page-actions .btn-lg { flex: 1 1 100%; }
@@ -563,3 +570,55 @@ a.advert-media { cursor: pointer; }   /* the advert links somewhere: tapping the
   .advert-actions .btn { flex: 1; min-width: 0; }
 }
 .advert-skip:disabled { opacity: 0.6; cursor: default; }
+
+/* ================= Answer clock ================= */
+/* A ring drains over the question's time, gold until the last 10 seconds, then red and pulsing. */
+.stage-head .stage-meta { margin-left: auto; }
+.answer-clock {
+  --clock-size: 64px;
+  position: relative; flex: none;
+  width: var(--clock-size); height: var(--clock-size); border-radius: 50%;
+  background: var(--plate-panel);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.4), 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+.answer-clock svg { display: block; width: 100%; height: 100%; transform: rotate(-90deg); }
+.answer-clock .clock-track { fill: none; stroke: rgba(255, 255, 255, 0.1); stroke-width: 7; }
+.answer-clock .clock-fill {
+  fill: none; stroke: var(--gold); stroke-width: 7; stroke-linecap: round;
+  filter: drop-shadow(0 0 4px var(--gold-bright));
+  transition: stroke 0.3s;
+}
+.answer-clock .clock-num {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-weight: 800; font-size: calc(var(--clock-size) * 0.36); line-height: 1;
+  color: var(--gold-bright); font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+.answer-clock.is-urgent { animation: clockPulse 1s ease-in-out infinite; }
+.answer-clock.is-urgent .clock-fill,
+.answer-clock.is-out .clock-fill { stroke: var(--danger); filter: drop-shadow(0 0 5px var(--danger)); }
+.answer-clock.is-urgent .clock-num,
+.answer-clock.is-out .clock-num { color: #ff8a8a; }
+.answer-clock.is-out .clock-num {
+  font-size: calc(var(--clock-size) * 0.19); text-transform: uppercase; letter-spacing: 0.02em;
+  text-align: center; padding: 0 6px;
+}
+
+/* The banner across the question when the clock runs out */
+.question-panel .time-up {
+  position: absolute; left: 50%; top: 50%; z-index: 2;
+  transform: translate(-50%, -50%) rotate(-3deg);
+  padding: 8px 20px; border-radius: 6px;
+  background: var(--danger); color: #fff;
+  font-weight: 900; font-size: clamp(1.1rem, 3vw, 1.6rem); letter-spacing: 0.14em; text-transform: uppercase;
+  white-space: nowrap; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
+  animation: timeUpIn 0.35s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+@media (max-width: 640px) {
+  /* Phones: the clock sits top right, beside the stage name and any cups badge */
+  .stage-head { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .stage-head .stage-meta { margin-left: 0; }
+  .stage-head .stage-title .eyebrow { grid-column: 1 / 3; }
+  .answer-clock { --clock-size: 52px; grid-row: 1 / span 2; grid-column: 3; align-self: center; }
+}

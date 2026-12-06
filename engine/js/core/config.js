@@ -37,6 +37,7 @@ export const REJECTION_REASONS = [
 export const TIMING = {
   lockInMs: 1200,   // gold "locked in" before reveal
   revealMs: 1600,   // show right/wrong before moving on
+  answerMs: 30000,  // the answer clock; an edition can change it with "timer": { "seconds": n } or switch it off with "enabled": false
 };
 
 export const RECENT_SEEN_LIMIT = 50;

@@ -105,6 +105,8 @@ function copyEdition(id) {
       tagline: fill(home.tagline),
       start: fill(vars.start) || 'Play',
       prize: prize && fs.existsSync(path.join(from, prize)) ? `editions/${id}/${prize}` : null,
+      // Describes the prize picture for search engines and screen readers; edition.json images.homeAlt, else the title
+      prizeAlt: edition.images?.homeAlt || fill(home.titleAccent) || '',
     },
     aboutStyles: fs.existsSync(path.join(from, 'about-card.css')) ? `editions/${id}/about-card.css` : null,
   };
@@ -131,6 +133,8 @@ function writeRedirects(ids) {
     '',
     '# Short address for each edition',
     ...ids.map((id) => `/${id}  /editions/${id}/  301`),
+    // and an all-lowercase one for folders with capitals (/oasis as well as /Oasis)
+    ...ids.filter((id) => id !== id.toLowerCase()).map((id) => `/${id.toLowerCase()}  /editions/${id}/  301`),
   ];
   fs.writeFileSync(path.join(DIST, '_redirects'), `# Written by tools/build.js\n${lines.join('\n')}\n`);
 }
@@ -208,7 +212,10 @@ function checkAdverts(id) {
 function checkTop100(ids) {
   const src = fs.readFileSync(path.join(ROOT, 'server/top100/editions.js'), 'utf8');
   for (const id of ids) {
-    if (!new RegExp(`^\\s*["']?${id}["']?:`, 'm').test(src)) warnings.push(`${id}: not in server/top100/editions.js, so its Top 100 won't work online`);
+    // The game sends the id from its edition.json, which can differ from the folder name (Oasis/ is "oasis")
+    let key = id;
+    try { key = JSON.parse(fs.readFileSync(path.join(ROOT, 'editions', id, 'data/edition.json'), 'utf8')).id || id; } catch { /* use the folder name */ }
+    if (!new RegExp(`^\\s*["']?${key}["']?:`, 'm').test(src)) warnings.push(`${id}: "${key}" is not in server/top100/editions.js, so its Top 100 won't work online`);
   }
 }
 
@@ -229,7 +236,7 @@ function previewTags(id) {
 /** One edition's front page in miniature, for the carousel on the front and About pages (moved by about.js). */
 function aboutCard(e) {
   const h = e.home;
-  return `          <div class="card" data-title="${esc(e.title)}" data-desc="${esc(e.description)}"><a class="front ${esc(e.id)}" href="editions/${encodeURIComponent(e.id)}/index.html" style="--card: ${e.background}" draggable="false" aria-label="Play ${esc(e.title)}"><span class="bg"></span><span class="inner">${h.prize ? `<img class="prize" src="${esc(h.prize)}" alt="" draggable="false">` : ''}<span class="top">${esc(h.top)}</span><span class="accent">${esc(h.accent)}</span>${h.edition ? `<span class="edition">${esc(h.edition)}</span>` : ''}${h.tagline ? `<span class="tagline">${esc(h.tagline)}</span>` : ''}<span class="start">${esc(h.start)}</span></span></a></div>`;
+  return `          <div class="card" data-title="${esc(e.title)}" data-desc="${esc(e.description)}"><a class="front ${esc(e.id)}" href="editions/${encodeURIComponent(e.id)}/index.html" style="--card: ${e.background}" draggable="false" aria-label="Play ${esc(e.title)}"><span class="bg"></span><span class="inner">${h.prize ? `<img class="prize" src="${esc(h.prize)}" alt="${esc(h.prizeAlt)}" draggable="false">` : ''}<span class="top">${esc(h.top)}</span><span class="accent">${esc(h.accent)}</span>${h.edition ? `<span class="edition">${esc(h.edition)}</span>` : ''}${h.tagline ? `<span class="tagline">${esc(h.tagline)}</span>` : ''}<span class="start">${esc(h.start)}</span></span></a></div>`;
 }
 
 /**
@@ -276,6 +283,12 @@ function carousel(editions) {
   return fillCarousel(part[1], editions);
 }
 
+/** Plain text links to each hosted edition, under the front page's carousel ("Celtic Edition" from "… · Celtic Edition"). */
+function editionLinks(editions) {
+  const name = (e) => e.title.split(' · ').pop();
+  return `    <nav class="edition-links" aria-label="All quizzes">${editions.map((e) => `<a href="editions/${encodeURIComponent(e.id)}/index.html">${esc(name(e))}</a>`).join('')}</nav>\n`;
+}
+
 /** The site's front page: the carousel with two or more editions, or straight to the game with only one. */
 function writeLandingPage(editions) {
   const link = (e) => `editions/${encodeURIComponent(e.id)}/index.html`;
@@ -318,7 +331,7 @@ ${editionStyles(editions)}</head>
     <img class="logo home-logo" src="media/brand/logo.svg" alt="Who Wants To Win" width="1000" height="204">
     <h1>Choose your quiz</h1>
     <p class="lead">One wrong answer and you're out. How far can you go?</p>
-${carousel(editions)}    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
+${carousel(editions)}${editionLinks(editions)}    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
   </main>
   <script src="about.js"></script>
 </body>

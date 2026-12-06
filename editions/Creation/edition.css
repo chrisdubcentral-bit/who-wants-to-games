@@ -1,0 +1,185 @@
+/* Creation Records edition only: the "Mustard Wall" extras that colours alone can't do.
+   Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win.
+   Colours come from theme.css. The front page was chosen from mockups/creation-front (design 2). */
+:root {
+  --painting: url("assets/img/mcgee.jpg");
+  --mustard: #e9a91f;
+  --cobalt: #1f3fa6;
+  --navy: #0d1f5c;
+  --cream: #fff4d6;
+}
+
+/* ================= Backdrop: the painting behind every screen ================= */
+/* The engine's spotlight beams (body::before and ::after) become the user's painting of Alan McGee. On the front
+   page it shows in full (see below). Everywhere else it sits under a deep navy wash and holds still, so the questions,
+   buttons and cream lettering read clearly and nothing moves behind them. */
+body { background: var(--navy); }
+body::before {
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background:
+    linear-gradient(180deg, rgba(10, 22, 64, 0.74) 0%, rgba(10, 22, 64, 0.84) 55%, rgba(10, 22, 64, 0.92) 100%),
+    var(--painting) 50% 30% / cover no-repeat,
+    var(--navy);
+}
+body::after { display: none; }
+
+/* ================= Lettering ================= */
+/* Tall condensed headline type, like a fly-posted gig bill */
+.title-main, .stage-title h1, .page-head h1, .results-hero h1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+.title-main { line-height: 0.95; font-size: clamp(1.6rem, 8vw, 4.4rem); }
+.brand-title, .title-main, .stage-title h1, .page-head h1, .results-hero h1,
+.results.is-won .results-hero h1, .results.is-eliminated .results-hero h1 {
+  background: none;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  color: var(--cream);
+}
+.title-main .accent { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: var(--mustard); }
+
+/* ================= Round buttons: mustard discs ================= */
+.answer .letter, .how-card .icon { background: var(--mustard); color: var(--navy); }
+
+/* ================= Front page: the painting fills the screen ================= */
+/* The user's painting of Alan McGee is the backdrop, drifting slowly closer. On wide screens the title sits in
+   shirt-blue on the yellow brushwork to his left; on phones and portrait tablets the picture is at the top and the
+   title and buttons sit on his shirt's blue, carried down the screen by a gradient. The painting replaces the
+   front-page picture (images.home), so that is hidden. */
+body:has(.screen.home) { background: var(--mustard); }
+body:has(.screen.home)::before {
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto;
+  background: var(--painting) 12% 30% / cover no-repeat, var(--mustard);
+  transform-origin: 70% 30%;
+  animation: paintingDrift 28s ease-in-out infinite alternate;
+}
+body:has(.screen.home)::after { display: none; }
+@keyframes paintingDrift {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(.screen.home)::before { animation: none; }
+}
+
+.home-trophy { display: none; }
+.title-edition.gold-rule::before, .title-edition.gold-rule::after { display: none; }
+.home .title-lockup { gap: 14px; }
+.home .title-edition {
+  order: -1;
+  padding: 8px 12px;
+  font: 700 0.85rem/1 var(--font-body); letter-spacing: 0.3em;
+}
+.home .title-main { white-space: nowrap; line-height: 0.88; filter: none; }
+.home .title-main .accent { display: inline-block; font-size: 2.5em; margin-top: 0.08em; }
+.home-tagline { font-weight: 700; }
+.home .btn.btn-primary { font-family: var(--font-title); font-weight: 400; letter-spacing: 0.1em; font-size: 1.15rem; }
+.home-links a { font-weight: 700; }
+
+/* Wide screens: the title column on the yellow to his left, in his shirt's cobalt */
+@media (min-width: 761px) and (min-aspect-ratio: 1001/1000) {
+  .home {
+    place-items: center start; text-align: left;
+    margin-left: calc(50% - 50vw);
+    padding-left: clamp(24px, 4vw, 60px);
+  }
+  .home-inner { width: min(40vw, 520px); justify-items: start; gap: 18px; }
+  .home .title-lockup { justify-items: start; }
+  .home .title-edition { justify-self: start; background: var(--navy); color: var(--mustard); }
+  .home .title-main { font-size: clamp(1.2rem, 3.3vw, 2.95rem); color: var(--navy); text-shadow: none; }
+  .home .title-main .accent { color: var(--cobalt); text-shadow: 3px 3px 0 rgba(13, 31, 92, 0.25); }
+  .home-tagline { color: var(--navy); font-size: 1.1rem; max-width: 30ch; }
+  .home-actions { width: 100%; max-width: 480px; }
+  .home .btn.btn-primary {
+    --btn-color: #f6c24a;
+    background: linear-gradient(180deg, #2a4fc0 0%, #1f3fa6 55%, #162f86 100%) padding-box, linear-gradient(var(--navy), var(--navy)) border-box;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 8px 22px rgba(13, 31, 92, 0.45);
+  }
+  .home .btn.btn-primary:hover:not(:disabled) {
+    background: linear-gradient(180deg, #3560d4 0%, #2747b8 55%, #1c3796 100%) padding-box, linear-gradient(var(--navy), var(--navy)) border-box;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 22px rgba(13, 31, 92, 0.5), 0 0 28px rgba(31, 63, 166, 0.5);
+  }
+  .home-links { color: var(--navy); }
+  .home-links a { color: var(--navy); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+}
+
+/* Phones and portrait tablets: the painting at the top, the title and buttons on a cobalt gradient below */
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  body:has(.screen.home)::before { background-position: 50% 0; background-size: auto 78%; transform-origin: 50% 25%; }
+  body:has(.screen.home)::after {
+    display: block;
+    left: 0; right: 0; bottom: 0; top: auto; width: auto; height: 62%; transform: none;
+    background: linear-gradient(180deg, transparent 0%, rgba(31, 63, 166, 0.85) 30%, var(--cobalt) 55%, var(--navy) 100%);
+  }
+  .home {
+    align-content: end; place-items: end center;
+    min-height: calc(100dvh - var(--sp-4) - var(--sp-7) - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    padding: 0 0 4px;
+  }
+  .home-inner { width: 100%; gap: var(--sp-4); }
+  .home .title-edition { justify-self: center; background: var(--mustard); color: var(--navy); }
+  .home .title-main { font-size: clamp(1.2rem, 6vw, 1.76rem); color: var(--cream); text-shadow: 0 2px 0 var(--navy); }
+  .home .title-main .accent { color: var(--mustard); text-shadow: 0 3px 0 var(--navy); }
+  .home-tagline { color: var(--cream); }
+  .home-links { color: var(--cream); }
+  .home-links a { color: var(--mustard); }
+}
+/* Short phones (an iPhone SE): a smaller painting and tighter spacing, so the title stays below his face */
+@media (max-width: 760px) and (max-height: 720px) {
+  body:has(.screen.home)::before { background-size: auto 54%; }
+  body:has(.screen.home)::after { height: 66%; }
+  .home-inner { gap: 10px; }
+  .home-tagline { font-size: 0.95rem; }
+  .home-actions { gap: var(--sp-4); margin-top: 6px; }
+  .home-links { margin-top: 6px; }
+}
+
+/* ================= Squarer corners ================= */
+.btn, .answer, .rung, .recent li { border-radius: var(--radius); }
+.ladder { border-radius: var(--radius-lg); }
+
+/* ================= Question: a cream record-label sticker ================= */
+.question-panel {
+  --strip: 46px;
+  border-radius: var(--radius-lg);
+  padding-left: calc(var(--strip) + clamp(16px, 4vw, 40px));
+  background: var(--question-plate) padding-box, var(--question-plate) border-box;
+  box-shadow: inset 0 -30px 60px rgba(0, 0, 0, 0.06);
+}
+/* The strip: "Side A" running up the side on a mustard band, with fine vinyl grooves */
+.question-panel::before {
+  display: flex; align-items: center; justify-content: center;
+  content: "Side A · 33\2153";
+  left: 0; top: 0; bottom: 0; right: auto;
+  width: var(--strip); height: auto;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.06) 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, #f6c24a 0%, #e9a91f 55%, #c98a12 100%);
+  border-right: 2px solid var(--navy);
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--navy);
+}
+.question-panel .eyebrow { color: #2a4590; }
+.question-text { color: #121a3a; }
+
+@media (max-width: 640px) {
+  .question-panel { --strip: 36px; border-radius: var(--radius); }
+  .question-panel::before { font-size: 0.75rem; letter-spacing: 0.16em; }
+}
+
+/* ================= Newspaper: the painting as the front-page photo ================= */
+/* The Indie Inkie's photo is McGee in his denim work shirt, cut from the painting, not the gold disc (which stays the
+   prize everywhere else). The box is bigger than the engine's and shaped to show his head and shoulders. */
+.paper-body { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.paper-photo { height: auto; aspect-ratio: 4 / 3; background: var(--painting) 49% 8% / 175% auto no-repeat, var(--mustard); }
+.paper-photo img { display: none; }
+.paper-cols i { height: 100%; }
+/* The "… done · Next up …" line in navy, not the engine's default green */
+.paper-sub { color: var(--navy); }
+
+/* Phones: the bar holding the 50:50 under the answers fades into navy, not the engine's default dark green */
+@media (max-width: 640px) {
+  .quiz-actions { background: linear-gradient(180deg, rgba(10, 22, 64, 0), rgba(10, 22, 64, 0.92) 30%); }
+}

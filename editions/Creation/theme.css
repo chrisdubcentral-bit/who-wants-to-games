@@ -1,0 +1,102 @@
+/* Creation Records edition colours and design tokens: "Mustard Wall", taken from the user's painting of Alan McGee
+   (assets/img/mcgee.jpg). Mustard-yellow brushwork, his cobalt work shirt, deep navy and cream. Every edition has its own
+   theme.css with these same names. Loaded before the engine's stylesheets (engine/css). Extra Creation-only styling
+   (the painting on the front page, lettering, record label) is in edition.css. */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #0a1640;
+  --studio-glow-top: rgba(233, 169, 31, 0.18);
+  --studio-glow-bottom: rgba(31, 63, 166, 0.30);
+  --chrome: linear-gradient(180deg, #fff4d6 0%, #f2cf7a 20%, #6b4a0c 47%, #ffe7a8 53%, #c98a12 80%, #fff4d6 100%);
+  --chrome-text: linear-gradient(180deg, #fff4d6 0%, #f6e6bc 40%, #c9a868 55%, #fff4d6 62%, #e6cf98 100%);
+  --plate: linear-gradient(180deg, #1c337f 0%, #12245e 55%, #0a1640 100%);
+  --plate-hover: linear-gradient(180deg, #2846a0 0%, #193075 55%, #0f1d50 100%);
+  --plate-panel: linear-gradient(180deg, #162b70 0%, #0a1640 100%);
+  --plate-dull: linear-gradient(180deg, #142456 0%, #0d1a45 100%);
+  /* "Gold" here is the painting's mustard yellow: the accent colour of the Creation look */
+  --gold-plate: linear-gradient(180deg, #f6c24a 0%, #e9a91f 50%, #c98a12 100%);
+  --gold-plate-hover: linear-gradient(180deg, #ffd065 0%, #f2b52f 50%, #d9961a 100%);
+  --gold-rim: linear-gradient(180deg, #fff4d6 0%, #e9a91f 25%, #6b4a0c 50%, #f6c24a 56%, #c98a12 100%);
+  --ink-gold: #0d1f5c;
+  --gold-pale: #fff4d6;
+  --studio-beam: rgba(233, 169, 31, 0.07);
+  --topbar-bg: rgba(10, 22, 64, 0.88);
+  --chrome-rule: linear-gradient(90deg, #6b4a0c 0%, #e9a91f 30%, #fff4d6 50%, #e9a91f 70%, #6b4a0c 100%);
+  --question-plate: linear-gradient(180deg, #fff4d6 0%, #efdcae 100%);
+  --chrome-disc: #e9a91f;
+  --chrome-disc-ink: #0d1f5c;
+  --rim-dull: #34457a;
+  --tick: #e9a91f;
+  --kbd-hint: #b8c2e0;
+  --emerald-plate: linear-gradient(180deg, #2a4fc0 0%, #142c80 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(10, 22, 64, 0.82), rgba(10, 22, 64, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #0a1640;
+  --bg-panel: #0f1d50;
+  --card: #142560;
+  --card-hover: #1c3175;
+
+  /* "Emerald" slots: the painting's cobalt shirt in this edition */
+  --emerald-dark: #142c80;
+  --emerald: #1f3fa6;
+  --emerald-bright: #e9a91f;
+
+  /* "Gold" slots: mustard yellow in this edition */
+  --gold: #e9a91f;
+  --gold-bright: #f6c24a;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 233, 169, 31;
+  --gold-bright-rgb: 246, 194, 74;
+  --emerald-rgb: 31, 63, 166;
+  --emerald-bright-rgb: 233, 169, 31;
+  --emerald-ink: #fff4d6;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #dfe4f2;
+  --grey-muted: #9fabcf;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(255, 244, 214, 0.10);
+  --line-strong: rgba(255, 244, 214, 0.18);
+  --glow-gold: 0 0 0 1px rgba(233, 169, 31, 0.6), 0 0 24px rgba(233, 169, 31, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(233, 169, 31, 0.45), 0 0 22px rgba(233, 169, 31, 0.2);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape: squarer corners, like record sleeves */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

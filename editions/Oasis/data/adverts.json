@@ -1,6 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "order": "turns",
-  "adverts": []
+  "adverts": [
+    {
+      "id": "noel-funko",
+      "name": "Funko Pop! Rocks: Oasis – Noel Gallagher",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Noel Gallagher Funko Pop!",
+      "url": "https://link.amazon/B0dhZW7at",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/oasis-noel-funko-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/oasis-noel-funko-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "definitely-maybe",
+      "name": "Oasis: Definitely Maybe (vinyl)",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Oasis: Definitely Maybe",
+      "url": "https://link.amazon/B08EHOM3v",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-definitely-maybe-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-definitely-maybe-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "while-we-were-getting-high",
+      "name": "While We Were Getting High by Kevin Cummins",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "While We Were Getting High",
+      "url": "https://link.amazon/B0aHhqi2C",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/britpop-while-we-were-getting-high-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/britpop-while-we-were-getting-high-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "knebworth-book",
+      "name": "Oasis: Knebworth – Two Nights That Will Live Forever",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Oasis: Knebworth (book)",
+      "url": "https://link.amazon/B0d34IZbu",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/oasis-knebworth-book-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/oasis-knebworth-book-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "gallagher-two-pack",
+      "name": "Funko Pop! Rocks: Oasis – Liam & Noel Gallagher 2 Pack",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Liam & Noel Funko Pop! 2 Pack",
+      "url": "https://link.amazon/B097nsiPA",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/oasis-gallagher-two-pack-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/oasis-gallagher-two-pack-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
 }

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-12-06T15:05:39.688Z",
+  "questions": [
+    {
+      "id": "q_001014",
+      "schemaVersion": 1,
+      "club": "creation",
+      "stage": "music-press",
+      "category": "myths-stories",
+      "difficulty": 3,
+      "question": "What did Noel accidentally write instead of album title on his cigarette packet?",
+      "options": [
+        "A bad title",
+        "A big title",
+        "All bum",
+        "A bum title"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Standing on the Shoulder of Giants",
+        "a bum title"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T12:37:56.188Z",
+      "updatedAt": "2026-12-06T14:33:37.044Z",
+      "review": {
+        "reviewedAt": "2026-12-06T14:33:37.044Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000961",
+      "schemaVersion": 1,
+      "club": "creation",
+      "stage": "totp",
+      "category": "albums-singles",
+      "difficulty": 4,
+      "question": "In which London area was the basement studio The Elephant, where My Bloody Valentine spent eight weeks?",
+      "options": [
+        "Wapping",
+        "Camden",
+        "Soho",
+        "Brixton"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Loveless",
+        "The Elephant",
+        "Wapping"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T12:36:55.441Z",
+      "updatedAt": "2026-12-06T14:26:09.582Z",
+      "review": {
+        "reviewedAt": "2026-12-06T14:26:09.582Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000911",
+      "schemaVersion": 1,
+      "club": "creation",
+      "stage": "seven-inch",
+      "category": "albums-singles",
+      "difficulty": 2,
+      "question": "In which year was Morning Glory released?",
+      "options": [
+        "1999",
+        "1993",
+        "1997",
+        "1995"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Morning Glory",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T12:36:55.441Z",
+      "updatedAt": "2026-12-06T14:19:24.831Z",
+      "review": {
+        "reviewedAt": "2026-12-06T14:19:24.831Z",
+        "rejectionReason": "Factually Incorrect",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000511",
+      "schemaVersion": 1,
+      "club": "creation",
+      "stage": "living-room",
+      "category": "ride-and-shoegaze",
+      "difficulty": 1,
+      "question": "Which Ride member later joined Oasis on bass?",
+      "options": [
+        "Andy Bell",
+        "Loz Colbert",
+        "Steve Queralt",
+        "Mark Gardener"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Andy Bell",
+        "Oasis"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-11-28T12:30:54.253Z",
+      "updatedAt": "2026-12-06T14:07:41.303Z",
+      "review": {
+        "reviewedAt": "2026-12-06T14:07:41.303Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    }
+  ]
+}

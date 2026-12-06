@@ -14,8 +14,10 @@ export const ACTIVE = [STATUS.PLAYING, STATUS.LOCKED, STATUS.REVEALED];
 export function createController({ stages, questions, activeCategories }) {
   let state = initialState(stages);
   let timers = [];
+  let clockTimer = null;
 
-  const clearTimers = () => { timers.forEach(clearTimeout); timers = []; };
+  const stopClockTimer = () => { clearTimeout(clockTimer); clockTimer = null; };
+  const clearTimers = () => { timers.forEach(clearTimeout); timers = []; stopClockTimer(); };
   const later = (fn, ms) => timers.push(setTimeout(fn, ms));
 
   function set(next) {
@@ -44,6 +46,25 @@ export function createController({ stages, questions, activeCategories }) {
   }
   function scheduleAdvance() {
     later(() => dispatch({ type: 'ADVANCE' }), TIMING.revealMs);
+  }
+
+  /** Ends the question as wrong if its clock has run out. Returns true if it did. */
+  function checkClock() {
+    if (state.status !== STATUS.PLAYING || !state.deadline) return false;
+    const end = Date.parse(state.deadline);
+    if (Date.now() < end) return false;
+    stopClockTimer();
+    if (dispatch({ type: 'TIME_UP', at: new Date(Math.max(Date.now(), end)).toISOString() })) { scheduleAdvance(); return true; }
+    return false;
+  }
+
+  /** Waits for the current question's clock to run out. Background tabs may fire late, so the screen also calls checkClock. */
+  function armClock() {
+    stopClockTimer();
+    if (state.status !== STATUS.PLAYING || !state.deadline) return;
+    const left = Date.parse(state.deadline) - Date.now();
+    if (left <= 0) { checkClock(); return; }
+    clockTimer = setTimeout(() => { clockTimer = null; if (!checkClock()) armClock(); }, left + 20);
   }
 
   return {
@@ -78,8 +99,22 @@ export function createController({ stages, questions, activeCategories }) {
     },
 
     select(index) {
-      if (dispatch({ type: 'SELECT', index })) scheduleReveal();
+      if (checkClock()) return;
+      if (dispatch({ type: 'SELECT', index })) { stopClockTimer(); scheduleReveal(); }
     },
+
+    /** Milliseconds each question gets, or 0 if this edition has the clock switched off. */
+    get answerMs() { return answerMs(); },
+
+    /** Starts the answer clock for the question now on screen (does nothing if it's already running). */
+    startClock() {
+      const ms = answerMs();
+      if (!ms) return;
+      dispatch({ type: 'CLOCK_START', ms });
+      armClock();
+    },
+
+    checkClock,
 
     useFiftyFifty() { dispatch({ type: 'USE_5050' }); },
 
@@ -93,6 +128,7 @@ export function createController({ stages, questions, activeCategories }) {
       bus.emit('game:state', state);
       if (state.status === STATUS.LOCKED) scheduleReveal();
       else if (state.status === STATUS.REVEALED) scheduleAdvance();
+      else if (state.status === STATUS.PLAYING && state.deadline) armClock();   // the clock kept running while the page was away
     },
 
     /** Ends an abandoned game as knocked out at the current stage (resolving a locked answer first). */
@@ -108,6 +144,13 @@ export function createController({ stages, questions, activeCategories }) {
 
     stop() { clearTimers(); },
   };
+}
+
+/** The edition's answer clock in milliseconds: "timer": { "seconds": n }, or 0 when "enabled" is false. */
+function answerMs() {
+  if (ed('timer.enabled') === false) return 0;
+  const secs = Number(ed('timer.seconds'));
+  return Number.isFinite(secs) && secs > 0 ? secs * 1000 : TIMING.answerMs;
 }
 
 export function readSnapshot() {

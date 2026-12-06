@@ -31,7 +31,10 @@ export function t(path, vars = {}) {
 
 /** Wording the pure game engine needs for its summary. */
 export function summaryLabels() {
-  return { champion: edition.vars.champion, outIn: t('results.outIn'), leftIn: t('results.leftIn') };
+  return {
+    champion: edition.vars.champion, outIn: t('results.outIn'), leftIn: t('results.leftIn'),
+    timeUpIn: ed('text.results.timeUpIn') || 'Ran out of time in the {stage}',
+  };
 }
 
 /** "1 European Cup" / "3 European Cups". */

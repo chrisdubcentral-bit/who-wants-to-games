@@ -58,6 +58,20 @@ Use the compressed 720p copies, not the 1080p masters:
 | `britpop-pulp-hardcore-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `britpop-suede-drowners-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `britpop-suede-drowners-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `creation-loveless-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `creation-loveless-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `creation-isnt-anything-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `creation-isnt-anything-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `creation-creation-records-story-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `creation-creation-records-story-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `creation-grand-prix-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `creation-grand-prix-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `oasis-noel-funko-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `oasis-noel-funko-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `oasis-knebworth-book-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `oasis-knebworth-book-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `oasis-gallagher-two-pack-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `oasis-gallagher-two-pack-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -111,6 +125,35 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
 - While We Were Getting High by Kevin Cummins (Britpop edition):
   `…/editions/britpop/Adverts/while-we-were-getting-high/output/` (9 seconds, photo book, links to Amazon UK via
   https://link.amazon/B0aHhqi2C, which carries the whowantstowin-21 affiliate tag). Low stock: check it is still on sale.
-- Uncommon People by Miranda Sawyer (Britpop edition): `…/editions/britpop/Adverts/uncommon-people/output/` (9 seconds,\n  links to the Kindle edition on Amazon UK via https://link.amazon/B0bgChQRc, which carries the whowantstowin-21\n  affiliate tag).
-- Hardcore: The Cinematic World of Pulp (Britpop edition): `…/editions/britpop/Adverts/pulp-hardcore/output/` (9 seconds,\n  links to Amazon UK via https://link.amazon/B0azNDfhF, which carries the whowantstowin-21 affiliate tag). Low stock:\n  check it is still on sale.
-- Suede, The Drowners 30th anniversary picture disc (Britpop edition): `…/editions/britpop/Adverts/suede-drowners/output/`\n  (9 seconds, links to Amazon UK via https://link.amazon/B0azO0xAr, which carries the whowantstowin-21 affiliate tag).\n  Limited edition of 1000: check it is still on sale.
+- Uncommon People by Miranda Sawyer (Britpop edition): `…/editions/britpop/Adverts/uncommon-people/output/` (9 seconds,
+  links to the Kindle edition on Amazon UK via https://link.amazon/B0bgChQRc, which carries the whowantstowin-21
+  affiliate tag).
+- Hardcore: The Cinematic World of Pulp (Britpop edition): `…/editions/britpop/Adverts/pulp-hardcore/output/` (9 seconds,
+  links to Amazon UK via https://link.amazon/B0azNDfhF, which carries the whowantstowin-21 affiliate tag). Low stock:
+  check it is still on sale.
+- Suede, The Drowners 30th anniversary picture disc (Britpop edition): `…/editions/britpop/Adverts/suede-drowners/output/`
+  (9 seconds, links to Amazon UK via https://link.amazon/B0azO0xAr, which carries the whowantstowin-21 affiliate tag).
+  Limited edition of 1000: check it is still on sale.
+- My Bloody Valentine's Loveless by Mike McGonigal (Creation edition): `…/editions/Creation/Adverts/loveless/output/`
+  (9 seconds, 33⅓ book, links to the Kindle edition on Amazon UK via https://link.amazon/B08HesZEQ, which carries the
+  whowantstowin-21 affiliate tag).
+- My Bloody Valentine, Isn't Anything vinyl (Creation edition): `…/editions/Creation/Adverts/isnt-anything/output/`
+  (9 seconds, Domino reissue LP, links to Amazon UK via https://link.amazon/B09QPjO04, which carries the
+  whowantstowin-21 affiliate tag).
+- The Creation Records Story by David Cavanagh (Creation edition):
+  `…/editions/Creation/Adverts/creation-records-story/output/` (9 seconds, new edition paperback, links to Amazon UK
+  via https://link.amazon/B0hDO5Yyr, which carries the whowantstowin-21 affiliate tag).
+- Teenage Fanclub, Grand Prix marble vinyl (Creation edition): `…/editions/Creation/Adverts/grand-prix/output/`
+  (9 seconds, National Album Day edition LP, links to Amazon UK via https://link.amazon/B08t8DZhz, which carries the
+  whowantstowin-21 affiliate tag). Special pressing: check it is still on sale.
+- Funko Pop! Rocks: Oasis – Noel Gallagher, No. 257 (Oasis edition): `…/editions/oasis/Adverts/noel-funko/output/`
+  (9 seconds, vinyl figure, links to Amazon UK via https://link.amazon/B0dhZW7at, which carries the whowantstowin-21
+  affiliate tag).
+- Oasis: Knebworth by Jill Furmanovsky and Daniel Rachel (Oasis edition): `…/editions/oasis/Adverts/knebworth-book/output/`
+  (9 seconds, hardback photo book, links to Amazon UK via https://link.amazon/B0d34IZbu, which carries the
+  whowantstowin-21 affiliate tag).
+- Funko Pop! Rocks: Oasis – Liam & Noel Gallagher 2 Pack (Oasis edition):
+  `…/editions/oasis/Adverts/gallagher-two-pack/output/` (9 seconds, two vinyl figures, links to Amazon UK via
+  https://link.amazon/B097nsiPA, which carries the whowantstowin-21 affiliate tag).
+- The Oasis edition also shows two of the Britpop videos: `britpop-definitely-maybe-*` and
+  `britpop-while-we-were-getting-high-*` (same files and links, no separate copies).

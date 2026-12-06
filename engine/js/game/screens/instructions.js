@@ -10,6 +10,7 @@ export function render(root, app) {
   const stages = app.meta.stages.map((s) => s.label);
   const stageList = stages.length > 1 ? `${stages.slice(0, -1).join(', ')} and the ${stages.at(-1)}` : stages.join('');
   const restart = app.meta.stageLabel(ed('seasons.restartStage'));
+  const clockSecs = Math.round((app.ctrl?.answerMs ?? 0) / 1000);
   mount(root, `
     <section class="screen screen-enter">
       <header class="page-head">
@@ -27,6 +28,11 @@ export function render(root, app) {
           <h3>${esc(t('how.knockoutTitle'))}</h3>
           <p>${esc(t('how.knockout'))}</p>
         </article>
+        ${clockSecs ? `<article class="card how-card">
+          <div class="icon icon-sm">${clockSecs}s</div>
+          <h3>${esc(ed('text.how.clockTitle') || 'Beat the Clock')}</h3>
+          <p>${esc(ed('text.how.clock') || `You have ${clockSecs} seconds to answer each question. The clock starts when the question appears and keeps running if you leave the page. If it runs out, you're out.`)}</p>
+        </article>` : ''}
         <article class="card how-card">
           <div class="icon">½</div>
           <h3>50:50 Lifeline</h3>

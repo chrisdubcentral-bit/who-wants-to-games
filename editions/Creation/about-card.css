@@ -1,0 +1,14 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   "Mustard Wall": the user's painting of Alan McGee behind, shading into his shirt's cobalt at the bottom, cream and
+   mustard Anton lettering and a mustard button, as on the game's home screen on a phone. The painting replaces the
+   picture, and the words sit low on the card so his face stays clear. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+.front.Creation .bg { background: linear-gradient(180deg, rgba(31,63,166,0) 30%, rgba(31,63,166,.85) 46%, #1f3fa6 60%, #0d1f5c 100%), url("assets/img/mcgee.jpg") 50% 0 / auto 60% no-repeat, #e9a91f; }
+.front.Creation .inner { justify-content: flex-end; padding-bottom: 10cqi; }
+.front.Creation .prize { display: none; }
+.front.Creation .top { white-space: nowrap; font: 400 8.4cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #fff4d6; text-shadow: 0 .5cqi 0 #0d1f5c; }
+.front.Creation .accent { font: 400 16cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; color: #e9a91f; text-shadow: 0 .8cqi 0 #0d1f5c; }
+.front.Creation .edition { padding-top: 3cqi; border-top: 1px solid rgba(233,169,31,.7); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .4em; color: #e9a91f; }
+.front.Creation .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #fff4d6; }
+.front.Creation .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #0d1f5c; background: linear-gradient(180deg, #f6c24a 0%, #e9a91f 50%, #c98a12 100%); }

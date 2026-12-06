@@ -3,7 +3,7 @@
   "stages": [
     { "order": 1, "key": "boardwalk",   "label": "The Boardwalk",       "short": "BOARD", "difficulty": [1, 1] },
     { "order": 2, "key": "king-tuts",   "label": "King Tut's",          "short": "KTWH",  "difficulty": [1, 2] },
-    { "order": 3, "key": "rockfield",   "label": "Rockfield Studios",   "short": "ROCK",  "difficulty": [2, 2] },
+    { "order": 3, "key": "rockfield",   "label": "Manchester Academy",  "short": "ACAD",  "difficulty": [2, 2] },
     { "order": 4, "key": "earls-court", "label": "Earls Court",         "short": "EARL",  "difficulty": [2, 3] },
     { "order": 5, "key": "maine-road",  "label": "Maine Road",          "short": "MAINE", "difficulty": [3, 3] },
     { "order": 6, "key": "loch-lomond", "label": "Loch Lomond",         "short": "LOCH",  "difficulty": [3, 4] },

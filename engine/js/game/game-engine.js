@@ -32,8 +32,15 @@ export function initialState(stages) {
     answers: [],
     lifeline: { fiftyFiftyUsed: false, usedAtStage: null, usedAtSeason: null, removed: [] },
     forfeited: false,
+    deadline: null,        // ISO time the answer clock runs out for the current question (null = not started)
+    timedOut: false,       // the last question was lost because the clock ran out
   };
 }
+
+/** Taps this soon after the clock reaches 0 still count: the tap may have been on its way. */
+export const CLOCK_GRACE_MS = 250;
+
+const msOf = (at) => (at == null ? Date.now() : Date.parse(at));
 
 const seasonOf = (state) => state.season ?? 1;
 
@@ -55,6 +62,7 @@ export function reduce(state, action) {
       const i = action.index;
       if (!Number.isInteger(i) || i < 0 || i > 3) return state;
       if (state.lifeline.removed.includes(i)) return state;
+      if (state.deadline && msOf(action.at) > Date.parse(state.deadline) + CLOCK_GRACE_MS) return state;
       return { ...state, status: STATUS.LOCKED, selected: i };
     }
 
@@ -71,6 +79,32 @@ export function reduce(state, action) {
       };
     }
 
+    // The answer clock starts once the question is on screen. Starting it again does nothing,
+    // so a page refresh can't hand out a fresh clock.
+    case 'CLOCK_START': {
+      if (state.status !== STATUS.PLAYING || state.deadline) return state;
+      if (!Number.isFinite(action.ms) || action.ms <= 0) return state;
+      const at = msOf(action.at);
+      if (!Number.isFinite(at)) return state;
+      return { ...state, deadline: new Date(at + action.ms).toISOString() };
+    }
+
+    // The clock ran out with no answer locked in: it counts as a wrong answer.
+    case 'TIME_UP': {
+      if (state.status !== STATUS.PLAYING || !state.deadline) return state;
+      if (msOf(action.at) < Date.parse(state.deadline)) return state;
+      const q = state.questions[state.stageIndex];
+      const stage = state.stages[state.stageIndex];
+      return {
+        ...state,
+        status: STATUS.REVEALED,
+        selected: null,
+        lastCorrect: false,
+        timedOut: true,
+        answers: [...state.answers, { stageKey: stage.key, season: seasonOf(state), questionId: q.id, chosen: null, correct: false, timedOut: true }],
+      };
+    }
+
     case 'ADVANCE': {
       if (state.status !== STATUS.REVEALED) return state;
       const finishedAt = action.at ?? new Date().toISOString();
@@ -83,6 +117,7 @@ export function reduce(state, action) {
         stageIndex: state.stageIndex + 1,
         selected: null,
         lastCorrect: null,
+        deadline: null,
         lifeline: { ...state.lifeline, removed: [] },
       };
     }
@@ -122,6 +157,8 @@ export function reduce(state, action) {
         questions: [...new Array(from).fill(null), ...action.questions],
         selected: null,
         lastCorrect: null,
+        deadline: null,
+        timedOut: false,
         lifeline: { ...state.lifeline, removed: [] },
       };
     }
@@ -166,7 +203,7 @@ function durationOf({ startedAt, finishedAt }) {
  * correctCount covers the whole run; seasonCorrectCount only the season just played.
  */
 export function summarise(state, labels = {}) {
-  const L = { champion: 'Champion', outIn: 'Knocked out in the {stage}', leftIn: 'Left during the {stage}', ...labels };
+  const L = { champion: 'Champion', outIn: 'Knocked out in the {stage}', leftIn: 'Left during the {stage}', timeUpIn: 'Ran out of time in the {stage}', ...labels };
   const withStage = (tpl, stage) => tpl.replace('{stage}', stage);
   const { stages, status } = state;
   const correctCount = state.answers.filter((a) => a.correct).length;
@@ -186,6 +223,7 @@ export function summarise(state, labels = {}) {
     lifelineStage: state.lifeline.usedAtStage ? byKey[state.lifeline.usedAtStage]?.label : null,
     forfeited: !!state.forfeited,
     retired: !!state.retired,
+    timedOut: !!state.timedOut,
     durationMs: durationOf(state),
   };
 
@@ -200,7 +238,7 @@ export function summarise(state, labels = {}) {
       stageKey: current.key,
       stageReachedIndex: state.stageIndex,
       stageReachedLabel: current.label,
-      finishLabel: withStage(state.forfeited ? L.leftIn : L.outIn, current.label),
+      finishLabel: withStage(state.forfeited ? L.leftIn : state.timedOut ? L.timeUpIn : L.outIn, current.label),
     };
   }
 

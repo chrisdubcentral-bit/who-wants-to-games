@@ -11,6 +11,10 @@ import scottishFootballStages from '../../editions/scottish-football/data/meta/s
 import scottishFootballEdition from '../../editions/scottish-football/data/edition.json' with { type: 'json' };
 import britpopStages from '../../editions/britpop/data/meta/stages.json' with { type: 'json' };
 import britpopEdition from '../../editions/britpop/data/edition.json' with { type: 'json' };
+import oasisStages from '../../editions/Oasis/data/meta/stages.json' with { type: 'json' };
+import oasisEdition from '../../editions/Oasis/data/edition.json' with { type: 'json' };
+import creationStages from '../../editions/Creation/data/meta/stages.json' with { type: 'json' };
+import creationEdition from '../../editions/Creation/data/edition.json' with { type: 'json' };
 
 export function describeEdition(stagesFile, edition) {
   const stages = [...stagesFile.stages].sort((a, b) => a.order - b.order);
@@ -29,4 +33,7 @@ export const EDITIONS = {
   glasgow: describeEdition(glasgowStages, glasgowEdition),
   'scottish-football': describeEdition(scottishFootballStages, scottishFootballEdition),
   britpop: describeEdition(britpopStages, britpopEdition),
+  // Keyed by the id in each edition.json (what the game sends), not the folder name: the Oasis folder is "Oasis"
+  oasis: describeEdition(oasisStages, oasisEdition),
+  Creation: describeEdition(creationStages, creationEdition),
 };

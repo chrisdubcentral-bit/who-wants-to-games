@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06T15:15:02.653Z",
+  "order": "turns",
+  "adverts": [
+    {
+      "id": "loveless",
+      "name": "My Bloody Valentine's Loveless (33 1/3 book by Mike McGonigal, Kindle edition)",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Loveless (33⅓)",
+      "url": "https://link.amazon/B08HesZEQ",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/creation-loveless-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/creation-loveless-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "isnt-anything",
+      "name": "My Bloody Valentine: Isn't Anything (vinyl LP)",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Isn't Anything (vinyl)",
+      "url": "https://link.amazon/B09QPjO04",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/creation-isnt-anything-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/creation-isnt-anything-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "creation-records-story",
+      "name": "The Creation Records Story by David Cavanagh (new edition, paperback)",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "The Creation Records Story",
+      "url": "https://link.amazon/B0hDO5Yyr",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/creation-creation-records-story-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/creation-creation-records-story-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "grand-prix",
+      "name": "Teenage Fanclub: Grand Prix (National Album Day green and black marble vinyl)",
+      "enabled": true,
+      "from": "2026-12-06",
+      "until": null,
+      "label": "Grand Prix (vinyl)",
+      "url": "https://link.amazon/B08t8DZhz",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/creation-grand-prix-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/creation-grand-prix-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
+}

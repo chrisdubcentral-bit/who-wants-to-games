@@ -78,7 +78,9 @@ export function render(root, app) {
           <span class="eyebrow">The one that got away</span>
           <p class="q">${esc(q.question)}</p>
           <div class="row">
-            <span class="yours">Your answer: ${LETTERS[last.chosen]} · ${esc(q.options[last.chosen])}</span>
+            <span class="yours">${last.timedOut || last.chosen == null
+              ? `Your answer: none · ${esc(ed('text.quiz.timeUp') || "Time's up")}`
+              : `Your answer: ${LETTERS[last.chosen]} · ${esc(q.options[last.chosen])}`}</span>
             <span class="right">Correct: ${LETTERS[q.correctAnswer]} · ${esc(q.options[q.correctAnswer])}</span>
           </div>
         </div>`;
@@ -98,6 +100,7 @@ export function render(root, app) {
           <button class="btn" data-go="top100">Top ${LIMIT}</button>
           <button class="btn" data-go="stats">Stats</button>
           <button class="btn btn-ghost" data-go="home">Home</button>
+          ${won ? '' : '<a class="btn results-more" href="https://whowantstowin.co.uk">Try More Quiz Games</a>'}
         </div>
       </div>
     </section>`);

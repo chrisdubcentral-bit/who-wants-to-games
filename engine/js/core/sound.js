@@ -115,3 +115,46 @@ function synthCheer(c) {
     src.stop(t + dur); lfo.stop(t + dur);
   });
 }
+
+/** A soft clock tick for the last seconds of the answer clock. */
+export function playTick() {
+  if (!isSoundOn()) return;
+  const c = audio();
+  if (!c || c.state !== 'running') return;
+  const t = c.currentTime;
+  const osc = c.createOscillator();
+  const g = c.createGain();
+  osc.type = 'triangle';
+  osc.frequency.setValueAtTime(1400, t);
+  osc.frequency.exponentialRampToValueAtTime(900, t + 0.05);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(VOLUME * 0.35, t + 0.005);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.08);
+  osc.connect(g).connect(c.destination);
+  osc.start(t); osc.stop(t + 0.1);
+}
+
+/** A short low buzzer when the answer clock runs out. */
+export function playBuzzer() {
+  if (!isSoundOn()) return;
+  const c = audio();
+  if (!c || c.state !== 'running') return;
+  const t = c.currentTime;
+  const dur = 0.7;
+  const g = c.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(VOLUME * 0.5, t + 0.02);
+  g.gain.setValueAtTime(VOLUME * 0.5, t + dur - 0.15);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  const lp = c.createBiquadFilter();
+  lp.type = 'lowpass';
+  lp.frequency.value = 1200;
+  lp.connect(g).connect(c.destination);
+  [110, 116.5].forEach((freq) => {          // two slightly apart notes give the buzz its rasp
+    const osc = c.createOscillator();
+    osc.type = 'sawtooth';
+    osc.frequency.value = freq;
+    osc.connect(lp);
+    osc.start(t); osc.stop(t + dur);
+  });
+}

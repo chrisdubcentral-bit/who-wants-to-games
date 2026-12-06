@@ -16,7 +16,7 @@ const q = () => ({ correctAnswer: 0, options: ['a', 'b', 'c', 'd'] });
  * answer; `null` means the whole season was won. e.g. [null, 2] = won season 1, out after 2 wins in season 2.
  * Each answer takes `msPerRound`.
  */
-export function playRun(plan, { msPerRound = 10000, retire = false, forfeitAt = null, fifty = false } = {}) {
+export function playRun(plan, { msPerRound = 10000, retire = false, forfeitAt = null, fifty = false, timeUp = false } = {}) {
   const stages = celtic.stages;
   let t = Date.parse('2026-06-01T12:00:00Z');
   const at = () => new Date(t).toISOString();
@@ -40,6 +40,10 @@ export function playRun(plan, { msPerRound = 10000, retire = false, forfeitAt = 
       t += msPerRound;
       if (forfeitAt != null) {
         st = reduce(st, { type: 'FORFEIT', at: at() });
+      } else if (timeUp) {
+        st = reduce(st, { type: 'CLOCK_START', ms: 30000, at: new Date(t - 30000).toISOString() });
+        st = reduce(st, { type: 'TIME_UP', at: at() });
+        st = reduce(st, { type: 'ADVANCE', at: at() });
       } else {
         st = reduce(st, { type: 'SELECT', index: 1 });
         st = reduce(st, { type: 'REVEAL' });

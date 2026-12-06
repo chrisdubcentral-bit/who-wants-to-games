@@ -21,6 +21,8 @@ test('real games from the engine pass', () => {
   assert.equal(passes(playRun([null], { retire: true }).entry).ok, true, 'retired champion');
   assert.equal(passes(playRun([null, 2], { forfeitAt: true }).entry).ok, true, 'holder who walked away');
   assert.equal(passes(playRun([4], { fifty: true }).entry).ok, true, 'used the 50:50');
+  assert.equal(passes(playRun([3], { timeUp: true, msPerRound: 31000 }).entry).ok, true, 'ran out of time');
+  assert.equal(passes(playRun([null, 2], { timeUp: true, msPerRound: 31000 }).entry).ok, true, 'holder who ran out of time');
 });
 
 test('made-up results are rejected', () => {
