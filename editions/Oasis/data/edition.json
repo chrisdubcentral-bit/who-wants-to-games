@@ -12,7 +12,7 @@
     "season": "Tour"
   },
   "seasons": {
-    "restartStage": "earls-court"
+    "restartStage": "academy"
   },
   "sound": {
     "enabled": false
@@ -62,11 +62,11 @@
       "helped": "Oasis Get a Helping Hand",
       "stages": {
         "king-tuts": "Record Deal Signed After Glasgow Gig",
-        "rockfield": "Sold Out at the Manchester Academy",
+        "barrowland": "Barrowland Goes Mad For It",
+        "academy": "Sold Out at the Manchester Academy",
         "earls-court": "Biggest Indoor Gigs in Europe",
         "maine-road": "Homecoming Triumph at Maine Road",
-        "loch-lomond": "Thousands Flock to the Loch",
-        "wembley": "Wembley Bows to the Brothers"
+        "loch-lomond": "Thousands Flock to the Loch"
       }
     },
     "results": {
