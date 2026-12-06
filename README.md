@@ -92,6 +92,10 @@ Netlify to run it, so you never need to run it yourself (`node tools/build.js` s
    from `netlify.toml`. Then deploy.
 3. You get a link like `https://something.netlify.app` to send to testers. You can rename it in the site's settings.
 
+The live site's own domain is **`https://whowantstowin.co.uk`** (set up in Netlify under Domain management as the
+primary domain; `www.` and `http://` forward to it). It replaced `https://whowantstowin.netlify.app` on 2026-12-06.
+Netlify gives the build the primary domain as `URL`, so the link previews, sitemap and robots.txt use it.
+
 ### Updating what testers see
 
 Publish any question changes and push your work to `main`, then copy `main` to `live`:
@@ -106,7 +110,7 @@ Netlify rebuilds the site a minute or two later. The link stays the same.
 
 Every edition lives on the one Netlify site; there's no new site per edition. With two or more editions the front page
 is a "Choose your quiz" page (written by `writeLandingPage` in `tools/build.js`) with the same 3D carousel as the
-About page (see "About and Contact pages"). The project's own `index.html` is only a launcher for working locally. Each edition also gets a short address, e.g. `https://<site>.netlify.app/celtic`. The build
+About page (see "About and Contact pages"). The project's own `index.html` is only a launcher for working locally. Each edition also gets a short address, e.g. `https://whowantstowin.co.uk/celtic`. The build
 writes these as 301 redirects in `dist/_redirects`, because the game pages must really be served from
 `/editions/<id>/`. The Share button and the link preview (og:url) use the short address.
 
@@ -123,7 +127,8 @@ outlines, so the logo looks the same everywhere without loading a font.
 
 **Old address.** The site used to be called `wintheeuropeancupceltic`. After renaming it, upload
 `tools/legacy-redirect/` (it holds just a `_redirects` file) as a separate site with the old name. It forwards old
-links and QR codes. Check that the new name inside that file is right before uploading.
+links and QR codes. Check that the new name inside that file is right before uploading. Since 2026-12-06 that file
+forwards straight to `whowantstowin.co.uk`; re-upload it to the old site whenever the address in it changes.
 
 Each tester's statistics stay on their own device; the Top 100 is shared by everyone. Because the link is `https://`, adding it to a phone's
 home screen installs it as a proper app. The build asks search engines not to list the site, but anyone with the link

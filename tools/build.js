@@ -119,14 +119,26 @@ function siteAddress() {
  * Short addresses for each edition (/celtic → /editions/celtic/). They redirect rather than rewrite, because the
  * game pages load the engine from ../../engine and so must be served from /editions/<id>/. Netlify keeps the
  * query string (e.g. ?utm_source=shared-score) and also matches /celtic/.
+ *
+ * Netlify keeps serving the whole site at its netlify.app address as well as the domain, so the first rule sends
+ * that address to the same page on the domain. It names the host, so the domain itself, deploy previews and local
+ * builds are not matched. An old short link takes two hops (netlify.app/celtic → domain/celtic → /editions/celtic/).
  */
 function writeRedirects(ids) {
-  const lines = ids.map((id) => `/${id}  /editions/${id}/  301`);
-  fs.writeFileSync(path.join(DIST, '_redirects'), `# Short address for each edition, written by tools/build.js\n${lines.join('\n')}\n`);
+  const lines = [
+    '# The old netlify.app address goes to the same page on the site\'s own domain, query string included',
+    `${OLD_SITE}/*  ${LIVE_SITE}/:splat  301!`,
+    '',
+    '# Short address for each edition',
+    ...ids.map((id) => `/${id}  /editions/${id}/  301`),
+  ];
+  fs.writeFileSync(path.join(DIST, '_redirects'), `# Written by tools/build.js\n${lines.join('\n')}\n`);
 }
 
 /** The live address, used for the sitemap when the build isn't run by Netlify (which sets URL). */
-const LIVE_SITE = 'https://whowantstowin.netlify.app';
+const LIVE_SITE = 'https://whowantstowin.co.uk';
+/** The site's netlify.app address, used before the domain (2026-12-06). writeRedirects forwards it to LIVE_SITE. */
+const OLD_SITE = 'https://whowantstowin.netlify.app';
 
 /**
  * Search engines: robots.txt and sitemap.xml list the public pages, and _headers (read by Netlify) keeps the
