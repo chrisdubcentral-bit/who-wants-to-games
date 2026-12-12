@@ -16,11 +16,13 @@ import { bannedWords, playRun } from './helpers.mjs';
 
 let server;
 let dir;
+let usual; // the connection details every other test uses
 before(async () => {
   dir = mkdtempSync(join(tmpdir(), 'blobs-'));
   server = new BlobsServer({ directory: dir, token: 'test-token' });
   const { port } = await server.start();
-  setEnvironmentContext({ siteID: 'test-site', token: 'test-token', edgeURL: `http://localhost:${port}`, uncachedEdgeURL: `http://localhost:${port}`, apiURL: `http://localhost:${port}` });
+  usual = { siteID: 'test-site', token: 'test-token', edgeURL: `http://localhost:${port}`, uncachedEdgeURL: `http://localhost:${port}`, apiURL: `http://localhost:${port}` };
+  setEnvironmentContext(usual);
 });
 after(async () => {
   await server?.stop();
@@ -103,4 +105,23 @@ test('old submit counters are pruned', async () => {
   await store.pruneSubmits('2026-11-20T10');
   assert.equal(await store.countSubmit('aaa', '2026-11-20T08'), 1, 'the old hour was cleared');
   assert.equal(await store.countSubmit('bbb', '2026-11-20T11'), 2, 'the recent hour was kept');
+});
+
+test('a function that stays running uses the newest access token, not its first one', async () => {
+  // Netlify gives the function a fresh, short-lived token as it goes. The server here only accepts 'new-token'.
+  const dir = mkdtempSync(join(tmpdir(), 'blobs-token-'));
+  const strict = new BlobsServer({ directory: dir, token: 'new-token' });
+  const { port } = await strict.start();
+  const context = (token) => ({ edgeURL: `http://localhost:${port}`, uncachedEdgeURL: `http://localhost:${port}`, siteID: 'token-site', token });
+  try {
+    const store = createBlobsStore();
+    setEnvironmentContext(context('expired-token'));
+    await assert.rejects(store.readBoard('beatles', 'launch'));
+    setEnvironmentContext(context('new-token'));
+    assert.deepEqual((await store.readBoard('beatles', 'launch')).data.entries, []);
+  } finally {
+    setEnvironmentContext(usual);
+    await strict.stop();
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

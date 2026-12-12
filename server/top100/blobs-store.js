@@ -15,9 +15,10 @@ const boardKey = (edition, board) => `board/${edition}/${board}`;
 const empty = () => ({ version: 1, nextId: 1, entries: [] });
 
 export function createBlobsStore({ legacy = null, legacyBoards = ['launch'], log = () => {} } = {}) {
-  let store = null;
   // Strong consistency: a save made a moment ago is always seen, so the safe-save check below works.
-  const blobs = () => (store ??= getStore({ name: STORE, consistency: 'strong' }));
+  // Opened afresh each time, never kept: the store holds the access token it was opened with, and Netlify's tokens
+  // are short-lived, so a function that stayed running with a kept store had every read refused.
+  const blobs = () => getStore({ name: STORE, consistency: 'strong' });
 
   /** Reads a JSON blob with its etag. Some servers (the local test one) leave the etag off reads: then the etag
       comes from a listing taken before reading again, so it's never newer than the data and a stale save fails. */
