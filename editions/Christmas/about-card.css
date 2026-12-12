@@ -1,0 +1,4 @@
+/* This edition's card in the About page carousel (about.html): the northern lights picture from the front page. */
+.front.Christmas .bg { background: linear-gradient(180deg, rgba(7, 12, 44, .45), rgba(7, 12, 44, .15) 45%, rgba(7, 12, 44, .8)), url("assets/img/forest.webp") 50% 50% / cover no-repeat, #070c2c; }
+.front.Christmas .accent { color: #f0c362; }
+.front.Christmas .start { color: #fff; background: linear-gradient(180deg, #d81f42 0%, #b10f2e 48%, #7d0a20 100%); }

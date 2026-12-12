@@ -1,0 +1,705 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actor played the drunken department-store Santa in Bad Santa?",
+    "options": [
+      "Jack Black",
+      "Billy Bob Thornton",
+      "Bill Murray",
+      "Danny DeVito"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bad Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "What is the crime Willie and Marcus plan each Christmas in Bad Santa?",
+    "options": [
+      "Robbing the store they work in",
+      "Forging money",
+      "Stealing reindeer",
+      "Kidnapping Santa"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bad Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Stranger Things star plays a tough Santa fighting robbers in Violent Night?",
+    "options": [
+      "Matthew Modine",
+      "Joe Keery",
+      "Winona Ryder",
+      "David Harbour"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Violent Night"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which two stars sing and dance in Spirited, a musical take on A Christmas Carol?",
+    "options": [
+      "Ryan Gosling and Steve Carell",
+      "Will Ferrell and Ryan Reynolds",
+      "Jack Black and Will Smith",
+      "Hugh Jackman and Zac Efron"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Spirited"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In Noelle, which actress plays Santa's daughter who must save Christmas?",
+    "options": [
+      "Zooey Deschanel",
+      "Rebel Wilson",
+      "Anna Kendrick",
+      "Emma Stone"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Noelle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which horned creature terrorises a family in the 2015 horror comedy named after him?",
+    "options": [
+      "Krampus",
+      "Jack Frost",
+      "Gremlin",
+      "The Grinch"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Krampus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which two actors play the new dads who face their own fathers in Daddy's Home 2?",
+    "options": [
+      "Vince Vaughn and Jon Favreau",
+      "Ben Stiller and Owen Wilson",
+      "Adam Sandler and Kevin James",
+      "Will Ferrell and Mark Wahlberg"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Daddy's Home 2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actors play the grandfathers in Daddy's Home 2?",
+    "options": [
+      "Mel Gibson and John Lithgow",
+      "Robert De Niro and Dustin Hoffman",
+      "Christopher Walken and Alan Arkin",
+      "Michael Caine and Morgan Freeman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Daddy's Home 2"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actress brings her boyfriend's family to a halt in The Family Stone?",
+    "options": [
+      "Cameron Diaz",
+      "Rachel McAdams",
+      "Jennifer Aniston",
+      "Sarah Jessica Parker"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Family Stone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "films",
+    "difficulty": 2,
+    "question": "What does Mark Darcy wear to the Christmas turkey curry buffet in Bridget Jones's Diary?",
+    "options": [
+      "A reindeer jumper",
+      "A dinner jacket",
+      "A Santa hat",
+      "A kilt"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bridget Jones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "What Christmas present does Harry receive from an unknown sender in his first year at Hogwarts?",
+    "options": [
+      "An invisibility cloak",
+      "A broomstick",
+      "A Remembrall",
+      "A wand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Harry Potter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "films",
+    "difficulty": 2,
+    "question": "Which family knits Harry Potter a jumper for Christmas?",
+    "options": [
+      "The Grangers",
+      "The Longbottoms",
+      "The Weasleys",
+      "The Dursleys"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Harry Potter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Stanley Kubrick film with Tom Cruise and Nicole Kidman is set at Christmas time?",
+    "options": [
+      "Eyes Wide Shut",
+      "Full Metal Jacket",
+      "Barry Lyndon",
+      "The Shining"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas-set films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which writer-director sets many of his films at Christmas, including Lethal Weapon and Iron Man 3?",
+    "options": [
+      "Shane Black",
+      "James Gunn",
+      "Richard Donner",
+      "Joss Whedon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas-set films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Marvel film sees Tony Stark struggling around Christmas time?",
+    "options": [
+      "Iron Man 3",
+      "Civil War",
+      "Iron Man 2",
+      "The Avengers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas-set films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which buddy cop film starring Mel Gibson and Danny Glover is set at Christmas?",
+    "options": [
+      "Tango & Cash",
+      "Bad Boys",
+      "Lethal Weapon",
+      "48 Hrs."
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas-set films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "In the anime Tokyo Godfathers, what do three homeless friends find on Christmas Eve?",
+    "options": [
+      "A baby",
+      "A bag of money",
+      "A lost dog",
+      "A winning lottery ticket"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tokyo Godfathers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which director made both the slasher Black Christmas and A Christmas Story?",
+    "options": [
+      "Joe Dante",
+      "Bob Clark",
+      "John Hughes",
+      "John Carpenter"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Black Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In Jack Frost, what does Michael Keaton's character come back as?",
+    "options": [
+      "A reindeer",
+      "An elf",
+      "A ghost",
+      "A snowman"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jack Frost"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actor plays toymaker Jeronicus Jangle in Netflix's Jingle Jangle?",
+    "options": [
+      "Samuel L. Jackson",
+      "Forest Whitaker",
+      "Morgan Freeman",
+      "Denzel Washington"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jingle Jangle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In which country is the zombie Christmas musical Anna and the Apocalypse set?",
+    "options": [
+      "Wales",
+      "Scotland",
+      "Canada",
+      "Ireland"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Anna and the Apocalypse"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actor plays Santa in the British film Get Santa?",
+    "options": [
+      "Brian Blessed",
+      "Michael Gambon",
+      "Jim Broadbent",
+      "Timothy Spall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Get Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In Terry Pratchett's Hogfather, who stands in for the missing Hogfather?",
+    "options": [
+      "The Librarian",
+      "Rincewind",
+      "Granny Weatherwax",
+      "Death"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hogfather"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 1940 James Stewart film set in a gift shop inspired You've Got Mail?",
+    "options": [
+      "The Philadelphia Story",
+      "Mr. Smith Goes to Washington",
+      "The Shop Around the Corner",
+      "Harvey"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Shop Around the Corner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In Surviving Christmas, what does Ben Affleck's character pay a family to do?",
+    "options": [
+      "Sing carols outside his house",
+      "Pretend to be his staff",
+      "Let him spend Christmas as part of their family",
+      "Cook his Christmas dinner"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Surviving Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Ender's Game actor stars in the British romcom Your Christmas or Mine?",
+    "options": [
+      "Jack Gleeson",
+      "Freddie Highmore",
+      "Asa Butterfield",
+      "Tom Holland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Your Christmas or Mine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actress plays a mysterious woman shopping for a toy train in Carol?",
+    "options": [
+      "Kate Winslet",
+      "Nicole Kidman",
+      "Julianne Moore",
+      "Cate Blanchett"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Carol"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 1945 film stars Barbara Stanwyck as a food writer who cannot cook?",
+    "options": [
+      "Holiday Affair",
+      "The Bishop's Wife",
+      "Christmas in Connecticut",
+      "Remember the Night"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas in Connecticut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actor plays Charles Dickens in The Man Who Invented Christmas?",
+    "options": [
+      "Tom Hiddleston",
+      "Benedict Cumberbatch",
+      "Eddie Redmayne",
+      "Dan Stevens"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Man Who Invented Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Who plays Mrs Claus in The Christmas Chronicles 2?",
+    "options": [
+      "Goldie Hawn",
+      "Meryl Streep",
+      "Diane Keaton",
+      "Susan Sarandon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas Chronicles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which author wrote the book behind the Netflix film A Boy Called Christmas?",
+    "options": [
+      "David Walliams",
+      "Michael Morpurgo",
+      "Philip Pullman",
+      "Matt Haig"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Boy Called Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which 1964 film, often called one of the worst ever made, sees Santa kidnapped by aliens?",
+    "options": [
+      "Christmas on Mars",
+      "Plan 9 from Outer Space",
+      "Santa Claus Conquers the Martians",
+      "Santa and the Ice Cream Bunny"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cult films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which comedy stars Seth Rogen, Joseph Gordon-Levitt and Anthony Mackie on a wild Christmas Eve?",
+    "options": [
+      "Neighbors",
+      "This Is the End",
+      "The Night Before",
+      "50/50"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Night Before"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Keira Knightley film from 2021 is about a Christmas dinner at the end of the world?",
+    "options": [
+      "Last Christmas",
+      "Silent Night",
+      "Love Actually",
+      "The Nutcracker and the Four Realms"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Silent Night"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actress plays a woman pretending to date at every holiday in Netflix's Holidate?",
+    "options": [
+      "Lily Collins",
+      "Emma Roberts",
+      "Vanessa Hudgens",
+      "Lindsay Lohan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Holidate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which two actresses star as a couple in the 2020 romcom Happiest Season?",
+    "options": [
+      "Kristen Stewart and Mackenzie Davis",
+      "Lily James and Anne Hathaway",
+      "Kate McKinnon and Aubrey Plaza",
+      "Emma Stone and Margot Robbie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Happiest Season"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actors play the bosses in Office Christmas Party?",
+    "options": [
+      "Kristen Wiig and Will Ferrell",
+      "Melissa McCarthy and Jason Sudeikis",
+      "Jennifer Aniston and T.J. Miller",
+      "Tina Fey and Steve Carell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Office Christmas Party"
+    ],
+    "source": "manual"
+  }
+]

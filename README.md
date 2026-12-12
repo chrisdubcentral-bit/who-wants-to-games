@@ -17,6 +17,7 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step.
 | Who Wants To Win The Scottish Cup — Scottish Football Edition | `editions/scottish-football/` | 153 years of Scottish football: eight Scottish Cup rounds to the Hampden Final. "Hampden Roar" navy, saltire blue and lion-rampant yellow over a floodlit Hampden photo, with cup-tie ticket questions; icons from `tools/brand/make-scottish-football-images.js` |
 | Who Wants To Be A Britpop Star — Britpop Edition | `editions/britpop/` | Britpop quiz: the bands, hits, magazines and hangers-on, from a Camden pub gig to a Number One album. "Wall of colour" look: the pop-art collage behind every screen, torn cream paper, poster blue, brick red and mustard. Live since 2026-12-02; icons and link preview from `tools/brand/make-britpop-images.js` |
 | Who Wants To Win The Club World Cup — Manchester United Edition | `editions/ManUnited/` | Manchester United quiz: eight steps from Relegation Fodder to World Club Champions. "Theatre of Dreams" near-black, United red and trophy gold with a golden globe trophy. Not live yet (`"hosted": false`, not in `server/top100/editions.js`); icons from `tools/brand/make-manunited-images.js` |
+| Who Wants To Win Christmas | `editions/Christmas/` | Christmas quiz: films, songs, Number Ones, telly, traditions, food and adverts, from Junior Elf to Deputy Santa. "Northern Lights" look: a snowy forest with a moving aurora and falling snow (`assets/snow.js`) on the front page, and spinning presents instead of the newspaper. Live since 2026-12-12; icons and link preview from `tools/brand/make-christmas-images.js` |
 
 To add another, see [Starting a new edition](#starting-a-new-edition).
 
@@ -281,7 +282,7 @@ edition's data; the examples here are from the Celtic edition.
 
 - A ladder of stages, set in the edition's `data/meta/stages.json`. Celtic has 8: 1st Qualifier → 2nd Qualifier → Playoff → First Round → Second Round → Quarter Finals → Semi Final → Final.
 - One question per stage. A wrong answer means elimination.
-- One question per stage is followed, when you get it right, by a spinning newspaper splash (Celtic: "Celtic Progress in Europe").
+- One question per stage is followed, when you get it right, by a spinning newspaper splash (Celtic: "Celtic Progress in Europe"; the Christmas edition restyles it as a spinning present).
   It clears itself after about three seconds, or tap or press any key to skip it.
 - **Sound:** a crowd cheer plays after each correct answer. Turn it on or off on the How To Play page (saved in
   the browser). The cheer is generated in the browser; to use a real recording instead, save it as

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-12-11T16:03:18.019Z",
+  "questions": [
+    {
+      "id": "q_001212",
+      "schemaVersion": 1,
+      "club": "christmas",
+      "stage": "stage-5",
+      "category": "number-ones",
+      "difficulty": 3,
+      "question": "Which song was the UK Christmas Number One in 2021?",
+      "options": [
+        "Sausage Rolls for Everyone by LadBaby",
+        "Easy on Me by Adele",
+        "Merry Christmas by Ed Sheeran and Elton John",
+        "Last Christmas by Wham!"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "2021",
+        "LadBaby"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T14:02:44.070Z",
+      "updatedAt": "2026-12-11T16:02:40.079Z",
+      "review": {
+        "reviewedAt": "2026-12-11T16:02:40.079Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001211",
+      "schemaVersion": 1,
+      "club": "christmas",
+      "stage": "stage-4",
+      "category": "number-ones",
+      "difficulty": 3,
+      "question": "Which song was the UK Christmas Number One in 2020?",
+      "options": [
+        "Positions by Ariana Grande",
+        "Don't Stop Me Eatin' by LadBaby",
+        "Last Christmas by Wham!",
+        "All I Want for Christmas Is You by Mariah Carey"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "2020",
+        "LadBaby"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T14:02:44.070Z",
+      "updatedAt": "2026-12-11T16:02:40.079Z",
+      "review": {
+        "reviewedAt": "2026-12-11T16:02:40.079Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001143",
+      "schemaVersion": 1,
+      "club": "christmas",
+      "stage": "stage-4",
+      "category": "number-ones",
+      "difficulty": 2,
+      "question": "Which Scottish band first recorded Many of Horror, released as When We Collide by Matt Cardle in 2010?",
+      "options": [
+        "Franz Ferdinand",
+        "Travis",
+        "Snow Patrol",
+        "Biffy Clyro"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "When We Collide",
+        "Biffy Clyro"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T14:02:42.370Z",
+      "updatedAt": "2026-12-11T14:53:01.685Z",
+      "review": {
+        "reviewedAt": "2026-12-11T14:53:01.685Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001142",
+      "schemaVersion": 1,
+      "club": "christmas",
+      "stage": "stage-3",
+      "category": "number-ones",
+      "difficulty": 2,
+      "question": "Something I Need, Ben Haenow's 2014 Christmas Number One, was first recorded by which band?",
+      "options": [
+        "OneRepublic",
+        "Coldplay",
+        "Maroon 5",
+        "The Script"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Something I Need",
+        "OneRepublic"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T14:02:42.370Z",
+      "updatedAt": "2026-12-11T14:53:01.685Z",
+      "review": {
+        "reviewedAt": "2026-12-11T14:53:01.685Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    }
+  ]
+}

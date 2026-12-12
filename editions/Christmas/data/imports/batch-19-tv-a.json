@@ -1,0 +1,1066 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "On which TV channel was The Snowman first shown in 1982?",
+    "options": [
+      "Channel 4",
+      "ITV",
+      "BBC One",
+      "BBC Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Snowman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which author wrote the picture book that The Snowman was based on?",
+    "options": [
+      "Raymond Briggs",
+      "Julia Donaldson",
+      "Roald Dahl",
+      "Judith Kerr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Snowman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which rock star filmed an introduction for The Snowman?",
+    "options": [
+      "Paul McCartney",
+      "Mick Jagger",
+      "David Bowie",
+      "Elton John"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Snowman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which follow-up to The Snowman was shown for its 30th anniversary in 2012?",
+    "options": [
+      "The Snowman's Christmas",
+      "The Snowman and the Snowdog",
+      "The Snowman Returns",
+      "The Snowgirl"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Snowman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Raymond Briggs book about his parents became a BBC One Christmas film in 2016?",
+    "options": [
+      "Gentleman Jim",
+      "When the Wind Blows",
+      "Fungus the Bogeyman",
+      "Ethel & Ernest"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Raymond Briggs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "Which Julia Donaldson monster was the star of a BBC One Christmas Day animation in 2009?",
+    "options": [
+      "Stick Man",
+      "The Gruffalo",
+      "The Highway Rat",
+      "Zog"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Julia Donaldson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Who voiced the Gruffalo in the 2009 Christmas animation?",
+    "options": [
+      "Robbie Coltrane",
+      "Brian Cox",
+      "Timothy Spall",
+      "Ray Winstone"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Julia Donaldson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Who voiced the mouse in the 2009 animation of The Gruffalo?",
+    "options": [
+      "Simon Pegg",
+      "Matt Lucas",
+      "James Corden",
+      "David Walliams"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Julia Donaldson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which actor voiced Stick Man in the 2015 Christmas animation?",
+    "options": [
+      "David Tennant",
+      "Martin Freeman",
+      "Benedict Cumberbatch",
+      "Hugh Bonneville"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Julia Donaldson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Who voiced the witch in the 2012 animation of Room on the Broom?",
+    "options": [
+      "Gillian Anderson",
+      "Olivia Colman",
+      "Joanna Lumley",
+      "Helena Bonham Carter"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Julia Donaldson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Judith Kerr story was a Channel 4 Christmas Eve animation in 2019?",
+    "options": [
+      "Goodbye Mog",
+      "Mog's Christmas",
+      "The Tiger Who Came to Tea",
+      "When Hitler Stole Pink Rabbit"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Channel 4"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Michael Rosen book was a Channel 4 Christmas animation in 2016?",
+    "options": [
+      "Chocolate Cake",
+      "Little Rabbit Foo Foo",
+      "Sad Book",
+      "We're Going on a Bear Hunt"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Channel 4"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "Which Aardman duo starred in The Wrong Trousers, first shown at Christmas 1993?",
+    "options": [
+      "Morph and Chas",
+      "Creature Comforts",
+      "Shaun and Bitzer",
+      "Wallace and Gromit"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wallace and Gromit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which Wallace and Gromit film was first shown on Christmas Day 2024?",
+    "options": [
+      "A Grand Day Out",
+      "Vengeance Most Fowl",
+      "A Close Shave",
+      "A Matter of Loaf and Death"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wallace and Gromit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Wallace and Gromit film about a baker serial killer was shown on Christmas Day 2008?",
+    "options": [
+      "A Matter of Loaf and Death",
+      "The Curse of the Were-Rabbit",
+      "The Wrong Trousers",
+      "A Close Shave"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wallace and Gromit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which villainous penguin returned in Vengeance Most Fowl?",
+    "options": [
+      "Penguin Pete",
+      "Captain Flippers",
+      "Pingu",
+      "Feathers McGraw"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wallace and Gromit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "In the 1996 Only Fools and Horses special, how did the Trotters finally become millionaires?",
+    "options": [
+      "Finding a painting",
+      "Winning the pools",
+      "Buying a lottery ticket",
+      "Selling an antique watch"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "What did Del Boy and Rodney dress as in the 1996 Christmas special Heroes and Villains?",
+    "options": [
+      "Superman and Lois",
+      "Batman and Robin",
+      "Sherlock and Watson",
+      "Laurel and Hardy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which seaside town did the Trotters visit in the 1989 Christmas special The Jolly Boys' Outing?",
+    "options": [
+      "Clacton",
+      "Brighton",
+      "Margate",
+      "Southend"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "What kind of antique made the Trotters rich in Time on Our Hands?",
+    "options": [
+      "A marine timekeeper",
+      "A Fabergé egg",
+      "A Stradivarius violin",
+      "A Ming vase"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "What did Den Watts hand Angie in the famous EastEnders Christmas Day episode of 1986?",
+    "options": [
+      "Divorce papers",
+      "An engagement ring",
+      "The keys to the Vic",
+      "A plane ticket"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "EastEnders"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "Roughly how many viewers watched Den hand Angie divorce papers in 1986, with the omnibus?",
+    "options": [
+      "Over 40 million",
+      "Over 30 million",
+      "About 15 million",
+      "About 20 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "EastEnders"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "In the 2019 Gavin & Stacey Christmas special, who proposed to Smithy?",
+    "options": [
+      "Nessa",
+      "Pam",
+      "Stacey",
+      "Gwen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gavin & Stacey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which event closed Gavin & Stacey on Christmas Day 2024?",
+    "options": [
+      "Smithy and Nessa's wedding",
+      "Bryn's retirement party",
+      "Gavin and Stacey's divorce",
+      "A christening in Barry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gavin & Stacey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which classical conductor joined Morecambe and Wise for a famous 1971 Christmas sketch?",
+    "options": [
+      "André Previn",
+      "Leonard Bernstein",
+      "Herbert von Karajan",
+      "Simon Rattle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morecambe and Wise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which newsreader surprised viewers by dancing on the 1976 Morecambe and Wise Christmas show?",
+    "options": [
+      "Angela Rippon",
+      "Jan Leeming",
+      "Moira Stuart",
+      "Anna Ford"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morecambe and Wise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Roughly how many people watched the 1977 Morecambe and Wise Christmas Show?",
+    "options": [
+      "About 28 million",
+      "About 40 million",
+      "About 12 million",
+      "About 18 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Morecambe and Wise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "To which channel did Morecambe and Wise move in 1978?",
+    "options": [
+      "Sky One",
+      "Channel 4",
+      "ITV",
+      "BBC Two"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Morecambe and Wise"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "What does Mr Bean get stuck on his head in Merry Christmas Mr Bean?",
+    "options": [
+      "A paper hat",
+      "A turkey",
+      "A Christmas pudding",
+      "A tinsel wreath"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mr Bean"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which actor played Ebenezer Blackadder in Blackadder's Christmas Carol?",
+    "options": [
+      "Hugh Laurie",
+      "Rowan Atkinson",
+      "Stephen Fry",
+      "Tony Robinson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Blackadder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "What is odd about Ebenezer Blackadder at the start of Blackadder's Christmas Carol?",
+    "options": [
+      "He hates Baldrick",
+      "He is very rich",
+      "He is the kindest man in England",
+      "He is a ghost"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Blackadder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Who played the Spirit of Christmas in Blackadder's Christmas Carol?",
+    "options": [
+      "Brian Blessed",
+      "Miranda Richardson",
+      "Jim Broadbent",
+      "Robbie Coltrane"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Blackadder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "How many Christmas dinners does Geraldine eat in The Vicar of Dibley's Christmas Lunch Incident?",
+    "options": [
+      "Six",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Vicar of Dibley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which award does Ted win in the Father Ted special A Christmassy Ted?",
+    "options": [
+      "Priest of the Year",
+      "The Holy Stone",
+      "The Golden Cleric",
+      "The Silver Rosary"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Father Ted"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "In A Christmassy Ted, where do the priests get lost?",
+    "options": [
+      "Craggy Island airport",
+      "A caravan park",
+      "The lingerie section of a shop",
+      "A ferry to Wales"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Father Ted"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "In which 2006 Royle Family Christmas special does Nana die?",
+    "options": [
+      "Barbara's Old Ring",
+      "Joe's Crackers",
+      "The Queen of Sheba",
+      "The New Sofa"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Royle Family"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which American actor starred in the Black Mirror special White Christmas?",
+    "options": [
+      "Kevin Bacon",
+      "Jeff Goldblum",
+      "Bryan Cranston",
+      "Jon Hamm"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Black Mirror"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "Which Inside No. 9 Christmas episode copied the style of a 1970s horror?",
+    "options": [
+      "Tom & Gerri",
+      "The Box",
+      "Dead Line",
+      "The Devil of Christmas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Inside No. 9"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which Doctor Who Christmas special was David Tennant's first full episode?",
+    "options": [
+      "The Next Doctor",
+      "The Christmas Invasion",
+      "The Runaway Bride",
+      "Voyage of the Damned"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which pop star appeared in the 2007 Doctor Who special Voyage of the Damned?",
+    "options": [
+      "Billie Piper",
+      "Kylie Minogue",
+      "Lily Allen",
+      "Dannii Minogue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which alien race invaded in The Christmas Invasion in 2005?",
+    "options": [
+      "The Sycorax",
+      "The Daleks",
+      "The Slitheen",
+      "The Cybermen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which comedian played Donna Noble in the 2006 special The Runaway Bride?",
+    "options": [
+      "Ruth Jones",
+      "Sarah Lancashire",
+      "Miranda Hart",
+      "Catherine Tate"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which actor played Santa in the 2014 Doctor Who special Last Christmas?",
+    "options": [
+      "Brian Blessed",
+      "Simon Pegg",
+      "Ricky Tomlinson",
+      "Nick Frost"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which famous ship did the starship in Voyage of the Damned copy?",
+    "options": [
+      "The Bounty",
+      "The Mary Rose",
+      "The Mayflower",
+      "The Titanic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "Which Doctor's era swapped the Christmas specials for New Year's Day episodes?",
+    "options": [
+      "Matt Smith's",
+      "Peter Capaldi's",
+      "Jodie Whittaker's",
+      "Christopher Eccleston's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "What was the title of Ncuti Gatwa's first Doctor Who Christmas special in 2023?",
+    "options": [
+      "The Star Beast",
+      "The Church on Ruby Road",
+      "Joy to the World",
+      "The Giggle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Doctor Who"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "In which year was the Queen's Christmas message first shown on television?",
+    "options": [
+      "1953",
+      "1957",
+      "1969",
+      "1947"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Royal Christmas Message"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which king gave the first royal Christmas message on radio in 1932?",
+    "options": [
+      "Edward VIII",
+      "Edward VII",
+      "George VI",
+      "George V"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Royal Christmas Message"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "In which year was there no Queen's Christmas broadcast, with a written message instead?",
+    "options": [
+      "1963",
+      "1981",
+      "1977",
+      "1969"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Royal Christmas Message"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which channel has shown an Alternative Christmas Message since 1993?",
+    "options": [
+      "Channel 4",
+      "Channel 5",
+      "Sky One",
+      "BBC Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Channel 4"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "Who gave Channel 4's first Alternative Christmas Message in 1993?",
+    "options": [
+      "Marge Simpson",
+      "Ali G",
+      "Quentin Crisp",
+      "Brigitte Bardot"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Channel 4"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which ghost story writer's tales inspired many of the BBC's A Ghost Story for Christmas films?",
+    "options": [
+      "Charles Dickens",
+      "Edgar Allan Poe",
+      "Susan Hill",
+      "M.R. James"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ghost stories"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which music show still has a Christmas special despite ending its weekly run in 2006?",
+    "options": [
+      "The Tube",
+      "Top of the Pops",
+      "The Old Grey Whistle Test",
+      "The Word"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Music TV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which John Masefield story became a BBC children's serial at Christmas 1984?",
+    "options": [
+      "The Box of Delights",
+      "Tom's Midnight Garden",
+      "The Midnight Folk",
+      "The Children of Green Knowe"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Children's TV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which midwife drama has had a Christmas Day special every year since 2012?",
+    "options": [
+      "Casualty",
+      "The Royal",
+      "Holby City",
+      "Call the Midwife"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which narrator introduced the 1966 animated special How the Grinch Stole Christmas?",
+    "options": [
+      "Vincent Price",
+      "Walt Disney",
+      "Orson Welles",
+      "Boris Karloff"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  }
+]

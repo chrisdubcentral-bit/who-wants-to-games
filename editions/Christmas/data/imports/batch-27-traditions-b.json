@@ -1,0 +1,952 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In which country was the real St Nicholas a bishop?",
+    "options": [
+      "Italy",
+      "Turkey",
+      "Netherlands",
+      "Greece"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "St Nicholas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Of which town was St Nicholas the bishop?",
+    "options": [
+      "Bethlehem",
+      "Ephesus",
+      "Antioch",
+      "Myra"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "St Nicholas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which Dutch gift-bringer arrives by steamboat in November?",
+    "options": [
+      "Père Noël",
+      "Joulupukki",
+      "Sinterklaas",
+      "Ded Moroz"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "On which evening do Dutch children get gifts from Sinterklaas?",
+    "options": [
+      "5 December",
+      "6 January",
+      "1 January",
+      "24 December"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "What do French children call Father Christmas?",
+    "options": [
+      "Père Noël",
+      "Papa Natale",
+      "Le Grand Cadeau",
+      "Sinterklaas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "What do Italian children call Father Christmas?",
+    "options": [
+      "Père Noël",
+      "Babbo Natale",
+      "Santo Nicolo",
+      "Nonno Natale"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is Father Christmas called in Germany?",
+    "options": [
+      "Der Weihnachtsmann",
+      "Der Schneemann",
+      "Der Nikolaus Klaus",
+      "Der Christbaum"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which Russian winter figure, Grandfather Frost, brings gifts at New Year?",
+    "options": [
+      "Ded Moroz",
+      "Snegurochka",
+      "Babushka Zima",
+      "Joulupukki"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "What is the name of Ded Moroz's granddaughter, the Snow Maiden?",
+    "options": [
+      "Svetlana",
+      "Snegurochka",
+      "Babushka",
+      "Matryoshka"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is Father Christmas called in Finland?",
+    "options": [
+      "Jultomten",
+      "Joulupukki",
+      "Julenisse",
+      "Tomte"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which kindly Italian witch brings presents on the eve of Epiphany?",
+    "options": [
+      "La Fata",
+      "La Nonna",
+      "La Strega",
+      "La Befana"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which horned Alpine creature punishes naughty children in early December?",
+    "options": [
+      "Krampus",
+      "Grýla",
+      "Gruffalo",
+      "Perchta's Goat"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gift-bringers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In Catalonia, which log is beaten with sticks until it \"poos\" presents?",
+    "options": [
+      "Caga Tió",
+      "Bûche Magique",
+      "Tronc de Nadal",
+      "Yule Rondo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In Spain, who traditionally bring children's presents on 6 January?",
+    "options": [
+      "Father Christmas",
+      "St Stephen",
+      "The Three Kings",
+      "The Christmas Log"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is El Gordo, drawn in Spain each December?",
+    "options": [
+      "A football match",
+      "A huge Christmas lottery",
+      "A street parade",
+      "A giant Christmas cake"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which fast food is a popular Christmas meal in Japan?",
+    "options": [
+      "Burger King",
+      "McDonald's",
+      "Pizza Hut",
+      "KFC"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Japan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "How many Yule Lads visit Icelandic children in the days before Christmas?",
+    "options": [
+      "Nine",
+      "Seven",
+      "Thirteen",
+      "Twelve"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Iceland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What do Icelanders traditionally give each other on Christmas Eve, in the Christmas Book Flood?",
+    "options": [
+      "Socks",
+      "Candles",
+      "Books",
+      "Chocolates"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Iceland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which giant creature in Icelandic folklore eats people who don't get new clothes for Christmas?",
+    "options": [
+      "The Yule Cat",
+      "The Yule Goat",
+      "The Ice Wolf",
+      "The Frost Troll"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Iceland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which Swedish festival on 13 December features a girl wearing a crown of candles?",
+    "options": [
+      "St Knut's Day",
+      "Walpurgis Night",
+      "St Lucia's Day",
+      "Midsummer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which cartoon do many Swedes watch on TV at 3pm on Christmas Eve?",
+    "options": [
+      "The Snowman",
+      "Donald Duck",
+      "Mickey Mouse",
+      "Tom and Jerry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweden"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "What do some Norwegians hide on Christmas Eve to stop witches stealing them?",
+    "options": [
+      "Brooms",
+      "Shoes",
+      "Spoons",
+      "Keys"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Norway"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which straw animal is a Scandinavian Christmas decoration?",
+    "options": [
+      "A pig",
+      "A horse",
+      "A reindeer",
+      "A goat"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which German city has one of the world's most famous Christmas markets, the Christkindlesmarkt?",
+    "options": [
+      "Nuremberg",
+      "Bremen",
+      "Hanover",
+      "Hamburg"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which hot spiced drink is sold at German Christmas markets?",
+    "options": [
+      "Glühwein",
+      "Schnapps",
+      "Eggnog",
+      "Sangria"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which decoration is hidden on American trees in a so-called German tradition?",
+    "options": [
+      "A spider",
+      "A walnut",
+      "A mouse",
+      "A pickle"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In Ukraine, which creepy-crawly is a lucky Christmas tree decoration?",
+    "options": [
+      "A caterpillar",
+      "A spider and its web",
+      "A ladybird",
+      "A beetle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ukraine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In Poland, what is left empty at the Christmas Eve table?",
+    "options": [
+      "A chair for Santa",
+      "The head of the table",
+      "A place for an unexpected guest",
+      "A space for a candle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Poland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In Poland, what must appear in the sky before the Christmas Eve meal can start?",
+    "options": [
+      "The first star",
+      "Snow",
+      "A shooting star",
+      "The full moon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Poland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which country is famous for starting its Christmas season in September?",
+    "options": [
+      "Brazil",
+      "Mexico",
+      "The Philippines",
+      "Italy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Philippines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "What is a parol in the Philippines?",
+    "options": [
+      "A star-shaped lantern",
+      "A paper hat",
+      "A Christmas cake",
+      "A carol"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Philippines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In Mexico, what are Las Posadas?",
+    "options": [
+      "Processions recreating Mary and Joseph's search for shelter",
+      "Fireworks displays",
+      "Christmas cakes",
+      "Gift-giving days"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mexico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which party game, a decorated container full of sweets, is popular at Mexican Christmas parties?",
+    "options": [
+      "Musical chairs",
+      "Piñata",
+      "Lucky dip",
+      "Pass the parcel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mexico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In which country might Santa be shown riding a surfboard, as Christmas falls in summer?",
+    "options": [
+      "Iceland",
+      "Canada",
+      "Australia",
+      "Norway"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Australia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "On which date do many Orthodox Christians celebrate Christmas?",
+    "options": [
+      "25 November",
+      "6 December",
+      "1 January",
+      "7 January"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Orthodox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In which Finnish town is the Santa Claus Village on the Arctic Circle?",
+    "options": [
+      "Turku",
+      "Rovaniemi",
+      "Helsinki",
+      "Oulu"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Finland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "traditions",
+    "difficulty": 1,
+    "question": "Where does Father Christmas traditionally live?",
+    "options": [
+      "Greenland",
+      "Iceland",
+      "The South Pole",
+      "The North Pole"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "traditions",
+    "difficulty": 1,
+    "question": "Which red-nosed reindeer leads Santa's sleigh?",
+    "options": [
+      "Blitzen",
+      "Rudolph",
+      "Comet",
+      "Dasher"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which of these is one of Santa's original eight reindeer?",
+    "options": [
+      "Rudolph",
+      "Twinkle",
+      "Sparkle",
+      "Vixen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which reindeer name goes with Donner in the old poem?",
+    "options": [
+      "Blitzen",
+      "Comet",
+      "Dancer",
+      "Cupid"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which 1823 poem gave Santa's reindeer their names?",
+    "options": [
+      "Jingle Bells",
+      "Santa's Sleigh",
+      "The Night Before New Year",
+      "A Visit from St Nicholas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which writer is usually credited with A Visit from St Nicholas?",
+    "options": [
+      "Mark Twain",
+      "Clement Clarke Moore",
+      "Washington Irving",
+      "Edgar Allan Poe"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Rudolph the Red-Nosed Reindeer was created in 1939 for which American store's booklet?",
+    "options": [
+      "Montgomery Ward",
+      "Macy's",
+      "Woolworth",
+      "Sears"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which modern Christmas tradition began with a 2005 book about a scout elf?",
+    "options": [
+      "Jingle Jumpers",
+      "Christmas Eve boxes",
+      "Secret Santa",
+      "The Elf on the Shelf"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Modern"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "What is it called when office workers secretly buy a gift for a colleague picked at random?",
+    "options": [
+      "Secret Santa",
+      "Gift Swap Sunday",
+      "Mystery Elf",
+      "Lucky Dip"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Modern"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In the US, what do children traditionally leave out for Santa?",
+    "options": [
+      "Candy canes",
+      "Hot chocolate",
+      "Milk and cookies",
+      "A mince pie and sherry"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which shaped sweet is said to look like a shepherd's crook?",
+    "options": [
+      "Candy cane",
+      "Sugar mouse",
+      "Lollipop",
+      "Humbug"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "USA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which London street's Christmas lights were first switched on in 1959?",
+    "options": [
+      "Regent Street",
+      "Bond Street",
+      "Oxford Street",
+      "Carnaby Street"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In which year were electric Christmas tree lights first shown off by an associate of Thomas Edison?",
+    "options": [
+      "1850",
+      "1882",
+      "1912",
+      "1925"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lights"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which country's chocolate log is called a bûche de Noël?",
+    "options": [
+      "Switzerland",
+      "Canada",
+      "Belgium",
+      "France"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "France"
+    ],
+    "source": "manual"
+  }
+]

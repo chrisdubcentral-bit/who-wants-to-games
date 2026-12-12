@@ -1,0 +1,420 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "What was the name of the boy who owned Monty the Penguin?",
+    "options": [
+      "Tom",
+      "Max",
+      "Joe",
+      "Sam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "In John Lewis's 2013 advert, why had the bear never seen Christmas?",
+    "options": [
+      "He was afraid of snow",
+      "He lived in a cave abroad",
+      "He always hibernated",
+      "He was too busy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did Joe give Moz the Monster at the end of John Lewis's 2017 advert?",
+    "options": [
+      "An alarm clock",
+      "A scarf",
+      "A nightlight",
+      "A teddy bear"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "What present did the young Elton get at the end of John Lewis's 2018 advert?",
+    "options": [
+      "A piano",
+      "A guitar",
+      "A microphone",
+      "Some glasses"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did the snowman buy for the snowwoman in John Lewis's 2012 advert?",
+    "options": [
+      "A necklace",
+      "A hat, scarf and gloves",
+      "A Christmas tree",
+      "A pair of skates"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which advertising agency made the famous John Lewis Christmas adverts from 2009?",
+    "options": [
+      "adam&eveDDB",
+      "Mother",
+      "BBH",
+      "Saatchi & Saatchi"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which film character did Asda bring into its 2022 Christmas advert?",
+    "options": [
+      "The Grinch",
+      "Scrooge",
+      "Kevin McCallister",
+      "Buddy the Elf"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Supermarkets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which Dickens parody was the star of Aldi's 2021 Christmas advert?",
+    "options": [
+      "Oliver Twistberry",
+      "Kiwi Copperfield",
+      "Ebanana Scrooge",
+      "Tiny Tomato"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Aldi"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which actress played Mrs Claus in M&S's 2016 Christmas advert?",
+    "options": [
+      "Helen Mirren",
+      "Emma Thompson",
+      "Olivia Colman",
+      "Janet McTeer"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which Ted Lasso star appeared in M&S's 2023 Christmas clothing advert?",
+    "options": [
+      "Brett Goldstein",
+      "Hannah Waddingham",
+      "Juno Temple",
+      "Jason Sudeikis"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which bird flew across Europe to get home in Waitrose's 2016 Christmas advert?",
+    "options": [
+      "A robin",
+      "A dove",
+      "A goose",
+      "A swallow"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Waitrose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which fashion brand's 2016 Christmas advert told the story of its founder, played by Domhnall Gleeson?",
+    "options": [
+      "Hunter",
+      "Burberry",
+      "Barbour",
+      "Mulberry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Fashion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which film director made H&M's 2016 Christmas advert set on a train?",
+    "options": [
+      "Wes Anderson",
+      "Sofia Coppola",
+      "Tim Burton",
+      "Baz Luhrmann"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Fashion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which store's 2012 advert had people saying \"Sorry, I spent it on myself\"?",
+    "options": [
+      "Harrods",
+      "Harvey Nichols",
+      "Liberty",
+      "Selfridges"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Shops"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which charity got the money from sales of the Mog's Christmas Calamity book?",
+    "options": [
+      "The NSPCC",
+      "Barnardo's",
+      "Cats Protection",
+      "Save the Children"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Did Coca-Cola's adverts give Santa his red suit?",
+    "options": [
+      "No, it was Pepsi",
+      "No, red Santas existed long before",
+      "Yes, in 1950",
+      "Yes, in 1931"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Coca-Cola"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "In which year did Coca-Cola's animated polar bears first appear in a famous advert?",
+    "options": [
+      "1973",
+      "2003",
+      "1983",
+      "1993"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Coca-Cola"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which UK supermarket's Christmas adverts have featured a family of vegetables?",
+    "options": [
+      "Co-op",
+      "Aldi",
+      "Waitrose",
+      "Tesco"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Aldi"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "In Sainsbury's 2018 advert, what were the children performing?",
+    "options": [
+      "A carol concert",
+      "A school Christmas play",
+      "A talent show",
+      "A football match"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What were the two old bears in Heathrow's adverts travelling to see?",
+    "options": [
+      "Their grandchildren",
+      "The seaside",
+      "The Queen",
+      "Father Christmas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Airports"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which charity did John Lewis support with its 2022 advert about foster care?",
+    "options": [
+      "Shelter",
+      "Barnardo's",
+      "Action for Children",
+      "Childline"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which food charity did John Lewis's 2020 Give a Little Love campaign support?",
+    "options": [
+      "Oxfam",
+      "FareShare",
+      "Crisis",
+      "The Trussell Trust"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  }
+]

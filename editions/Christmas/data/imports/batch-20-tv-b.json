@@ -1,0 +1,838 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "What time on Christmas Day is the royal Christmas message traditionally shown?",
+    "options": [
+      "Noon",
+      "9am",
+      "3pm",
+      "6pm"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Royal Christmas Message"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which king gave his first Christmas message in 2022?",
+    "options": [
+      "Edward VIII",
+      "Charles III",
+      "George VI",
+      "William V"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Royal Christmas Message"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "Which Peanuts TV special was first shown in 1965?",
+    "options": [
+      "Be My Valentine, Charlie Brown",
+      "It's the Great Pumpkin, Charlie Brown",
+      "A Charlie Brown Christmas",
+      "Snoopy Come Home"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which studio made the 1964 stop-motion special Rudolph the Red-Nosed Reindeer?",
+    "options": [
+      "Hanna-Barbera",
+      "Aardman",
+      "Disney",
+      "Rankin/Bass"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which character comes to life thanks to a magic hat in a 1969 animated special?",
+    "options": [
+      "Rudolph",
+      "The Grinch",
+      "Frosty the Snowman",
+      "Jack Frost"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Peanuts character recites from the Gospel of Luke in A Charlie Brown Christmas?",
+    "options": [
+      "Linus",
+      "Schroeder",
+      "Snoopy",
+      "Lucy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "What kind of Christmas tree does Charlie Brown choose in his 1965 special?",
+    "options": [
+      "A giant fir",
+      "A pink aluminium tree",
+      "A small, scraggly real tree",
+      "A plastic palm tree"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which dancing show has a Christmas Day special with former contestants?",
+    "options": [
+      "Strictly Come Dancing",
+      "Got to Dance",
+      "Dancing on Ice",
+      "So You Think You Can Dance"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Entertainment"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which baking show has festive specials in a white tent?",
+    "options": [
+      "The Great British Bake Off",
+      "Come Dine With Me",
+      "Saturday Kitchen",
+      "MasterChef"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Entertainment"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which quiz show has a Christmas series with famous former students?",
+    "options": [
+      "Mastermind",
+      "University Challenge",
+      "Pointless",
+      "Only Connect"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Quiz shows"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "In The Office Christmas specials of 2003, which two characters finally kiss at the Christmas party?",
+    "options": [
+      "Gareth and Rachel",
+      "Tim and Dawn",
+      "Tim and Rachel",
+      "David and Dawn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Office"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "What does Dawn find in her Secret Santa present from Tim in The Office specials?",
+    "options": [
+      "A painting set",
+      "A book of poems",
+      "A pair of earrings",
+      "A teddy bear"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Office"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "Which Good Life Christmas special sees Margo's Christmas order go missing?",
+    "options": [
+      "Just My Bill",
+      "The Weaver's Tale",
+      "Silly, but It's Fun",
+      "Away from It All"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Good Life"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which prison sitcom had Christmas specials called No Way Out and The Desperate Hours?",
+    "options": [
+      "Porridge",
+      "Going Straight",
+      "Bad Girls",
+      "Birds of a Feather"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Porridge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which sitcom's family watch TV from the sofa in their Christmas specials in Manchester?",
+    "options": [
+      "Shameless",
+      "The Royle Family",
+      "Coronation Street",
+      "Early Doors"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Royle Family"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Irish comedy about a large family has a hit Christmas special each year?",
+    "options": [
+      "Father Ted",
+      "Mrs Brown's Boys",
+      "Derry Girls",
+      "Moone Boy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which comedy about a family of three children had popular Christmas specials?",
+    "options": [
+      "My Family",
+      "Miranda",
+      "Outnumbered",
+      "Not Going Out"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which comedy about metal-detecting friends returned with a Christmas special in 2022?",
+    "options": [
+      "The Durrells",
+      "Mum",
+      "Detectorists",
+      "Gavin & Stacey"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "In Gavin & Stacey, what is the name of Smithy's best friend who marries Stacey?",
+    "options": [
+      "Jason",
+      "Dave",
+      "Bryn",
+      "Gavin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gavin & Stacey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which Welsh town is the home of Stacey's family in Gavin & Stacey?",
+    "options": [
+      "Barry",
+      "Swansea",
+      "Cardiff",
+      "Port Talbot"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gavin & Stacey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which Essex town is the home of Gavin's family in Gavin & Stacey?",
+    "options": [
+      "Romford",
+      "Billericay",
+      "Brentwood",
+      "Chelmsford"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gavin & Stacey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "Which Walford pub hosts many EastEnders Christmas rows?",
+    "options": [
+      "The Dog in the Pond",
+      "The Rovers Return",
+      "The Woolpack",
+      "The Queen Vic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "EastEnders"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "What is the pub in Coronation Street called?",
+    "options": [
+      "The Rovers Return",
+      "The Woolpack",
+      "The Queen Vic",
+      "The Bull"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Soaps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which soap is set in the village pub The Woolpack?",
+    "options": [
+      "Hollyoaks",
+      "Brookside",
+      "Doctors",
+      "Emmerdale"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Soaps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "tv",
+    "difficulty": 1,
+    "question": "In Only Fools and Horses, what is the name of Del Boy's younger brother?",
+    "options": [
+      "Trigger",
+      "Rodney",
+      "Boycie",
+      "Denzil"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "What is the name of the Trotters' company in Only Fools and Horses?",
+    "options": [
+      "Trotter and Sons",
+      "Nelson Mandela House Ltd",
+      "Trotters Independent Traders",
+      "Peckham Imports"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Only Fools and Horses Christmas special first introduced Raquel?",
+    "options": [
+      "To Hull and Back",
+      "The Frog's Legacy",
+      "Dates",
+      "Miami Twice"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "In which Only Fools and Horses special do the Trotters smuggle diamonds from Amsterdam?",
+    "options": [
+      "The Jolly Boys' Outing",
+      "Miami Twice",
+      "To Hull and Back",
+      "Rodney Come Home"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which American city do Del and Rodney visit in the 1991 special Miami Twice?",
+    "options": [
+      "Miami",
+      "New York",
+      "Los Angeles",
+      "Las Vegas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which actor played Del Boy in Only Fools and Horses?",
+    "options": [
+      "Buster Merryfield",
+      "Lennard Pearce",
+      "Nicholas Lyndhurst",
+      "David Jason"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Only Fools and Horses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "In The Vicar of Dibley, who plays the vicar Geraldine Granger?",
+    "options": [
+      "Miranda Hart",
+      "Jennifer Saunders",
+      "Dawn French",
+      "Joanna Lumley"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Vicar of Dibley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Who does Geraldine finally marry in a Vicar of Dibley Christmas special?",
+    "options": [
+      "David Horton",
+      "Owen Newitt",
+      "Harry Kennedy",
+      "Hugo Horton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Vicar of Dibley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which costume drama had popular ITV Christmas specials from 2011, set in a Yorkshire house?",
+    "options": [
+      "Downton Abbey",
+      "Upstairs Downstairs",
+      "Victoria",
+      "The Crown"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "tv",
+    "difficulty": 4,
+    "question": "What happened to Matthew Crawley at the end of the 2012 Downton Abbey Christmas special?",
+    "options": [
+      "He left for America",
+      "He became an earl",
+      "He married Edith",
+      "He died in a car crash"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drama"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which comedian created and starred in Peter Kay's Car Share?",
+    "options": [
+      "Jason Manford",
+      "Paddy McGuinness",
+      "John Bishop",
+      "Peter Kay"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which Charles Dickens railway story was a BBC Ghost Story for Christmas in 1976?",
+    "options": [
+      "Hard Times",
+      "The Signalman",
+      "The Haunted Man",
+      "The Chimes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ghost stories"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which writer revived the BBC's Ghost Story for Christmas in 2013?",
+    "options": [
+      "Reece Shearsmith",
+      "Steven Moffat",
+      "Mark Gatiss",
+      "Russell T Davies"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ghost stories"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which American sitcom had a famous Christmas episode with the Holiday Armadillo?",
+    "options": [
+      "Friends",
+      "Cheers",
+      "Frasier",
+      "Seinfeld"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "In Friends, who dresses as the Holiday Armadillo?",
+    "options": [
+      "Monica",
+      "Joey",
+      "Ross",
+      "Chandler"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which made-up winter festival did Seinfeld make famous, featuring an aluminium pole?",
+    "options": [
+      "Chrismukkah",
+      "Festivus",
+      "Kwanzaa",
+      "Winterval"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which teen drama invented Chrismukkah?",
+    "options": [
+      "Gossip Girl",
+      "Dawson's Creek",
+      "The O.C.",
+      "One Tree Hill"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "tv",
+    "difficulty": 2,
+    "question": "Which yellow cartoon family's first full episode was a Christmas special in 1989?",
+    "options": [
+      "King of the Hill",
+      "Family Guy",
+      "The Flintstones",
+      "The Simpsons"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "What is the name of the Simpsons' dog, adopted in their first Christmas episode?",
+    "options": [
+      "Santa's Little Helper",
+      "Blinky",
+      "Rudolph",
+      "Snowball"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "US sitcoms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "tv",
+    "difficulty": 3,
+    "question": "Which American parade, shown on TV, ends with Santa Claus arriving?",
+    "options": [
+      "The St Patrick's Day Parade",
+      "The Mardi Gras Parade",
+      "Macy's Thanksgiving Day Parade",
+      "The Rose Parade"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "US specials"
+    ],
+    "source": "manual"
+  }
+]

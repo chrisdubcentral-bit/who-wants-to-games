@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "Christmas",
+  "vars": {
+    "team": "Santa",
+    "prize": "Golden Bauble",
+    "prizes": "Golden Baubles",
+    "champion": "Christmas Champion",
+    "start": "Open Your Presents",
+    "game": "game",
+    "games": "games",
+    "season": "Boxing Day"
+  },
+  "seasons": {
+    "restartStage": "stage-4"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/bauble.svg",
+    "home": "assets/img/bauble.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Win",
+      "titleAccent": "Christmas",
+      "edition": "",
+      "tagline": "Films, songs, Christmas Number Ones, telly, traditions and food. One wrong answer and you're out in the snow."
+    },
+    "how": {
+      "eyebrow": "How To Play",
+      "roadTitle": "Santa's Employee of the Month",
+      "road": "Start as a Junior Elf and work your way up to Deputy Santa. There are 8 jobs and one question for each. Get it right and you're promoted.",
+      "knockoutTitle": "Out In The Snow",
+      "knockout": "One wrong answer and you're out. Get through every stage and you're a {champion}, with a {prize} to prove it.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you carry on.",
+      "seasonsTitle": "Boxing Day",
+      "seasons": "Win and you can go again, straight in as a {restart}. Keep going to collect more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've collected.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest stage reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the cheer when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "Santa's Employee of the Month 🎅",
+      "ladderLabel": "Job ladder",
+      "bye": "already behind you",
+      "won": "{count} collected",
+      "correct": "Correct! You've been promoted."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "To you, from Santa",
+      "special": "Christmas Special",
+      "sub": "{next}",
+      "headline": "Well done! Your new job is",
+      "helped": "The elves helped, but your new job is",
+      "stages": {}
+    },
+    "results": {
+      "edition": "",
+      "champion": "You Won Christmas",
+      "wonOnce": "You Have Collected A {prize}",
+      "wonMany": "You Have Collected {n} {prizes}",
+      "prizeAlt": "A {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonButton": "GO AGAIN ON BOXING DAY",
+      "seasonNote": "Start again as a {restart} and try to do it again. A wrong answer ends your run, but you keep the {prizes} you've collected.",
+      "outEyebrow": "Bah Humbug",
+      "out": "Out In The Snow",
+      "outIn": "Out as {stage}",
+      "leftIn": "Walked out as {stage}",
+      "timeUpIn": "Ran out of time as {stage}",
+      "retired": "Feet Up By The Fire",
+      "retiredSub": "Stopped as champion with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Baubles",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Win Christmas",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🎄 {count} collected. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Win",
+      "cardTitle": "Christmas",
+      "cardEdition": "",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your Record So Far",
+      "won": "Won Christmas",
+      "outIn": "Out as {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Games",
+      "barsLabel": "Number of {games} ending at each stage"
+    },
+    "boot": {
+      "notReadyEyebrow": "Still Wrapping",
+      "notReady": "Not Ready Yet",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Christmas delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You'd made it to {stage}. If you don't resume, the {game} ends and counts as a wrong answer.",
+      "end": "Walk Away"
+    },
+    "admin": {
+      "eyebrow": "Christmas Edition · Admin"
+    }
+  }
+}

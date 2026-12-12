@@ -1,0 +1,100 @@
+/* Christmas edition colours: midnight blue, lantern gold, ruby and snow, sampled from the forest picture (assets/img/forest.webp).
+   Every edition has its own theme.css with these same names. Loaded before the engine stylesheets (engine/css). */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #070c2c;
+  --studio-glow-top: rgba(233, 180, 76, 0.18);
+  --studio-glow-bottom: rgba(177, 15, 46, 0.30);
+  --chrome: linear-gradient(180deg, #fff4d6 0%, #f2cf7a 20%, #6b4a0c 47%, #ffe7a8 53%, #c98a12 80%, #fff4d6 100%);
+  --chrome-text: linear-gradient(180deg, #fff4d6 0%, #f6e6bc 40%, #c9a868 55%, #fff4d6 62%, #e6cf98 100%);
+  --plate: linear-gradient(180deg, #1d2a78 0%, #141e5c 55%, #070c2c 100%);
+  --plate-hover: linear-gradient(180deg, #2a3a98 0%, #1c2975 55%, #10184f 100%);
+  --plate-panel: linear-gradient(180deg, #141d5a 0%, #070c2c 100%);
+  --plate-dull: linear-gradient(180deg, #161d45 0%, #0d1230 100%);
+  /* Gold: tinsel and baubles */
+  --gold-plate: linear-gradient(180deg, #f6c24a 0%, #e9b44c 50%, #c98a12 100%);
+  --gold-plate-hover: linear-gradient(180deg, #ffd065 0%, #f2b52f 50%, #d9961a 100%);
+  --gold-rim: linear-gradient(180deg, #fff4d6 0%, #e9b44c 25%, #6b4a0c 50%, #f6c24a 56%, #c98a12 100%);
+  --ink-gold: #070c2c;
+  --gold-pale: #fff4d6;
+  --studio-beam: rgba(233, 180, 76, 0.07);
+  --topbar-bg: rgba(7, 12, 44, 0.88);
+  --chrome-rule: linear-gradient(90deg, #6b4a0c 0%, #e9b44c 30%, #fff4d6 50%, #e9b44c 70%, #6b4a0c 100%);
+  --question-plate: linear-gradient(180deg, #ffffff 0%, #e6edfb 100%);
+  --chrome-disc: #e9b44c;
+  --chrome-disc-ink: #070c2c;
+  --rim-dull: #3e4773;
+  --tick: #e9b44c;
+  --kbd-hint: #cdd6f5;
+  --emerald-plate: linear-gradient(180deg, #d12a44 0%, #8c0f24 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(7, 12, 44, 0.82), rgba(7, 12, 44, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #070c2c;
+  --bg-panel: #10184f;
+  --card: #141d5a;
+  --card-hover: #1e2a78;
+
+  /* "Emerald" slots: berry red in this edition */
+  --emerald-dark: #8c0f24;
+  --emerald: #b10f2e;
+  --emerald-bright: #e9b44c;
+
+  /* "Gold" slots: tinsel gold in this edition */
+  --gold: #e9b44c;
+  --gold-bright: #f6c24a;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 233, 180, 76;
+  --gold-bright-rgb: 246, 194, 74;
+  --emerald-rgb: 177, 15, 46;
+  --emerald-bright-rgb: 233, 180, 76;
+  --emerald-ink: #fff4d6;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #e8edfb;
+  --grey-muted: #aab5dc;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(255, 244, 214, 0.10);
+  --line-strong: rgba(255, 244, 214, 0.18);
+  --glow-gold: 0 0 0 1px rgba(233, 180, 76, 0.6), 0 0 24px rgba(233, 180, 76, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(233, 180, 76, 0.45), 0 0 22px rgba(233, 180, 76, 0.2);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type */
+  --font-display: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Cinzel Decorative", Georgia, serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape: rounded corners */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

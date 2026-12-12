@@ -1,0 +1,553 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "films",
+    "difficulty": 2,
+    "question": "Who played the Penguin in the Christmas-set film Batman Returns?",
+    "options": [
+      "Jack Nicholson",
+      "Danny DeVito",
+      "Joe Pesci",
+      "Jim Carrey"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Batman Returns"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "films",
+    "difficulty": 2,
+    "question": "Who played Catwoman in Batman Returns?",
+    "options": [
+      "Kim Basinger",
+      "Michelle Pfeiffer",
+      "Anne Hathaway",
+      "Halle Berry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Batman Returns"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "films",
+    "difficulty": 2,
+    "question": "Who played the title role in Edward Scissorhands?",
+    "options": [
+      "Johnny Depp",
+      "Tom Hanks",
+      "Jim Carrey",
+      "Keanu Reeves"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Edward Scissorhands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which horror legend played the inventor who created Edward Scissorhands?",
+    "options": [
+      "Boris Karloff",
+      "Peter Cushing",
+      "Christopher Lee",
+      "Vincent Price"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Edward Scissorhands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which actor played the angel Dudley in the 1947 film The Bishop's Wife?",
+    "options": [
+      "Cary Grant",
+      "David Niven",
+      "Gregory Peck",
+      "James Stewart"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Bishop's Wife"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which author wrote Skipping Christmas, the novel behind Christmas with the Kranks?",
+    "options": [
+      "James Patterson",
+      "Stephen King",
+      "Nicholas Sparks",
+      "John Grisham"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas with the Kranks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which two stars play Luther and Nora Krank?",
+    "options": [
+      "Steve Martin and Diane Keaton",
+      "Robin Williams and Sally Field",
+      "Tim Allen and Jamie Lee Curtis",
+      "Chevy Chase and Beverly D'Angelo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas with the Kranks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which star plays Esther Smith in Meet Me in St. Louis?",
+    "options": [
+      "Ginger Rogers",
+      "Doris Day",
+      "Shirley Temple",
+      "Judy Garland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Meet Me in St. Louis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Who directed Meet Me in St. Louis?",
+    "options": [
+      "Busby Berkeley",
+      "Frank Capra",
+      "George Cukor",
+      "Vincente Minnelli"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Meet Me in St. Louis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In the 1989 film Prancer, what does the young girl Jessica nurse back to health?",
+    "options": [
+      "A snowman",
+      "A sick puppy",
+      "A lost elf",
+      "An injured reindeer"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Prancer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Who voiced Jack Frost in Rise of the Guardians?",
+    "options": [
+      "Chris Pratt",
+      "Chris Hemsworth",
+      "Chris Pine",
+      "Chris Evans"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rise of the Guardians"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which villain spreads nightmares in Rise of the Guardians?",
+    "options": [
+      "Krampus",
+      "Pitch Black",
+      "The Boogeyman Bob",
+      "Jack Frost"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rise of the Guardians"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which actor played the elf Patch in Santa Claus: The Movie?",
+    "options": [
+      "Ronnie Corbett",
+      "Dudley Moore",
+      "Peter Cook",
+      "Danny DeVito"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Santa Claus: The Movie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which 1940 film pairs Barbara Stanwyck as a shoplifter with Fred MacMurray as her prosecutor at Christmas?",
+    "options": [
+      "Remember the Night",
+      "Christmas in Connecticut",
+      "Double Indemnity",
+      "Holiday Affair"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Classics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which tough-guy actor plays a shop assistant in the 1949 film Holiday Affair?",
+    "options": [
+      "Humphrey Bogart",
+      "Kirk Douglas",
+      "Burt Lancaster",
+      "Robert Mitchum"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Classics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which comedy duo starred in the 1934 film Babes in Toyland?",
+    "options": [
+      "The Marx Brothers",
+      "Abbott and Costello",
+      "Martin and Lewis",
+      "Laurel and Hardy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Classics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which 1955 Humphrey Bogart film follows three escaped convicts at Christmas?",
+    "options": [
+      "The Maltese Falcon",
+      "Sabrina",
+      "Key Largo",
+      "We're No Angels"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Classics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Billy Wilder film with Jack Lemmon and Shirley MacLaine is set over Christmas and New Year?",
+    "options": [
+      "Irma la Douce",
+      "The Apartment",
+      "Some Like It Hot",
+      "The Odd Couple"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Classics"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In About a Boy, how does Hugh Grant's character make his money?",
+    "options": [
+      "From his dad's Christmas song royalties",
+      "From a toy shop",
+      "From a lottery win",
+      "From writing Christmas cards"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "About a Boy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 2008 film with Colin Farrell and Brendan Gleeson is set in a Belgian city at Christmas?",
+    "options": [
+      "The Guard",
+      "Calvary",
+      "The Banshees of Inisherin",
+      "In Bruges"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas-set films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which Scottish actor played Father Christmas in the 2005 film of The Lion, the Witch and the Wardrobe?",
+    "options": [
+      "Brian Cox",
+      "Robbie Coltrane",
+      "James Cosmo",
+      "Billy Connolly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Narnia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In which Harry Potter film is the Yule Ball held?",
+    "options": [
+      "The Half-Blood Prince",
+      "The Chamber of Secrets",
+      "The Prisoner of Azkaban",
+      "The Goblet of Fire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Harry Potter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 2017 sequel sees the mums from Bad Moms dealing with their own mothers at Christmas?",
+    "options": [
+      "Mums on Strike",
+      "A Bad Moms Christmas",
+      "Moms' Night Out",
+      "Bad Moms 2: Home for the Holidays"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas comedies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "In Netflix's Love Hard, what happens to Nina Dobrev's character?",
+    "options": [
+      "She swaps lives with a princess",
+      "She is catfished by a man she met online",
+      "She gets stuck in a snowstorm with a prince",
+      "She becomes Santa's helper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Netflix"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "films",
+    "difficulty": 4,
+    "question": "Which Finnish film is about the real Santa being dug out of a mountain?",
+    "options": [
+      "Lapland Odyssey",
+      "Joulutarina",
+      "Santa's Secret",
+      "Rare Exports"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cult films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 2017 animated film tells the Nativity story from the point of view of a donkey?",
+    "options": [
+      "The Star",
+      "Little Bo",
+      "The Donkey's Tale",
+      "Nativity Rocks"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which 1959 epic starring Charlton Heston opens with the Nativity in Bethlehem?",
+    "options": [
+      "Spartacus",
+      "Ben-Hur",
+      "El Cid",
+      "The Ten Commandments"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nativity films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "films",
+    "difficulty": 2,
+    "question": "Which Monty Python film opens with the Wise Men visiting the wrong stable?",
+    "options": [
+      "Life of Brian",
+      "The Meaning of Life",
+      "The Holy Grail",
+      "And Now for Something Completely Different"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity films"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "films",
+    "difficulty": 3,
+    "question": "Which young actress played Mary in the 2006 film The Nativity Story?",
+    "options": [
+      "Saoirse Ronan",
+      "Keisha Castle-Hughes",
+      "Natalie Portman",
+      "Keira Knightley"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nativity films"
+    ],
+    "source": "manual"
+  }
+]

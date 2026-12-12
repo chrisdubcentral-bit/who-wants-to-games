@@ -1,0 +1,382 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which cake maker's slogan says its cakes are \"exceedingly good\"?",
+    "options": [
+      "Cadbury",
+      "McVitie's",
+      "Mr Kipling",
+      "Jamaica Ginger Cake"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Why did Alfred Bird invent egg-free custard powder?",
+    "options": [
+      "Eggs were rationed",
+      "His wife was allergic to eggs",
+      "He was a vegan",
+      "He sold it to the navy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Norwich firm's mustard is a classic partner for Christmas ham?",
+    "options": [
+      "Heinz",
+      "Colman's",
+      "Maille",
+      "Tracklements"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Brands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which pickle, made since 1922, is named after a village near Burton upon Trent?",
+    "options": [
+      "Haywards",
+      "Sarson's",
+      "Branston",
+      "Garner's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which US Christmas cookies are rolled in cinnamon sugar?",
+    "options": [
+      "Oreos",
+      "Snickerdoodles",
+      "Biscotti",
+      "Fortune cookies"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which flavour are traditional candy canes?",
+    "options": [
+      "Peppermint",
+      "Strawberry",
+      "Lemon",
+      "Aniseed"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What were sugar plums, as in The Night Before Christmas, originally?",
+    "options": [
+      "Purple jelly sweets",
+      "Sugar-coated seeds or nuts",
+      "Plum-flavoured toffees",
+      "Plums in syrup"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Why is turkey leg meat darker than breast meat?",
+    "options": [
+      "Leg muscles do more work",
+      "Blood collects in the legs",
+      "The legs are cooked longer",
+      "The skin is darker"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Food science"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which substance in turkey is often blamed for sleepiness after Christmas dinner?",
+    "options": [
+      "Tryptophan",
+      "Gluten",
+      "Caffeine",
+      "Melatonin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Food science"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which chemical element gives overcooked Brussels sprouts their smell?",
+    "options": [
+      "Iron",
+      "Chlorine",
+      "Nitrogen",
+      "Sulphur"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Food science"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Swiss company makes Lindor chocolate balls?",
+    "options": [
+      "Toblerone",
+      "Milka",
+      "Lindt",
+      "Nestlé"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In which city was Thorntons chocolate founded in 1911?",
+    "options": [
+      "York",
+      "Nottingham",
+      "Sheffield",
+      "Derby"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "In which Birmingham village did Cadbury build its famous factory?",
+    "options": [
+      "Moseley",
+      "Bournville",
+      "Solihull",
+      "Edgbaston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which York company created After Eight mints?",
+    "options": [
+      "Rowntree's",
+      "Thorntons",
+      "Cadbury",
+      "Terry's"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Leicester sweet company has a polar bear called Peppy on its mints?",
+    "options": [
+      "Fox's Glacier Mints",
+      "Trebor",
+      "Murray Mints",
+      "Polo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which fried doughnut balls with sugar are eaten in the Netherlands at New Year?",
+    "options": [
+      "Poffertjes",
+      "Stroopwafels",
+      "Oliebollen",
+      "Bitterballen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which thin, patterned Icelandic Christmas bread is called leaf bread?",
+    "options": [
+      "Laufabrauð",
+      "Flatkaka",
+      "Rúgbrauð",
+      "Kleina"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Iceland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which ball of Edam cheese is a Christmas Eve treat in the Philippines?",
+    "options": [
+      "Queso de bola",
+      "Kesong puti",
+      "Bibingka",
+      "Ensaymada"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Philippines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which corn dough parcels wrapped in banana leaves are Venezuela's Christmas dish?",
+    "options": [
+      "Hallacas",
+      "Empanadas",
+      "Tequeños",
+      "Arepas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Venezuela"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which fried dough balls and custard are eaten at Christmas in Colombia?",
+    "options": [
+      "Churros and chocolate",
+      "Buñuelos and natilla",
+      "Tamales and rice",
+      "Arepas and cheese"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Colombia"
+    ],
+    "source": "manual"
+  }
+]

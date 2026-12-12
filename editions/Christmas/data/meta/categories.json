@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "films", "label": "Christmas Films", "club": "christmas", "active": true },
+    { "key": "songs", "label": "Christmas Songs", "club": "christmas", "active": true },
+    { "key": "number-ones", "label": "Christmas Number Ones", "club": "christmas", "active": true },
+    { "key": "tv", "label": "Christmas TV", "club": "christmas", "active": true },
+    { "key": "traditions", "label": "Christmas Traditions", "club": "christmas", "active": true },
+    { "key": "food", "label": "Christmas Food & Drink", "club": "christmas", "active": true },
+    { "key": "adverts", "label": "Christmas TV Adverts", "club": "christmas", "active": true }
+  ]
+}

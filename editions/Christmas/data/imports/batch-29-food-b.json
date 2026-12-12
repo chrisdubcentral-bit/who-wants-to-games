@@ -1,0 +1,819 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Italian city gave the world the tall, domed panettone?",
+    "options": [
+      "Naples",
+      "Venice",
+      "Milan",
+      "Rome"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which star-shaped Italian Christmas cake comes from Verona?",
+    "options": [
+      "Cassata",
+      "Colomba",
+      "Pandoro",
+      "Panforte"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which German fruit bread dusted with icing sugar is eaten at Christmas?",
+    "options": [
+      "Pumpernickel",
+      "Strudel",
+      "Kugelhopf",
+      "Stollen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which German city's Christmas market is especially famous for stollen?",
+    "options": [
+      "Munich",
+      "Dresden",
+      "Cologne",
+      "Frankfurt"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spiced German gingerbread is a speciality of Nuremberg?",
+    "options": [
+      "Spekulatius",
+      "Zimtsterne",
+      "Lebkuchen",
+      "Pfeffernüsse"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which nougat sweet is a Spanish Christmas treat?",
+    "options": [
+      "Crema catalana",
+      "Turrón",
+      "Flan",
+      "Churros"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which ring-shaped Spanish cake is eaten on 6 January?",
+    "options": [
+      "Roscón de Reyes",
+      "Tarta de Santiago",
+      "Bizcocho",
+      "Ensaïmada"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is hidden inside a French galette des rois?",
+    "options": [
+      "A gold coin",
+      "A small charm called a fève",
+      "An almond",
+      "A ring"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In Provence, how many desserts are traditionally served after the Christmas Eve meal?",
+    "options": [
+      "10",
+      "7",
+      "13",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is the French name for the big late-night Christmas Eve feast?",
+    "options": [
+      "Nuit Blanche",
+      "Soirée",
+      "Réveillon",
+      "Grand Repas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which fish is the traditional Christmas Eve dish in Poland?",
+    "options": [
+      "Cod",
+      "Carp",
+      "Salmon",
+      "Herring"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Poland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Where do some Polish families keep their Christmas carp alive before cooking it?",
+    "options": [
+      "In the bath",
+      "In the garden pond",
+      "In a bucket on the balcony",
+      "In the fridge"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Poland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "How many dishes are traditionally served at the Polish Christmas Eve supper?",
+    "options": [
+      "15",
+      "7",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Poland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Italian-American Christmas Eve meal is named after a number of fish dishes?",
+    "options": [
+      "Dinner of Three Fishes",
+      "Feast of the Seven Fishes",
+      "Night of the Five Fishes",
+      "Supper of Twelve Fishes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In Denmark, what does the person who finds the whole almond in the rice pudding win?",
+    "options": [
+      "A kiss",
+      "A prize, often a marzipan pig",
+      "The washing up",
+      "The first present"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is the big Swedish Christmas buffet called?",
+    "options": [
+      "Julbord",
+      "Fika",
+      "Smörgåstårta",
+      "Kräftskiva"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Swedish potato and anchovy bake is a Christmas favourite?",
+    "options": [
+      "Jansson's temptation",
+      "Swedish meatballs",
+      "Pyttipanna",
+      "Toast Skagen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spice gives Swedish St Lucia buns their yellow colour?",
+    "options": [
+      "Paprika",
+      "Saffron",
+      "Turmeric",
+      "Mustard"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Scandinavian mulled wine is served with raisins and almonds?",
+    "options": [
+      "Punsch",
+      "Glögg",
+      "Mjöd",
+      "Aquavit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which dried fish soaked in lye is eaten at Christmas in Norway?",
+    "options": [
+      "Surströmming",
+      "Rakfisk",
+      "Lutefisk",
+      "Gravlax"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which meringue dessert is a Christmas favourite in sunny Australia?",
+    "options": [
+      "Eton mess",
+      "Baked Alaska",
+      "Pavlova",
+      "Lemon meringue pie"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Australia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What do many Australians put on the barbie at Christmas?",
+    "options": [
+      "Brussels sprouts",
+      "Prawns",
+      "Haggis",
+      "Turkey burgers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Australia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which rich rum-soaked cake is a Christmas tradition in Jamaica?",
+    "options": [
+      "Banana bread",
+      "Black cake",
+      "Bundt cake",
+      "Rock cake"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Caribbean"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which red drink made from hibiscus is drunk at Christmas in Jamaica?",
+    "options": [
+      "Punch",
+      "Ginger beer",
+      "Mauby",
+      "Sorrel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Caribbean"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which corn dough parcels are a Mexican Christmas food?",
+    "options": [
+      "Tamales",
+      "Tacos",
+      "Quesadillas",
+      "Burritos"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mexico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which rice cake cooked in banana leaves is a Philippine Christmas treat?",
+    "options": [
+      "Halo-halo",
+      "Adobo",
+      "Lumpia",
+      "Bibingka"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Philippines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which American drink is made from eggs, milk, cream, sugar and often a splash of spirits?",
+    "options": [
+      "Eggnog",
+      "Snowball",
+      "White Russian",
+      "Irish coffee"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which drink of champagne and orange juice is popular on Christmas morning?",
+    "options": [
+      "Buck's Fizz",
+      "Bellini",
+      "Mimosa Punch",
+      "Kir Royale"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Christmas cocktail mixes advocaat and lemonade?",
+    "options": [
+      "Snowball",
+      "Avalanche",
+      "Iceberg",
+      "Snowflake"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which country does advocaat come from?",
+    "options": [
+      "Denmark",
+      "Belgium",
+      "Netherlands",
+      "Germany"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which hot drink of red wine, sugar and spices is a winter favourite?",
+    "options": [
+      "Toddy",
+      "Sangria",
+      "Mulled wine",
+      "Grog"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which hot spiced cider drink was traditionally drunk while wassailing?",
+    "options": [
+      "Wassail",
+      "Mead",
+      "Posset",
+      "Perry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which Spanish region does sherry come from?",
+    "options": [
+      "Basque Country",
+      "Andalusia",
+      "Galicia",
+      "Catalonia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which country does port come from?",
+    "options": [
+      "France",
+      "Italy",
+      "Portugal",
+      "Spain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which country was Baileys Irish Cream created?",
+    "options": [
+      "Wales",
+      "Scotland",
+      "Ireland",
+      "England"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What do people traditionally build from gingerbread at Christmas?",
+    "options": [
+      "A boat",
+      "A house",
+      "A train",
+      "A castle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which shaped biscuits are traditionally made from gingerbread at Christmas?",
+    "options": [
+      "Snowflakes",
+      "Gingerbread men",
+      "Penguins",
+      "Robins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What kind of cake is a yule log?",
+    "options": [
+      "A chocolate sponge roll",
+      "A carrot cake",
+      "A cheesecake",
+      "A fruit cake"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Scottish shortbread-like sweet made with sugar and condensed milk is popular at Hogmanay?",
+    "options": [
+      "Fudge",
+      "Tablet",
+      "Toffee",
+      "Butterscotch"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which buttery biscuit is a traditional Hogmanay treat in Scotland?",
+    "options": [
+      "Shortbread",
+      "Digestive",
+      "Rich tea",
+      "Custard cream"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In Wales, what was traditionally made on Christmas Eve at a Noson Gyflaith?",
+    "options": [
+      "Bara brith",
+      "Welsh cakes",
+      "Cawl",
+      "Toffee"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which fruit bread's name means \"speckled bread\" in Welsh?",
+    "options": [
+      "Bannock",
+      "Bara brith",
+      "Barm brack",
+      "Bara lawr"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In the US, what does \"pigs in a blanket\" usually mean?",
+    "options": [
+      "Bacon rolls",
+      "Ham sandwiches",
+      "Sausages wrapped in bacon",
+      "Sausages wrapped in pastry"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "USA"
+    ],
+    "source": "manual"
+  }
+]

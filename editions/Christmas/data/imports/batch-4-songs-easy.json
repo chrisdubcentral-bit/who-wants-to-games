@@ -1,0 +1,3080 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which singer released All I Want for Christmas Is You in 1994?",
+    "options": [
+      "Kylie Minogue",
+      "Celine Dion",
+      "Whitney Houston",
+      "Mariah Carey"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "All I Want for Christmas Is You",
+      "Mariah Carey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which duo released Last Christmas in 1984?",
+    "options": [
+      "Pet Shop Boys",
+      "Wham!",
+      "Tears for Fears",
+      "Erasure"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Last Christmas",
+      "Wham!"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Last Christmas, I gave you my...\"?",
+    "options": [
+      "Ring",
+      "Love",
+      "Scarf",
+      "Heart"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Last Christmas",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which band recorded Fairytale of New York with Kirsty MacColl?",
+    "options": [
+      "The Waterboys",
+      "The Dubliners",
+      "The Pogues",
+      "The Proclaimers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fairytale of New York",
+      "The Pogues"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which band had a hit with Merry Xmas Everybody in 1973?",
+    "options": [
+      "Slade",
+      "Wizzard",
+      "Sweet",
+      "Mud"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Merry Xmas Everybody",
+      "Slade"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which song famously begins with Noddy Holder yelling \"It's Christmas!\"?",
+    "options": [
+      "I Wish It Could Be Christmas Everyday",
+      "Merry Xmas Everybody",
+      "Step into Christmas",
+      "Lonely This Christmas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Merry Xmas Everybody",
+      "Noddy Holder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which band sang I Wish It Could Be Christmas Everyday?",
+    "options": [
+      "Mud",
+      "Wizzard",
+      "The Move",
+      "Slade"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "I Wish It Could Be Christmas Everyday",
+      "Wizzard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which singer recorded Merry Christmas Everyone in 1985?",
+    "options": [
+      "Shakin' Stevens",
+      "Cliff Richard",
+      "Elton John",
+      "Alvin Stardust"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Merry Christmas Everyone",
+      "Shakin' Stevens"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which singer had a Christmas hit with Mistletoe and Wine?",
+    "options": [
+      "Chris de Burgh",
+      "Shakin' Stevens",
+      "Cliff Richard",
+      "Elton John"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mistletoe and Wine",
+      "Cliff Richard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Who sang Driving Home for Christmas?",
+    "options": [
+      "Chris Isaak",
+      "Chris Martin",
+      "Chris Rea",
+      "Chris de Burgh"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Driving Home for Christmas",
+      "Chris Rea"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which crooner had the biggest hit with White Christmas?",
+    "options": [
+      "Dean Martin",
+      "Frank Sinatra",
+      "Bing Crosby",
+      "Perry Como"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "White Christmas",
+      "Bing Crosby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which charity supergroup recorded Do They Know It's Christmas? in 1984?",
+    "options": [
+      "Live Aid",
+      "Band Aid",
+      "USA for Africa",
+      "Ferry Aid"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Do They Know It's Christmas?",
+      "Band Aid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which two musicians wrote Do They Know It's Christmas?",
+    "options": [
+      "Bono and Sting",
+      "Paul McCartney and Elton John",
+      "George Michael and Phil Collins",
+      "Bob Geldof and Midge Ure"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Do They Know It's Christmas?",
+      "Geldof and Ure"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In The Twelve Days of Christmas, what was given on the first day?",
+    "options": [
+      "Two turtle doves",
+      "A partridge in a pear tree",
+      "Five gold rings",
+      "Three French hens"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Twelve Days of Christmas",
+      "partridge"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In The Twelve Days of Christmas, how many gold rings are given?",
+    "options": [
+      "Seven",
+      "Five",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Twelve Days of Christmas",
+      "gold rings"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In The Twelve Days of Christmas, how many turtle doves are given?",
+    "options": [
+      "Two",
+      "One",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Twelve Days of Christmas",
+      "turtle doves"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which reindeer has a very shiny nose, according to the song?",
+    "options": [
+      "Blitzen",
+      "Comet",
+      "Rudolph",
+      "Dasher"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rudolph"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Frosty the...\"?",
+    "options": [
+      "Snowman",
+      "Reindeer",
+      "Snowflake",
+      "Elf"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Frosty the Snowman"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Santa Claus Is Comin' to...\"?",
+    "options": [
+      "Tea",
+      "Town",
+      "Dinner",
+      "Stay"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Santa Claus Is Comin' to Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Hark! The Herald Angels...\"?",
+    "options": [
+      "Shout",
+      "Call",
+      "Sing",
+      "Fly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hark the Herald Angels Sing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"O Come, All Ye...\"?",
+    "options": [
+      "Shepherds",
+      "People",
+      "Children",
+      "Faithful"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "O Come All Ye Faithful"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Away in a...\"?",
+    "options": [
+      "Field",
+      "Stable",
+      "Barn",
+      "Manger"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Away in a Manger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes the carol title \"Silent...\"?",
+    "options": [
+      "Bells",
+      "Star",
+      "Night",
+      "Snow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Silent Night"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes the carol title \"Good King...\"?",
+    "options": [
+      "Wenceslas",
+      "Arthur",
+      "Herod",
+      "Richard"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Good King Wenceslas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"We Three Kings of Orient...\"?",
+    "options": [
+      "Are",
+      "Land",
+      "Star",
+      "Way"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "We Three Kings"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes \"Deck the halls with boughs of...\"?",
+    "options": [
+      "Mistletoe",
+      "Ivy",
+      "Pine",
+      "Holly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Deck the Halls"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In Jingle Bells, what kind of open sleigh is it?",
+    "options": [
+      "Reindeer",
+      "Two-horse",
+      "One-horse",
+      "Golden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jingle Bells",
+      "one-horse open sleigh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In We Wish You a Merry Christmas, what kind of pudding do the singers demand?",
+    "options": [
+      "Rice pudding",
+      "Figgy pudding",
+      "Plum pudding",
+      "Bread pudding"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "We Wish You a Merry Christmas",
+      "figgy pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song asks to \"let it snow\" three times in its title?",
+    "options": [
+      "Sleigh Ride",
+      "Baby, It's Cold Outside",
+      "Let It Snow! Let It Snow! Let It Snow!",
+      "Winter Wonderland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Let It Snow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which song from The Snowman did Aled Jones take into the charts?",
+    "options": [
+      "Silent Night",
+      "Walking in the Air",
+      "Pie Jesu",
+      "O Holy Night"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Walking in the Air",
+      "Aled Jones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song features \"chestnuts roasting on an open fire\"?",
+    "options": [
+      "Winter Wonderland",
+      "Sleigh Ride",
+      "The Christmas Song",
+      "White Christmas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Christmas Song"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which word completes the Elton John song title \"Step into...\"?",
+    "options": [
+      "the Snow",
+      "Winter",
+      "December",
+      "Christmas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Step into Christmas",
+      "Elton John"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Who sang Wonderful Christmastime in 1979?",
+    "options": [
+      "Paul McCartney",
+      "George Harrison",
+      "Ringo Starr",
+      "John Lennon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wonderful Christmastime",
+      "Paul McCartney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Beatle recorded Happy Xmas (War Is Over) with Yoko Ono?",
+    "options": [
+      "George Harrison",
+      "Ringo Starr",
+      "Paul McCartney",
+      "John Lennon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Happy Xmas",
+      "John Lennon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which band sang Lonely This Christmas in 1974?",
+    "options": [
+      "Showaddywaddy",
+      "Slade",
+      "Mud",
+      "Wizzard"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lonely This Christmas",
+      "Mud"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Canadian crooner is famous for his Christmas album and singing It's Beginning to Look a Lot Like Christmas?",
+    "options": [
+      "Michael Bublé",
+      "Justin Bieber",
+      "Bryan Adams",
+      "Shawn Mendes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Michael Bublé"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song begins \"Dashing through the snow\"?",
+    "options": [
+      "Jingle Bells",
+      "Jingle Bell Rock",
+      "Winter Wonderland",
+      "Sleigh Ride"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jingle Bells"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which carol begins \"Silent night, holy night, all is calm, all is...\"?",
+    "options": [
+      "White",
+      "Still",
+      "Light",
+      "Bright"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Silent Night",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which song contains the line \"I'm dreaming of a white Christmas\"?",
+    "options": [
+      "The Christmas Song",
+      "Let It Snow",
+      "Winter Wonderland",
+      "White Christmas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "White Christmas",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In Rudolph the Red-Nosed Reindeer, on what kind of night did Santa ask Rudolph to guide his sleigh?",
+    "options": [
+      "A stormy New Year's Eve",
+      "A foggy Christmas Eve",
+      "A starry winter night",
+      "A snowy Christmas Day"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rudolph",
+      "foggy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Ariana Grande was released in 2014?",
+    "options": [
+      "Underneath the Tree",
+      "Mistletoe",
+      "Santa Baby",
+      "Santa Tell Me"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Santa Tell Me",
+      "Ariana Grande"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Wham! singer co-wrote and sang Last Christmas?",
+    "options": [
+      "George Michael",
+      "Tony Hadley",
+      "Andrew Ridgeley",
+      "Simon Le Bon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Last Christmas",
+      "George Michael"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "What is the name of the Christmas song by Brenda Lee about a party around the tree?",
+    "options": [
+      "Rockin' Around the Christmas Tree",
+      "Christmas Tree Twist",
+      "Jingle Bell Rock",
+      "Shake Around the Tree"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rockin' Around the Christmas Tree",
+      "Brenda Lee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Eartha Kitt asks Santa for a sable, a yacht and a convertible?",
+    "options": [
+      "Santa Tell Me",
+      "Santa Claus Is Comin' to Town",
+      "Santa Baby",
+      "Here Comes Santa Claus"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Santa Baby",
+      "Eartha Kitt"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In which carol do \"the cattle are lowing, the baby awakes\"?",
+    "options": [
+      "O Little Town of Bethlehem",
+      "Away in a Manger",
+      "The First Noel",
+      "Silent Night"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Away in a Manger",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which carol is about a little town where Jesus was born?",
+    "options": [
+      "Away in a Manger",
+      "The First Noel",
+      "Once in Royal David's City",
+      "O Little Town of Bethlehem"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "O Little Town of Bethlehem"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In The Twelve Days of Christmas, how many drummers are drumming?",
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Nine",
+      "Ten"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Twelve Days of Christmas",
+      "drummers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Mariah Carey has the lyric \"I don't want a lot for Christmas\"?",
+    "options": [
+      "Miss You Most",
+      "Oh Santa!",
+      "Christmas (Baby Please Come Home)",
+      "All I Want for Christmas Is You"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "All I Want for Christmas Is You",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Bobby Helms has the line \"Jingle bell, jingle bell, jingle bell...\"?",
+    "options": [
+      "Rockin' Around the Christmas Tree",
+      "Jingle Bells",
+      "Jingle Bell Rock",
+      "Run Rudolph Run"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jingle Bell Rock",
+      "Bobby Helms"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which singer released Mistletoe in 2011?",
+    "options": [
+      "Justin Timberlake",
+      "Shawn Mendes",
+      "Ed Sheeran",
+      "Justin Bieber"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mistletoe",
+      "Justin Bieber"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which singer joined Elton John for the 2021 single Merry Christmas?",
+    "options": [
+      "Ellie Goulding",
+      "Ed Sheeran",
+      "Sam Smith",
+      "Lewis Capaldi"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Merry Christmas",
+      "Ed Sheeran"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Wizzard was released in 1973 and competed with Slade for the top spot?",
+    "options": [
+      "I Wish It Could Be Christmas Everyday",
+      "Lonely This Christmas",
+      "Step into Christmas",
+      "Merry Xmas Everybody"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wizzard",
+      "1973"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "What does \"Noel\" mean in the carol The First Noel?",
+    "options": [
+      "Star",
+      "Christmas",
+      "Snow",
+      "Angel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The First Noel"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which Christmas song by Leona Lewis was released in 2013?",
+    "options": [
+      "Christmas (Baby Please Come Home)",
+      "Bleeding Love",
+      "Run",
+      "One More Sleep"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "One More Sleep",
+      "Leona Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which British band released the song Christmas Lights in 2010?",
+    "options": [
+      "Keane",
+      "Snow Patrol",
+      "Coldplay",
+      "Elbow"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas Lights",
+      "Coldplay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "Which song features the line \"Here we are as in olden days, happy golden days of yore\"?",
+    "options": [
+      "The Christmas Song",
+      "White Christmas",
+      "Silver Bells",
+      "Have Yourself a Merry Little Christmas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Have Yourself a Merry Little Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In Frosty the Snowman, what was Frosty's nose made of?",
+    "options": [
+      "A coal",
+      "A button",
+      "A carrot",
+      "A stone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frosty the Snowman",
+      "button nose"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 1,
+    "question": "In Frosty the Snowman, what did Frosty's eyes consist of?",
+    "options": [
+      "Two stones",
+      "Two eyes made out of coal",
+      "Two raisins",
+      "Two buttons"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frosty the Snowman",
+      "eyes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which year did Wham! release Last Christmas?",
+    "options": [
+      "1982",
+      "1986",
+      "1988",
+      "1984"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Last Christmas",
+      "1984"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which year did Mariah Carey release All I Want for Christmas Is You?",
+    "options": [
+      "1997",
+      "2000",
+      "1994",
+      "1990"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "All I Want for Christmas Is You",
+      "1994"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which year was Fairytale of New York released?",
+    "options": [
+      "1992",
+      "1984",
+      "1990",
+      "1987"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fairytale of New York",
+      "1987"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In Fairytale of New York, where does the narrator spend Christmas Eve?",
+    "options": [
+      "In the drunk tank",
+      "At Times Square",
+      "In a church",
+      "On Broadway"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Fairytale of New York",
+      "drunk tank"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In Fairytale of New York, which choir is \"singing Galway Bay\"?",
+    "options": [
+      "The church choir",
+      "The Brooklyn choir",
+      "The Harlem choir",
+      "The NYPD choir"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fairytale of New York",
+      "NYPD choir"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Who sang lead vocals for The Pogues on Fairytale of New York?",
+    "options": [
+      "Jem Finer",
+      "Shane MacGowan",
+      "Phil Chevron",
+      "Spider Stacy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Fairytale of New York",
+      "Shane MacGowan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer was the female voice on Fairytale of New York?",
+    "options": [
+      "Dolores O'Riordan",
+      "Cait O'Riordan",
+      "Kirsty MacColl",
+      "Sinéad O'Connor"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fairytale of New York",
+      "Kirsty MacColl"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Wolverhampton band's frontman was Noddy Holder?",
+    "options": [
+      "Wizzard",
+      "Slade",
+      "Mud",
+      "The Move"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Slade",
+      "Noddy Holder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which frontman of Wizzard wrote I Wish It Could Be Christmas Everyday?",
+    "options": [
+      "Roy Wood",
+      "Les Gray",
+      "Jeff Lynne",
+      "Noddy Holder"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Wizzard",
+      "Roy Wood"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer first sang the opening line of Do They Know It's Christmas? in 1984?",
+    "options": [
+      "Simon Le Bon",
+      "Paul Young",
+      "George Michael",
+      "Bono"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Do They Know It's Christmas?",
+      "Paul Young"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which U2 singer sang \"Well tonight thank God it's them instead of you\" on the Band Aid single?",
+    "options": [
+      "Larry Mullen",
+      "Adam Clayton",
+      "The Edge",
+      "Bono"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Do They Know It's Christmas?",
+      "Bono"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which country's famine inspired Band Aid's Do They Know It's Christmas?",
+    "options": [
+      "Somalia",
+      "Ethiopia",
+      "Kenya",
+      "Sudan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Band Aid",
+      "Ethiopia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which American charity single was inspired by Band Aid in 1985?",
+    "options": [
+      "That's What Friends Are For",
+      "Voices That Care",
+      "Hands Across America",
+      "We Are the World"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "We Are the World",
+      "Band Aid"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song was written for the film Holiday Inn?",
+    "options": [
+      "White Christmas",
+      "Let It Snow",
+      "The Christmas Song",
+      "Silver Bells"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "White Christmas",
+      "Holiday Inn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Who wrote the song White Christmas?",
+    "options": [
+      "Sammy Cahn",
+      "Johnny Marks",
+      "Cole Porter",
+      "Irving Berlin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "White Christmas",
+      "Irving Berlin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song is said by Guinness World Records to be the best-selling single of all time?",
+    "options": [
+      "Do They Know It's Christmas?",
+      "Candle in the Wind 1997",
+      "White Christmas",
+      "Rock Around the Clock"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "White Christmas",
+      "best-selling single"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song from the film Meet Me in St. Louis became a Christmas standard?",
+    "options": [
+      "The Trolley Song",
+      "Over the Rainbow",
+      "Have Yourself a Merry Little Christmas",
+      "Silver Bells"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Have Yourself a Merry Little Christmas",
+      "Judy Garland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer and actress first sang Have Yourself a Merry Little Christmas on film?",
+    "options": [
+      "Judy Garland",
+      "Julie Andrews",
+      "Doris Day",
+      "Rosemary Clooney"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Have Yourself a Merry Little Christmas",
+      "Judy Garland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer had a big hit with The Christmas Song in 1946?",
+    "options": [
+      "Nat King Cole",
+      "Frank Sinatra",
+      "Bing Crosby",
+      "Dean Martin"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Christmas Song",
+      "Nat King Cole"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer co-wrote The Christmas Song (Chestnuts Roasting on an Open Fire)?",
+    "options": [
+      "Bing Crosby",
+      "Nat King Cole",
+      "Perry Como",
+      "Mel Tormé"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Christmas Song",
+      "Mel Tormé"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which American singer had a hit with Rudolph the Red-Nosed Reindeer in 1949?",
+    "options": [
+      "Burl Ives",
+      "Bing Crosby",
+      "Gene Autry",
+      "Roy Rogers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rudolph",
+      "Gene Autry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer had a 1957 hit with Blue Christmas?",
+    "options": [
+      "Elvis Presley",
+      "Johnny Cash",
+      "Ricky Nelson",
+      "Buddy Holly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Blue Christmas",
+      "Elvis Presley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which rock and roll star recorded Run Rudolph Run in 1958?",
+    "options": [
+      "Little Richard",
+      "Chuck Berry",
+      "Jerry Lee Lewis",
+      "Buddy Holly"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Run Rudolph Run",
+      "Chuck Berry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "How old was Brenda Lee when she recorded Rockin' Around the Christmas Tree?",
+    "options": [
+      "16",
+      "21",
+      "13",
+      "18"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rockin' Around the Christmas Tree",
+      "Brenda Lee"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which British duo had a 1987 hit covering Rockin' Around the Christmas Tree?",
+    "options": [
+      "Dawn French and Jennifer Saunders",
+      "Cliff Richard and Sarah Brightman",
+      "Kim Wilde and Mel Smith",
+      "Mel and Kim"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rockin' Around the Christmas Tree",
+      "Kim Wilde"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer duetted with Tom Jones on Baby, It's Cold Outside in 1999?",
+    "options": [
+      "Charlotte Church",
+      "Kylie Minogue",
+      "Cerys Matthews",
+      "Dido"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Baby It's Cold Outside",
+      "Cerys Matthews"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer recorded Feliz Navidad in 1970?",
+    "options": [
+      "Carlos Santana",
+      "José Feliciano",
+      "Julio Iglesias",
+      "Ricky Martin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Feliz Navidad",
+      "José Feliciano"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which language is the phrase \"Feliz Navidad\"?",
+    "options": [
+      "Portuguese",
+      "Italian",
+      "Spanish",
+      "French"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Feliz Navidad",
+      "Spanish"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which American singer had a 1963 hit with It's the Most Wonderful Time of the Year?",
+    "options": [
+      "Dean Martin",
+      "Perry Como",
+      "Johnny Mathis",
+      "Andy Williams"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "It's the Most Wonderful Time of the Year",
+      "Andy Williams"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer released the Christmas song Underneath the Tree in 2013?",
+    "options": [
+      "Taylor Swift",
+      "Kelly Clarkson",
+      "Katy Perry",
+      "Carrie Underwood"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Underneath the Tree",
+      "Kelly Clarkson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Phil Spector-produced 1963 song begins \"The snow's coming down\"?",
+    "options": [
+      "Winter Wonderland",
+      "Frosty the Snowman",
+      "Sleigh Ride",
+      "Christmas (Baby Please Come Home)"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas (Baby Please Come Home)",
+      "Darlene Love"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer originally recorded Christmas (Baby Please Come Home)?",
+    "options": [
+      "Darlene Love",
+      "Ronnie Spector",
+      "Diana Ross",
+      "Tina Turner"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas (Baby Please Come Home)",
+      "Darlene Love"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which girl group sang Sleigh Ride on Phil Spector's 1963 Christmas album?",
+    "options": [
+      "The Shangri-Las",
+      "The Supremes",
+      "The Ronettes",
+      "The Crystals"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sleigh Ride",
+      "The Ronettes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song was a hit for Jona Lewie in 1980?",
+    "options": [
+      "Stop the Cavalry",
+      "2000 Miles",
+      "Thank God It's Christmas",
+      "Christmas Wrapping"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stop the Cavalry",
+      "Jona Lewie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which band released Thank God It's Christmas in 1984?",
+    "options": [
+      "Wham!",
+      "Duran Duran",
+      "Spandau Ballet",
+      "Queen"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Thank God It's Christmas",
+      "Queen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which band released 2000 Miles in 1983?",
+    "options": [
+      "Blondie",
+      "Eurythmics",
+      "The Police",
+      "The Pretenders"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2000 Miles",
+      "The Pretenders"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Irish singer-songwriter had a hit with A Spaceman Came Travelling?",
+    "options": [
+      "Bob Geldof",
+      "Chris de Burgh",
+      "Van Morrison",
+      "Gilbert O'Sullivan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Spaceman Came Travelling",
+      "Chris de Burgh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which progressive rock singer had a 1975 hit with I Believe in Father Christmas?",
+    "options": [
+      "Rick Wakeman",
+      "Jon Anderson",
+      "Peter Gabriel",
+      "Greg Lake"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "I Believe in Father Christmas",
+      "Greg Lake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song by Greg Lake reached Number 2 in 1975, kept off the top by Bohemian Rhapsody?",
+    "options": [
+      "I Believe in Father Christmas",
+      "Stop the Cavalry",
+      "Step into Christmas",
+      "Lonely This Christmas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "I Believe in Father Christmas",
+      "1975"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In Jingle Bells, what is the name of the horse?",
+    "options": [
+      "Trotter",
+      "Prancer",
+      "Bobtail",
+      "Dobbin"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jingle Bells",
+      "Bobtail"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which country was the carol Silent Night first performed?",
+    "options": [
+      "Germany",
+      "Poland",
+      "Austria",
+      "Switzerland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Silent Night",
+      "Austria"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In which year was Silent Night first performed?",
+    "options": [
+      "1818",
+      "1865",
+      "1900",
+      "1750"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Silent Night",
+      "1818"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "What instrument accompanied the first performance of Silent Night?",
+    "options": [
+      "A violin",
+      "A harp",
+      "An organ",
+      "A guitar"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Silent Night",
+      "guitar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "What was the original language of Silent Night?",
+    "options": [
+      "Latin",
+      "English",
+      "German",
+      "French"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Silent Night",
+      "German"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol was originally written in Latin as Adeste Fideles?",
+    "options": [
+      "Joy to the World",
+      "The First Noel",
+      "Hark! The Herald Angels Sing",
+      "O Come, All Ye Faithful"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Adeste Fideles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which composer's music is used for Hark! The Herald Angels Sing?",
+    "options": [
+      "Felix Mendelssohn",
+      "Johann Sebastian Bach",
+      "Ludwig van Beethoven",
+      "George Frideric Handel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Hark the Herald",
+      "Mendelssohn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which hymn writer wrote the words of Hark! The Herald Angels Sing?",
+    "options": [
+      "William Blake",
+      "John Newton",
+      "Charles Wesley",
+      "Isaac Watts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hark the Herald",
+      "Charles Wesley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which poet wrote the words of In the Bleak Midwinter?",
+    "options": [
+      "Elizabeth Barrett Browning",
+      "Emily Brontë",
+      "Christina Rossetti",
+      "Alfred Tennyson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "In the Bleak Midwinter",
+      "Christina Rossetti"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which English composer wrote the best-known hymn tune for In the Bleak Midwinter?",
+    "options": [
+      "Edward Elgar",
+      "Benjamin Britten",
+      "Gustav Holst",
+      "Ralph Vaughan Williams"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "In the Bleak Midwinter",
+      "Gustav Holst"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol traditionally opens the Festival of Nine Lessons and Carols at King's College, Cambridge?",
+    "options": [
+      "Once in Royal David's City",
+      "Silent Night",
+      "Hark! The Herald Angels Sing",
+      "O Come, All Ye Faithful"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "King's College",
+      "Once in Royal David's City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "At King's College, Cambridge, the first verse of Once in Royal David's City is sung by whom?",
+    "options": [
+      "The Dean",
+      "A solo boy chorister",
+      "The organist",
+      "The whole congregation"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "King's College",
+      "solo chorister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol is about a king who sees a poor man gathering fuel on the Feast of Stephen?",
+    "options": [
+      "We Three Kings",
+      "God Rest Ye Merry, Gentlemen",
+      "Good King Wenceslas",
+      "The Holly and the Ivy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Good King Wenceslas",
+      "Feast of Stephen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "On which day is the Feast of Stephen, mentioned in Good King Wenceslas?",
+    "options": [
+      "25 December",
+      "26 December",
+      "24 December",
+      "6 January"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Good King Wenceslas",
+      "Feast of Stephen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which three gifts are brought in We Three Kings?",
+    "options": [
+      "Gold, spices and silk",
+      "Gold, silver and bronze",
+      "Gold, frankincense and myrrh",
+      "Bread, wine and oil"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "We Three Kings",
+      "gifts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol has the refrain \"Gloria in excelsis Deo\"?",
+    "options": [
+      "Joy to the World",
+      "Silent Night",
+      "Ding Dong Merrily on High",
+      "Away in a Manger"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ding Dong Merrily on High",
+      "Gloria"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol is based on Psalm 98 and was written by Isaac Watts?",
+    "options": [
+      "Joy to the World",
+      "Hark! The Herald Angels Sing",
+      "O Holy Night",
+      "O Come, All Ye Faithful"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Joy to the World",
+      "Isaac Watts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol is known in French as Minuit, Chrétiens or Cantique de Noël?",
+    "options": [
+      "Silent Night",
+      "O Holy Night",
+      "The First Noel",
+      "Angels We Have Heard on High"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "O Holy Night",
+      "Cantique de Noel"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song is a Ukrainian folk chant also known as Shchedryk?",
+    "options": [
+      "Ding Dong Merrily on High",
+      "O Christmas Tree",
+      "Carol of the Bells",
+      "Little Drummer Boy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Carol of the Bells",
+      "Shchedryk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which carol is known in German as O Tannenbaum?",
+    "options": [
+      "Deck the Halls",
+      "O Christmas Tree",
+      "Silent Night",
+      "Away in a Manger"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "O Tannenbaum"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "The tune of Deck the Halls comes from which country?",
+    "options": [
+      "Ireland",
+      "Scotland",
+      "Wales",
+      "Cornwall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Deck the Halls",
+      "Wales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, what are the eight maids doing?",
+    "options": [
+      "Dancing",
+      "Singing",
+      "Leaping",
+      "Milking"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Twelve Days of Christmas",
+      "maids"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, how many ladies are dancing?",
+    "options": [
+      "Seven",
+      "Ten",
+      "Eight",
+      "Nine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Twelve Days of Christmas",
+      "ladies dancing"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, how many lords are a-leaping?",
+    "options": [
+      "Ten",
+      "Eleven",
+      "Eight",
+      "Nine"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Twelve Days of Christmas",
+      "lords"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, what are the seven swans doing?",
+    "options": [
+      "Flying",
+      "Dancing",
+      "Singing",
+      "Swimming"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Twelve Days of Christmas",
+      "swans"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, what are the six geese doing?",
+    "options": [
+      "Honking",
+      "Flying",
+      "Swimming",
+      "Laying"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Twelve Days of Christmas",
+      "geese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, how many pipers are piping?",
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Ten",
+      "Nine"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Twelve Days of Christmas",
+      "pipers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, how many French hens are given?",
+    "options": [
+      "Three",
+      "Five",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Twelve Days of Christmas",
+      "French hens"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In The Twelve Days of Christmas, how many calling birds are given?",
+    "options": [
+      "Five",
+      "Six",
+      "Four",
+      "Three"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Twelve Days of Christmas",
+      "calling birds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song lists the names of Santa's reindeer, including Dasher, Dancer and Prancer?",
+    "options": [
+      "Up on the Housetop",
+      "Here Comes Santa Claus",
+      "Rudolph the Red-Nosed Reindeer",
+      "Jingle Bells"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rudolph",
+      "reindeer names"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In Santa Claus Is Comin' to Town, what is Santa making and checking twice?",
+    "options": [
+      "A map",
+      "A list",
+      "Toys",
+      "A sleigh"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Santa Claus Is Comin' to Town",
+      "list"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In I Saw Mommy Kissing Santa Claus, where does the child see the kiss happen?",
+    "options": [
+      "In the kitchen",
+      "Underneath the mistletoe",
+      "Next to the tree",
+      "By the fireplace"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "I Saw Mommy Kissing Santa Claus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song includes the line \"Later on, we'll conspire, as we dream by the fire\"?",
+    "options": [
+      "Sleigh Ride",
+      "Let It Snow",
+      "Winter Wonderland",
+      "Baby, It's Cold Outside"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Winter Wonderland",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "In Winter Wonderland, what do the couple pretend the snowman is?",
+    "options": [
+      "Father Christmas",
+      "Frosty",
+      "Mr Snow",
+      "Parson Brown"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Winter Wonderland",
+      "Parson Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song includes the line \"Fall on your knees, O hear the angel voices\"?",
+    "options": [
+      "The First Noel",
+      "O Holy Night",
+      "Silent Night",
+      "Hark! The Herald Angels Sing"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "O Holy Night",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song by Bruce Springsteen and the E Street Band became a live favourite?",
+    "options": [
+      "Jingle Bells",
+      "Merry Christmas Baby",
+      "Blue Christmas",
+      "Santa Claus Is Comin' to Town"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Springsteen",
+      "Santa Claus Is Comin' to Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song by The Darkness reached Number 2 in the UK in 2003?",
+    "options": [
+      "Christmas Time (Don't Let the Bells End)",
+      "Merry Christmas Everybody",
+      "Do They Know It's Christmas?",
+      "Last Christmas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Darkness",
+      "Christmas Time"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which band's 2003 Christmas hit had the subtitle \"Don't Let the Bells End\"?",
+    "options": [
+      "Muse",
+      "McFly",
+      "The Darkness",
+      "Busted"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Darkness",
+      "Don't Let the Bells End"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song begins \"It's Christmas time, there's no need to be afraid\"?",
+    "options": [
+      "Happy Xmas (War Is Over)",
+      "Merry Xmas Everybody",
+      "Do They Know It's Christmas?",
+      "Last Christmas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Do They Know It's Christmas?",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song by John and Yoko includes the line \"War is over, if you want it\"?",
+    "options": [
+      "Imagine",
+      "Give Peace a Chance",
+      "Instant Karma",
+      "Happy Xmas (War Is Over)"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Happy Xmas (War Is Over)",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song asks \"Does your granny always tell ya that the old songs are the best\"?",
+    "options": [
+      "Lonely This Christmas",
+      "I Wish It Could Be Christmas Everyday",
+      "Step into Christmas",
+      "Merry Xmas Everybody"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Merry Xmas Everybody",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer has had UK Christmas hits with Mistletoe and Wine, Saviour's Day and The Millennium Prayer?",
+    "options": [
+      "Chris de Burgh",
+      "Cliff Richard",
+      "Elton John",
+      "Shakin' Stevens"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cliff Richard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song by The Waitresses tells of a woman who skips Christmas, then meets a man at an all-night shop?",
+    "options": [
+      "Christmas Wrapping",
+      "2000 Miles",
+      "Stop the Cavalry",
+      "Last Christmas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas Wrapping",
+      "The Waitresses"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Pogues band member co-wrote Fairytale of New York with Shane MacGowan?",
+    "options": [
+      "Terry Woods",
+      "Jem Finer",
+      "Spider Stacy",
+      "Philip Chevron"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Fairytale of New York",
+      "Jem Finer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Who sang Peace on Earth/Little Drummer Boy with Bing Crosby in 1977?",
+    "options": [
+      "David Bowie",
+      "Elton John",
+      "Mick Jagger",
+      "Freddie Mercury"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Little Drummer Boy",
+      "David Bowie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song features the sound \"pa rum pum pum pum\"?",
+    "options": [
+      "Sleigh Ride",
+      "Carol of the Bells",
+      "The Little Drummer Boy",
+      "Jingle Bells"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Little Drummer Boy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song by Chris Rea was written while he was stuck in traffic?",
+    "options": [
+      "Driving Home for Christmas",
+      "Josephine",
+      "The Road to Hell",
+      "On the Beach"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Driving Home for Christmas",
+      "traffic"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer duetted with Mariah Carey on a 2011 re-recording of All I Want for Christmas Is You?",
+    "options": [
+      "Ed Sheeran",
+      "Michael Bublé",
+      "Justin Bieber",
+      "John Legend"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "All I Want for Christmas Is You",
+      "Justin Bieber"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song by East 17 is often thought of as a Christmas song because of its bells and video?",
+    "options": [
+      "Stay Another Day",
+      "Thunder",
+      "It's Alright",
+      "House of Love"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stay Another Day",
+      "East 17"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song by Mud was sung by Les Gray in the style of Elvis?",
+    "options": [
+      "Oh Boy",
+      "Tiger Feet",
+      "The Cat Crept In",
+      "Lonely This Christmas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lonely This Christmas",
+      "Les Gray"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas hit was written by Johnny Marks and recorded by Burl Ives in 1964?",
+    "options": [
+      "A Holly Jolly Christmas",
+      "Jingle Bell Rock",
+      "Frosty the Snowman",
+      "Silver Bells"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Holly Jolly Christmas",
+      "Burl Ives"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song is about Christmas in the city, with \"city sidewalks, busy sidewalks\"?",
+    "options": [
+      "It's the Most Wonderful Time of the Year",
+      "Sleigh Ride",
+      "Silver Bells",
+      "Winter Wonderland"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Silver Bells",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song was originally called One Horse Open Sleigh?",
+    "options": [
+      "Jingle Bells",
+      "Winter Wonderland",
+      "Jingle Bell Rock",
+      "Sleigh Ride"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jingle Bells",
+      "One Horse Open Sleigh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which singer recorded the 2017 Christmas song Santa's Coming for Us?",
+    "options": [
+      "Adele",
+      "Lady Gaga",
+      "Pink",
+      "Sia"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Santa's Coming for Us",
+      "Sia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which girl group had a Christmas Number One with a song called Goodbye?",
+    "options": [
+      "All Saints",
+      "Sugababes",
+      "Spice Girls",
+      "Girls Aloud"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spice Girls",
+      "Goodbye"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which song begins \"Have yourself a merry little Christmas, let your heart be light\"?",
+    "options": [
+      "The Christmas Song",
+      "Have Yourself a Merry Little Christmas",
+      "White Christmas",
+      "Silver Bells"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Have Yourself a Merry Little Christmas",
+      "lyric"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Which Christmas song by Wham! was the first released in the UK on a double A-side with Everything She Wants?",
+    "options": [
+      "Careless Whisper",
+      "Last Christmas",
+      "Club Tropicana",
+      "Freedom"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Last Christmas",
+      "Everything She Wants"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "songs",
+    "difficulty": 2,
+    "question": "Where was the video for Last Christmas filmed?",
+    "options": [
+      "In a Swiss ski resort",
+      "In Lapland",
+      "In Austria",
+      "In Scotland"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Last Christmas",
+      "video"
+    ],
+    "source": "manual"
+  }
+]

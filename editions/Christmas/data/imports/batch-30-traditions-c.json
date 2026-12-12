@@ -1,0 +1,876 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "traditions",
+    "difficulty": 1,
+    "question": "In which town was Jesus born, according to the Gospels?",
+    "options": [
+      "Nazareth",
+      "Jerusalem",
+      "Jericho",
+      "Bethlehem"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which two Gospels tell the story of Jesus's birth?",
+    "options": [
+      "Matthew and Mark",
+      "Luke and John",
+      "Mark and John",
+      "Matthew and Luke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "traditions",
+    "difficulty": 1,
+    "question": "What three gifts did the Wise Men bring?",
+    "options": [
+      "Myrrh, spices and silk",
+      "Bread, wine and oil",
+      "Gold, frankincense and myrrh",
+      "Gold, silver and bronze"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which of these is a traditional name for one of the Wise Men?",
+    "options": [
+      "Balthazar",
+      "Bartholomew",
+      "Benedict",
+      "Barnabas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "How many Wise Men does the Bible say visited Jesus?",
+    "options": [
+      "Twelve",
+      "Three",
+      "It doesn't say",
+      "Two"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which angel told Mary she would have a baby?",
+    "options": [
+      "Gabriel",
+      "Raphael",
+      "Uriel",
+      "Michael"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "What was Joseph's trade?",
+    "options": [
+      "Fisherman",
+      "Tax collector",
+      "Shepherd",
+      "Carpenter"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which town did Mary and Joseph travel from to reach Bethlehem?",
+    "options": [
+      "Capernaum",
+      "Galilee City",
+      "Nazareth",
+      "Jerusalem"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Why did Mary and Joseph have to travel to Bethlehem?",
+    "options": [
+      "For a wedding",
+      "To visit the Temple",
+      "To escape a flood",
+      "For a census"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which Roman emperor ordered the census in the Nativity story?",
+    "options": [
+      "Julius Caesar",
+      "Caesar Augustus",
+      "Tiberius",
+      "Nero"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which king tried to find and kill the baby Jesus?",
+    "options": [
+      "David",
+      "Pontius",
+      "Solomon",
+      "Herod"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "To which country did Mary, Joseph and Jesus flee from Herod?",
+    "options": [
+      "Egypt",
+      "Syria",
+      "Greece",
+      "Persia"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What does the name Emmanuel mean?",
+    "options": [
+      "King of kings",
+      "Prince of peace",
+      "Born of light",
+      "God with us"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which saint is said to have made the first nativity scene in 1223?",
+    "options": [
+      "St Francis of Assisi",
+      "St Patrick",
+      "St Nicholas",
+      "St Benedict"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In which Italian town did St Francis set up the first nativity scene?",
+    "options": [
+      "Greccio",
+      "Assisi",
+      "Siena",
+      "Florence"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which church in Bethlehem stands over the traditional birthplace of Jesus?",
+    "options": [
+      "The Church of the Nativity",
+      "St Peter's Basilica",
+      "The Dome of the Rock",
+      "The Church of the Holy Sepulchre"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nativity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What does the word Advent mean?",
+    "options": [
+      "Winter",
+      "Coming",
+      "Candle",
+      "Waiting"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What colour is the third candle on many Advent wreaths?",
+    "options": [
+      "Green",
+      "Gold",
+      "Purple",
+      "Pink"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which day on 28 December remembers the children killed by Herod?",
+    "options": [
+      "St Stephen's Day",
+      "Holy Innocents' Day",
+      "Plough Monday",
+      "Candlemas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which archbishop, murdered in his cathedral in 1170, is remembered on 29 December?",
+    "options": [
+      "Thomas Cranmer",
+      "Anselm",
+      "Thomas Becket",
+      "Dunstan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "On which date is St Nicholas's Day?",
+    "options": [
+      "1 December",
+      "13 December",
+      "6 December",
+      "21 December"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which feast on 2 February once marked the very end of the Christmas season?",
+    "options": [
+      "Candlemas",
+      "Lammas",
+      "Martinmas",
+      "Michaelmas"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What special blessing does the Pope give from St Peter's on Christmas Day?",
+    "options": [
+      "Ave Maria",
+      "Gloria in Excelsis",
+      "Urbi et Orbi",
+      "Pax Romana"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Church calendar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which Duke of Bohemia is the hero of a famous carol set on the Feast of Stephen?",
+    "options": [
+      "Ludwig",
+      "Vaclav Havel",
+      "Casimir",
+      "Wenceslas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Carols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which Protestant reformer is said to have first put candles on a Christmas tree?",
+    "options": [
+      "Thomas More",
+      "John Knox",
+      "John Calvin",
+      "Martin Luther"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which two Baltic capitals both claim to have had the first Christmas tree?",
+    "options": [
+      "Helsinki and Tallinn",
+      "Oslo and Stockholm",
+      "Vilnius and Riga",
+      "Riga and Tallinn"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which German glassmaking town is famous for inventing glass Christmas baubles?",
+    "options": [
+      "Bamberg",
+      "Meissen",
+      "Lauscha",
+      "Dresden"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which US president lit the first National Christmas Tree at the White House in 1923?",
+    "options": [
+      "Herbert Hoover",
+      "Franklin Roosevelt",
+      "Woodrow Wilson",
+      "Calvin Coolidge"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which two decorations are usually found on top of a Christmas tree?",
+    "options": [
+      "A bell or a bow",
+      "A robin or a reindeer",
+      "A snowman or a candle",
+      "A star or an angel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In Norse myth, which god was killed by a dart made of mistletoe?",
+    "options": [
+      "Odin",
+      "Baldur",
+      "Thor",
+      "Loki"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Plants"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "The word Yule comes from which people's midwinter festival?",
+    "options": [
+      "The Greeks",
+      "The Celts",
+      "The Romans",
+      "The Norse"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Around which date is the winter solstice in the UK?",
+    "options": [
+      "21 December",
+      "31 December",
+      "1 December",
+      "25 December"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Why do robins appear on so many Christmas cards?",
+    "options": [
+      "A robin saved Santa",
+      "Robins only sing at Christmas",
+      "Prince Albert loved robins",
+      "Victorian postmen in red coats were nicknamed robins"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In which year did Royal Mail issue its first Christmas stamps?",
+    "options": [
+      "1981",
+      "1966",
+      "1953",
+      "1840"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In the panto Cinderella, who is Cinderella's loyal friend?",
+    "options": [
+      "Simple Simon",
+      "Widow Twankey",
+      "Wishee Washee",
+      "Buttons"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In which panto does the Dame Widow Twankey appear?",
+    "options": [
+      "Jack and the Beanstalk",
+      "Cinderella",
+      "Mother Goose",
+      "Aladdin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is the name of the villain in the panto Aladdin?",
+    "options": [
+      "Fleshcreep",
+      "King Rat",
+      "Abanazar",
+      "Baron Hardup"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which panto villain leads an army of rats?",
+    "options": [
+      "Abanazar",
+      "King Rat",
+      "Captain Hook",
+      "Fleshcreep"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "In Dick Whittington, what kind of animal is Dick's faithful companion?",
+    "options": [
+      "A cow",
+      "A goose",
+      "A cat",
+      "A dog"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What does Dick Whittington become at the end of his panto?",
+    "options": [
+      "King of England",
+      "Lord Mayor of London",
+      "Captain of a ship",
+      "Prince of Persia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is the name of Jack's cow in many versions of Jack and the Beanstalk?",
+    "options": [
+      "Buttercup",
+      "Daisy",
+      "Clarabelle",
+      "Bluebell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which panto character is Cinderella's hard-up father?",
+    "options": [
+      "Baron Bluebeard",
+      "Lord Penniless",
+      "Baron Hardup",
+      "Squire Skint"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "On which side of the stage does the good fairy traditionally enter in panto?",
+    "options": [
+      "Stage right",
+      "From above",
+      "Through the audience",
+      "Stage left"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which comedian brought panto back to the London Palladium in 2016?",
+    "options": [
+      "Paul O'Grady",
+      "Julian Clary",
+      "Christopher Biggins",
+      "Matt Lucas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which actor is one of Britain's best-known panto dames?",
+    "options": [
+      "Christopher Biggins",
+      "Ian McKellen",
+      "Brian Blessed",
+      "Hugh Grant"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is the name of Aladdin's brother in many pantos?",
+    "options": [
+      "Wishee Washee",
+      "Idle Jack",
+      "Buttons",
+      "Simple Simon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Panto"
+    ],
+    "source": "manual"
+  }
+]

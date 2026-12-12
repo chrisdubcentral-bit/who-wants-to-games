@@ -1,0 +1,648 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Lake District village is famous for the gingerbread first made by Sarah Nelson?",
+    "options": [
+      "Keswick",
+      "Hawkshead",
+      "Grasmere",
+      "Ambleside"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which fish pie, with heads poking through the crust, is eaten in Mousehole on Tom Bawcock's Eve?",
+    "options": [
+      "Fish pasty",
+      "Herring tart",
+      "Kedgeree pie",
+      "Stargazy pie"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "On which date is Tom Bawcock's Eve celebrated in Cornwall?",
+    "options": [
+      "6 December",
+      "23 December",
+      "6 January",
+      "31 December"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Leicestershire town is famous for pork pies, a Boxing Day favourite?",
+    "options": [
+      "Hinckley",
+      "Melton Mowbray",
+      "Market Harborough",
+      "Loughborough"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which smelly Gloucestershire cheese did Wallace and Gromit make famous?",
+    "options": [
+      "Single Gloucester",
+      "Cotswold Blue",
+      "Double Gloucester",
+      "Stinking Bishop"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Somerset village gave its name to the most popular British cheese?",
+    "options": [
+      "Glastonbury",
+      "Wells",
+      "Frome",
+      "Cheddar"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "From which country does Brie come?",
+    "options": [
+      "France",
+      "Switzerland",
+      "Italy",
+      "Belgium"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which crunchy snack sticks are flavoured with Marmite?",
+    "options": [
+      "Mini Cheddars",
+      "Grissini",
+      "Pretzels",
+      "Twiglets"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Party food"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which bakery chain's Festive Bake has chicken, stuffing, bacon and cranberry?",
+    "options": [
+      "Pret",
+      "Costa",
+      "Greggs",
+      "Subway"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "High street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which coffee chain is famous for its red cups at Christmas?",
+    "options": [
+      "Costa",
+      "Caffè Nero",
+      "Starbucks",
+      "Pret"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "High street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which drink is a whisky mac?",
+    "options": [
+      "Whisky and cola",
+      "Whisky and lemonade",
+      "Whisky and ginger wine",
+      "Whisky and milk"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Scottish island is linked to the whisky liqueur Drambuie?",
+    "options": [
+      "Skye",
+      "Mull",
+      "Arran",
+      "Islay"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Tudor dessert is made from whipped cream and wine?",
+    "options": [
+      "Blancmange",
+      "Junket",
+      "Syllabub",
+      "Flummery"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Desserts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In Spain, what do people eat one of on each stroke of midnight at New Year?",
+    "options": [
+      "Cherries",
+      "Grapes",
+      "Olives",
+      "Almonds"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "New Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In Greece, which fruit is smashed on the doorstep for luck at New Year?",
+    "options": [
+      "Pomegranate",
+      "Orange",
+      "Fig",
+      "Watermelon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "New Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In the southern USA, which beans are eaten on New Year's Day for luck?",
+    "options": [
+      "Baked beans",
+      "Black-eyed peas",
+      "Kidney beans",
+      "Butter beans"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "New Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which noodles are eaten in Japan on New Year's Eve?",
+    "options": [
+      "Soba",
+      "Glass noodles",
+      "Ramen",
+      "Udon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "New Year"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which Speyside village are Walkers shortbread made?",
+    "options": [
+      "Aberlour",
+      "Aviemore",
+      "Dufftown",
+      "Grantown-on-Spey"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What is a turkey crown?",
+    "options": [
+      "A turkey stuffed with fruit",
+      "The breast on the bone, without legs and wings",
+      "A ring of sausages around the turkey",
+      "A paper hat for the turkey"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What is it called when you spoon juices over a roasting turkey?",
+    "options": [
+      "Searing",
+      "Glazing",
+      "Brining",
+      "Basting"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "food",
+    "difficulty": 1,
+    "question": "Which meat comes from deer?",
+    "options": [
+      "Veal",
+      "Mutton",
+      "Venison",
+      "Gammon"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What did poorer Victorians pay into each week to afford a Christmas bird?",
+    "options": [
+      "A sock fund",
+      "A goose club",
+      "A Christmas kitty",
+      "A turkey bank"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What are marrons glacés?",
+    "options": [
+      "Frozen grapes",
+      "Candied chestnuts",
+      "Sugared almonds",
+      "Iced macarons"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "France"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spicy, chewy fruit and nut cake comes from Siena?",
+    "options": [
+      "Pandoro",
+      "Panforte",
+      "Panettone",
+      "Torrone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Spanish town is famous for soft turrón?",
+    "options": [
+      "Toledo",
+      "Córdoba",
+      "Jijona",
+      "Seville"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which thin biscuits of nuts and candied fruit are dipped in chocolate on one side?",
+    "options": [
+      "Biscotti",
+      "Brandy snaps",
+      "Florentines",
+      "Macaroons"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which crispy rolled ginger biscuits are often filled with cream?",
+    "options": [
+      "Brandy snaps",
+      "Florentines",
+      "Cannoli",
+      "Langues de chat"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which spice gives gingerbread its name?",
+    "options": [
+      "Cinnamon",
+      "Nutmeg",
+      "Allspice",
+      "Ginger"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Baking"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spice comes from the seed of a tree, with mace as its outer covering?",
+    "options": [
+      "Allspice",
+      "Cardamom",
+      "Nutmeg",
+      "Clove"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spices"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spice is the dried flower bud of a tree?",
+    "options": [
+      "Star anise",
+      "Nutmeg",
+      "Cinnamon",
+      "Clove"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spices"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spice comes from the bark of a tree?",
+    "options": [
+      "Ginger",
+      "Nutmeg",
+      "Cinnamon",
+      "Clove"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Spices"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which star-shaped spice tastes of liquorice and is used in mulled wine?",
+    "options": [
+      "Fennel",
+      "Caraway",
+      "Cardamom",
+      "Star anise"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spices"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Irish company first made cream crackers, in 1885?",
+    "options": [
+      "Huntley & Palmers",
+      "McVitie's",
+      "Carr's",
+      "Jacob's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Cumbrian biscuit maker's water biscuits are a cheeseboard favourite?",
+    "options": [
+      "Jacob's",
+      "Fox's",
+      "Walkers",
+      "Carr's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  }
+]

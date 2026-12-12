@@ -15,6 +15,8 @@ import oasisStages from '../../editions/Oasis/data/meta/stages.json' with { type
 import oasisEdition from '../../editions/Oasis/data/edition.json' with { type: 'json' };
 import creationStages from '../../editions/Creation/data/meta/stages.json' with { type: 'json' };
 import creationEdition from '../../editions/Creation/data/edition.json' with { type: 'json' };
+import christmasStages from '../../editions/Christmas/data/meta/stages.json' with { type: 'json' };
+import christmasEdition from '../../editions/Christmas/data/edition.json' with { type: 'json' };
 
 export function describeEdition(stagesFile, edition) {
   const stages = [...stagesFile.stages].sort((a, b) => a.order - b.order);
@@ -36,4 +38,5 @@ export const EDITIONS = {
   // Keyed by the id in each edition.json (what the game sends), not the folder name: the Oasis folder is "Oasis"
   oasis: describeEdition(oasisStages, oasisEdition),
   Creation: describeEdition(creationStages, creationEdition),
+  Christmas: describeEdition(christmasStages, christmasEdition),
 };

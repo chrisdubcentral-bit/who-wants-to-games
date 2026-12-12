@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "_note": "Stages are Santa's workshop jobs, lowest to highest. The questions are filed under the keys stage-1..stage-8, so keep the keys if you rename a stage.",
+  "stages": [
+    { "order": 1, "key": "stage-1", "label": "Junior Elf", "short": "ELF", "difficulty": [1, 1] },
+    { "order": 2, "key": "stage-2", "label": "Toy Wrapper", "short": "WRAP", "difficulty": [1, 2] },
+    { "order": 3, "key": "stage-3", "label": "Reindeer Groomer", "short": "DEER", "difficulty": [2, 2] },
+    { "order": 4, "key": "stage-4", "label": "Sleigh Loader", "short": "LOAD", "difficulty": [2, 3] },
+    { "order": 5, "key": "stage-5", "label": "Chief Present Sorter", "short": "SORT", "difficulty": [3, 3] },
+    { "order": 6, "key": "stage-6", "label": "Head Elf", "short": "HEAD", "difficulty": [3, 4] },
+    { "order": 7, "key": "stage-7", "label": "Santa's Right-Hand Elf", "short": "RIGHT", "difficulty": [4, 5] },
+    { "order": 8, "key": "stage-8", "label": "Deputy Santa", "short": "DEP", "difficulty": [5, 5] }
+  ]
+}

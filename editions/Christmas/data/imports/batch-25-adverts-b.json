@@ -1,0 +1,496 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which Scottish soft drink had a Christmas advert where the Snowman steals the boy's drink?",
+    "options": [
+      "Irn-Bru",
+      "Tunnock's Tea Cakes",
+      "Barr's Cream Soda",
+      "Vimto"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Irn-Bru"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which chocolate's adverts had Dawn French insisting it wasn't Terry's, it was hers?",
+    "options": [
+      "Quality Street",
+      "Toblerone",
+      "Terry's Chocolate Orange",
+      "Celebrations"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Chocolate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which chocolates were served at the ambassador's reception in a famous advert?",
+    "options": [
+      "Lindor",
+      "After Eight",
+      "Thorntons Continental",
+      "Ferrero Rocher"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chocolate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which shop's Christmas adverts used the song Here Come the Girls from 2007?",
+    "options": [
+      "Superdrug",
+      "Debenhams",
+      "Boots",
+      "Marks & Spencer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Boots"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which actor voiced Percy Pig in M&S's 2021 Christmas advert?",
+    "options": [
+      "Tom Hardy",
+      "Tom Daley",
+      "Tom Holland",
+      "Tom Hiddleston"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which comedian voiced the Christmas fairy in M&S adverts?",
+    "options": [
+      "Dawn French",
+      "Jennifer Saunders",
+      "Miranda Hart",
+      "Catherine Tate"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which actress voiced M&S's famous \"This is not just food\" adverts?",
+    "options": [
+      "Joanna Lumley",
+      "Dervla Kirwan",
+      "Kate Winslet",
+      "Helena Bonham Carter"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which airport's Christmas adverts featured an old couple of teddy bears, Doris and Edward?",
+    "options": [
+      "Gatwick",
+      "Glasgow",
+      "Manchester",
+      "Heathrow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Airports"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which actor narrated Aldi's first Kevin the Carrot advert in 2016?",
+    "options": [
+      "Jim Broadbent",
+      "Ian McKellen",
+      "Brian Cox",
+      "Michael Caine"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Aldi"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which footballer did Aldi spoof with the vegetable Marcus Radishford?",
+    "options": [
+      "Raheem Sterling",
+      "Jack Grealish",
+      "Harry Kane",
+      "Marcus Rashford"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Aldi"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which film director made Coca-Cola's 2020 advert about a dad trekking to the North Pole?",
+    "options": [
+      "Richard Curtis",
+      "Edgar Wright",
+      "Guy Ritchie",
+      "Taika Waititi"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Coca-Cola"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which reunited girl group starred in Tesco's 2007 Christmas advert?",
+    "options": [
+      "All Saints",
+      "Spice Girls",
+      "Sugababes",
+      "Girls Aloud"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tesco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did Tesco's 2020 advert say there wasn't that year, after a hard year for everyone?",
+    "options": [
+      "A turkey shortage",
+      "A naughty list",
+      "A Boxing Day sale",
+      "A Christmas number one"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tesco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did the dad sing about down the phone in Sainsbury's 2020 advert?",
+    "options": [
+      "Sprouts",
+      "Gravy",
+      "Pigs in blankets",
+      "Christmas pudding"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which Victorian job did Nicholas have in Sainsbury's 2019 Christmas advert?",
+    "options": [
+      "Chimney sweep",
+      "Milkman",
+      "Postman",
+      "Lamplighter"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which supermarket's 2012 slogan said that behind every great Christmas there's mum?",
+    "options": [
+      "Co-op",
+      "Morrisons",
+      "Tesco",
+      "Asda"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Supermarkets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "In Disney's 2020 advert From Our Family to Yours, which toy did the granddaughter repair for her Lola?",
+    "options": [
+      "Buzz Lightyear",
+      "Mickey Mouse",
+      "Winnie the Pooh",
+      "Donald Duck"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Disney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which Oasis member wrote Half the World Away, used in John Lewis's 2015 advert?",
+    "options": [
+      "Noel Gallagher",
+      "Paul Arthurs",
+      "Liam Gallagher",
+      "Gem Archer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which sitcom used Half the World Away as its theme tune?",
+    "options": [
+      "Phoenix Nights",
+      "Gavin & Stacey",
+      "The Royle Family",
+      "The Office"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which Smiths song was covered by Slow Moving Millie for John Lewis's 2011 advert?",
+    "options": [
+      "There Is a Light That Never Goes Out",
+      "This Charming Man",
+      "Please, Please, Please, Let Me Get What I Want",
+      "Heaven Knows I'm Miserable Now"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which Guns N' Roses song was covered in John Lewis's 2009 Christmas advert?",
+    "options": [
+      "Patience",
+      "Sweet Child o' Mine",
+      "November Rain",
+      "Paradise City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "What did a pile of presents cast a shadow of in John Lewis's 2007 advert?",
+    "options": [
+      "A reindeer",
+      "Santa's sleigh",
+      "A dog",
+      "A snowman"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which REO Speedwagon song was covered by Bastille's Dan Smith for Excitable Edgar?",
+    "options": [
+      "Take It on the Run",
+      "Keep On Loving You",
+      "Can't Fight This Feeling",
+      "Roll with the Changes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which band covered One Day I'll Fly Away for Buster the Boxer?",
+    "options": [
+      "Elbow",
+      "Vaults",
+      "Keane",
+      "London Grammar"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "What are the Coca-Cola Christmas lorries covered in?",
+    "options": [
+      "Fairy lights",
+      "Pictures of polar bears",
+      "Snow and holly",
+      "Tinsel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Coca-Cola"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "adverts",
+    "difficulty": 2,
+    "question": "Which animals have often starred in Coca-Cola's winter adverts?",
+    "options": [
+      "Polar bears",
+      "Penguins",
+      "Huskies",
+      "Reindeer"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Coca-Cola"
+    ],
+    "source": "manual"
+  }
+]

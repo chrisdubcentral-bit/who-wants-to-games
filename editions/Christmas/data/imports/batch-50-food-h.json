@@ -1,0 +1,420 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which law stops large shops in England and Wales opening on Christmas Day?",
+    "options": [
+      "The Christmas Day (Trading) Act 2004",
+      "The Holidays Act 1871",
+      "The Shops Act 1912",
+      "The Sunday Trading Act 1950"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Shops"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which coffee liqueur comes from Jamaica?",
+    "options": [
+      "Sheridan's",
+      "Baileys",
+      "Tia Maria",
+      "Kahlúa"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which coffee liqueur comes from Mexico?",
+    "options": [
+      "Galliano",
+      "Kahlúa",
+      "Tia Maria",
+      "Frangelico"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which orange liqueur comes from France?",
+    "options": [
+      "Limoncello",
+      "Midori",
+      "Cointreau",
+      "Amaretto"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Italian liqueur tastes of almonds?",
+    "options": [
+      "Frangelico",
+      "Amaretto",
+      "Strega",
+      "Sambuca"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "How many coffee beans are traditionally floated in a glass of sambuca?",
+    "options": [
+      "Seven",
+      "Five",
+      "One",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Portuguese island gives its name to a fortified wine often added to gravy?",
+    "options": [
+      "Madeira",
+      "Porto Santo",
+      "Faro",
+      "Azores"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which French region gives its name to a famous brandy?",
+    "options": [
+      "Chablis",
+      "Cognac",
+      "Burgundy",
+      "Champagne"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is Calvados made from?",
+    "options": [
+      "Grapes",
+      "Pears",
+      "Apples",
+      "Plums"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "From which French region does Camembert come?",
+    "options": [
+      "Alsace",
+      "Normandy",
+      "Brittany",
+      "Provence"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which French blue cheese is made from sheep's milk and aged in caves?",
+    "options": [
+      "Comté",
+      "Roquefort",
+      "Reblochon",
+      "Brie"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Dutch cheese is famous for its red wax coat?",
+    "options": [
+      "Leerdammer",
+      "Gouda",
+      "Maasdam",
+      "Edam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which Yorkshire town is Wensleydale cheese made?",
+    "options": [
+      "Skipton",
+      "Hawes",
+      "Settle",
+      "Richmond"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which crumbly white cheese is named after a Welsh town?",
+    "options": [
+      "Cheshire",
+      "Lancashire",
+      "Cheddar",
+      "Caerphilly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In which county is Shropshire Blue cheese actually made?",
+    "options": [
+      "Cheshire",
+      "Staffordshire",
+      "Nottinghamshire",
+      "Shropshire"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What is a tin of Danish butter cookies famously used for once it is empty?",
+    "options": [
+      "Storing cash",
+      "Growing herbs",
+      "Keeping teeth",
+      "Keeping sewing things"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What do Americans call brandy butter?",
+    "options": [
+      "Hard sauce",
+      "Brandy cream",
+      "Sweet butter",
+      "Sauce royale"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "How do Brazil nuts grow on the tree?",
+    "options": [
+      "Packed inside a hard round pod",
+      "In long beans",
+      "One at a time like conkers",
+      "In bunches like grapes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nuts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which coffee, milk and spirit drink is a Christmas favourite in Chile?",
+    "options": [
+      "Mate",
+      "Pisco sour",
+      "Chicha",
+      "Cola de mono"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Chile"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which purple rice cake steamed in bamboo is sold outside churches in the Philippines at Christmas?",
+    "options": [
+      "Ube jam",
+      "Halo-halo",
+      "Puto bumbong",
+      "Bibingka"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Philippines"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is hidden in the Serbian Christmas bread česnica?",
+    "options": [
+      "A coin",
+      "A ring",
+      "An almond",
+      "A bean"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Serbia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spiced bread fried in egg and sugar is a Christmas treat in Brazil and Portugal?",
+    "options": [
+      "Pão de queijo",
+      "Brigadeiro",
+      "Rabanada",
+      "Churros"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Brazil"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,819 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which Norfolk turkey farmer was famous for saying his birds were \"bootiful\"?",
+    "options": [
+      "Gordon Ramsay",
+      "Rick Stein",
+      "Bernard Manning",
+      "Bernard Matthews"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Turkey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What is traditionally done to a Christmas cake in the weeks before Christmas?",
+    "options": [
+      "It is buried",
+      "It is kept in the fridge",
+      "It is frozen",
+      "It is fed with brandy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas cake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Scottish fruit cake is decorated with whole almonds on top?",
+    "options": [
+      "Dundee cake",
+      "Selkirk bannock",
+      "Black bun",
+      "Simnel cake"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas cake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "How is a Christmas pudding usually cooked?",
+    "options": [
+      "Steamed",
+      "Fried",
+      "Barbecued",
+      "Grilled"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which glazed joint of meat is often served cold on Boxing Day?",
+    "options": [
+      "Gammon",
+      "Lamb",
+      "Venison",
+      "Beef Wellington"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Boxing Day"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which bright yellow mustard pickle goes well with cold Boxing Day meats?",
+    "options": [
+      "Relish",
+      "Chutney",
+      "Branston",
+      "Piccalilli"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Boxing Day"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What do chocolate coins in gold foil traditionally represent?",
+    "options": [
+      "The Three Kings' coins",
+      "Lottery winnings",
+      "St Nicholas's gifts of gold",
+      "Pirate treasure"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "After which Japanese province are satsumas named?",
+    "options": [
+      "Hokkaido",
+      "Osaka",
+      "Kyoto",
+      "Satsuma"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fruit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which German city is famous for its marzipan?",
+    "options": [
+      "Bonn",
+      "Hamburg",
+      "Leipzig",
+      "Lübeck"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "After whom were Cadbury Roses chocolates named?",
+    "options": [
+      "Mr Cadbury's wife Rose",
+      "The Tudor rose",
+      "A flower show",
+      "The Rose Brothers, who made the wrapping machines"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What are the names of the soldier and lady on old Quality Street tins?",
+    "options": [
+      "Captain Sweet and Miss Penny",
+      "Colonel Toffee and Lady Chocolate",
+      "Major Quality and Miss Sweetly",
+      "General Fudge and Mrs Cream"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which round gold Quality Street sweet is often left at the bottom of the tin?",
+    "options": [
+      "The Strawberry Delight",
+      "The Purple One",
+      "The Green Triangle",
+      "The Toffee Penny"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which green Quality Street chocolate is shaped like a triangle?",
+    "options": [
+      "The Green Triangle",
+      "The Orange Crunch",
+      "The Toffee Finger",
+      "The Purple One"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which of these spices is commonly used in mulled wine?",
+    "options": [
+      "Cumin",
+      "Cinnamon",
+      "Turmeric",
+      "Paprika"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What should you cut into the base of a Brussels sprout before cooking, by tradition?",
+    "options": [
+      "A star",
+      "A line",
+      "A cross",
+      "A circle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which brand of sage and onion stuffing mix is a British favourite?",
+    "options": [
+      "Bisto",
+      "Paxo",
+      "Oxo",
+      "Bovril"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which gravy brand's adverts had the Bisto Kids sniffing the air?",
+    "options": [
+      "Knorr",
+      "Paxo",
+      "Bisto",
+      "Oxo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What was the Yorkshire Christmas pie of the 1700s famous for?",
+    "options": [
+      "Having a live bird inside",
+      "Being made of gold leaf",
+      "Several birds stuffed inside each other",
+      "Being as big as a cart"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is a turducken?",
+    "options": [
+      "A turkey-shaped cake",
+      "A chicken in a duck in a turkey",
+      "A duck-flavoured gravy",
+      "A turkey and duck curry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which cook's 1990 book Christmas became a bestselling guide to the big day?",
+    "options": [
+      "Delia Smith",
+      "Fanny Cradock",
+      "Nigella Lawson",
+      "Mary Berry"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cooks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which cook published Nigella Christmas in 2008?",
+    "options": [
+      "Lorraine Pascale",
+      "Delia Smith",
+      "Gizzi Erskine",
+      "Nigella Lawson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cooks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which chef's Christmas pudding with a hidden orange sold out at Waitrose in 2010?",
+    "options": [
+      "Gordon Ramsay",
+      "Heston Blumenthal",
+      "Marco Pierre White",
+      "Jamie Oliver"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cooks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Dutch spiced biscuits are eaten around St Nicholas's Day?",
+    "options": [
+      "Stroopwafels",
+      "Bitterballen",
+      "Speculaas",
+      "Poffertjes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Netherlands"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Norwegian tower cake is made from stacked rings of almond biscuit?",
+    "options": [
+      "Bløtkake",
+      "Lefse",
+      "Krumkake",
+      "Kransekake"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Norway"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Greek honey biscuits are baked at Christmas?",
+    "options": [
+      "Baklava",
+      "Loukoumades",
+      "Melomakarona",
+      "Koulourakia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Greece"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is hidden in the Greek New Year cake vasilopita?",
+    "options": [
+      "A bean",
+      "A ring",
+      "An almond",
+      "A coin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Greece"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What kind of cake do Japanese families traditionally eat at Christmas?",
+    "options": [
+      "Chocolate log",
+      "Fruit cake",
+      "Strawberry shortcake",
+      "Cheesecake"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Japan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is the marzipan inside a stollen said to represent?",
+    "options": [
+      "The baby Jesus in swaddling clothes",
+      "The Star of Bethlehem",
+      "The manger",
+      "Snow on the hills"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "According to legend, panettone was named after a baker's boy called what?",
+    "options": [
+      "Luigi",
+      "Toni",
+      "Marco",
+      "Paolo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "According to legend, which German city's choirmaster first handed out candy canes?",
+    "options": [
+      "Cologne",
+      "Munich",
+      "Berlin",
+      "Hamburg"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which berries are steeped in gin to make a winter liqueur ready for Christmas?",
+    "options": [
+      "Cranberries",
+      "Blackberries",
+      "Elderberries",
+      "Sloes"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What was lamb's wool, an old wassail drink?",
+    "options": [
+      "Sheep's milk with honey",
+      "Mulled wine with cream",
+      "Whisky with oats",
+      "Hot ale with roasted apple pulp"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which fish is often served smoked with scrambled eggs for Christmas breakfast?",
+    "options": [
+      "Haddock",
+      "Salmon",
+      "Kipper",
+      "Mackerel"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Breakfast"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which French region does champagne come from?",
+    "options": [
+      "Champagne",
+      "Burgundy",
+      "Bordeaux",
+      "Alsace"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Italian sparkling wine is a cheaper alternative to champagne at Christmas parties?",
+    "options": [
+      "Cava",
+      "Asti Spumante",
+      "Lambrusco",
+      "Prosecco"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Spanish sparkling wine is a Christmas party favourite?",
+    "options": [
+      "Sekt",
+      "Crémant",
+      "Prosecco",
+      "Cava"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which tool is traditionally used to open walnuts and Brazil nuts at Christmas?",
+    "options": [
+      "A nutcracker",
+      "A corkscrew",
+      "A garlic press",
+      "A tin opener"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nuts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which nut is shaped a bit like a tiny brain?",
+    "options": [
+      "Almond",
+      "Walnut",
+      "Brazil nut",
+      "Hazelnut"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nuts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Christmas fruit is a cross between a mandarin and a sweet orange?",
+    "options": [
+      "Kumquat",
+      "Satsuma",
+      "Tangerine",
+      "Clementine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Fruit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which vegetable is often roasted with honey alongside the turkey?",
+    "options": [
+      "Parsnips",
+      "Leeks",
+      "Broccoli",
+      "Cauliflower"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which red vegetable is often braised with apple at Christmas?",
+    "options": [
+      "Beetroot",
+      "Red pepper",
+      "Radish",
+      "Red cabbage"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which nuts are often mixed with Brussels sprouts as a festive side dish?",
+    "options": [
+      "Pistachios",
+      "Chestnuts",
+      "Peanuts",
+      "Cashews"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Christmas sweet is made from egg whites, sugar and nuts, especially in Italy and Spain?",
+    "options": [
+      "Marshmallow",
+      "Fudge",
+      "Toffee",
+      "Nougat"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  }
+]

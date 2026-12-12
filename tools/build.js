@@ -283,9 +283,9 @@ function carousel(editions) {
   return fillCarousel(part[1], editions);
 }
 
-/** Plain text links to each hosted edition, under the front page's carousel ("Celtic Edition" from "… · Celtic Edition"). */
+/** Plain text links to each hosted edition, under the front page's carousel ("Celtic Edition" from "… · Celtic Edition", or "Christmas Edition" from its accent word). */
 function editionLinks(editions) {
-  const name = (e) => e.title.split(' · ').pop();
+  const name = (e) => (e.title.includes(' · ') ? e.title.split(' · ').pop() : `${e.home.accent} Edition`);
   return `    <nav class="edition-links" aria-label="All quizzes">${editions.map((e) => `<a href="editions/${encodeURIComponent(e.id)}/index.html">${esc(name(e))}</a>`).join('')}</nav>\n`;
 }
 

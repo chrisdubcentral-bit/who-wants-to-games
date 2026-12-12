@@ -99,7 +99,7 @@ export function render(root, app) {
       || (helped ? t('newspaper.helped') : standard);
     const isLong = headline.length > standard.length;
     const el = html(`
-      <div class="splash" aria-hidden="true">
+      <div class="splash" data-stage="${won.order}" aria-hidden="true">
         <div class="paper">
           <div class="paper-masthead">${esc(t('newspaper.masthead'))}</div>
           <div class="paper-dateline"><span>${esc(t('newspaper.special'))}</span><span>${esc(won.label)}</span><span>Extra!</span></div>

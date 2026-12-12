@@ -1,0 +1,705 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is a male turkey called?",
+    "options": [
+      "A tom",
+      "A cob",
+      "A drake",
+      "A cockerel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Turkey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is a baby turkey called?",
+    "options": [
+      "A cygnet",
+      "A poult",
+      "A squab",
+      "A gosling"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Turkey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "To which continent are wild turkeys native?",
+    "options": [
+      "Europe",
+      "Africa",
+      "North America",
+      "Asia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Turkey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is the scientific name for a bird's wishbone?",
+    "options": [
+      "Sternum",
+      "Furcula",
+      "Scapula",
+      "Clavicle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Turkey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Brussels sprouts belong to the same species as which vegetable?",
+    "options": [
+      "Cabbage",
+      "Spinach",
+      "Celery",
+      "Lettuce"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which kind of chestnut can you safely roast and eat?",
+    "options": [
+      "Water chestnut",
+      "Conker",
+      "Horse chestnut",
+      "Sweet chestnut"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nuts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "How can growers tell that a cranberry is ripe and good?",
+    "options": [
+      "It floats sideways",
+      "It squeaks",
+      "It bounces",
+      "It glows"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fruit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "How are many cranberries harvested?",
+    "options": [
+      "By sheep grazing",
+      "By hand with tweezers",
+      "By flooding the bogs so they float",
+      "By shaking the trees"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fruit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which medieval dish of meat, fruit and spices was an ancestor of the Christmas pudding?",
+    "options": [
+      "Plum pottage",
+      "Syllabub",
+      "Frumenty pie",
+      "Blancmange"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which of these cakes is traditionally eaten at Easter, not Christmas?",
+    "options": [
+      "Dundee cake",
+      "Simnel cake",
+      "Panettone",
+      "Stollen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas cake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is mulled wine called in France?",
+    "options": [
+      "Vin de Noël",
+      "Vin brûlé",
+      "Vin rouge",
+      "Vin chaud"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Italian ski drink is made with advocaat and brandy?",
+    "options": [
+      "Bombardino",
+      "Bellini",
+      "Negroni",
+      "Limoncello"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which Scottish drink is made from oatmeal, honey and whisky?",
+    "options": [
+      "Cranachan",
+      "Atholl brose",
+      "Het pint",
+      "Rusty nail"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which company owns Quality Street today?",
+    "options": [
+      "Ferrero",
+      "Nestlé",
+      "Cadbury",
+      "Mars"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which of these chocolate bars is NOT found in a tub of Celebrations?",
+    "options": [
+      "Maltesers Teasers",
+      "Bounty",
+      "Twix",
+      "Dairy Milk"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which company makes Heroes?",
+    "options": [
+      "Nestlé",
+      "Lindt",
+      "Mars",
+      "Cadbury"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which chocolate comes with the advice to tap it and unwrap it?",
+    "options": [
+      "Terry's Chocolate Orange",
+      "Ferrero Rocher",
+      "Lindor",
+      "Toblerone"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which fruit-shaped chocolate did Terry's make before the Chocolate Orange took over?",
+    "options": [
+      "A Chocolate Lemon",
+      "A Chocolate Apple",
+      "A Chocolate Pear",
+      "A Chocolate Banana"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In which Swiss city was Toblerone first made in 1908?",
+    "options": [
+      "Geneva",
+      "Bern",
+      "Basel",
+      "Zurich"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which Italian town is Ferrero, maker of Ferrero Rocher, based?",
+    "options": [
+      "Turin",
+      "Modena",
+      "Alba",
+      "Parma"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which crunchy chocolate sticks come in mint and orange flavours?",
+    "options": [
+      "Mikado",
+      "Matchmakers",
+      "Chocolate Fingers",
+      "Twiglets"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Bristol sherry, sold in a blue bottle, is a Christmas favourite?",
+    "options": [
+      "Tio Pepe",
+      "Croft Original",
+      "Harvey's Bristol Cream",
+      "Bristol Milk Stout"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which river valley is port wine made?",
+    "options": [
+      "The Ebro",
+      "The Loire",
+      "The Rhine",
+      "The Douro"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which sparkling perry with a leaping deer was a 1960s and 70s Christmas party drink?",
+    "options": [
+      "Babycham",
+      "Cherry B",
+      "Lambrini",
+      "Pony"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which two ingredients make Baileys?",
+    "options": [
+      "Rum and chocolate",
+      "Brandy and coffee",
+      "Irish whiskey and cream",
+      "Vodka and milk"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Drinks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "According to the popular story, what do the letters of Bisto stand for?",
+    "options": [
+      "Best In Sauce Tasting Order",
+      "Boil It, Stir, Then Offer",
+      "Browns, Seasons, Thickens In One",
+      "Beef Is Simply The Original"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which spicy dish is a classic way to use up leftover turkey?",
+    "options": [
+      "Turkey ice cream",
+      "Turkey curry",
+      "Turkey sushi",
+      "Turkey trifle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Leftovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which opera singer is the American leftover turkey pasta bake named after?",
+    "options": [
+      "Luisa Tetrazzini",
+      "Jenny Lind",
+      "Maria Callas",
+      "Nellie Melba"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Leftovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What shape are the shortbread pieces called petticoat tails?",
+    "options": [
+      "Stars",
+      "Wedges cut from a round",
+      "Squares",
+      "Fingers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which melted Swiss cheese dish is a popular Christmas market snack?",
+    "options": [
+      "Fondue chinoise",
+      "Raclette",
+      "Croque monsieur",
+      "Welsh rarebit"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas markets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which sweet nuts are sold hot in paper cones at Christmas markets?",
+    "options": [
+      "Salted peanuts",
+      "Macadamias",
+      "Pistachios",
+      "Candied almonds"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas markets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What do many German families eat on Christmas Eve?",
+    "options": [
+      "Carp and chips",
+      "Pizza",
+      "Roast goose and dumplings",
+      "Sausages and potato salad"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Germany"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is the Swedish Christmas ham coated with before roasting?",
+    "options": [
+      "Marmalade",
+      "Honey and cloves",
+      "Mustard and breadcrumbs",
+      "Brown sugar and pineapple"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Scandinavia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which potato and vegetable salad with mayonnaise is a Russian New Year favourite?",
+    "options": [
+      "Waldorf salad",
+      "Olivier salad",
+      "Coleslaw",
+      "Niçoise salad"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Russia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which sweet wheat-berry dish is the first of the twelve Ukrainian Christmas Eve dishes?",
+    "options": [
+      "Kutia",
+      "Holubtsi",
+      "Borscht",
+      "Varenyky"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ukraine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "What is christopsomo, baked in Greece at Christmas?",
+    "options": [
+      "Christ's bread",
+      "A lamb stew",
+      "A honey cake",
+      "A fish pie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Greece"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 4,
+    "question": "In Peru, what is panettone traditionally eaten with at Christmas?",
+    "options": [
+      "Ice cream",
+      "Hot chocolate",
+      "Custard",
+      "Coffee"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peru"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What was the name of the girl in John Lewis's 2015 Man on the Moon advert?",
+    "options": [
+      "Ava",
+      "Ellie",
+      "Bridget",
+      "Lily"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "What was the name of the girl whose trampoline Buster bounced on?",
+    "options": [
+      "Bridget",
+      "Ava",
+      "Lily",
+      "Molly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "What was the name of the girl who befriended Excitable Edgar?",
+    "options": [
+      "Bridget",
+      "Skye",
+      "Ava",
+      "Lily"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "What was the name of the boy who met Skye the alien in John Lewis's 2021 advert?",
+    "options": [
+      "Joe",
+      "Nathan",
+      "Max",
+      "Sam"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What kind of shop did John Lewis's 2024 advert The Gifting Hour take place in?",
+    "options": [
+      "A dry cleaner's",
+      "A bookshop",
+      "A toy shop",
+      "A bakery"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Lewis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did Dave the dad build in Sainsbury's 2016 advert, so he could spend more time with his family?",
+    "options": [
+      "A robot elf",
+      "A time machine",
+      "A machine to copy himself",
+      "A flying sleigh"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did Mog accidentally start in Sainsbury's 2015 Christmas advert?",
+    "options": [
+      "A snowball fight",
+      "A power cut",
+      "A flood",
+      "A kitchen fire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which director made Sainsbury's 2013 film Christmas in a Day from footage sent in by the public?",
+    "options": [
+      "Kevin Macdonald",
+      "Ken Loach",
+      "Danny Boyle",
+      "Richard Curtis"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sainsbury's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "adverts",
+    "difficulty": 4,
+    "question": "Which actress starred in M&S's 2013 Christmas advert based on fairy tales?",
+    "options": [
+      "Keira Knightley",
+      "Emma Watson",
+      "Helena Bonham Carter",
+      "Kate Winslet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "M&S"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which two religious leaders gave each other knee pads in Amazon's 2016 advert?",
+    "options": [
+      "A monk and a vicar",
+      "A rabbi and a priest",
+      "A bishop and a rabbi",
+      "A vicar and an imam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Amazon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What was the name of the imaginary friend in McDonald's 2021 Christmas advert?",
+    "options": [
+      "Imaginary Iggy",
+      "Pretend Pete",
+      "Make-believe Max",
+      "Invisible Ivy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "McDonald's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "What did Santa show at the door in Tesco's 2021 advert, causing complaints?",
+    "options": [
+      "A passport",
+      "A parking ticket",
+      "A naughty list",
+      "A Covid vaccine pass"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tesco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "adverts",
+    "difficulty": 3,
+    "question": "Which supermarket's 2021 advert starred Farmer Christmas?",
+    "options": [
+      "Asda",
+      "Tesco",
+      "Morrisons",
+      "Co-op"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supermarkets"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Including Rudolph, how many reindeer pull Santa's sleigh?",
+    "options": [
+      "Ten",
+      "Nine",
+      "Eight",
+      "Twelve"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Why might Santa's antlered reindeer actually be female?",
+    "options": [
+      "Females are bigger",
+      "Males live in the south",
+      "Male reindeer can't fly",
+      "Female reindeer keep their antlers through winter"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "What are reindeer called in North America?",
+    "options": [
+      "Wapiti",
+      "Moose",
+      "Caribou",
+      "Elk"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which people of Lapland have herded reindeer for centuries?",
+    "options": [
+      "The Sámi",
+      "The Picts",
+      "The Basques",
+      "The Inuit"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Reindeer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "How did NORAD's Santa tracking begin in 1955?",
+    "options": [
+      "A child wrote to the army",
+      "The president asked for it",
+      "A pilot saw a sleigh on radar",
+      "A newspaper advert printed the wrong phone number"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Where did Britain's first department store Christmas grotto open in 1879?",
+    "options": [
+      "Kendals in Manchester",
+      "Jenners in Edinburgh",
+      "Lewis's in Liverpool",
+      "Harrods in London"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Santa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What were some of the first artificial Christmas trees made from?",
+    "options": [
+      "Painted paper",
+      "Copper wire",
+      "Dyed goose feathers",
+      "Pine-scented wool"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which company made artificial trees in the 1930s using the bristles from toilet brushes?",
+    "options": [
+      "Dyson",
+      "The Addis Brush Company",
+      "Kenwood",
+      "Hoover"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Trees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What does the Met Office count as a white Christmas?",
+    "options": [
+      "Snow for a whole day",
+      "One snowflake falling in the UK on 25 December",
+      "Snow lying on the ground at noon",
+      "Snow in London"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Weather"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which London roof did bookmakers traditionally use to decide bets on a white Christmas?",
+    "options": [
+      "Buckingham Palace",
+      "St Paul's Cathedral",
+      "The BBC",
+      "The Air Ministry building"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Weather"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In which year did the UK last have a widespread white Christmas with lying snow?",
+    "options": [
+      "1995",
+      "2010",
+      "2004",
+      "2018"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Weather"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which cup is raced for in the Serpentine in London on Christmas morning?",
+    "options": [
+      "The Boxing Day Dip",
+      "The Peter Pan Cup",
+      "The Christmas Plunge",
+      "The Santa Splash"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sport"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which author wrote King George V's first royal Christmas broadcast in 1932?",
+    "options": [
+      "Thomas Hardy",
+      "Rudyard Kipling",
+      "Arthur Conan Doyle",
+      "J.M. Barrie"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Royal Christmas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which author wrote How the Grinch Stole Christmas! in 1957?",
+    "options": [
+      "Maurice Sendak",
+      "Dr. Seuss",
+      "Shel Silverstein",
+      "Roald Dahl"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Books"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Which composer wrote the music for the ballet The Nutcracker?",
+    "options": [
+      "Rachmaninov",
+      "Prokofiev",
+      "Tchaikovsky",
+      "Stravinsky"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is the name of the girl who gets the Nutcracker as a present in many productions?",
+    "options": [
+      "Alice",
+      "Clara",
+      "Gretel",
+      "Wendy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which fairy dances in Tchaikovsky's The Nutcracker?",
+    "options": [
+      "The Tooth Fairy",
+      "The Lilac Fairy",
+      "The Sugar Plum Fairy",
+      "The Snow Fairy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Who does the Nutcracker battle in the ballet?",
+    "options": [
+      "The Rat Catcher",
+      "The Toy Soldier",
+      "The Mouse King",
+      "The Snow Queen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which composer wrote Messiah, often performed at Christmas?",
+    "options": [
+      "Haydn",
+      "Bach",
+      "Mozart",
+      "Handel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "During which part of Handel's Messiah do audiences traditionally stand?",
+    "options": [
+      "The overture",
+      "The interval",
+      "The final Amen",
+      "The Hallelujah chorus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Music"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Why is Christmas Island in the Indian Ocean so called?",
+    "options": [
+      "Its first settler was called Christmas",
+      "It was sighted on Christmas Day",
+      "It is shaped like a tree",
+      "It has snow"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Places"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What is Christmas Island famous for each year?",
+    "options": [
+      "Reindeer races",
+      "A giant snowman",
+      "A huge red crab migration",
+      "Penguin parades"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Places"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which Pacific country is one of the first in the world to reach Christmas Day?",
+    "options": [
+      "Kiribati",
+      "Fiji",
+      "Samoa",
+      "New Zealand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Places"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In which US state is the town of Santa Claus?",
+    "options": [
+      "Alaska",
+      "Vermont",
+      "Maine",
+      "Indiana"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Places"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which African-American festival begins on 26 December?",
+    "options": [
+      "Juneteenth",
+      "Diwali",
+      "Kwanzaa",
+      "Hanukkah"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Festivals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "What did Birmingham call its winter festival in 1997, causing a fuss in the papers?",
+    "options": [
+      "Winterval",
+      "Snowfest",
+      "Lightfest",
+      "Festive Fortnight"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Festivals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "In Japan, Christmas Eve is mainly seen as a day for whom?",
+    "options": [
+      "Grandparents",
+      "Couples",
+      "Workers",
+      "Children"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Japan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "In Caracas, how do many people travel to early-morning Christmas Mass?",
+    "options": [
+      "By boat",
+      "On horseback",
+      "On roller skates",
+      "On skis"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Venezuela"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which Naples street is famous for its nativity scene makers?",
+    "options": [
+      "Via Roma",
+      "Via Veneto",
+      "Via San Gregorio Armeno",
+      "Via Toledo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Italy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "What is Christmas called in Ethiopia?",
+    "options": [
+      "Navidad",
+      "Noel",
+      "Genna",
+      "Jól"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ethiopia"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "On which date do Armenians usually celebrate Christmas?",
+    "options": [
+      "19 January",
+      "7 January",
+      "25 December",
+      "6 January"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Orthodox"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Why do some people call 6 January Old Christmas Day?",
+    "options": [
+      "Christmas used to last a fortnight",
+      "The Victorians moved it",
+      "Britain changed its calendar in 1752",
+      "It's when Jesus was really born"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "Which Moray village burns the Clavie on 11 January, the old New Year's Eve?",
+    "options": [
+      "Burghead",
+      "Findhorn",
+      "Buckie",
+      "Lossiemouth"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "traditions",
+    "difficulty": 4,
+    "question": "What is the first Monday after Twelfth Night traditionally called?",
+    "options": [
+      "Blue Monday",
+      "Collop Monday",
+      "Black Monday",
+      "Plough Monday"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "traditions",
+    "difficulty": 3,
+    "question": "Which day before Christmas Eve do some people call Christmas Adam?",
+    "options": [
+      "21 December",
+      "23 December",
+      "20 December",
+      "22 December"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Modern"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "traditions",
+    "difficulty": 2,
+    "question": "Why do Christmas Day and New Year's Day always fall on the same day of the week?",
+    "options": [
+      "It's a calendar rule from Rome",
+      "They are exactly one week apart",
+      "They aren't, they always differ",
+      "They are both bank holidays"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Calendar"
+    ],
+    "source": "manual"
+  }
+]

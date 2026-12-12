@@ -1,0 +1,952 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "food",
+    "difficulty": 1,
+    "question": "Which bird is the most popular choice for a British Christmas dinner?",
+    "options": [
+      "Duck",
+      "Turkey",
+      "Goose",
+      "Chicken"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which bird did the Cratchits eat in A Christmas Carol before Scrooge sent a turkey?",
+    "options": [
+      "Pheasant",
+      "Duck",
+      "Goose",
+      "Chicken"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which king is often said to be the first English monarch to eat turkey at Christmas?",
+    "options": [
+      "Henry VIII",
+      "George III",
+      "Charles II",
+      "Elizabeth I"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which century were turkeys first brought to England?",
+    "options": [
+      "19th century",
+      "18th century",
+      "16th century",
+      "13th century"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which grand dish was the centrepiece of medieval Christmas feasts, served with an apple?",
+    "options": [
+      "A suckling lamb",
+      "A boar's head",
+      "A whole salmon",
+      "A roast swan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "food",
+    "difficulty": 1,
+    "question": "What are pigs in blankets?",
+    "options": [
+      "Bacon sandwiches",
+      "Ham in pastry",
+      "Sausages wrapped in bacon",
+      "Sausage rolls"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-1",
+    "category": "food",
+    "difficulty": 1,
+    "question": "Which small green vegetable, named after a European capital, divides opinion at Christmas?",
+    "options": [
+      "Vienna cabbage",
+      "Paris peas",
+      "Berlin beans",
+      "Brussels sprouts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which red berry sauce is served with Christmas turkey?",
+    "options": [
+      "Cranberry sauce",
+      "Redcurrant jelly",
+      "Strawberry jam",
+      "Raspberry coulis"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which white sauce made with breadcrumbs is a traditional partner for turkey?",
+    "options": [
+      "Bread sauce",
+      "Parsley sauce",
+      "White wine sauce",
+      "Béchamel"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which spice is studded into the onion when making bread sauce?",
+    "options": [
+      "Cinnamon",
+      "Nutmeg",
+      "Cloves",
+      "Star anise"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which herb goes with onion in the classic Christmas stuffing?",
+    "options": [
+      "Basil",
+      "Sage",
+      "Coriander",
+      "Mint"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which fat is said to make the crispiest roast potatoes at Christmas?",
+    "options": [
+      "Margarine",
+      "Olive oil",
+      "Goose fat",
+      "Butter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What do two people pull apart to make a wish after Christmas dinner?",
+    "options": [
+      "A drumstick",
+      "A cracker",
+      "The wishbone",
+      "A candy cane"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which leftovers dish is named after the noise it makes in the pan?",
+    "options": [
+      "Fry and fizz",
+      "Crackle and hiss",
+      "Bubble and squeak",
+      "Sizzle and pop"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Leftovers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What name is given to the Sunday when families traditionally make the Christmas pudding?",
+    "options": [
+      "Mixing Sunday",
+      "Pudding Sunday",
+      "Advent Sunday",
+      "Stir-up Sunday"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Stir-up Sunday is the last Sunday before which church season?",
+    "options": [
+      "Epiphany",
+      "Easter",
+      "Advent",
+      "Lent"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which direction should you stir the Christmas pudding, in honour of the Wise Men?",
+    "options": [
+      "West to east",
+      "East to west",
+      "South to north",
+      "North to south"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which coin was traditionally hidden in a Christmas pudding?",
+    "options": [
+      "A farthing",
+      "A sixpence",
+      "A shilling",
+      "A penny"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "How many ingredients are said to go into a traditional Christmas pudding, for Jesus and the disciples?",
+    "options": [
+      "7",
+      "12",
+      "10",
+      "13"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What is poured over a Christmas pudding and set alight?",
+    "options": [
+      "Rum",
+      "Vodka",
+      "Whisky",
+      "Brandy"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which sprig traditionally sits on top of a Christmas pudding?",
+    "options": [
+      "Ivy",
+      "Mistletoe",
+      "Holly",
+      "Rosemary"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What did the plums in old plum pudding recipes usually mean?",
+    "options": [
+      "Raisins",
+      "Prunes",
+      "Damsons",
+      "Cherries"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which sweet butter is often served with Christmas pudding?",
+    "options": [
+      "Peanut butter",
+      "Garlic butter",
+      "Brandy butter",
+      "Cocoa butter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas pudding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which English county is famous for rum butter?",
+    "options": [
+      "Cornwall",
+      "Norfolk",
+      "Kent",
+      "Cumbria"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Scottish pudding is boiled in a cloth?",
+    "options": [
+      "Dundee cake",
+      "Tipsy laird",
+      "Clootie dumpling",
+      "Cranachan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Irish county is famous for its Christmas spiced beef?",
+    "options": [
+      "Cork",
+      "Donegal",
+      "Kerry",
+      "Galway"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Regional"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "What did mince pies originally contain?",
+    "options": [
+      "Cheese",
+      "Fish",
+      "Potatoes",
+      "Meat"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mince pies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is the main fat in traditional mincemeat?",
+    "options": [
+      "Suet",
+      "Butter",
+      "Coconut oil",
+      "Lard"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mince pies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "According to an old superstition, how many mince pies should you eat for good luck?",
+    "options": [
+      "One for every guest",
+      "Thirteen on Christmas Eve",
+      "One on each of the twelve days of Christmas",
+      "Seven before New Year"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mince pies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which almond paste goes under the icing on a Christmas cake?",
+    "options": [
+      "Fondant",
+      "Frangipane",
+      "Marzipan",
+      "Praline"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas cake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which hard white icing is used on a traditional Christmas cake?",
+    "options": [
+      "Cream cheese",
+      "Buttercream",
+      "Royal icing",
+      "Glacé icing"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Christmas cake"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Yorkshire cheese is traditionally eaten with Christmas cake?",
+    "options": [
+      "Wensleydale",
+      "Cheddar",
+      "Red Leicester",
+      "Lancashire"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which blue cheese is a Christmas favourite, often served with port?",
+    "options": [
+      "Gorgonzola",
+      "Stilton",
+      "Danish Blue",
+      "Roquefort"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Why can't Stilton cheese be made in the village of Stilton?",
+    "options": [
+      "The village banned it",
+      "There's no dairy farm",
+      "It isn't in one of the three counties allowed",
+      "The water is wrong"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which county is NOT allowed to make Stilton cheese?",
+    "options": [
+      "Leicestershire",
+      "Derbyshire",
+      "Nottinghamshire",
+      "Cambridgeshire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cheese"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which sweet sherry-soaked pudding has layers of sponge, fruit, custard and cream?",
+    "options": [
+      "Trifle",
+      "Eton mess",
+      "Tiramisu",
+      "Pavlova"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Desserts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-3",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which nuts are famously roasted on an open fire?",
+    "options": [
+      "Chestnuts",
+      "Walnuts",
+      "Almonds",
+      "Hazelnuts"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nuts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Roughly how many turkeys are eaten in the UK at Christmas?",
+    "options": [
+      "100 million",
+      "10 million",
+      "50 million",
+      "1 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Christmas dinner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which queen is said to have had gingerbread men made to look like her guests?",
+    "options": [
+      "Mary I",
+      "Victoria",
+      "Elizabeth I",
+      "Anne"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "History"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which sweet did the White Witch tempt Edmund with in Narnia?",
+    "options": [
+      "Toffee",
+      "Fudge",
+      "Marzipan",
+      "Turkish delight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-2",
+    "category": "food",
+    "difficulty": 2,
+    "question": "Which chocolate tin, named after a J.M. Barrie play, is a Christmas favourite?",
+    "options": [
+      "Roses",
+      "Heroes",
+      "Quality Street",
+      "Celebrations"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which Yorkshire town were Quality Street first made?",
+    "options": [
+      "Halifax",
+      "Bradford",
+      "Leeds",
+      "York"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "What is the large purple sweet in Quality Street called?",
+    "options": [
+      "The Violet Cream",
+      "The Purple One",
+      "The Royal Purple",
+      "The Grape Crunch"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which company makes Roses chocolates?",
+    "options": [
+      "Mars",
+      "Thorntons",
+      "Cadbury",
+      "Nestlé"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which company makes Celebrations?",
+    "options": [
+      "Cadbury",
+      "Nestlé",
+      "Mars",
+      "Lindt"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "In which city were Terry's Chocolate Oranges made for most of their history?",
+    "options": [
+      "Sheffield",
+      "York",
+      "Birmingham",
+      "Bristol"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-4",
+    "category": "food",
+    "difficulty": 3,
+    "question": "How many segments does a traditional Terry's Chocolate Orange have?",
+    "options": [
+      "16",
+      "24",
+      "12",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-5",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which thin mint chocolates are named after an evening time?",
+    "options": [
+      "Bedtime Bites",
+      "After Eight",
+      "Midnight Mints",
+      "Nine O'Clock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-6",
+    "category": "food",
+    "difficulty": 3,
+    "question": "Which Swiss mountain inspired the shape of a Toblerone?",
+    "options": [
+      "Mont Blanc",
+      "The Jungfrau",
+      "The Matterhorn",
+      "The Eiger"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "christmas",
+    "stage": "stage-7",
+    "category": "food",
+    "difficulty": 4,
+    "question": "Which animal was hidden in the mountain on the classic Toblerone logo?",
+    "options": [
+      "A bear",
+      "An eagle",
+      "A goat",
+      "A marmot"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sweets"
+    ],
+    "source": "manual"
+  }
+]
