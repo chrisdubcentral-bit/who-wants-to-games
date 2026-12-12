@@ -1,6 +1,59 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-12T00:00:00.000Z",
   "order": "turns",
-  "adverts": []
+  "adverts": [
+    {
+      "id": "oral-b-io2",
+      "name": "Oral-B iO2 Electric Toothbrush",
+      "enabled": true,
+      "from": "2026-12-12",
+      "until": null,
+      "label": "Oral-B iO2 toothbrush",
+      "url": "https://link.amazon/B044Rbf4n",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/christmas-oral-b-io2-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/christmas-oral-b-io2-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "whoop-5",
+      "name": "WHOOP 5.0 with 12-Month Membership",
+      "enabled": true,
+      "from": "2026-12-12",
+      "until": null,
+      "label": "WHOOP 5.0 fitness band",
+      "url": "https://link.amazon/B06rlVo0u",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/christmas-whoop-5-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/christmas-whoop-5-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "pamper-hamper",
+      "name": "Nurture by Nature Pamper Gift Set",
+      "enabled": true,
+      "from": "2026-12-12",
+      "until": null,
+      "label": "Nurture by Nature pamper set",
+      "url": "https://link.amazon/B0dwW7V4W",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/christmas-pamper-hamper-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/christmas-pamper-hamper-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "aroma-diffuser",
+      "name": "Salubrito Essential Oil Diffuser",
+      "enabled": true,
+      "from": "2026-12-12",
+      "until": null,
+      "label": "Salubrito aroma diffuser",
+      "url": "https://link.amazon/B09UrpGOL",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/christmas-aroma-diffuser-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/christmas-aroma-diffuser-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
 }

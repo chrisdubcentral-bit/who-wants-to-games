@@ -72,6 +72,14 @@ Use the compressed 720p copies, not the 1080p masters:
 | `oasis-knebworth-book-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `oasis-gallagher-two-pack-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `oasis-gallagher-two-pack-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `christmas-oral-b-io2-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `christmas-oral-b-io2-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `christmas-whoop-5-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `christmas-whoop-5-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `christmas-pamper-hamper-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `christmas-pamper-hamper-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `christmas-aroma-diffuser-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `christmas-aroma-diffuser-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -155,5 +163,14 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
 - Funko Pop! Rocks: Oasis – Liam & Noel Gallagher 2 Pack (Oasis edition):
   `…/editions/oasis/Adverts/gallagher-two-pack/output/` (9 seconds, two vinyl figures, links to Amazon UK via
   https://link.amazon/B097nsiPA, which carries the whowantstowin-21 affiliate tag).
+- Oral-B iO2 electric toothbrush (Christmas edition): `…/editions/Christmas/Adverts/oral-b-io2/output/` (9 seconds, Night
+  Black with travel case, links to Amazon UK via https://link.amazon/B044Rbf4n, which carries the whowantstowin-21
+  affiliate tag).
+- WHOOP 5.0 fitness band (Christmas edition): `…/editions/Christmas/Adverts/whoop-5/output/` (9 seconds, 12-month Peak
+  membership, links to Amazon UK via https://link.amazon/B06rlVo0u, which carries the whowantstowin-21 affiliate tag).
+- Nurture by Nature pamper set (Christmas edition): `…/editions/Christmas/Adverts/pamper-hamper/output/` (9 seconds, six-piece
+  vegan spa gift box, links to Amazon UK via https://link.amazon/B0dwW7V4W, which carries the whowantstowin-21 affiliate tag).
+- Salubrito aroma diffuser (Christmas edition): `…/editions/Christmas/Adverts/aroma-diffuser/output/` (9 seconds, white
+  100ml essential oil diffuser, links to Amazon UK via https://link.amazon/B09UrpGOL, which carries the whowantstowin-21 affiliate tag).
 - The Oasis edition also shows two of the Britpop videos: `britpop-definitely-maybe-*` and
   `britpop-while-we-were-getting-high-*` (same files and links, no separate copies).
