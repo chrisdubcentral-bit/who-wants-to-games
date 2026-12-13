@@ -80,6 +80,14 @@ Use the compressed 720p copies, not the 1080p masters:
 | `christmas-pamper-hamper-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `christmas-aroma-diffuser-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `christmas-aroma-diffuser-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `sevco-rhebel-rhebel-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `sevco-rhebel-rhebel-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `sevco-tangled-up-in-blue-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `sevco-tangled-up-in-blue-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `sevco-into-the-bear-pit-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `sevco-into-the-bear-pit-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `sevco-taxtopia-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `sevco-taxtopia-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -172,5 +180,16 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
   vegan spa gift box, links to Amazon UK via https://link.amazon/B0dwW7V4W, which carries the whowantstowin-21 affiliate tag).
 - Salubrito aroma diffuser (Christmas edition): `…/editions/Christmas/Adverts/aroma-diffuser/output/` (9 seconds, white
   100ml essential oil diffuser, links to Amazon UK via https://link.amazon/B09UrpGOL, which carries the whowantstowin-21 affiliate tag).
+- Rhebel Rhebel t-shirts (Sevco edition): `…/editions/Sevco/Adverts/rhebel-rhebel/output/` (9 seconds, bubble gum card
+  version, links to the shop at rhebelrhebel.myspreadshop.co.uk).
+- Tangled Up in Blue by Stephen O'Donnell (Sevco edition): `…/editions/Sevco/Adverts/tangled-up-in-blue/output/`
+  (9 seconds, hardback book, links to Amazon UK via https://link.amazon/B04xUKD2f, which carries the whowantstowin-21
+  affiliate tag). Low stock: check it is still on sale.
+- Into the Bear Pit by Craig Whyte (Sevco edition): `…/editions/Sevco/Adverts/into-the-bear-pit/output/`
+  (9 seconds, links to the Kindle edition on Amazon UK via https://link.amazon/B004tTODF, which carries the whowantstowin-21
+  affiliate tag).
+- Taxtopia by The Rebel Accountant (Sevco edition): `…/editions/Sevco/Adverts/taxtopia/output/`
+  (9 seconds, links to the Kindle edition on Amazon UK via https://link.amazon/B0gsJGzZJ, which carries the whowantstowin-21
+  affiliate tag).
 - The Oasis edition also shows two of the Britpop videos: `britpop-definitely-maybe-*` and
   `britpop-while-we-were-getting-high-*` (same files and links, no separate copies).

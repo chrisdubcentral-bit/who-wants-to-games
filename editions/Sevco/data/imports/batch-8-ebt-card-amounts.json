@@ -1,0 +1,1055 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "ebt",
+    "difficulty": 1,
+    "question": "Who received £6.3m through the EBT scheme, the biggest figure on the EBT cards?",
+    "options": [
+      "Dick Advocaat",
+      "Walter Smith",
+      "Sir David Murray",
+      "Martin Bain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "How much did Sir David Murray receive through Rangers' EBT scheme?",
+    "options": [
+      "£1.3m",
+      "£3.6m",
+      "£630k",
+      "£6.3m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sir David Murray",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "How much did Barry Ferguson get from the EBT scheme?",
+    "options": [
+      "£1.5m",
+      "£2.5m",
+      "£250k",
+      "£5.2m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Barry Ferguson",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "What was Dick Advocaat's EBT payout?",
+    "options": [
+      "£150k",
+      "£510k",
+      "£2.5m",
+      "£1.5m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Dick Advocaat",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "How much did Walter Smith receive from the EBT scheme?",
+    "options": [
+      "£1.8m",
+      "£8k",
+      "£80k",
+      "£800k"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Walter Smith",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "Which player received £2.5m through the EBT scheme?",
+    "options": [
+      "Barry Ferguson",
+      "Mikel Arteta",
+      "Stefan Klos",
+      "Michael Ball"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Barry Ferguson",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did Ronald de Boer collect from the EBT scheme?",
+    "options": [
+      "£120k",
+      "£2.1m",
+      "£600k",
+      "£1.2m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ronald de Boer",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "What EBT sum did Tore Andre Flo receive?",
+    "options": [
+      "£800k",
+      "£3.1m",
+      "£130k",
+      "£1.3m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tore Andre Flo",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did Alex McLeish get through the EBT scheme?",
+    "options": [
+      "£710k",
+      "£1.7m",
+      "£170k",
+      "£2.7m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alex McLeish",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "What was Stefan Klos's EBT figure?",
+    "options": [
+      "£200k",
+      "£1m",
+      "£3m",
+      "£2m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stefan Klos",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much EBT money did Dado Prso receive?",
+    "options": [
+      "£190k",
+      "£910k",
+      "£1.9m",
+      "£2.9m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dado Prso",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did Mikel Arteta get from the EBT scheme?",
+    "options": [
+      "£674k",
+      "£67k",
+      "£1.7m",
+      "£467k"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mikel Arteta",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "What was Lorenzo Amoruso's EBT payout?",
+    "options": [
+      "£369k",
+      "£639k",
+      "£1.6m",
+      "£63k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lorenzo Amoruso",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did Claudio Caniggia receive through the EBT scheme?",
+    "options": [
+      "£1m",
+      "£100k",
+      "£10m",
+      "£500k"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Claudio Caniggia",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did Paul Le Guen get from the EBT scheme?",
+    "options": [
+      "£21k",
+      "£201k",
+      "£1.2m",
+      "£2m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Le Guen",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "What EBT sum is shown for Graeme Souness?",
+    "options": [
+      "£300k",
+      "£30k",
+      "£3k",
+      "£3m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Graeme Souness",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How much did John Greig receive from the EBT scheme?",
+    "options": [
+      "£4m",
+      "£400k",
+      "£4k",
+      "£40k"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Greig",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "What was Kris Boyd's EBT figure?",
+    "options": [
+      "£512k",
+      "£215k",
+      "£2.15m",
+      "£21.5k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kris Boyd",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "Which goalkeeper on the EBT cards received £2m through the EBT scheme?",
+    "options": [
+      "Michael Mols",
+      "Jesper Christiansen",
+      "Ronald Waterreus",
+      "Stefan Klos"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stefan Klos",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "Which manager received £1.7m through the EBT scheme?",
+    "options": [
+      "Alex McLeish",
+      "Paul Le Guen",
+      "Walter Smith",
+      "Dick Advocaat"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Alex McLeish",
+      "EBT",
+      "managers",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "Which manager's EBT figure was £201k?",
+    "options": [
+      "Walter Smith",
+      "Paul Le Guen",
+      "Dick Advocaat",
+      "Alex McLeish"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul Le Guen",
+      "EBT",
+      "managers",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Christian Nerlinger receive through the EBT scheme?",
+    "options": [
+      "£2.8m",
+      "£180k",
+      "£810k",
+      "£1.8m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Christian Nerlinger",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What was Michael Ball's EBT payout?",
+    "options": [
+      "£140k",
+      "£2.4m",
+      "£410k",
+      "£1.4m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Michael Ball",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Fernando Ricksen get from the EBT scheme?",
+    "options": [
+      "£68k",
+      "£684k",
+      "£1.4m",
+      "£486k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Fernando Ricksen",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What EBT sum did Peter Lovenkrands receive?",
+    "options": [
+      "£92k",
+      "£902k",
+      "£290k",
+      "£1.9m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peter Lovenkrands",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Nuno Capucho collect through the EBT scheme?",
+    "options": [
+      "£790k",
+      "£970k",
+      "£97k",
+      "£1.7m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nuno Capucho",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What was Craig Moore's EBT figure?",
+    "options": [
+      "£110k",
+      "£1.1m",
+      "£11k",
+      "£2.1m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Craig Moore",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Nacho Novo receive from the EBT scheme?",
+    "options": [
+      "£12k",
+      "£1.2m",
+      "£210k",
+      "£2.2m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nacho Novo",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What EBT sum is shown on Steven Davis's card?",
+    "options": [
+      "£600k",
+      "£6m",
+      "£60k",
+      "£160k"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steven Davis",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Alan Hutton get through the EBT scheme?",
+    "options": [
+      "£1.3m",
+      "£364k",
+      "£36k",
+      "£643k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alan Hutton",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What was Andrei Kanchelskis's EBT payout?",
+    "options": [
+      "£541k",
+      "£145k",
+      "£1.45m",
+      "£14.5k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andrei Kanchelskis",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did former chief executive Martin Bain receive through the EBT scheme?",
+    "options": [
+      "£942k",
+      "£249k",
+      "£24.9k",
+      "£2.49m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Martin Bain",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Steven Thompson get from the EBT scheme?",
+    "options": [
+      "£48.5k",
+      "£485k",
+      "£854k",
+      "£4.85m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steven Thompson",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "What was Arthur Numan's EBT figure?",
+    "options": [
+      "£1.5m",
+      "£510k",
+      "£105k",
+      "£51k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Arthur Numan",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much did Jean-Alain Boumsong receive from the EBT scheme?",
+    "options": [
+      "£630k",
+      "£1.63m",
+      "£63k",
+      "£360k"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Jean-Alain Boumsong",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "Which player's EBT figure was £7.5k, the smallest on the EBT cards?",
+    "options": [
+      "Federico Nieto",
+      "Kris Boyd",
+      "Steven Smith",
+      "Chris Burke"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Steven Smith",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "Who got £569k from the EBT scheme?",
+    "options": [
+      "Gavin Rae",
+      "Alan Hutton",
+      "Ian Murray",
+      "Alex Rae"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Rae",
+      "Gavin Rae",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Federico Nieto receive through the EBT scheme?",
+    "options": [
+      "£24.5k",
+      "£245k",
+      "£4.25k",
+      "£2.45m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Federico Nieto",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "What EBT sum is shown for Andrew Dickson?",
+    "options": [
+      "£3.3k",
+      "£33k",
+      "£330k",
+      "£3.3m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Andrew Dickson",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Egil Ostenstad get from the EBT scheme?",
+    "options": [
+      "£730k",
+      "£370k",
+      "£37k",
+      "£3.7m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Egil Ostenstad",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "What was Tero Penttila's EBT payout?",
+    "options": [
+      "£1.4m",
+      "£14k",
+      "£410k",
+      "£140k"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tero Penttila",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Yves Colleau receive through the EBT scheme?",
+    "options": [
+      "£16k",
+      "£106k",
+      "£610k",
+      "£1.06m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Yves Colleau",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Carlos Cuellar get from the EBT scheme?",
+    "options": [
+      "£844k",
+      "£448k",
+      "£4.48m",
+      "£44.8k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Carlos Cuellar",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "What EBT figure is shown on John McClelland's card?",
+    "options": [
+      "£522k",
+      "£225k",
+      "£22.5k",
+      "£2.25m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "John McClelland",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Bert Konterman receive from the EBT scheme?",
+    "options": [
+      "£30k",
+      "£3m",
+      "£300k",
+      "£130k"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bert Konterman",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "What was Jan Wouters's EBT payout?",
+    "options": [
+      "£825k",
+      "£285k",
+      "£2.85m",
+      "£28.5k"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jan Wouters",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How much did Marvin Andrews get through the EBT scheme?",
+    "options": [
+      "£31.6k",
+      "£3.16m",
+      "£316k",
+      "£613k"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Marvin Andrews",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "Who got £260k from the EBT scheme?",
+    "options": [
+      "Sasa Papac",
+      "Michael Mols",
+      "Libor Sionko",
+      "Dan Eggen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Michael Mols",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "Who received £500k through the EBT scheme?",
+    "options": [
+      "Ronald Waterreus",
+      "Neil McCann",
+      "Arthur Numan",
+      "Steven Thompson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Neil McCann",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "Who received £638k through the EBT scheme?",
+    "options": [
+      "Julien Rodriguez",
+      "Lorenzo Amoruso",
+      "Mikel Arteta",
+      "Jean-Alain Boumsong"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Julien Rodriguez",
+      "EBT",
+      "cards"
+    ],
+    "source": "manual"
+  }
+]

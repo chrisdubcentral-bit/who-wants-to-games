@@ -1,0 +1,1080 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "europe",
+    "difficulty": 1,
+    "question": "Which club beat Rangers on penalties in the 2022 Europa League final?",
+    "options": [
+      "Porto",
+      "Eintracht Frankfurt",
+      "Sevilla",
+      "Bayer Leverkusen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Europa League final",
+      "2022",
+      "Eintracht Frankfurt"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "liquidation",
+    "difficulty": 2,
+    "question": "Which company bought the business and assets of the old Rangers in 2012?",
+    "options": [
+      "Wavetower Limited",
+      "Liberty Capital",
+      "Sevco 5088",
+      "Sevco Scotland Ltd"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sevco Scotland",
+      "Charles Green",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "liquidation",
+    "difficulty": 2,
+    "question": "In 2012-13 the Third Division was which tier of Scottish football?",
+    "options": [
+      "The fifth",
+      "The third",
+      "The fourth",
+      "The second"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Third Division",
+      "2012-13"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "In which year did Rangers win promotion back to the top tier after the insolvency?",
+    "options": [
+      "2014",
+      "2017",
+      "2015",
+      "2016"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "promotion",
+      "2016",
+      "Premiership"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "Which company lent Craig Whyte money against future season ticket sales?",
+    "options": [
+      "Ticketus",
+      "Ticketmaster",
+      "See Tickets",
+      "Liberty Capital"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ticketus",
+      "Craig Whyte",
+      "season tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "How many points were Rangers docked for going into administration in 2012?",
+    "options": [
+      "25",
+      "15",
+      "5",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "administration",
+      "points deduction",
+      "2011-12"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "liquidation",
+    "difficulty": 2,
+    "question": "Which firm was appointed liquidator of the old Rangers company?",
+    "options": [
+      "Duff and Phelps",
+      "BDO",
+      "Deloitte",
+      "KPMG"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "BDO",
+      "liquidation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "players",
+    "difficulty": 2,
+    "question": "Which Rangers captain refused to transfer to the new company and joined Southampton?",
+    "options": [
+      "Steven Davis",
+      "Steven Whittaker",
+      "Allan McGregor",
+      "Steven Naismith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steven Davis",
+      "Southampton",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "Which club beat Rangers 3-2 in the 2016 Scottish Cup final?",
+    "options": [
+      "Hibernian",
+      "Celtic",
+      "Hearts",
+      "Aberdeen"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Scottish Cup final",
+      "2016",
+      "Hibernian"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "liquidation",
+    "difficulty": 3,
+    "question": "Under what company name did the old club trade before liquidation?",
+    "options": [
+      "The Rangers Football Club plc",
+      "The Rangers Football Club Ltd",
+      "Ibrox Football Company plc",
+      "Rangers Holdings plc"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "oldco",
+      "The Rangers Football Club plc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "liquidation",
+    "difficulty": 3,
+    "question": "What was Sevco Scotland Ltd renamed?",
+    "options": [
+      "Rangers International plc",
+      "Ibrox Football Club Ltd",
+      "The Rangers Football Club Ltd",
+      "Rangers Newco Ltd"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sevco Scotland",
+      "newco",
+      "The Rangers Football Club Ltd"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "old-firm",
+    "difficulty": 3,
+    "question": "Rangers' 2021 title was their league title number what in total?",
+    "options": [
+      "55th",
+      "54th",
+      "50th",
+      "56th"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "2020-21",
+      "title",
+      "55"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which club did Steven Naismith join after refusing to move to the new company?",
+    "options": [
+      "Norwich City",
+      "Stoke City",
+      "Hull City",
+      "Everton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steven Naismith",
+      "Everton",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which club did Steven Whittaker join after refusing to move to the new company?",
+    "options": [
+      "Southampton",
+      "Norwich City",
+      "Stoke City",
+      "Everton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steven Whittaker",
+      "Norwich City",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Turkish club did Allan McGregor join in 2012?",
+    "options": [
+      "Trabzonspor",
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Allan McGregor",
+      "Beşiktaş",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Walter Smith's 2012 consortium to buy Rangers included Douglas Park and which businessman?",
+    "options": [
+      "Brian Kennedy",
+      "Bill Miller",
+      "Dave King",
+      "Jim McColl"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Walter Smith",
+      "Douglas Park",
+      "Jim McColl",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which shirt sponsor stayed with Rangers in 2012, on a smaller deal?",
+    "options": [
+      "JJB Sports",
+      "Carling",
+      "NTL",
+      "Tennent's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tennent's",
+      "sponsor",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "liquidation",
+    "difficulty": 3,
+    "question": "How long was the transfer embargo the new Rangers company accepted in 2012?",
+    "options": [
+      "24 months",
+      "12 months",
+      "6 months",
+      "18 months"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "transfer embargo",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "liquidation",
+    "difficulty": 3,
+    "question": "Which SPL chief executive said Rangers was \"an existing club, even though it's a new company\"?",
+    "options": [
+      "Stewart Regan",
+      "Peter Lawwell",
+      "Ian Maxwell",
+      "Neil Doncaster"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Doncaster",
+      "newco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Calvin Bassey was sold by Rangers to which club for a record fee in 2022?",
+    "options": [
+      "AZ Alkmaar",
+      "Ajax",
+      "PSV Eindhoven",
+      "Feyenoord"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Calvin Bassey",
+      "Ajax",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "liquidation",
+    "difficulty": 4,
+    "question": "In which year was the old Rangers company finally dissolved?",
+    "options": [
+      "2012",
+      "2016",
+      "2024",
+      "2020"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "oldco",
+      "dissolved",
+      "2024"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Who said in 2009 that Lloyds Banking Group was effectively running Rangers?",
+    "options": [
+      "Alastair Johnston",
+      "Sir David Murray",
+      "Walter Smith",
+      "Martin Bain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Walter Smith",
+      "Lloyds",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Rangers used EBTs between 2001 and which year?",
+    "options": [
+      "2012",
+      "2005",
+      "2008",
+      "2010"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "EBT",
+      "big tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "HMRC's 2010 assessment put Rangers' possible tax bill at up to how much?",
+    "options": [
+      "£134 million",
+      "£9 million",
+      "£94 million",
+      "£49 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "HMRC",
+      "big tax case",
+      "2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which Rangers chairman admitted in 2011 the club could go out of business?",
+    "options": [
+      "Malcolm Murray",
+      "Martin Bain",
+      "Sir David Murray",
+      "Alastair Johnston"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alastair Johnston",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How much was at stake in the separate \"wee tax case\"?",
+    "options": [
+      "£2.8 million",
+      "£8.2 million",
+      "£280,000",
+      "£28 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "wee tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "How much did Craig Whyte borrow from Ticketus against future season ticket sales?",
+    "options": [
+      "£16.7 million",
+      "£26.7 million",
+      "£36.7 million",
+      "£6.7 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ticketus",
+      "Craig Whyte",
+      "season tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "For how long had Craig Whyte been banned as a company director, a ban he did not disclose?",
+    "options": [
+      "Two years",
+      "Seven years",
+      "Ten years",
+      "Fifteen years"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Craig Whyte",
+      "director ban"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Why were Rangers refused a UEFA licence for 2012-13?",
+    "options": [
+      "Their stadium failed an inspection",
+      "They failed to submit 2011 accounts",
+      "They were under a transfer embargo",
+      "They had been relegated"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "UEFA licence",
+      "2012-13"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "In April 2012 Rangers' total debts were revealed to possibly exceed how much?",
+    "options": [
+      "£54m",
+      "£34m",
+      "£134m",
+      "£234m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "administration",
+      "debts",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which Swiss club did Kyle Lafferty join in 2012?",
+    "options": [
+      "FC Sion",
+      "FC Basel",
+      "FC Zurich",
+      "Young Boys"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kyle Lafferty",
+      "FC Sion",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which club did Sone Aluko join after leaving Rangers in 2012?",
+    "options": [
+      "Coventry City",
+      "Sheffield Wednesday",
+      "Hull City",
+      "Stoke City"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sone Aluko",
+      "Hull City",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Which club did John Fleck join on a free transfer in 2012?",
+    "options": [
+      "Hull City",
+      "Norwich City",
+      "Sheffield Wednesday",
+      "Coventry City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Fleck",
+      "Coventry City",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Who was installed as Rangers chairman in 2012 and appealed for an end to \"factionalism\"?",
+    "options": [
+      "Alastair Johnston",
+      "Walter Smith",
+      "Dave King",
+      "Malcolm Murray"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Malcolm Murray",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which bank did Rangers hire in 2012 after RBS declined to provide corporate banking?",
+    "options": [
+      "Clydesdale Bank",
+      "TSB",
+      "Metro Bank",
+      "Santander"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Metro Bank",
+      "RBS",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "liquidation",
+    "difficulty": 4,
+    "question": "Which Kilmarnock chairman abstained in the SPL vote on Rangers' share after consulting fans?",
+    "options": [
+      "Steve Brown",
+      "Turnbull Hutton",
+      "Stewart Milne",
+      "Michael Johnson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Michael Johnson",
+      "Kilmarnock",
+      "SPL vote"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "liquidation",
+    "difficulty": 4,
+    "question": "What share of the 12 SPL clubs had to approve the transfer of Rangers' SPL share?",
+    "options": [
+      "Half",
+      "Two-thirds",
+      "All of them",
+      "Three-quarters"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SPL vote",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How many Court of Session judges upheld HMRC's appeal in the big tax case in 2015?",
+    "options": [
+      "All three",
+      "One",
+      "Two of the three",
+      "Four of the five"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Court of Session",
+      "big tax case",
+      "2015"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "old-firm",
+    "difficulty": 4,
+    "question": "In 2017 a punter lost a court case against which bookmaker over a bet that Rangers would be relegated?",
+    "options": [
+      "Ladbrokes",
+      "Coral",
+      "Paddy Power",
+      "William Hill"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Coral",
+      "relegation bet",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "liquidation",
+    "difficulty": 4,
+    "question": "Charles Green dismissed the posturing of Walter Smith and John Brown with a remark about which film?",
+    "options": [
+      "Highlander",
+      "Braveheart",
+      "Gladiator",
+      "Rob Roy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Charles Green",
+      "Braveheart",
+      "Walter Smith",
+      "Bomber Brown"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "liquidation",
+    "difficulty": 4,
+    "question": "Which club suspended its stadium announcer for using the phrase \"Sevco Franchise\"?",
+    "options": [
+      "Raith Rovers",
+      "Falkirk",
+      "Clyde",
+      "Dunfermline"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Falkirk",
+      "Sevco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "liquidation",
+    "difficulty": 5,
+    "question": "How much was BDO awarded in its case against Duff and Phelps?",
+    "options": [
+      "£9.4 million",
+      "£3.4 million",
+      "£0.4 million",
+      "£28.9 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "BDO",
+      "Duff and Phelps"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "liquidation",
+    "difficulty": 5,
+    "question": "BDO's 2015 interim payment to creditors came mostly from an action against which law firm?",
+    "options": [
+      "Harper Macleod",
+      "Clifford Chance",
+      "Pinsent Masons",
+      "Collyer Bristow"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "BDO",
+      "Collyer Bristow",
+      "Craig Whyte"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "liquidation",
+    "difficulty": 5,
+    "question": "What settlement did BDO and HMRC reach in December 2022?",
+    "options": [
+      "£24 million",
+      "£94 million",
+      "£5.6 million",
+      "£56 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "BDO",
+      "HMRC",
+      "2022"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "How much did Rangers owe Lloyds Banking Group by 2009?",
+    "options": [
+      "£100m to £110m",
+      "£5m to £10m",
+      "£50m to £60m",
+      "£25m to £30m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Lloyds",
+      "debt",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "players",
+    "difficulty": 5,
+    "question": "What fee did Southampton pay for Steven Davis in 2012?",
+    "options": [
+      "£1.8m",
+      "Nothing",
+      "£0.8m",
+      "£3m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Steven Davis",
+      "Southampton",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which club did Rhys McCabe join after leaving Rangers in 2012?",
+    "options": [
+      "Coventry City",
+      "Norwich City",
+      "Hull City",
+      "Sheffield Wednesday"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rhys McCabe",
+      "Sheffield Wednesday",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "players",
+    "difficulty": 5,
+    "question": "Which club did Jamie Ness join after leaving Rangers in 2012?",
+    "options": [
+      "Hull City",
+      "Stoke City",
+      "Norwich City",
+      "Everton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jamie Ness",
+      "Stoke City",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "How much was the bid by Stephen McKenna that was rejected in June 2012?",
+    "options": [
+      "£5.5m",
+      "£8.7m",
+      "£11m",
+      "£2.7m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen McKenna",
+      "bid",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "How much was the offer from Walter Smith's consortium that was turned down in 2012?",
+    "options": [
+      "£6 million",
+      "£16 million",
+      "£1 million",
+      "£26 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Walter Smith",
+      "bid",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "By 6 July 2012, how many season tickets had Rangers sold?",
+    "options": [
+      "25",
+      "250",
+      "2,500",
+      "25,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "season tickets",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "liquidation",
+    "difficulty": 5,
+    "question": "Which Raith Rovers chairman said lower-league clubs were \"bullied, rail-roaded and lied to\"?",
+    "options": [
+      "Martin Ritchie",
+      "Steve Brown",
+      "Turnbull Hutton",
+      "Michael Johnson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Turnbull Hutton",
+      "Raith Rovers",
+      "SFL"
+    ],
+    "source": "manual"
+  }
+]

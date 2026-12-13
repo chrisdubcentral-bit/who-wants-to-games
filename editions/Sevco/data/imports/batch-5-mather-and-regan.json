@@ -1,0 +1,166 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Who was chief executive of the Scottish FA during Rangers' 2012 crisis?",
+    "options": [
+      "Stewart Regan",
+      "Gordon Smith",
+      "Neil Doncaster",
+      "Ian Maxwell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stewart Regan",
+      "SFA",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Who replaced Charles Green as Rangers chief executive in April 2013?",
+    "options": [
+      "Brian Stockbridge",
+      "Graham Wallace",
+      "Craig Mather",
+      "Derek Llambias"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Mather",
+      "Charles Green",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Graham Wallace joined Rangers as chief executive from which club?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Manchester United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Graham Wallace",
+      "Manchester City",
+      "Craig Mather"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Stewart Regan replaced whom as Scottish FA chief executive in 2010?",
+    "options": [
+      "Gordon Smith",
+      "Jim Farry",
+      "David Taylor",
+      "Ian Maxwell"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stewart Regan",
+      "Gordon Smith",
+      "SFA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Before the Scottish FA, Stewart Regan was chief executive of which cricket club?",
+    "options": [
+      "Durham",
+      "Surrey",
+      "Lancashire",
+      "Yorkshire"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stewart Regan",
+      "Yorkshire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "What stake in Rangers did Craig Mather buy for £1 million in 2012?",
+    "options": [
+      "20%",
+      "10%",
+      "5%",
+      "25%"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Craig Mather",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "What salary was Craig Mather given as Rangers chief executive?",
+    "options": [
+      "£150,000",
+      "£250,000",
+      "£1 million",
+      "£500,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Craig Mather",
+      "salary"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "In which month did Craig Mather leave Rangers?",
+    "options": [
+      "December 2013",
+      "April 2013",
+      "October 2013",
+      "March 2014"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Mather",
+      "2013"
+    ],
+    "source": "manual"
+  }
+]

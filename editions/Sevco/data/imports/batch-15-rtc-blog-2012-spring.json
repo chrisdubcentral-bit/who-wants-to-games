@@ -1,0 +1,979 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which supporters' group's minutes of a meeting with Craig Whyte were released in January 2012?",
+    "options": [
+      "Rangers Supporters Trust",
+      "Union Bears",
+      "Blue Order",
+      "Rangers Supporters Assembly"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers Supporters Assembly",
+      "Craig Whyte",
+      "January 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which PR firm worked for Rangers under Craig Whyte in 2012?",
+    "options": [
+      "Hay McKerron",
+      "Media House",
+      "Freud",
+      "Frank PR"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Media House",
+      "Jack Irvine",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "How many league titles did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "EBT",
+      "league titles",
+      "2001-2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How many Scottish League Cups did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "EBT",
+      "League Cup",
+      "2001-2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "How many Scottish Cups did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "EBT",
+      "Scottish Cup",
+      "2001-2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "How much tax did the blog say Rangers saved through the EBTs?",
+    "options": [
+      "£48m",
+      "£4m",
+      "£24m",
+      "£12m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "EBT",
+      "tax saved",
+      "£24m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Which philosopher did the blog quote: \"Be kind, for everyone you meet is fighting a harder battle\"?",
+    "options": [
+      "Aristotle",
+      "Seneca",
+      "Plato",
+      "Socrates"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Plato",
+      "Rangers Tax Case blog"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "tax-case",
+    "difficulty": 2,
+    "question": "How many judges sat on the First-tier Tribunal in the big tax case?",
+    "options": [
+      "Five",
+      "Three",
+      "One",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "First-tier Tribunal",
+      "big tax case",
+      "three judges"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "On what date in January 2012 did the big tax case tribunal hearings conclude?",
+    "options": [
+      "14 January",
+      "2 January",
+      "31 January",
+      "18 January"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "First-tier Tribunal",
+      "January 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Which journalist first reported specific stories about Rangers' tax problems in April 2010?",
+    "options": [
+      "Keith Jackson",
+      "Chick Young",
+      "Graham Spiers",
+      "Darrell King"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Darrell King",
+      "April 2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Darrell King wrote for The Herald and which other paper?",
+    "options": [
+      "The Scotsman",
+      "Sunday Mail",
+      "Daily Record",
+      "Evening Times"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Darrell King",
+      "Evening Times",
+      "The Herald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Which Sunday paper reported in April 2010 that HMRC planned an attack on Scottish football clubs?",
+    "options": [
+      "Sunday Post",
+      "The Observer",
+      "News of the World",
+      "Sunday Mail"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "News of the World",
+      "HMRC",
+      "April 2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Darrell King's April 2010 tax story ran how many days after Rangers clinched the league title?",
+    "options": [
+      "Seven",
+      "Fourteen",
+      "One",
+      "Two"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Darrell King",
+      "Evening Times",
+      "April 2010"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "With which country's revenue service did Dave King have a long-running tax dispute?",
+    "options": [
+      "USA",
+      "South Africa",
+      "Ireland",
+      "Australia"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dave King",
+      "SARS",
+      "South Africa"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "On which Radio Clyde show did Darrell King criticise the Rangers Tax Case blog?",
+    "options": [
+      "Off The Ball",
+      "Sportsound",
+      "Superscoreboard",
+      "Open All Mics"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Darrell King",
+      "Radio Clyde",
+      "Superscoreboard"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "What legal word was at the heart of whether the EBT payments counted as earnings?",
+    "options": [
+      "Dividends",
+      "Gratuities",
+      "Annuities",
+      "Emoluments"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "emoluments",
+      "First-tier Tribunal",
+      "EBT"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Which argument about the EBTs did the blog sum up as \"substance over\" what?",
+    "options": [
+      "Spirit",
+      "Form",
+      "Style",
+      "Letter"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "substance over form",
+      "EBT"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "In which year were Rangers gifted their 16 Arsenal shares?",
+    "options": [
+      "1923",
+      "1910",
+      "1872",
+      "1899"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Arsenal shares",
+      "1910"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "What was the April 2011 financial report on Rangers prepared for Craig Whyte dated?",
+    "options": [
+      "6 June",
+      "30 June",
+      "1 April",
+      "18 May"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Craig Whyte",
+      "financial report",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What is the Rangers Tax Case blog's Twitter handle?",
+    "options": [
+      "@taxcaserangers",
+      "@ibroxtax",
+      "@rtcblog",
+      "@rangerstaxcase"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers Tax Case blog",
+      "Twitter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "Who was chief executive of the SPL during the Rangers crisis of 2012?",
+    "options": [
+      "Ralph Topping",
+      "Stewart Regan",
+      "Lex Gold",
+      "Neil Doncaster"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Neil Doncaster",
+      "SPL",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which former Rangers director told the Daily Mail about secret second contracts dating to the 1990s?",
+    "options": [
+      "Campbell Ogilvie",
+      "Dave King",
+      "John Greig",
+      "Hugh Adam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Hugh Adam",
+      "Daily Mail",
+      "side contracts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "On what date in 2012 did SFA chief Stewart Regan exchange tweets with the Rangers Tax Case blog?",
+    "options": [
+      "23 January",
+      "14 February",
+      "1 March",
+      "18 April"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stewart Regan",
+      "Twitter",
+      "January 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "On which part of Glasgow Green was Rangers founded in 1872?",
+    "options": [
+      "Burnbank",
+      "Flesher's Haugh",
+      "Kinning Park",
+      "Fleshmarket"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Flesher's Haugh",
+      "Glasgow Green",
+      "1872"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Over how many seasons did Ticketus buy Rangers season tickets?",
+    "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Two"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ticketus",
+      "season tickets"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "How much in Rangers season tickets did Ticketus believe it had bought?",
+    "options": [
+      "£50m",
+      "£20m",
+      "£2m",
+      "£10m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ticketus",
+      "season tickets",
+      "£20m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "What share of creditors by value must back a CVA for it to pass?",
+    "options": [
+      "More than 90%",
+      "More than 66%",
+      "More than 50%",
+      "More than 75%"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "CVA",
+      "creditors",
+      "75%"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Whom did Duff and Phelps go to court to have deemed a creditor of Rangers in 2012?",
+    "options": [
+      "Ticketus",
+      "HMRC",
+      "Lloyds",
+      "Craig Whyte"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Duff and Phelps",
+      "Ticketus",
+      "creditor"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "What Latin term means proving someone knew their conduct was criminal?",
+    "options": [
+      "Habeas corpus",
+      "Actus reus",
+      "Mens rea",
+      "Res judicata"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "mens rea",
+      "tax evasion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Which feature of Scots law did the blog say makes criminal convictions for tax evasion rare?",
+    "options": [
+      "Juries of 15",
+      "Sheriff courts",
+      "Not proven",
+      "Corroboration"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "corroboration",
+      "Scots law",
+      "tax evasion"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which Scotland on Sunday writer interviewed Campbell Ogilvie in March 2012?",
+    "options": [
+      "Darrell King",
+      "Michael Grant",
+      "Tom English",
+      "Graham Spiers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Campbell Ogilvie",
+      "Tom English",
+      "Scotland on Sunday"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "On what date did Campbell Ogilvie stop being a Rangers director?",
+    "options": [
+      "30 June 2002",
+      "6 May 2011",
+      "1 April 2008",
+      "30 November 2005"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Campbell Ogilvie",
+      "director",
+      "2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "Which Channel 4 News journalist investigated Rangers' finances in 2012?",
+    "options": [
+      "Jon Snow",
+      "Krishnan Guru-Murthy",
+      "Mark Daly",
+      "Alex Thomson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alex Thomson",
+      "Channel 4 News",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "What was Paul Murray's 2012 consortium to buy Rangers called?",
+    "options": [
+      "Rangers First",
+      "The Blue Knights",
+      "The Bears Trust",
+      "The Ibrox Rescue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Blue Knights",
+      "Paul Murray",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "What is HMRC's scheme for registering tax avoidance schemes known as?",
+    "options": [
+      "IR35",
+      "RTI",
+      "DOTAS",
+      "MTD"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "DOTAS",
+      "HMRC",
+      "tax avoidance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Which broadcaster's March 2012 exposé on Rangers did the blog call \"surprisingly excellent\"?",
+    "options": [
+      "BBC Alba",
+      "Sky",
+      "ITV",
+      "Channel 4"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Channel 4",
+      "March 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "On what date in 2012 was a deal between Ticketus and the Blue Knights announced?",
+    "options": [
+      "23 April",
+      "14 February",
+      "2 April",
+      "1 March"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ticketus",
+      "Blue Knights",
+      "April 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "What sum did Craig Whyte tell Channel 4's Alex Thomson he was due from any sale of Rangers' assets?",
+    "options": [
+      "£30m",
+      "£52m",
+      "£18m",
+      "£3m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Craig Whyte",
+      "Alex Thomson",
+      "April 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "What did media reports say the Blue Knights offered for a CVA in 2012?",
+    "options": [
+      "£8m to £10m",
+      "£1m to £2m",
+      "£20m to £25m",
+      "£50m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Blue Knights",
+      "CVA",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "tax-case",
+    "difficulty": 2,
+    "question": "What standard of proof applied in the big tax case tribunal?",
+    "options": [
+      "Not proven",
+      "Beyond reasonable doubt",
+      "Balance of probabilities",
+      "Clear and convincing"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "balance of probabilities",
+      "First-tier Tribunal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "Who scored Rangers' winner at Easter Road on the last day of 2004-05 to win the league?",
+    "options": [
+      "Barry Ferguson",
+      "Nacho Novo",
+      "Dado Prso",
+      "Fernando Ricksen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nacho Novo",
+      "Easter Road",
+      "22 May 2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "At which ground did Rangers clinch the 2004-05 league title?",
+    "options": [
+      "Pittodrie",
+      "Easter Road",
+      "Tynecastle",
+      "Fir Park"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Easter Road",
+      "22 May 2005",
+      "Helicopter Sunday"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "old-firm",
+    "difficulty": 3,
+    "question": "By how many points did Rangers win the 2004-05 SPL title?",
+    "options": [
+      "Three",
+      "Five",
+      "Two",
+      "One"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "2004-05",
+      "SPL",
+      "22 May 2005"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "old-firm",
+    "difficulty": 3,
+    "question": "On what date in 2005 did Rangers win the league on the final day at Easter Road?",
+    "options": [
+      "29 May",
+      "1 June",
+      "22 May",
+      "15 May"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "22 May 2005",
+      "Easter Road",
+      "Nacho Novo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Which BBC Scotland journalist did the blog praise for a \"real investigation\" in 2012?",
+    "options": [
+      "Richard Gordon",
+      "Chick Young",
+      "Mark Daly",
+      "Jim Spence"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark Daly",
+      "BBC Scotland",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "With which Scottish historical disaster did the blog compare the media's failure?",
+    "options": [
+      "The Darien scheme",
+      "The Tay Bridge collapse",
+      "The Clearances",
+      "Flodden"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Darien",
+      "media",
+      "March 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "tax-case",
+    "difficulty": 5,
+    "question": "How much did the blog say hackers could be hired for to attack its site in April 2012?",
+    "options": [
+      "About £300",
+      "About £30,000",
+      "About £3,000",
+      "About £300,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rangers Tax Case blog",
+      "denial of service",
+      "April 2012"
+    ],
+    "source": "manual"
+  }
+]

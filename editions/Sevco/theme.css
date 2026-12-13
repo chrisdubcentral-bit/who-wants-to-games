@@ -1,0 +1,104 @@
+/* Sevco edition ("Who Wants To Win The Banter Years?") colours and design tokens: "Shop Window", from the user's
+   1970s-style EBT bubble gum cards. Red, dark blue, royal blue, light blue and white. Every edition has its own theme.css
+   with these same names. Loaded before the engine's stylesheets (engine/css). Extra Sevco-only styling (the card wall,
+   the shop sign on the front page) is in edition.css. */
+:root {
+  /* Game show look (used by engine/css/chrome.css) */
+  --studio-bg: #0f2a5e;
+  --studio-glow-top: rgba(108, 172, 228, 0.16);
+  --studio-glow-bottom: rgba(29, 79, 163, 0.30);
+  /* "Chrome" rims: royal blue edged in white */
+  --chrome: linear-gradient(180deg, #ffffff 0%, #6cace4 22%, #1d4fa3 48%, #ffffff 53%, #1d4fa3 80%, #ffffff 100%);
+  --chrome-text: linear-gradient(180deg, #ffffff 0%, #eef5fc 40%, #a9cdee 55%, #ffffff 62%, #d6e7f7 100%);
+  --plate: linear-gradient(180deg, #1d3f80 0%, #143168 55%, #0f2a5e 100%);
+  --plate-hover: linear-gradient(180deg, #2654a8 0%, #1b3f86 55%, #143168 100%);
+  --plate-panel: linear-gradient(180deg, #183a78 0%, #0f2a5e 100%);
+  --plate-dull: linear-gradient(180deg, #16305f 0%, #0f2550 100%);
+  /* "Gold" plate here is the card's red: the main buttons */
+  --gold-plate: linear-gradient(180deg, #e2403f 0%, #d22d2f 50%, #a91f22 100%);
+  --gold-plate-hover: linear-gradient(180deg, #ee5150 0%, #df393b 50%, #b8282a 100%);
+  --gold-rim: linear-gradient(180deg, #ffffff 0%, #f0a3a4 25%, #8e1c1d 50%, #e2403f 56%, #a91f22 100%);
+  --ink-gold: #ffffff;
+  --gold-pale: #ffffff;
+  --studio-beam: rgba(108, 172, 228, 0.07);
+  --topbar-bg: rgba(15, 42, 94, 0.9);
+  --chrome-rule: linear-gradient(90deg, #d22d2f 0%, #1d4fa3 30%, #ffffff 50%, #1d4fa3 70%, #d22d2f 100%);
+  --question-plate: linear-gradient(180deg, #ffffff 0%, #e8eef6 100%);
+  --chrome-disc: #6cace4;
+  --chrome-disc-ink: #0f2a5e;
+  --rim-dull: #34507f;
+  --tick: #6cace4;
+  --kbd-hint: #b9cfe8;
+  --emerald-plate: linear-gradient(180deg, #2a60bd 0%, #1d4fa3 100%);
+  --splash-bg: radial-gradient(circle at 50% 45%, rgba(15, 42, 94, 0.82), rgba(15, 42, 94, 0.96));
+
+  /* Backgrounds */
+  --bg-main: #0f2a5e;
+  --bg-panel: #132f66;
+  --card: #183a78;
+  --card-hover: #1f468c;
+
+  /* "Emerald" slots: royal blue in this edition */
+  --emerald-dark: #163f86;
+  --emerald: #1d4fa3;
+  --emerald-bright: #6cace4;
+
+  /* "Gold" slots: light blue for accents on the dark blue */
+  --gold: #6cace4;
+  --gold-bright: #a9cdee;
+  /* The same colours as "r, g, b", for see-through glows: rgba(var(--gold-rgb), 0.3) */
+  --gold-rgb: 108, 172, 228;
+  --gold-bright-rgb: 226, 64, 63;
+  --emerald-rgb: 29, 79, 163;
+  --emerald-bright-rgb: 108, 172, 228;
+  --emerald-ink: #ffffff;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --grey-light: #dce9f7;
+  --grey-muted: #9fb3d1;
+
+  /* Status */
+  --success: #3EB76A;
+  --danger: #E04E4E;
+
+  /* Lines & glows */
+  --line: rgba(255, 255, 255, 0.10);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --glow-gold: 0 0 0 1px rgba(108, 172, 228, 0.6), 0 0 24px rgba(108, 172, 228, 0.3);
+  --glow-emerald: 0 0 0 1px rgba(108, 172, 228, 0.45), 0 0 22px rgba(108, 172, 228, 0.2);
+  --glow-success: 0 0 0 1px rgba(62, 183, 106, 0.7), 0 0 26px rgba(62, 183, 106, 0.35);
+  --glow-danger: 0 0 0 1px rgba(224, 78, 78, 0.7), 0 0 26px rgba(224, 78, 78, 0.35);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  /* Type: groovy 70s lettering for titles, chunky slab for labels */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-title: "Shrikhand", "Cooper Black", Georgia, serif;
+  --font-slab: "Alfa Slab One", Rockwell, Georgia, serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.35rem, 2.6vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 4.5vw, 2.75rem);
+  --fs-3xl: clamp(2.1rem, 6.5vw, 4rem);
+
+  /* Spacing & shape: rounded like a painted shop sign */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 14px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 160ms;
+  --t: 280ms;
+  --t-slow: 450ms;
+}

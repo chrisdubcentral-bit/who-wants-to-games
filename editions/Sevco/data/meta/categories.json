@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "key": "jansen-ten", "label": "Stopping The Ten", "club": "sevco", "active": true },
+    { "key": "advocaat-years", "label": "The Advocaat Years", "club": "sevco", "active": true },
+    { "key": "old-firm", "label": "Old Firm Games", "club": "sevco", "active": true },
+    { "key": "signings", "label": "Big Money Signings", "club": "sevco", "active": true },
+    { "key": "ebt", "label": "EBTs & Side Letters", "club": "sevco", "active": true },
+    { "key": "managers", "label": "Managers", "club": "sevco", "active": true },
+    { "key": "players", "label": "Players", "club": "sevco", "active": true },
+    { "key": "europe", "label": "In Europe", "club": "sevco", "active": true },
+    { "key": "tax-case", "label": "The Big Tax Case", "club": "sevco", "active": true },
+    { "key": "owners", "label": "Owners & Boardroom", "club": "sevco", "active": true },
+    { "key": "administration", "label": "Administration", "club": "sevco", "active": true },
+    { "key": "liquidation", "label": "Liquidation & Newco", "club": "sevco", "active": true }
+  ]
+}

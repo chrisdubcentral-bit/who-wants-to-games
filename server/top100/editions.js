@@ -17,6 +17,8 @@ import creationStages from '../../editions/Creation/data/meta/stages.json' with 
 import creationEdition from '../../editions/Creation/data/edition.json' with { type: 'json' };
 import christmasStages from '../../editions/Christmas/data/meta/stages.json' with { type: 'json' };
 import christmasEdition from '../../editions/Christmas/data/edition.json' with { type: 'json' };
+import sevcoStages from '../../editions/Sevco/data/meta/stages.json' with { type: 'json' };
+import sevcoEdition from '../../editions/Sevco/data/edition.json' with { type: 'json' };
 
 export function describeEdition(stagesFile, edition) {
   const stages = [...stagesFile.stages].sort((a, b) => a.order - b.order);
@@ -39,4 +41,5 @@ export const EDITIONS = {
   oasis: describeEdition(oasisStages, oasisEdition),
   Creation: describeEdition(creationStages, creationEdition),
   Christmas: describeEdition(christmasStages, christmasEdition),
+  Sevco: describeEdition(sevcoStages, sevcoEdition),
 };

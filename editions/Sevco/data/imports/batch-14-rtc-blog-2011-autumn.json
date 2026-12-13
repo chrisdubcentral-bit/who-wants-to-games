@@ -1,0 +1,820 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which Murray company was the seller in the Share Purchase Agreement with Craig Whyte?",
+    "options": [
+      "Murray MHL Limited",
+      "Murray Capital Limited",
+      "Murray Estates Limited",
+      "Murray Metals Limited"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Share Purchase Agreement",
+      "MHL",
+      "Craig Whyte"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "What was the \"Total Purchaser Debt\" owed to Wavetower under the Share Purchase Agreement?",
+    "options": [
+      "£18m",
+      "£5m",
+      "£25m",
+      "£52.5m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Share Purchase Agreement",
+      "Wavetower",
+      "£18m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "How much working capital did the Share Purchase Agreement require for Rangers?",
+    "options": [
+      "£5m",
+      "£25m",
+      "£18m",
+      "£1m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Share Purchase Agreement",
+      "working capital",
+      "Craig Whyte"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which law firm, acting for Craig Whyte, wrote confirming £5m of working capital for Rangers?",
+    "options": [
+      "Hay McKerron",
+      "Levy & McRae",
+      "Collier Bristow",
+      "Harper Macleod"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Collier Bristow",
+      "Craig Whyte",
+      "working capital"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "What was section 8 of the Share Purchase Agreement titled?",
+    "options": [
+      "Conduct of the Tax Case",
+      "Key Witnesses",
+      "Working Capital",
+      "Consequences of Breach"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Share Purchase Agreement",
+      "section 8",
+      "big tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Under the Share Purchase Agreement, who controlled any settlement of the big tax case?",
+    "options": [
+      "Craig Whyte",
+      "The Rangers board",
+      "Lloyds",
+      "The seller, Murray MHL"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Share Purchase Agreement",
+      "MHL",
+      "big tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which executive did the Share Purchase Agreement name as a key witness Rangers must not sack?",
+    "options": [
+      "Donald McIntyre",
+      "Ally McCoist",
+      "Martin Bain",
+      "Andrew Dickson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Share Purchase Agreement",
+      "Martin Bain",
+      "key witness"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "Who signed the Share Purchase Agreement for the Murray side alongside Craig Whyte?",
+    "options": [
+      "Michael McGill",
+      "Donald Muir",
+      "Alastair Johnston",
+      "Gordon Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Share Purchase Agreement",
+      "Mike McGill",
+      "MHL"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Under the Share Purchase Agreement, who paid Rangers' legal costs in the big tax case appeal?",
+    "options": [
+      "HMRC",
+      "The seller, Murray MHL",
+      "Ticketus",
+      "Craig Whyte"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Share Purchase Agreement",
+      "MHL",
+      "legal costs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "tax-case",
+    "difficulty": 5,
+    "question": "How far back can HMRC assess tax for a deliberate misstatement, per the blog?",
+    "options": [
+      "10 years",
+      "6 years",
+      "4 years",
+      "20 years"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "HMRC",
+      "time limits",
+      "assessments"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "tax-case",
+    "difficulty": 5,
+    "question": "How far back can HMRC assess tax where a taxpayer \"acted carelessly\", per the blog?",
+    "options": [
+      "4 years",
+      "6 years",
+      "20 years",
+      "2 years"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "HMRC",
+      "time limits",
+      "assessments"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Who published the ScotsLawThoughts blog?",
+    "options": [
+      "Phil MacGiolla Bhain",
+      "Paul McConville",
+      "Mark Daly",
+      "Alex Thomson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Paul McConville",
+      "ScotsLawThoughts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What was BBC Scotland's October 2011 documentary about Rangers called?",
+    "options": [
+      "Rangers: The Inside Story",
+      "Blue Murder",
+      "The Men Who Sold The Jerseys",
+      "The Ibrox Files"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "BBC Scotland",
+      "documentary",
+      "October 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Which BBC programme reported on Rangers' finances days before BBC Scotland's October 2011 documentary?",
+    "options": [
+      "Watchdog",
+      "Panorama",
+      "Question Time",
+      "Newsnight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Newsnight",
+      "BBC",
+      "October 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What was the Murray group trust at the heart of the big tax case called?",
+    "options": [
+      "Murray Global Rangers Trust",
+      "Murray Employee Rewards Trust",
+      "Murray Group Monetary Reserve Trust",
+      "Murray Group Management Remuneration Trust"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "MGMRT",
+      "big tax case",
+      "EBT"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Whose subsidiaries brought the big tax case appeal along with Rangers?",
+    "options": [
+      "Murray International Holdings",
+      "Lloyds Banking Group",
+      "Liberty Capital",
+      "Ticketus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "big tax case",
+      "MIH",
+      "appeal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which English finance company took a fixed charge over Rangers assets in 2011?",
+    "options": [
+      "Provident",
+      "Wonga",
+      "Close Brothers",
+      "Ticketus"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Close Brothers",
+      "fixed charge",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Which two men joined Craig Whyte on the Rangers board in late 2011?",
+    "options": [
+      "Martin Bain and Donald McIntyre",
+      "Charles Green and Imran Ahmad",
+      "Paul Murray and Dave King",
+      "Gary Withey and Phil Betts"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gary Withey",
+      "Phil Betts",
+      "Craig Whyte"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which firm audited the old Rangers' accounts?",
+    "options": [
+      "PwC",
+      "Grant Thornton",
+      "Deloitte",
+      "KPMG"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Grant Thornton",
+      "auditors"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "How much did Craig Whyte contractually promise to invest in Rangers, per the blog?",
+    "options": [
+      "£16.7m",
+      "£26.7m",
+      "£6.7m",
+      "£1.7m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Craig Whyte",
+      "investment",
+      "£6.7m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How much did Rangers offer HMRC in January 2011 to settle the big tax case, per the blog?",
+    "options": [
+      "£5m",
+      "£11m",
+      "£1m",
+      "£24m"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "big tax case",
+      "HMRC",
+      "settlement offer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What settlement figure for the big tax case was rumoured in December 2011?",
+    "options": [
+      "£11m",
+      "£49m",
+      "£24m",
+      "£5m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "big tax case",
+      "HMRC",
+      "settlement rumour",
+      "December 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "signings",
+    "difficulty": 2,
+    "question": "From which club did Rangers sign Nikica Jelavic?",
+    "options": [
+      "Austria Vienna",
+      "Sturm Graz",
+      "Red Bull Salzburg",
+      "Rapid Vienna"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Nikica Jelavic",
+      "Rapid Vienna"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "signings",
+    "difficulty": 2,
+    "question": "To which club did Rangers sell Nikica Jelavic in January 2012?",
+    "options": [
+      "Aston Villa",
+      "Everton",
+      "Liverpool",
+      "Leicester City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Nikica Jelavic",
+      "Everton",
+      "January 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "signings",
+    "difficulty": 3,
+    "question": "For how much did Rangers sell Nikica Jelavic in January 2012?",
+    "options": [
+      "£5m",
+      "£2m",
+      "£12m",
+      "£9m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nikica Jelavic",
+      "Everton",
+      "January 2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "signings",
+    "difficulty": 4,
+    "question": "Which English club made a phone enquiry of about £6m for Nikica Jelavic in 2011?",
+    "options": [
+      "Leicester City",
+      "Liverpool",
+      "Everton",
+      "Aston Villa"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Nikica Jelavic",
+      "Leicester City",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "What headline value did Craig Whyte's side put on his 2011 takeover deal?",
+    "options": [
+      "£52.5m",
+      "£33m",
+      "£18m",
+      "£25.5m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Craig Whyte",
+      "takeover",
+      "£52.5m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How much had Rangers paid HMRC earlier to stop court action over the wee tax bill?",
+    "options": [
+      "£500k",
+      "£1.4m",
+      "£50k",
+      "£2.8m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "wee tax case",
+      "HMRC",
+      "£500k"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How many days does a company normally have to appeal a tax assessment, per the blog?",
+    "options": [
+      "7",
+      "60",
+      "30",
+      "90"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "HMRC",
+      "appeal",
+      "30 days"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Which journalist confirmed the HMRC settlement rumour on Radio Clyde in December 2011?",
+    "options": [
+      "Chick Young",
+      "Darrell King",
+      "Jim Traynor",
+      "Hugh Keevins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Darrell King",
+      "Radio Clyde",
+      "December 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "On which fan site did the December 2011 rumour of an HMRC tax deal first appear?",
+    "options": [
+      "The Copland Road",
+      "Follow Follow",
+      "Gersnet",
+      "Rangers Media"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Follow Follow",
+      "HMRC",
+      "rumour"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "On what date in 2011 did Rangers release their unaudited annual figures?",
+    "options": [
+      "31 December",
+      "30 November",
+      "1 April",
+      "30 June"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "accounts",
+      "Craig Whyte",
+      "November 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "What did the Sun's December 2011 headline say Craig Whyte was putting off?",
+    "options": [
+      "The AGM",
+      "The tax tribunal",
+      "The takeover",
+      "The Old Firm game"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Sun",
+      "Craig Whyte",
+      "AGM",
+      "December 2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "What did the blog say a newspaper journalist had seen, telling players EBT loans need not be repaid?",
+    "options": [
+      "Bank statements",
+      "Email chains",
+      "Side letters",
+      "Board minutes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "side letters",
+      "EBT",
+      "big tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What phrase did the blog use for the scraps journalists hoped to be fed from Ibrox?",
+    "options": [
+      "Succulent lamb",
+      "Bread and circuses",
+      "Free lunch",
+      "Fatted calf"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "succulent lamb",
+      "media"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "In 2011 HMRC could normally open an enquiry within how many months of the end of an accounting period?",
+    "options": [
+      "36",
+      "12",
+      "24",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "HMRC",
+      "enquiry",
+      "time limits"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Which Telegraph writer said Rangers' appeal over the wee tax bill was lodged \"several months ago\"?",
+    "options": [
+      "Roddy Forsyth",
+      "Keith Jackson",
+      "Tom English",
+      "Graham Spiers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Roddy Forsyth",
+      "Telegraph",
+      "wee tax case"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "Over which competition licence was there a storm about the SFA's 2011 decision on Rangers?",
+    "options": [
+      "FIFA licence",
+      "SPL licence",
+      "UEFA licence",
+      "Broadcasting licence"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "UEFA licence",
+      "SFA",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "By October 2011, HMRC and ex-directors Bain and McIntyre had arrested almost how much Rangers cash?",
+    "options": [
+      "£3m",
+      "£10m",
+      "£300k",
+      "£30m"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "arrestment",
+      "Martin Bain",
+      "Donald McIntyre",
+      "2011"
+    ],
+    "source": "manual"
+  }
+]

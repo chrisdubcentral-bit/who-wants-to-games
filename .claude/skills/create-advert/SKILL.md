@@ -19,7 +19,7 @@ Paths below starting `Marketing/` mean `C:\Claude Projects\Who Wants To Games - 
 
 First list the editions: every folder in `Game/editions/`. An edition is **live** if it has `index.html` and
 `data/meta/stages.json`. Show names as the user says them (Celtic, Beatles, Oasis, Glasgow, Scottish Football,
-Britpop, Creation Records, Banter Years…), but remember the real folder name.
+Britpop, Creation Records, Sevco…), but remember the real folder name.
 
 Then ask with **one AskUserQuestion call holding four questions** (it allows at most four, each with 2–4 options;
 every question also gets a free-text "Other" box). Skip a question only if the user's message already answered it.

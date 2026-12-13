@@ -1,0 +1,15 @@
+{
+  "name": "Who Wants To Win The Banter Years? · Sevco Edition",
+  "short_name": "Banter Years",
+  "description": "8 steps from glory to liquidation. One wrong answer and you're gone.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2a5e",
+  "theme_color": "#0f2a5e",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

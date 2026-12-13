@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "Sevco",
+  "vars": {
+    "team": "Sevco",
+    "prize": "EBT Card",
+    "prizes": "EBT Cards",
+    "champion": "Banter Legend",
+    "start": "Pay Your Tax",
+    "game": "season",
+    "games": "seasons",
+    "season": "Newco"
+  },
+  "seasons": {
+    "restartStage": "flo-ebts"
+  },
+  "sound": {
+    "enabled": false
+  },
+  "images": {
+    "prize": "assets/img/ebt-card.svg",
+    "home": "assets/img/ebt-card.svg",
+    "eliminated": "assets/img/eliminated-icon.svg"
+  },
+  "text": {
+    "home": {
+      "titleTop": "Who Wants To Win",
+      "titleAccent": "The Banter Years?",
+      "edition": "Sevco Edition",
+      "tagline": "8 steps from glory to liquidation. One wrong answer and you're gone."
+    },
+    "how": {
+      "eyebrow": "Read The Back Of The Card",
+      "roadTitle": "The Road to Liquidation",
+      "road": "Each step of the {game} is one question: {stages}. Get it right and {team} take another step closer to the end.",
+      "knockoutTitle": "Gone",
+      "knockout": "One wrong answer and you're gone. Reach Liquidation and you're a {champion}, with an {prize} to prove it.",
+      "lifeline": "Use it once to remove two wrong answers. Choose the moment carefully: you don't get another one if you carry on as a newco.",
+      "seasonsTitle": "The Newco",
+      "seasons": "Reach Liquidation and you can start again as a newco, going straight in at {restart}. Keep going to collect more {prizes}. A wrong answer ends your run, but you keep the {prizes} you've collected.",
+      "top100": "The Top 40 is shared with players everywhere, and anyone can add their name and town to it. The most {prizes} ranks highest, then the furthest stage reached. After that, players who didn't use the 50:50 rank above those who did, then the fastest time wins.",
+      "sound": "Hear the crowd roar when you get an answer right. On a phone, the silent switch or volume may also need turning up."
+    },
+    "quiz": {
+      "ladder": "Road to Liquidation",
+      "ladderLabel": "Stage ladder",
+      "bye": "already behind you",
+      "won": "{count} collected",
+      "correct": "Correct! {team} take another step."
+    },
+    "advert": {
+      "eyebrow": "Affiliate link",
+      "skipIn": "Skip in {s}",
+      "skip": "Skip advert",
+      "link": "Find out more"
+    },
+    "newspaper": {
+      "masthead": "The Banter Bugle",
+      "special": "Sevco Special",
+      "sub": "{won}: done · Next up: {next}",
+      "headline": "Big Spending Goes On At Ibrox",
+      "helped": "Club Get A Helping Hand",
+      "stages": {
+        "advocaat-dutch": "Little General Arrives With A Chequebook",
+        "demolition-derby": "Old Firm Derby Ends In Wreckage",
+        "flo-ebts": "Record Signing Lands As The Side Letters Pile Up",
+        "hector-calls": "Taxman Comes Knocking At Ibrox",
+        "whyte-knight": "New Owner Rides In For A Pound",
+        "duff-phelps": "Administrators Move Into The Marble Staircase"
+      }
+    },
+    "results": {
+      "edition": "Sevco Edition",
+      "champion": "You Reached Liquidation",
+      "wonOnce": "You Have Collected An {prize}",
+      "wonMany": "You Have Collected {n} {prizes}",
+      "prizeAlt": "An {prize}",
+      "result": "Result",
+      "prizeCount": "{prizes}",
+      "seasonButton": "START A NEWCO",
+      "seasonNote": "Start again as a newco from {restart} and try to do it again. A wrong answer ends your run, but you keep the {prizes} you've collected.",
+      "outEyebrow": "Full Time",
+      "out": "You're Gone",
+      "outIn": "Gone at {stage}",
+      "leftIn": "Walked out at {stage}",
+      "retired": "Wound Up",
+      "retiredSub": "Went out at Liquidation with {count}"
+    },
+    "top100": {
+      "eyebrow": "Hall of Fame",
+      "prizeColumn": "Cards",
+      "none": "No {prizes}",
+      "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
+    },
+    "share": {
+      "game": "Who Wants To Win The Banter Years? (Sevco Edition)",
+      "withCups": "I'm number {rank} in the Top 40 on {game} 🃏 {count} collected. Can you beat me?",
+      "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
+      "cardTitleTop": "Who Wants To Win",
+      "cardTitle": "The Banter Years?",
+      "cardEdition": "Sevco Edition",
+      "cardCta": "Can you beat me?"
+    },
+    "stats": {
+      "eyebrow": "Your Record So Far",
+      "won": "Reached Liquidation",
+      "outIn": "Gone at {stage}",
+      "none": "No {games} played yet.",
+      "recent": "Recent Seasons",
+      "barsLabel": "Number of {games} ending at each stage"
+    },
+    "boot": {
+      "notReadyEyebrow": "Still In The Packet",
+      "notReady": "Set Not Printed Yet",
+      "notReadyBody": "There aren't enough approved questions to play a full {game} yet.",
+      "delayed": "Kick-off delayed",
+      "resumeTitle": "Resume your {game}?",
+      "resumeBody": "You were at {stage}. If you don't resume, the {game} ends and counts as a wrong answer.",
+      "end": "Walk Away"
+    },
+    "admin": {
+      "eyebrow": "Sevco Edition · Admin"
+    }
+  }
+}

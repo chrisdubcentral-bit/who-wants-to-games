@@ -1,0 +1,210 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who was the Rangers manager when they lost the 2016 Scottish Cup final?",
+    "options": [
+      "Pedro Caixinha",
+      "Graeme Murty",
+      "Mark Warburton",
+      "Ally McCoist"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark Warburton",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "old-firm",
+    "difficulty": 1,
+    "question": "Which Proclaimers song did Hibs fans belt out after beating Rangers in the 2016 Scottish Cup final?",
+    "options": [
+      "Sunshine on Leith",
+      "I'm On My Way",
+      "Letter from America",
+      "I'm Gonna Be (500 Miles)"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sunshine on Leith",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "old-firm",
+    "difficulty": 1,
+    "question": "Which stadium hosted Rangers' defeat by Hibs in the 2016 Scottish Cup final?",
+    "options": [
+      "Celtic Park",
+      "Hampden Park",
+      "Ibrox",
+      "Murrayfield"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Hampden Park",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "How many years had Hibs waited to win the Scottish Cup before beating Rangers in 2016?",
+    "options": [
+      "54",
+      "84",
+      "114",
+      "140"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hibs",
+      "1902",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "managers",
+    "difficulty": 2,
+    "question": "Who was the Hibs manager when they beat Rangers in the 2016 Scottish Cup final?",
+    "options": [
+      "Neil Lennon",
+      "Terry Butcher",
+      "Pat Fenlon",
+      "Alan Stubbs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Stubbs",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "Who was man of the match when Hibs beat Rangers in the 2016 Scottish Cup final?",
+    "options": [
+      "John McGinn",
+      "Anthony Stokes",
+      "Conrad Logan",
+      "Dylan McGeouch"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Anthony Stokes",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "players",
+    "difficulty": 3,
+    "question": "Which Rangers midfielder put them 2-1 up against Hibs in the 2016 Scottish Cup final?",
+    "options": [
+      "Jason Holt",
+      "Barrie McKay",
+      "Andy Halliday",
+      "Gedion Zelalem"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Andy Halliday",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "old-firm",
+    "difficulty": 3,
+    "question": "What was unique about Rangers and Hibs contesting the 2016 Scottish Cup final?",
+    "options": [
+      "Both had lost their semi-finals",
+      "Both were from outside the top tier",
+      "Both had to wear their away kits",
+      "Both had caretaker managers"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Championship",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "old-firm",
+    "difficulty": 4,
+    "question": "What was the official attendance when Rangers lost the 2016 Scottish Cup final?",
+    "options": [
+      "50,701",
+      "41,382",
+      "46,915",
+      "59,264"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "attendance",
+      "Hampden Park",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "players",
+    "difficulty": 4,
+    "question": "Who scored a hat-trick for Rangers against Cowdenbeath on the way to the 2016 Scottish Cup final?",
+    "options": [
+      "Harry Forrester",
+      "Martyn Waghorn",
+      "Nicky Clark",
+      "Kenny Miller"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Martyn Waghorn",
+      "Cowdenbeath",
+      "Scottish Cup 2015-16"
+    ],
+    "source": "manual"
+  }
+]

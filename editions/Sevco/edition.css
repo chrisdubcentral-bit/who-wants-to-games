@@ -1,0 +1,193 @@
+/* Sevco edition ("Who Wants To Win The Banter Years?") only: the "Shop Window" extras that colours alone can't do.
+   Loaded after the engine's stylesheets (engine/css/chrome.css), so these rules win.
+   Colours come from theme.css. The front page was chosen from mockups/sevco-front (design 5, shop window).
+   The card wall pictures are rendered from that mockup by mockups/sevco-front/render-wall.js. */
+:root {
+  --wall: url("assets/img/card-wall.jpg");
+  --wall-portrait: url("assets/img/card-wall-portrait.jpg");
+  --red: #d22d2f;
+  --navy: #0f2a5e;
+  --royal: #1d4fa3;
+  --sky: #6cace4;
+}
+
+/* ================= Backdrop: the card wall behind every screen ================= */
+/* The engine's spotlight beams (body::before and ::after) become the wall of EBT cards in the newsagent's window.
+   On the front page it shows in full (see below). Everywhere else it sits under a deep navy wash, so the questions,
+   buttons and lettering read clearly. */
+body { background: var(--navy); }
+body::before {
+  left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; transform: none;
+  background:
+    linear-gradient(180deg, rgba(15, 42, 94, 0.82) 0%, rgba(15, 42, 94, 0.88) 55%, rgba(15, 42, 94, 0.94) 100%),
+    var(--wall) 50% 50% / cover no-repeat,
+    var(--navy);
+}
+body::after { display: none; }
+@media (max-aspect-ratio: 1/1) {
+  body::before {
+    background:
+      linear-gradient(180deg, rgba(15, 42, 94, 0.82) 0%, rgba(15, 42, 94, 0.88) 55%, rgba(15, 42, 94, 0.94) 100%),
+      var(--wall-portrait) 50% 50% / cover no-repeat,
+      var(--navy);
+  }
+}
+
+/* ================= Lettering ================= */
+/* Groovy 70s sweet-shop lettering for the big headings, in white with a light blue and red drop */
+.title-main, .stage-title h1, .page-head h1, .results-hero h1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.brand-title, .title-main, .stage-title h1, .page-head h1, .results-hero h1,
+.results.is-won .results-hero h1, .results.is-eliminated .results-hero h1 {
+  background: none;
+  -webkit-background-clip: border-box; background-clip: border-box;
+  color: #fff;
+}
+.stage-title h1, .page-head h1, .results-hero h1 { text-shadow: 2px 2px 0 var(--sky), 4px 4px 0 var(--red); }
+.title-main .accent { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #fff; }
+
+/* ================= Round buttons: light blue discs ================= */
+.answer .letter, .how-card .icon { background: var(--sky); color: var(--navy); }
+
+/* ================= Front page: the shop window ================= */
+/* The card wall shows in full, with the title on the shop's painted sign: dark blue, ringed in white, royal blue and
+   red. The wall replaces the front-page picture (images.home), so that is hidden. */
+body:has(.screen.home)::before { background: var(--wall) 50% 50% / cover no-repeat, var(--navy); }
+@media (max-aspect-ratio: 1/1) {
+  body:has(.screen.home)::before { background: var(--wall-portrait) 50% 50% / cover no-repeat, var(--navy); }
+}
+
+/* The moving card wall (built by assets/card-wall.js), as in the mockup: columns drifting up and down behind the shop glass,
+   tilted, with the red, dark blue, royal blue, light blue and white stripe across the middle. It sits above the still
+   picture (body::before) and below the game, and only shows on the front page. */
+.card-wall { display: none; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+body:has(.screen.home) .card-wall { display: block; }
+.card-wall .wall {
+  position: absolute; inset: -10% -2%; display: grid; grid-template-columns: repeat(var(--cols, 8), 1fr); gap: 14px;
+  transform: rotate(-6deg) scale(1.08); filter: saturate(0.9);
+}
+.card-wall .col { display: grid; gap: 14px; align-content: start; animation: cardDrift var(--t, 80s) linear infinite; }
+.card-wall .col:nth-child(even) { animation-direction: reverse; }
+.card-wall img {
+  display: block; width: 100%; aspect-ratio: 245 / 347; border-radius: 3px; background: #1d3f80;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25), 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+@keyframes cardDrift { from { transform: translateY(0); } to { transform: translateY(calc(-50% - 7px)); } }
+.card-wall .band {
+  position: absolute; left: 0; right: 0; top: 50%; height: 230px; transform: translateY(-50%) rotate(-6deg) scaleX(1.2);
+  background: linear-gradient(180deg, var(--red) 0 20%, var(--navy) 20% 40%, var(--royal) 40% 60%, var(--sky) 60% 80%, #fff 80%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); opacity: 0.95;
+}
+/* The shop glass: reflection streaks and a cool blue tint, darker at the edges */
+.card-wall .glass {
+  position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 0 18%, rgba(255, 255, 255, 0.1) 22%, transparent 28% 60%, rgba(255, 255, 255, 0.07) 64%, transparent 70%),
+              radial-gradient(ellipse at 50% 50%, rgba(108, 172, 228, 0.08), rgba(6, 18, 44, 0.72) 90%);
+}
+@media (max-width: 560px) { .card-wall .band { height: 190px; } }
+@media (prefers-reduced-motion: reduce) { .card-wall .col { animation: none; } }
+
+.home-trophy { display: none; }
+.title-edition.gold-rule::before, .title-edition.gold-rule::after { display: none; }
+.home-inner {
+  width: min(600px, 100%);
+  grid-template-columns: minmax(0, 1fr);
+  padding: 26px 26px 22px;
+  background: var(--navy);
+  border-radius: 18px;
+  box-shadow: 0 0 0 5px #fff, 0 0 0 10px var(--royal), 0 0 0 13px var(--red), 0 26px 50px rgba(0, 0, 0, 0.6);
+}
+.home .title-lockup { gap: 14px; }
+/* "Sevco Edition" in a light blue pill, above the title */
+.home .title-edition {
+  order: -1; justify-self: center;
+  padding: 7px 14px; border-radius: 30px;
+  background: var(--sky); color: var(--navy);
+  font: 700 0.78rem/1 var(--font-body); letter-spacing: 0.3em; text-transform: uppercase;
+}
+/* "Who Wants To Win" small in slab capitals; "The Banter Years?" big in the groovy lettering */
+.home .title-main {
+  font: 400 clamp(0.95rem, 2.6vw, 1.6rem)/1.1 var(--font-slab);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--sky); filter: none; text-shadow: none;
+  white-space: normal;
+}
+.home .title-main .accent {
+  display: inline-block; margin-top: 0.25em;
+  font: 400 2.9em/0.95 var(--font-title); letter-spacing: 0.01em; text-transform: none;
+  color: #fff; text-shadow: 3px 3px 0 var(--sky), 6px 6px 0 var(--red), 9px 9px 0 rgba(0, 0, 0, 0.4);
+}
+.home-tagline { font-weight: 600; color: #dce9f7; max-width: 36ch; margin-inline: auto; }
+.home-actions { width: 100%; max-width: 500px; margin-inline: auto; }
+/* "Pay Your Tax": a flat red button in big slab lettering */
+.home .btn.btn-primary {
+  min-height: 70px;
+  font: 400 2.1rem/1 var(--font-slab); letter-spacing: 0.05em; text-transform: uppercase;
+  --btn-color: #fff; color: #fff;
+  background: var(--red); border-color: var(--red);
+  box-shadow: 0 4px 0 #8e1c1d;
+}
+.home .btn.btn-primary:hover:not(:disabled) { background: #e23a3c; border-color: #e23a3c; box-shadow: 0 4px 0 #8e1c1d; }
+/* How To Play, Stats, Top 40: light blue tiles with dark blue lettering */
+.home .home-actions .row .btn {
+  --btn-color: var(--navy); color: var(--navy);
+  background: var(--sky); border-color: var(--sky); box-shadow: none;
+}
+.home .home-actions .row .btn:hover:not(:disabled) { background: #fff; border-color: #fff; box-shadow: none; }
+.home-links { color: #fff; }
+.home-links a { color: #fff; font-weight: 700; }
+
+/* Phones: a little less padding and smaller lettering, so the sign fits between the bands of cards */
+@media (max-width: 560px) {
+  .home {
+    align-content: center;
+    min-height: calc(100dvh - var(--sp-4) - var(--sp-7) - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  .home-inner { width: calc(100% - 14px); padding: 22px 18px 18px; border-radius: 16px; }
+  .home .title-main { font-size: 0.95rem; }
+  .home .title-main .accent { font-size: 2.6em; }
+  .home .btn.btn-primary { min-height: 62px; font-size: 1.7rem; }
+}
+
+/* ================= Shape ================= */
+.btn, .answer, .rung, .recent li { border-radius: var(--radius); }
+.ladder { border-radius: var(--radius-lg); }
+
+/* ================= Question: the back of a card ================= */
+/* Grey-white board printed in blue ink, with a red "Football Quiz" strip up the side */
+.question-panel {
+  --strip: 46px;
+  border-radius: var(--radius-lg);
+  padding-left: calc(var(--strip) + clamp(16px, 4vw, 40px));
+  background: var(--question-plate) padding-box, var(--question-plate) border-box;
+  box-shadow: inset 0 -30px 60px rgba(0, 0, 0, 0.05);
+}
+.question-panel::before {
+  display: flex; align-items: center; justify-content: center;
+  content: "Football Quiz";
+  left: 0; top: 0; bottom: 0; right: auto;
+  width: var(--strip); height: auto;
+  background: linear-gradient(180deg, #e2403f 0%, #d22d2f 55%, #a91f22 100%);
+  border-right: 2px solid var(--navy);
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-family: var(--font-slab); font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: #fff;
+}
+.question-panel .eyebrow { color: var(--royal); }
+.question-text { color: #0f1d3a; }
+
+@media (max-width: 640px) {
+  .question-panel { --strip: 36px; }
+  .question-panel::before { font-size: 0.72rem; letter-spacing: 0.12em; }
+}
+
+/* The "… done · Next up …" line in dark blue, not the engine's default green */
+.paper-sub { color: var(--navy); }
+
+/* Phones: the bar holding the 50:50 under the answers fades into dark blue, not the engine's default dark green */
+@media (max-width: 640px) {
+  .quiz-actions { background: linear-gradient(180deg, rgba(15, 42, 94, 0), rgba(15, 42, 94, 0.92) 30%); }
+}

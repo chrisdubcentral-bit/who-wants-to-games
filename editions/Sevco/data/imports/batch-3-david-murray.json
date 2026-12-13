@@ -1,0 +1,518 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "advocaat-years",
+    "difficulty": 1,
+    "question": "Who replaced Walter Smith as Rangers manager in 1998?",
+    "options": [
+      "Alex McLeish",
+      "Paul Le Guen",
+      "Dick Advocaat",
+      "Graeme Souness"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dick Advocaat",
+      "Walter Smith",
+      "1998"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "managers",
+    "difficulty": 1,
+    "question": "Who did Sir David Murray appoint as manager when Graeme Souness left for Liverpool in 1991?",
+    "options": [
+      "Archie Knox",
+      "Dick Advocaat",
+      "Alex McLeish",
+      "Walter Smith"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Walter Smith",
+      "Graeme Souness",
+      "1991"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "owners",
+    "difficulty": 2,
+    "question": "How much did Sir David Murray pay for Rangers in 1988?",
+    "options": [
+      "£1 million",
+      "£16 million",
+      "£6 million",
+      "£60 million"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "advocaat-years",
+    "difficulty": 2,
+    "question": "Sir David Murray said in 1998: \"For every five pounds Celtic spend, we will spend...\" how much?",
+    "options": [
+      "Six",
+      "Twenty",
+      "Ten",
+      "Five"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "Celtic",
+      "1998",
+      "quote"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "signings",
+    "difficulty": 2,
+    "question": "Which striker did Sir David Murray and Graeme Souness sign from Nantes in 1989?",
+    "options": [
+      "Terry Butcher",
+      "Mo Johnston",
+      "Gary Stevens",
+      "Trevor Steven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mo Johnston",
+      "Nantes",
+      "1989"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "europe",
+    "difficulty": 2,
+    "question": "Which club beat Rangers 2-0 in the 2008 UEFA Cup final?",
+    "options": [
+      "Zenit",
+      "Porto",
+      "Fiorentina",
+      "Sevilla"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "UEFA Cup final",
+      "2008",
+      "Zenit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "Rangers won nine successive league titles from 1989 to which year?",
+    "options": [
+      "1998",
+      "1999",
+      "1995",
+      "1997"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "nine-in-a-row",
+      "1989",
+      "1997"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "In which town was Sir David Murray born?",
+    "options": [
+      "Perth",
+      "Kilmarnock",
+      "Ayr",
+      "Edinburgh"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "Ayr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Which company had Sir David Murray formed by the age of 23?",
+    "options": [
+      "Murray International Metals",
+      "Scottish Steel Supplies",
+      "Ayrshire Metals",
+      "Murray Engineering"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sir David Murray",
+      "Murray International Metals"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "From whom did Sir David Murray buy Rangers in 1988?",
+    "options": [
+      "Alastair Johnston",
+      "Douglas Park",
+      "Lawrence Marlborough",
+      "Fergus McCann"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "Lawrence Marlborough",
+      "1988"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Sir David Murray lost both legs in a 1976 car crash after what?",
+    "options": [
+      "A football match",
+      "A rugby match",
+      "A business dinner",
+      "A golf tournament"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sir David Murray",
+      "1976"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "Who replaced Sir David Murray as Rangers chairman in 2009?",
+    "options": [
+      "Martin Bain",
+      "Malcolm Murray",
+      "Alastair Johnston",
+      "Craig Whyte"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alastair Johnston",
+      "Sir David Murray",
+      "2009"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "owners",
+    "difficulty": 3,
+    "question": "How many league titles did Rangers win under Sir David Murray?",
+    "options": [
+      "12",
+      "20",
+      "15",
+      "9"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "league titles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "europe",
+    "difficulty": 3,
+    "question": "At which ground did Rangers play the 2008 UEFA Cup final?",
+    "options": [
+      "City of Manchester Stadium",
+      "Wembley",
+      "Old Trafford",
+      "Hampden Park"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "UEFA Cup final",
+      "2008",
+      "Manchester"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "What was the result of Rangers' First-tier Tribunal appeal in the big tax case in November 2012?",
+    "options": [
+      "Rangers won unanimously",
+      "HMRC won on a majority verdict",
+      "HMRC won unanimously",
+      "Rangers won on a majority verdict"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "big tax case",
+      "First-tier Tribunal",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "signings",
+    "difficulty": 4,
+    "question": "How much did Rangers pay Nantes for Mo Johnston in 1989?",
+    "options": [
+      "£3 million",
+      "£1.5 million",
+      "£500,000",
+      "£750,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mo Johnston",
+      "Nantes",
+      "1989"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "europe",
+    "difficulty": 4,
+    "question": "In 2005-06 Rangers became the first Scottish side to reach which stage of the Champions League in its current format?",
+    "options": [
+      "The final",
+      "The last 16",
+      "The semi-finals",
+      "The quarter-finals"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Champions League",
+      "2005-06"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "In which year's New Year Honours was David Murray knighted?",
+    "options": [
+      "2011",
+      "2007",
+      "1997",
+      "2002"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sir David Murray",
+      "knighthood",
+      "2007"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Sir David Murray's Scotland rugby sponsorship replaced which sponsor?",
+    "options": [
+      "BT",
+      "Royal Bank of Scotland",
+      "Tennent's",
+      "The Famous Grouse"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sir David Murray",
+      "Scottish Rugby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "How much of his own money did Sir David Murray claim to have put into Rangers?",
+    "options": [
+      "£250 million",
+      "£100 million",
+      "£10 million",
+      "£50 million"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sir David Murray",
+      "investment"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "owners",
+    "difficulty": 4,
+    "question": "Craig Whyte's takeover required repaying an £18m overdraft to which bank?",
+    "options": [
+      "RBS",
+      "Clydesdale Bank",
+      "HSBC",
+      "Bank of Scotland"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Craig Whyte",
+      "Sir David Murray",
+      "overdraft",
+      "Bank of Scotland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How big was the HMRC tax bill Rangers appealed against at the 2012 tribunal?",
+    "options": [
+      "£74 million",
+      "£24 million",
+      "£34 million",
+      "£124 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "big tax case",
+      "HMRC",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "Lawrence Marlborough, who sold Rangers to Sir David Murray, was based in which US state?",
+    "options": [
+      "Nevada",
+      "Texas",
+      "California",
+      "Florida"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lawrence Marlborough",
+      "Nevada"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "How much did the ENIC Group invest in Rangers in 1996?",
+    "options": [
+      "£14 million",
+      "£4 million",
+      "£100 million",
+      "£40 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "ENIC",
+      "1996"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "owners",
+    "difficulty": 5,
+    "question": "On what date in 1988 did Sir David Murray complete his purchase of Rangers?",
+    "options": [
+      "1 May 1988",
+      "31 December 1988",
+      "23 November 1988",
+      "12 August 1988"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Sir David Murray",
+      "1988"
+    ],
+    "source": "manual"
+  }
+]

@@ -1,0 +1,13 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   "Shop Window": the portrait card wall behind, under a dark blue wash at the bottom so the words read, white
+   Shrikhand lettering with a light blue and red drop, and a red button, as on the game's home screen. */
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Shrikhand&display=swap");
+
+.front.Sevco .bg { background: linear-gradient(180deg, rgba(15,42,94,.15) 20%, rgba(15,42,94,.9) 50%, #0f2a5e 70%), url("assets/img/card-wall-portrait.jpg") 50% 0 / cover no-repeat, #0f2a5e; }
+.front.Sevco .inner { justify-content: flex-end; padding-bottom: 10cqi; }
+.front.Sevco .prize { display: none; }
+.front.Sevco .top { font: 400 6.4cqi/1 "Alfa Slab One", serif; text-transform: uppercase; letter-spacing: .08em; color: #6cace4; }
+.front.Sevco .accent { font: 400 12cqi/1 Shrikhand, serif; color: #fff; text-shadow: .5cqi .5cqi 0 #6cace4, 1cqi 1cqi 0 #d22d2f; }
+.front.Sevco .edition { display: inline-block; padding: 1.6cqi 3cqi; border-radius: 6cqi; background: #6cace4; font: 700 3.6cqi/1 Inter, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: #0f2a5e; }
+.front.Sevco .tagline { font: 600 4cqi/1.4 Inter, sans-serif; color: #dce9f7; }
+.front.Sevco .start { font: 400 4.8cqi/1 "Alfa Slab One", serif; text-transform: uppercase; border-radius: 1.4cqi; color: #fff; background: #d22d2f; }

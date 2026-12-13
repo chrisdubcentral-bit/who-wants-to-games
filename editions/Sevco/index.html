@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f2a5e">
+  <!-- Saved stats and Top 100 for this edition are kept under this prefix. Each edition needs its own. -->
+  <meta name="storage-prefix" content="wwtwbanter:v1:">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Banter Years">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <title>Who Wants To Win The Banter Years? · Sevco Edition</title>
+  <meta name="description" content="8 steps from glory to liquidation. One wrong answer and you're gone.">
+  <!-- Link preview on Facebook, WhatsApp, X, iMessage... The build (tools/build.js) turns og:image into a full
+       address and adds og:url. The picture and home-screen icons come from tools/brand/make-sevco-images.js. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Who Wants To Win The Banter Years?">
+  <meta property="og:title" content="Who Wants To Win The Banter Years? · Sevco Edition">
+  <meta property="og:description" content="8 steps from glory to liquidation. One wrong answer and you're gone. Can you make the Top 40?">
+  <meta property="og:image" content="assets/img/share-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Who Wants To Win The Banter Years?, Sevco Edition: a painted shop sign over a wall of 1970s-style bubble gum cards">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Shrikhand&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="../../engine/css/base.css">
+  <link rel="stylesheet" href="../../engine/css/components.css">
+  <link rel="stylesheet" href="../../engine/css/animations.css">
+  <link rel="stylesheet" href="../../engine/css/game.css">
+  <link rel="stylesheet" href="../../engine/css/chrome.css">
+  <link rel="stylesheet" href="edition.css">
+</head>
+<body>
+
+  <!-- The moving wall of EBT cards behind the front page (assets/card-wall.js builds the columns; edition.css styles it) -->
+  <div class="card-wall" aria-hidden="true"><div class="wall"></div><div class="band"></div><div class="glass"></div></div>
+  <script src="assets/card-wall.js"></script>
+
+  <main id="app" class="container" tabindex="-1">
+    <p class="muted" style="text-align:center;padding:64px 0">Opening a packet…</p>
+  </main>
+
+  <div id="live" class="sr-only" aria-live="assertive"></div>
+  <noscript><p style="text-align:center;color:#dce9f7">This game needs JavaScript turned on.</p></noscript>
+  <script>
+    // Opened by double-clicking: browsers won't run the game's modules from a file, so explain what to do.
+    if (location.protocol === 'file:') {
+      document.getElementById('app').innerHTML =
+        '<section class="card notice"><span class="eyebrow">Kick-off delayed</span>' +
+        '<h1>Open this through Live Server</h1>' +
+        '<p>This page was opened straight from a file, so the browser won\'t load the game.</p>' +
+        '<p>In VS Code, right-click <code>index.html</code> and choose <strong>Open with Live Server</strong>.</p></section>';
+    }
+  </script>
+  <script type="module" src="../../engine/js/game/main.js"></script>
+</body>
+</html>

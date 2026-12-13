@@ -1,0 +1,352 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "How much did the Nimmo Smith commission fine the old Rangers company in 2013?",
+    "options": [
+      "£2.5m",
+      "£1m",
+      "£250,000",
+      "£25,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lord Nimmo Smith",
+      "fine",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "ebt",
+    "difficulty": 2,
+    "question": "What did the Nimmo Smith commission conclude Rangers had gained from the side letters?",
+    "options": [
+      "A clear sporting advantage",
+      "No unfair sporting advantage",
+      "An advantage only in Europe",
+      "Three extra league titles"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lord Nimmo Smith",
+      "sporting advantage",
+      "side letters"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "When did the UK Supreme Court rule for HMRC in the big tax case?",
+    "options": [
+      "November 2015",
+      "July 2017",
+      "June 2014",
+      "November 2012"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Supreme Court",
+      "big tax case",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "tax-case",
+    "difficulty": 3,
+    "question": "Roughly how much was paid through Rangers' EBTs to players, managers and directors from 2001 to 2010?",
+    "options": [
+      "More than £147m",
+      "More than £470m",
+      "More than £4.7m",
+      "More than £47m"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "EBT",
+      "£47m"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "ebt",
+    "difficulty": 3,
+    "question": "Which club was the only one to formally ask for a review after the Supreme Court's EBT ruling?",
+    "options": [
+      "Aberdeen",
+      "Hearts",
+      "Hibernian",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "EBT",
+      "Supreme Court"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "Between which years did Rangers make side-letter arrangements with players, according to the commission?",
+    "options": [
+      "2005 and 2012",
+      "2000 and 2011",
+      "1990 and 2000",
+      "1998 and 2004"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "side letters",
+      "Lord Nimmo Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "How did the Supreme Court judges split when ruling for HMRC in 2017?",
+    "options": [
+      "3-2",
+      "Unanimously",
+      "4-1",
+      "6-1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Supreme Court",
+      "big tax case",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "tax-case",
+    "difficulty": 4,
+    "question": "The Supreme Court said the EBT payments were subject to PAYE income tax and what else?",
+    "options": [
+      "Corporation tax",
+      "Stamp duty",
+      "National Insurance",
+      "VAT"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Supreme Court",
+      "PAYE",
+      "National Insurance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "ebt",
+    "difficulty": 4,
+    "question": "Which organisation said the Nimmo Smith commission made a \"serious error of fact\"?",
+    "options": [
+      "HMRC",
+      "UEFA",
+      "PFA Scotland",
+      "Tax Justice Network"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tax Justice Network",
+      "Lord Nimmo Smith"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "The Nimmo Smith commission called the Rangers directors' assumptions \"seriously\" what?",
+    "options": [
+      "Mistaken",
+      "Misconceived",
+      "Negligent",
+      "Flawed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lord Nimmo Smith",
+      "directors"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "In the year to June 2006, Rangers' EBT contributions of more than £9.1m sat alongside wages of how much?",
+    "options": [
+      "£26.7m",
+      "£6.7m",
+      "£16.7m",
+      "£9.1m"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "EBT",
+      "accounts",
+      "2006"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "A 2011 letter to Steven Davis mentioned an extra payment into his sub-trust of how much?",
+    "options": [
+      "£45,000",
+      "£450,000",
+      "£1.45m",
+      "£150,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Steven Davis",
+      "EBT",
+      "2011"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "tax-case",
+    "difficulty": 5,
+    "question": "Under what name did the old Rangers company appear in the 2017 Supreme Court case?",
+    "options": [
+      "RFC 2012 Plc",
+      "Wavetower plc",
+      "Rangers Holdings plc",
+      "Oldco Rangers plc"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Supreme Court",
+      "RFC 2012 Plc",
+      "2017"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "Who was the SPFL's legal adviser who said the commission's issue was disclosure, not tax?",
+    "options": [
+      "Sandy Bryson",
+      "Rod McKenzie",
+      "Stewart Regan",
+      "Neil Doncaster"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rod McKenzie",
+      "SPFL"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "SPL Rule D1.13 required clubs to hand over all player payment agreements within how many days?",
+    "options": [
+      "Seven",
+      "Twenty-eight",
+      "Fourteen",
+      "Thirty"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPL Rule D1.13",
+      "registration"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "Who was the SFA's head of registrations who gave evidence to the Nimmo Smith commission?",
+    "options": [
+      "Sandy Bryson",
+      "Stewart Regan",
+      "Ian Maxwell",
+      "Rod McKenzie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sandy Bryson",
+      "SFA",
+      "registration"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "liquidation",
+    "category": "ebt",
+    "difficulty": 5,
+    "question": "How many weeks passed between the commission's request and Rangers producing redacted side letters?",
+    "options": [
+      "2",
+      "12",
+      "26",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "side letters",
+      "Lord Nimmo Smith"
+    ],
+    "source": "manual"
+  }
+]

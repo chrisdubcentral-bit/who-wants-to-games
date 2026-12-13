@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    { "order": 1, "key": "wim-stops-ten",    "label": "Wim Stops The 10",     "short": "TEN",    "difficulty": [1, 1] },
+    { "order": 2, "key": "advocaat-dutch",   "label": "Advocaat Goes Dutch",  "short": "DUTCH",  "difficulty": [1, 2] },
+    { "order": 3, "key": "demolition-derby", "label": "Demolition Derby",     "short": "DERBY",  "difficulty": [2, 2] },
+    { "order": 4, "key": "flo-ebts",         "label": "Flo & The EBTs",       "short": "EBT",    "difficulty": [2, 3] },
+    { "order": 5, "key": "hector-calls",     "label": "When Hector Calls",    "short": "HECTOR", "difficulty": [3, 3] },
+    { "order": 6, "key": "whyte-knight",     "label": "Whyte Knight",         "short": "WHYTE",  "difficulty": [3, 4] },
+    { "order": 7, "key": "duff-phelps",      "label": "Duff & Phelps",        "short": "D&P",    "difficulty": [4, 5] },
+    { "order": 8, "key": "liquidation",      "label": "Liquidation",          "short": "LIQ",    "difficulty": [5, 5] }
+  ]
+}

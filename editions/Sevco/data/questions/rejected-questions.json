@@ -1,0 +1,5131 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-12-13T13:25:53.257Z",
+  "questions": [
+    {
+      "id": "q_001115",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "old-firm",
+      "difficulty": 4,
+      "question": "How many police and stewards were on duty when Rangers met Hibs in the 2016 Scottish Cup final?",
+      "options": [
+        "More than 5,000",
+        "More than 1,000",
+        "Just under 200",
+        "Around 400"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "police",
+        "stewards",
+        "Scottish Cup final 2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T09:00:06.684Z",
+      "updatedAt": "2026-12-13T09:02:50.949Z",
+      "review": {
+        "reviewedAt": "2026-12-13T09:02:50.949Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001116",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "old-firm",
+      "difficulty": 4,
+      "question": "Roughly how many Hibs fans did the SFA chief say were at the 2016 Scottish Cup final against Rangers?",
+      "options": [
+        "12,000",
+        "20,000",
+        "35,000",
+        "8,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Stewart Regan",
+        "Hibs",
+        "Scottish Cup final 2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T09:00:06.684Z",
+      "updatedAt": "2026-12-13T09:02:50.949Z",
+      "review": {
+        "reviewedAt": "2026-12-13T09:02:50.949Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001117",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "old-firm",
+      "difficulty": 5,
+      "question": "Which chief superintendent called the pitch invasion after Rangers' 2016 cup final defeat \"inexcusable\"?",
+      "options": [
+        "Kenny MacDonald",
+        "Stephen House",
+        "Iain Livingstone",
+        "Phil Gormley"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Kenny MacDonald",
+        "Police Scotland",
+        "Scottish Cup final 2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T09:00:06.684Z",
+      "updatedAt": "2026-12-13T09:02:50.949Z",
+      "review": {
+        "reviewedAt": "2026-12-13T09:02:50.949Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001118",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "old-firm",
+      "difficulty": 1,
+      "question": "Which club's fans poured on to the Hampden pitch after beating Rangers in the 2016 Scottish Cup final?",
+      "options": [
+        "Hearts",
+        "Dundee United",
+        "Hibs",
+        "Aberdeen"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Hibs",
+        "pitch invasion",
+        "Scottish Cup final 2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T09:00:06.684Z",
+      "updatedAt": "2026-12-13T09:02:50.949Z",
+      "review": {
+        "reviewedAt": "2026-12-13T09:02:50.949Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001107",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Who scored a hat-trick for Rangers against Cowdenbeath on the way to the 2016 Scottish Cup final?",
+      "options": [
+        "Harry Forrester",
+        "Martyn Waghorn",
+        "Nicky Clark",
+        "Kenny Miller"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Martyn Waghorn",
+        "Cowdenbeath",
+        "Scottish Cup 2015-16"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T08:39:00.102Z",
+      "updatedAt": "2026-12-13T08:44:56.290Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:44:56.290Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001106",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "old-firm",
+      "difficulty": 4,
+      "question": "What was the official attendance when Rangers lost the 2016 Scottish Cup final?",
+      "options": [
+        "50,701",
+        "41,382",
+        "46,915",
+        "59,264"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "attendance",
+        "Hampden Park",
+        "Scottish Cup final 2016"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T08:39:00.102Z",
+      "updatedAt": "2026-12-13T08:44:56.290Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:44:56.290Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001096",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "About how many Rangers fans from the Borders were in Manchester for the 2008 final?",
+      "options": [
+        "15,000",
+        "500",
+        "5,000",
+        "50"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Borders",
+        "fans",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:22:29.478Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:22:29.478Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001093",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "Which World Soccer writer said there were \"no excuses for Rangers fans\" after Manchester?",
+      "options": [
+        "Keir Radnedge",
+        "Brian Glanville",
+        "Paul Gardner",
+        "Gavin Hamilton"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Keir Radnedge",
+        "World Soccer",
+        "June 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001092",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "How long did the first stage act in the Manchester fan zone last before being pelted in 2008?",
+      "options": [
+        "1 hour",
+        "20 minutes",
+        "45 minutes",
+        "2 minutes"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "UEFA report",
+        "fan zone",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001091",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "How much damage did a Borders caterer say Rangers fans did to his bar equipment in 2008?",
+      "options": [
+        "At least £100,000",
+        "At least £100",
+        "At least £10,000",
+        "At least £1,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "caterer",
+        "damage",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001090",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "From which Borders town was the hotel owner whose bars were wrecked by Rangers fans in 2008?",
+      "options": [
+        "Hawick",
+        "Galashiels",
+        "Jedburgh",
+        "Kelso"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Kelso",
+        "caterer",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001089",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "How much was the Government-led bid for the 2018 World Cup costing when Rangers fans rioted?",
+      "options": [
+        "£150m",
+        "£1.5m",
+        "£50m",
+        "£15m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "2018 World Cup",
+        "bid",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001088",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "What capacity did the Cathedral Gardens fan zone have for Rangers' 2008 final?",
+      "options": [
+        "500",
+        "10,000",
+        "5,000",
+        "25,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Cathedral Gardens",
+        "capacity",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001086",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "Which UEFA spokesman defended Manchester as host after Rangers fans rioted in 2008?",
+      "options": [
+        "Gianni Infantino",
+        "David Taylor",
+        "William Gaillard",
+        "Lars-Christer Olsson"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "William Gaillard",
+        "UEFA",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001084",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "Which Assistant Chief Constable was match commander at Rangers' 2008 UEFA Cup final?",
+      "options": [
+        "Norma Graham",
+        "Justine Curran",
+        "Sara Thornton",
+        "Cressida Dick"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Justine Curran",
+        "Greater Manchester Police",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001083",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "Rangers had scored how many goals in the nine matches up to the end of the 2008 UEFA Cup final?",
+      "options": [
+        "Five",
+        "Fifteen",
+        "Nine",
+        "One"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "goals",
+        "2007-08",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:21:51.342Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:21:51.342Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001081",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "What type of containers were banned from the Manchester fan zones at Rangers' 2008 final?",
+      "options": [
+        "Plastic",
+        "Tins",
+        "Cardboard",
+        "Glass"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "glass ban",
+        "fan zones",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:20:10.476Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:20:10.476Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001075",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "What escort did ambulance crews need before entering central Manchester at the 2008 final?",
+      "options": [
+        "A club official",
+        "An army escort",
+        "A police escort",
+        "A steward"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "ambulance",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001074",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "Zenit's win over Rangers made them the second Russian UEFA Cup winners in how many years?",
+      "options": [
+        "Twenty",
+        "Ten",
+        "Two",
+        "Four"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Zenit St Petersburg",
+        "CSKA Moscow",
+        "UEFA Cup"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001073",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "Roughly how many Zenit fans were at the 2008 UEFA Cup final against Rangers?",
+      "options": [
+        "900",
+        "9,000",
+        "35,000",
+        "20,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Zenit St Petersburg",
+        "fans",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001071",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "Apart from Piccadilly Gardens, which busy Manchester square held Rangers fans in 2008?",
+      "options": [
+        "George Square",
+        "Trafalgar Square",
+        "Albert Square",
+        "St Peter's Square"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Albert Square",
+        "fan zone",
+        "Manchester",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001067",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "How many matches did Rangers play in Europe on the way to and including the 2008 final?",
+      "options": [
+        "13",
+        "9",
+        "25",
+        "19"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "2007-08",
+        "Europe",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001066",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "Which ITV commentator called Rangers' 2008 UEFA Cup final an \"epic\"?",
+      "options": [
+        "Brian Moore",
+        "Peter Drury",
+        "Jon Champion",
+        "Clive Tyldesley"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Peter Drury",
+        "ITV",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:19:31.150Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:19:31.150Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001064",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "What time did the 2008 UEFA Cup final between Rangers and Zenit kick off?",
+      "options": [
+        "8.30pm",
+        "3pm",
+        "6.30pm",
+        "7.45pm"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "kick-off",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:18:19.432Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:18:19.432Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001063",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Which medal did Barry Ferguson say was disappointing to end up with in 2008?",
+      "options": [
+        "A third-place medal",
+        "A fair play medal",
+        "A runners-up medal",
+        "A bronze medal"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Barry Ferguson",
+        "medal",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:18:19.432Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:18:19.432Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001058",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "europe",
+      "difficulty": 3,
+      "question": "How did an official describe the drinking by some Rangers fans on the day of the 2008 final?",
+      "options": [
+        "Only indoors",
+        "Since before breakfast",
+        "Very moderate",
+        "Only after the match"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "drinking",
+        "Manchester",
+        "Sir Richard Leese",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:17:44.535Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:17:44.535Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001052",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Whom did Barry Ferguson pick up to comfort as Rangers walked out for the 2008 final?",
+      "options": [
+        "Walter Smith",
+        "A frightened mascot",
+        "The referee",
+        "A crying team-mate"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Barry Ferguson",
+        "mascot",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:16:41.460Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:16:41.460Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001051",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Which beaten German opponents did Barry Ferguson rate higher than Zenit in 2008?",
+      "options": [
+        "Stuttgart",
+        "Bayern Munich",
+        "Werder Bremen",
+        "Schalke"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Barry Ferguson",
+        "Werder Bremen",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:16:41.460Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:16:41.460Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001046",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "europe",
+      "difficulty": 3,
+      "question": "Rangers were bidding to be the first Scottish winners of a European trophy for how long in 2008?",
+      "options": [
+        "10 years",
+        "36 years",
+        "15 years",
+        "25 years"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "UEFA Cup final 2008",
+        "Scottish clubs",
+        "Aberdeen 1983"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:15:46.153Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:15:46.153Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001041",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "europe",
+      "difficulty": 3,
+      "question": "Up to how many Rangers fans were estimated to have gone to Manchester for the 2008 final?",
+      "options": [
+        "150,000",
+        "15,000",
+        "500,000",
+        "50,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Manchester",
+        "fans",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:15:46.153Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:15:46.153Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001040",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "europe",
+      "difficulty": 3,
+      "question": "On what date was the 2008 UEFA Cup final between Rangers and Zenit played?",
+      "options": [
+        "14 May",
+        "28 May",
+        "21 May",
+        "1 May"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "UEFA Cup final 2008",
+        "14 May 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:15:46.153Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:15:46.153Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001039",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "europe",
+      "difficulty": 2,
+      "question": "What were the areas set up in Manchester city centre for ticketless Rangers fans in 2008 called?",
+      "options": [
+        "Blue camps",
+        "Fan zones",
+        "Loyal lounges",
+        "Beer gardens"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "fan zones",
+        "Manchester",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:15:46.153Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:15:46.153Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001037",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "europe",
+      "difficulty": 2,
+      "question": "Which Rangers legend led the team to their only European trophy before the 2008 final, in 1972?",
+      "options": [
+        "Scot Symon",
+        "Bill Struth",
+        "Jock Wallace",
+        "Willie Waddell"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Willie Waddell",
+        "1972",
+        "manager"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:14:38.023Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:14:38.023Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001028",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "europe",
+      "difficulty": 2,
+      "question": "Which German giants did Zenit thrash 4-0 on their way to facing Rangers in the 2008 final?",
+      "options": [
+        "Bayern Munich",
+        "Werder Bremen",
+        "Borussia Dortmund",
+        "Bayer Leverkusen"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Bayern Munich",
+        "Zenit St Petersburg",
+        "2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:13:42.877Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:13:42.877Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001023",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "europe",
+      "difficulty": 1,
+      "question": "What did many Rangers fans travelling to Manchester in 2008 not have?",
+      "options": [
+        "A passport",
+        "A scarf",
+        "A match ticket",
+        "A bus home"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "ticketless",
+        "Manchester",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:13:10.609Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:13:10.609Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001022",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "europe",
+      "difficulty": 1,
+      "question": "In which month of 2008 did Rangers play in the UEFA Cup final?",
+      "options": [
+        "August",
+        "June",
+        "March",
+        "May"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "UEFA Cup final 2008",
+        "May 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:13:10.609Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:13:10.609Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001021",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "europe",
+      "difficulty": 1,
+      "question": "How many goals did Rangers score in the 2008 UEFA Cup final?",
+      "options": [
+        "Two",
+        "None",
+        "Three",
+        "One"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "UEFA Cup final 2008",
+        "Zenit St Petersburg"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:13:10.609Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:13:10.609Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001016",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "players",
+      "difficulty": 1,
+      "question": "Who captained Rangers in the 2008 UEFA Cup final?",
+      "options": [
+        "Steven Davis",
+        "Carlos Cuellar",
+        "Davie Weir",
+        "Barry Ferguson"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Barry Ferguson",
+        "captain",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:12:23.793Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:12:23.792Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001015",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "managers",
+      "difficulty": 1,
+      "question": "Who was the Rangers manager in the 2008 UEFA Cup final?",
+      "options": [
+        "Alex McLeish",
+        "Ally McCoist",
+        "Walter Smith",
+        "Paul Le Guen"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Walter Smith",
+        "UEFA Cup final 2008"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:15.461Z",
+      "updatedAt": "2026-12-13T08:12:23.792Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:12:23.792Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001011",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "At which London station did Craig Whyte say he read that he was a billionaire?",
+      "options": [
+        "Paddington",
+        "King's Cross",
+        "Victoria",
+        "Euston"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Craig Whyte",
+        "Victoria Station",
+        "November 2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T08:12:23.792Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:12:23.792Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001010",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "players",
+      "difficulty": 5,
+      "question": "Which two defenders were suspended when Rangers played at Dundee United in 2011-12?",
+      "options": [
+        "Dorin Goian and Carlos Bocanegra",
+        "Sasa Papac and Steven Whittaker",
+        "Kirk Broadfoot and Lee McCulloch",
+        "Davie Weir and Madjid Bougherra"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Dorin Goian",
+        "Carlos Bocanegra",
+        "2011-12"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T08:12:23.792Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:12:23.792Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001005",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "On what date in April 2011 did Rangers' independent board publicly doubt Craig Whyte's bid?",
+      "options": [
+        "19 April",
+        "1 April",
+        "30 April",
+        "7 April"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "independent board",
+        "Craig Whyte",
+        "April 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T08:12:23.792Z",
+      "review": {
+        "reviewedAt": "2026-12-13T08:12:23.792Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000995",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "On what date in March did Sir David Murray have his car accident, 36 years before his 2012 apology?",
+      "options": [
+        "1 March",
+        "31 March",
+        "17 March",
+        "13 March"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Sir David Murray",
+        "car accident",
+        "1976"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T01:05:41.646Z",
+      "review": {
+        "reviewedAt": "2026-12-13T01:05:41.646Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000982",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "old-firm",
+      "difficulty": 5,
+      "question": "According to Michael Kelly, in which town did Rangers directors go to ask Celtic for a loan in the 1920s?",
+      "options": [
+        "Rutherglen",
+        "Cambuslang",
+        "Blantyre",
+        "Hamilton"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Michael Kelly",
+        "Blantyre",
+        "1920s",
+        "loan"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T01:04:10.680Z",
+      "review": {
+        "reviewedAt": "2026-12-13T01:04:10.680Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000954",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "administration",
+      "difficulty": 4,
+      "question": "Which Celtic blogger, known by a pseudonym, writes Celtic Quick News?",
+      "options": [
+        "Paul67",
+        "Tic1888",
+        "Bhoy67",
+        "Lubo67"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Paul67",
+        "Celtic Quick News",
+        "March 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T01:01:45.128Z",
+      "review": {
+        "reviewedAt": "2026-12-13T01:01:45.128Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000942",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "What extra sum a year did Hugh Adam say players would \"jump at\" if they needn't account for it?",
+      "options": [
+        "Twenty grand",
+        "A million",
+        "Two grand",
+        "Fifty grand"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Hugh Adam",
+        "EBT",
+        "2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T01:01:09.084Z",
+      "review": {
+        "reviewedAt": "2026-12-13T01:01:09.084Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000939",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Which Rangers striker said they were better than Celtic after the March 2012 Old Firm win?",
+      "options": [
+        "Sone Aluko",
+        "Kyle Lafferty",
+        "David Healy",
+        "Lee McCulloch"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Kyle Lafferty",
+        "Old Firm",
+        "March 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T01:00:05.362Z",
+      "review": {
+        "reviewedAt": "2026-12-13T01:00:05.362Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000912",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "old-firm",
+      "difficulty": 3,
+      "question": "To which newspaper did Peter Lawwell write an open letter over Ibrox tickets in March 2012?",
+      "options": [
+        "Daily Mail",
+        "The Herald",
+        "Daily Record",
+        "The Sun"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Peter Lawwell",
+        "Daily Record",
+        "March 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T00:57:51.039Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:57:51.039Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000899",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "Rangers celebrated after Celtic threw away the 2005 league title at which ground?",
+      "options": [
+        "Rugby Park",
+        "Fir Park",
+        "Pittodrie",
+        "Tynecastle"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "2005",
+        "Fir Park",
+        "Martin O'Neill"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T00:55:49.110Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:55:49.110Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000898",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "What was the score when Rangers beat Celtic at Ibrox in March 2012?",
+      "options": [
+        "3-2",
+        "2-0",
+        "4-2",
+        "1-0"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Old Firm",
+        "Ibrox",
+        "March 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T00:55:49.110Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:55:49.110Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000897",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "owners",
+      "difficulty": 2,
+      "question": "In 1994, Tom English said Celtic fans wanted to see if which man could \"do a David Murray\"?",
+      "options": [
+        "Fergus McCann",
+        "Brian Dempsey",
+        "Dermot Desmond",
+        "Peter Lawwell"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Tom English",
+        "Fergus McCann",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:13.817Z",
+      "updatedAt": "2026-12-13T00:55:49.110Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:55:49.110Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000878",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "administration",
+      "difficulty": 5,
+      "question": "How many extra fans a season did one Aberdeen supporter say Rangers' visits brought to Pittodrie?",
+      "options": [
+        "1,600",
+        "60,000",
+        "100,000",
+        "16,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Aberdeen",
+        "gate money",
+        "2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:53:43.973Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:53:43.973Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000876",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "managers",
+      "difficulty": 5,
+      "question": "What colour of Rangers top did Graham Spiers recall Willie Waddell wearing for a speech at Ibrox?",
+      "options": [
+        "White",
+        "Red",
+        "Black",
+        "Orange"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Willie Waddell",
+        "Graham Spiers",
+        "1970s"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:53:32.361Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:53:32.361Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000875",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "old-firm",
+      "difficulty": 5,
+      "question": "In which year did Graham Spiers attend his first Old Firm game, a 3-0 Rangers win?",
+      "options": [
+        "1967",
+        "1980",
+        "1975",
+        "1971"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Graham Spiers",
+        "Old Firm",
+        "January 1975"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:53:32.361Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:53:32.361Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000867",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "tax-case",
+      "difficulty": 5,
+      "question": "What did the Irish Times give as Rangers' unpaid tax bill under Craig Whyte, in euros?",
+      "options": [
+        "€10.8m",
+        "€49m",
+        "€1.8m",
+        "€75m"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Irish Times",
+        "HMRC",
+        "February 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:52:42.827Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:52:42.827Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000864",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "players",
+      "difficulty": 5,
+      "question": "Derek Johnstone made more than how many Rangers appearances over two spells?",
+      "options": [
+        "350",
+        "150",
+        "650",
+        "250"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Derek Johnstone",
+        "appearances"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:52:42.827Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:52:42.827Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000849",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Which goalkeeper's name opened the early 1970s Rangers line-up Graham Spiers could still recite?",
+      "options": [
+        "Gerry Neef",
+        "Peter McCloy",
+        "Stewart Kennedy",
+        "Billy Ritchie"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Peter McCloy",
+        "Graham Spiers",
+        "1970s"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:50:49.980Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:50:49.980Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000845",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "signings",
+      "difficulty": 4,
+      "question": "How much did Tommy Burns first tell Fergus McCann that Gordan Petric was worth?",
+      "options": [
+        "£200,000",
+        "£2m",
+        "£1.2m",
+        "£800,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Gordan Petric",
+        "Tommy Burns",
+        "Fergus McCann"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:50:23.324Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:50:23.324Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000777",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "owners",
+      "difficulty": 2,
+      "question": "Jim Traynor summed up Craig Whyte's response to mounting debts as \"it wasnae\" who?",
+      "options": [
+        "Ally",
+        "Murray",
+        "Us",
+        "Me"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Jim Traynor",
+        "Craig Whyte",
+        "February 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:44:31.927Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:44:31.927Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000774",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "signings",
+      "difficulty": 2,
+      "question": "Which Celtic manager lost out to Rangers over the signing of Gordan Petric in 1995?",
+      "options": [
+        "Liam Brady",
+        "Wim Jansen",
+        "Lou Macari",
+        "Tommy Burns"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Gordan Petric",
+        "Tommy Burns",
+        "1995"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:43:58.205Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:43:58.205Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000765",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "europe",
+      "difficulty": 2,
+      "question": "In which city did Rangers win the 1972 European Cup Winners' Cup?",
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Nuremberg",
+        "Rotterdam"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "1972",
+        "Cup Winners' Cup",
+        "Barcelona"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:42:52.239Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:42:52.239Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000764",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "europe",
+      "difficulty": 2,
+      "question": "What was the score when Rangers won the 1972 European Cup Winners' Cup final?",
+      "options": [
+        "2-1",
+        "4-3",
+        "3-2",
+        "1-0"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "1972",
+        "Cup Winners' Cup",
+        "Dynamo Moscow"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:42:52.239Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:42:52.239Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000762",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "managers",
+      "difficulty": 2,
+      "question": "At which ground did Walter Smith's Rangers wrap up a third title in a row in May 2011?",
+      "options": [
+        "Fir Park",
+        "Rugby Park",
+        "Tannadice",
+        "Easter Road"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Kilmarnock",
+        "Rugby Park",
+        "Walter Smith",
+        "May 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:42:52.239Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:42:52.239Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000759",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "owners",
+      "difficulty": 2,
+      "question": "Which sport did Craig Whyte say he despised playing at school?",
+      "options": [
+        "Rugby",
+        "Tennis",
+        "Cricket",
+        "Hockey"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Craig Whyte",
+        "Kelvinside Academy",
+        "rugby"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:42:52.239Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:42:52.239Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000754",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "signings",
+      "difficulty": 1,
+      "question": "Which superstar did the Scottish press famously link with a move to Rangers?",
+      "options": [
+        "David Beckham",
+        "Zinedine Zidane",
+        "Lionel Messi",
+        "Ronaldo"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Ronaldo",
+        "press",
+        "transfer rumours"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:41:48.391Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:41:48.391Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000753",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "players",
+      "difficulty": 1,
+      "question": "Which Rangers legend was voted the greatest ever Ranger?",
+      "options": [
+        "Ally McCoist",
+        "Jim Baxter",
+        "John Greig",
+        "Davie Cooper"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "John Greig",
+        "greatest ever Ranger"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:41:48.391Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:41:48.391Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000752",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "administration",
+      "difficulty": 1,
+      "question": "Which First Minister claimed Celtic \"can't prosper unless Rangers are there\"?",
+      "options": [
+        "Nicola Sturgeon",
+        "Jack McConnell",
+        "Henry McLeish",
+        "Alex Salmond"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Alex Salmond",
+        "Celtic",
+        "February 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:41:48.391Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:41:48.391Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000750",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "europe",
+      "difficulty": 1,
+      "question": "Which club did Rangers beat in the 1972 European Cup Winners' Cup final?",
+      "options": [
+        "Dynamo Moscow",
+        "Bayern Munich",
+        "Ajax",
+        "Real Madrid"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "1972",
+        "Cup Winners' Cup",
+        "Dynamo Moscow"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:41:48.391Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:41:48.391Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000749",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "signings",
+      "difficulty": 1,
+      "question": "For what record fee did Rangers sign Tore Andre Flo?",
+      "options": [
+        "£4m",
+        "£12m",
+        "£7m",
+        "£20m"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Tore Andre Flo",
+        "record signing",
+        "Chelsea"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-13T00:38:11.323Z",
+      "updatedAt": "2026-12-13T00:41:48.391Z",
+      "review": {
+        "reviewedAt": "2026-12-13T00:41:48.391Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000723",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "europe",
+      "difficulty": 5,
+      "question": "Who knocked Celtic out of the Europa League the night after Rangers beat Braga in February 2020?",
+      "options": [
+        "Bayer Leverkusen",
+        "Braga",
+        "FC Copenhagen",
+        "Basel"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "FC Copenhagen",
+        "Celtic",
+        "Braga",
+        "February 2020"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:03:53.389Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:03:53.389Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000708",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Which Motherwell captain said Fábio Cardoso's broken nose \"was fun to watch, the way he was weeping\"?",
+      "options": [
+        "Charles Dunne",
+        "Stephen McManus",
+        "Peter Hartley",
+        "Carl McHugh"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Peter Hartley",
+        "Fábio Cardoso",
+        "August 2018"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:03:09.955Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:03:09.955Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000704",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "players",
+      "difficulty": 4,
+      "question": "Which Motherwell striker's elbow broke Fábio Cardoso's nose in the October 2017 League Cup semi-final?",
+      "options": [
+        "Curtis Main",
+        "Ryan Bowman",
+        "Louis Moult",
+        "Elliott Frear"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Ryan Bowman",
+        "Fábio Cardoso",
+        "October 2017"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:02:17.084Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:02:17.084Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000692",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "old-firm",
+      "difficulty": 3,
+      "question": "Rangers' December 2019 win at Celtic Park was their first there since which year?",
+      "options": [
+        "2008",
+        "2012",
+        "2011",
+        "2010"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Celtic Park",
+        "December 2019",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:01:29.032Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:01:29.032Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000691",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "In November 2019 it was claimed the Banter Years were based on whom messing up a tax bill?",
+      "options": [
+        "The SFA",
+        "Craig Whyte",
+        "HMRC",
+        "Duff and Phelps"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "HMRC",
+        "tax bill",
+        "November 2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:01:29.032Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:01:29.032Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000686",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "managers",
+      "difficulty": 3,
+      "question": "In August 2018, Steven Gerrard said Rangers were \"a class above\" which club?",
+      "options": [
+        "Hearts",
+        "Aberdeen",
+        "Hibs",
+        "Kilmarnock"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Steven Gerrard",
+        "class above",
+        "Aberdeen",
+        "August 2018"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T01:01:29.032Z",
+      "review": {
+        "reviewedAt": "2026-12-11T01:01:29.032Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000667",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "administration",
+      "difficulty": 3,
+      "question": "On what date in 2012 did Rangers go into administration?",
+      "options": [
+        "29th February",
+        "13th February",
+        "14th March",
+        "14th February"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "administration",
+        "14 February 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T00:59:30.857Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:59:30.857Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000661",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "Who scored a late equaliser for Rangers at Celtic Park in March 2017?",
+      "options": [
+        "Lee Wallace",
+        "Martyn Waghorn",
+        "Clint Hill",
+        "Kenny Miller"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Clint Hill",
+        "Celtic Park",
+        "March 2017"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T00:58:26.009Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:58:26.009Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000640",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "old-firm",
+      "difficulty": 1,
+      "question": "Which club did Rangers knock out of the Scottish Cup on penalties in the April 2016 semi-final?",
+      "options": [
+        "Hibs",
+        "Dundee United",
+        "Aberdeen",
+        "Celtic"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Celtic",
+        "Scottish Cup semi-final",
+        "2016",
+        "penalties"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T00:56:43.695Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:56:43.695Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000639",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "players",
+      "difficulty": 1,
+      "question": "Which Rangers captain handed Alfredo Morelos the ball for his penalty in the 2019 League Cup final?",
+      "options": [
+        "Lee Wallace",
+        "Connor Goldson",
+        "James Tavernier",
+        "Ryan Jack"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "James Tavernier",
+        "Alfredo Morelos",
+        "League Cup final 2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T00:56:43.695Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:56:43.695Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000638",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "managers",
+      "difficulty": 1,
+      "question": "Who was appointed Rangers manager on 4th May 2018?",
+      "options": [
+        "Pedro Caixinha",
+        "Steven Gerrard",
+        "Graeme Murty",
+        "Derek McInnes"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Steven Gerrard",
+        "May 2018"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-11T00:51:32.935Z",
+      "updatedAt": "2026-12-11T00:56:43.695Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:56:43.695Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000617",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "liquidation",
+      "difficulty": 3,
+      "question": "In which division did the new Rangers restart in 2012?",
+      "options": [
+        "Third Division",
+        "Second Division",
+        "SPL",
+        "First Division"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Third Division",
+        "Sevco",
+        "2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000616",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "In which year did BDO say it would seek leave to appeal the big tax case?",
+      "options": [
+        "2012",
+        "2017",
+        "2019",
+        "2015"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "BDO",
+        "big tax case",
+        "appeal",
+        "2015"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000615",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "What document, published again on the blog in 2020, sold Rangers to Craig Whyte?",
+      "options": [
+        "The Ticketus contract",
+        "The Wavetower prospectus",
+        "The CVA proposal",
+        "The Share Purchase Agreement"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Share Purchase Agreement",
+        "Craig Whyte",
+        "2020"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000614",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "In which year did HMRC agree to split the underpayment and penalty tribunals at Rangers' request?",
+      "options": [
+        "2007",
+        "2010",
+        "2015",
+        "2012"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "HMRC",
+        "penalty",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000613",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "tax-case",
+      "difficulty": 5,
+      "question": "Which Times writer's 2019 tax story did the blog criticise?",
+      "options": [
+        "Michael Grant",
+        "Kenny MacDonald",
+        "Graham Spiers",
+        "Magnus Llewellin"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Magnus Llewellin",
+        "The Times",
+        "2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000612",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "HMRC dropped which question in 2019: whether the EBT payments were net or what?",
+      "options": [
+        "Loans",
+        "Taxable",
+        "Wages",
+        "Gross"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "HMRC",
+        "net or gross",
+        "2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000611",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "tax-case",
+      "difficulty": 5,
+      "question": "What revised big tax case claim did BDO list for HMRC in 2019?",
+      "options": [
+        "£94.3m",
+        "£24.3m",
+        "£68.3m",
+        "£49.3m"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "BDO",
+        "HMRC",
+        "£68.3m",
+        "2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000610",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "On what date did BDO publish the liquidators' report to Rangers creditors in 2019?",
+      "options": [
+        "30 November",
+        "5 July",
+        "1 April",
+        "10 June"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "BDO",
+        "liquidation",
+        "June 2019"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000603",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "According to the blog, how many sub-trusts were created for the MGMRT?",
+      "options": [
+        "211",
+        "111",
+        "51",
+        "11"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "MGMRT",
+        "sub-trusts"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:16:11.057Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:16:11.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000598",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "tax-case",
+      "difficulty": 5,
+      "question": "Which SPL rule required clubs to submit all payment documents for each player?",
+      "options": [
+        "D1.13",
+        "G6.9",
+        "A3.4",
+        "F2.1"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "SPL",
+        "rule D1.13",
+        "side letters"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:34.031Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:34.031Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000597",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "Which police force raided Ibrox in July 2007 in an unrelated fraud inquiry?",
+      "options": [
+        "City of London Police",
+        "Metropolitan Police",
+        "Police Scotland",
+        "Strathclyde Police"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "City of London Police",
+        "Ibrox",
+        "2007"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:34.031Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:34.031Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000596",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "Between which years did Rangers use the Murray Group EBT trust, per the blog?",
+      "options": [
+        "2001 and 2011",
+        "1988 and 1999",
+        "1995 and 2005",
+        "2005 and 2015"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "MGMRT",
+        "EBT",
+        "2001-2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:19.482Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:19.482Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000595",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "tax-case",
+      "difficulty": 2,
+      "question": "Rangers' two tax disputes were known as the Big Tax Case and what?",
+      "options": [
+        "The Little Tax Case",
+        "The Wee Tax Case",
+        "The Small Print Case",
+        "The Mini Tax Case"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Wee Tax Case",
+        "Big Tax Case"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:19.482Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:19.482Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000593",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "How did the three First-tier Tribunal judges split in the 2012 big tax case ruling?",
+      "options": [
+        "2-0 with one absent",
+        "2-1",
+        "3-0",
+        "1-1 with a casting vote"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "First-tier Tribunal",
+        "big tax case",
+        "2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000594",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "At which tribunal is new evidence not heard and the case not re-argued, per the blog?",
+      "options": [
+        "The Upper Tribunal",
+        "An employment tribunal",
+        "A sheriff court",
+        "The First-tier Tribunal"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Upper Tribunal",
+        "appeal"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000592",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "On what date in 2012 was the First-tier Tribunal's big tax case result released?",
+      "options": [
+        "20 November",
+        "31 December",
+        "18 January",
+        "14 February"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "First-tier Tribunal",
+        "big tax case",
+        "November 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000591",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "What extra tax bill did the blog say paying the EBT wages in full would have meant?",
+      "options": [
+        "£90m",
+        "£9m",
+        "£24m",
+        "£49m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "EBT",
+        "£49m",
+        "wages"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000590",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "ebt",
+      "difficulty": 3,
+      "question": "How long a contract did Gavin Rae sign with Rangers in January 2004?",
+      "options": [
+        "Three and a half years",
+        "Five years",
+        "Two years",
+        "One year"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Gavin Rae",
+        "contract",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000589",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "What annual wage did Gavin Rae's official Rangers contract list?",
+      "options": [
+        "£160,000",
+        "£26,000",
+        "£560,000",
+        "£260,000"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Gavin Rae",
+        "contract",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:13:07.519Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:13:07.519Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000587",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "players",
+      "difficulty": 2,
+      "question": "On what date did Gavin Rae sign for Rangers?",
+      "options": [
+        "1 July 2003",
+        "1 January 2006",
+        "1 January 2004",
+        "31 August 2004"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Gavin Rae",
+        "2004"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:12:11.246Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:12:11.246Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000576",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "What share of Miller Industries' 2011 business came from the US government?",
+      "options": [
+        "7%",
+        "47%",
+        "67%",
+        "27%"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Miller Industries",
+        "US government"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:11:04.087Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:11:04.087Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000575",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "What share of Miller Industries did Bill Miller own in May 2012, per the blog?",
+      "options": [
+        "33.5%",
+        "13.35%",
+        "3.35%",
+        "51%"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Bill Miller",
+        "Miller Industries",
+        "May 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:11:04.087Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:11:04.087Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000574",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "In which year did Miller Industries float on the stock market?",
+      "options": [
+        "2001",
+        "1994",
+        "1984",
+        "2007"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Miller Industries",
+        "IPO",
+        "1994"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:11:04.087Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:11:04.087Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000570",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "players",
+      "difficulty": 3,
+      "question": "What was the score when Rangers played Aberdeen at Pittodrie on 28 July 2001?",
+      "options": [
+        "Aberdeen 0 Rangers 1",
+        "Aberdeen 2 Rangers 1",
+        "Aberdeen 0 Rangers 3",
+        "Aberdeen 1 Rangers 1"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Pittodrie",
+        "Christian Nerlinger",
+        "28 July 2001"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:10:15.551Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:10:15.551Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000569",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Which club did Christian Nerlinger later serve as general manager?",
+      "options": [
+        "Bayer Leverkusen",
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Christian Nerlinger",
+        "Bayern Munich"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:10:15.551Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:10:15.551Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000568",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "players",
+      "difficulty": 2,
+      "question": "Which German midfielder scored on his Rangers league debut at Pittodrie in July 2001?",
+      "options": [
+        "Bert Konterman",
+        "Jorg Albertz",
+        "Christian Nerlinger",
+        "Michael Mols"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Christian Nerlinger",
+        "Pittodrie",
+        "July 2001"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:52.598Z",
+      "updatedAt": "2026-12-11T00:10:15.551Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:10:15.551Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000559",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "tax-case",
+      "difficulty": 5,
+      "question": "How much did the blog say hackers could be hired for to attack its site in April 2012?",
+      "options": [
+        "About £300",
+        "About £30,000",
+        "About £3,000",
+        "About £300,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Rangers Tax Case blog",
+        "denial of service",
+        "April 2012"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:08:45.749Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:08:45.748Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000556",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "old-firm",
+      "difficulty": 3,
+      "question": "On what date in 2005 did Rangers win the league on the final day at Easter Road?",
+      "options": [
+        "29 May",
+        "1 June",
+        "22 May",
+        "15 May"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "22 May 2005",
+        "Easter Road",
+        "Nacho Novo"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:06:45.498Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:06:45.498Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000555",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "old-firm",
+      "difficulty": 3,
+      "question": "By how many points did Rangers win the 2004-05 SPL title?",
+      "options": [
+        "Three",
+        "Five",
+        "Two",
+        "One"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "2004-05",
+        "SPL",
+        "22 May 2005"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:06:45.498Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:06:45.498Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000554",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "At which ground did Rangers clinch the 2004-05 league title?",
+      "options": [
+        "Pittodrie",
+        "Easter Road",
+        "Tynecastle",
+        "Fir Park"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Easter Road",
+        "22 May 2005",
+        "Helicopter Sunday"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:06:45.498Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:06:45.498Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000553",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "Who scored Rangers' winner at Easter Road on the last day of 2004-05 to win the league?",
+      "options": [
+        "Barry Ferguson",
+        "Nacho Novo",
+        "Dado Prso",
+        "Fernando Ricksen"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Nacho Novo",
+        "Easter Road",
+        "22 May 2005"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:06:45.498Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:06:45.498Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000547",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "What is HMRC's scheme for registering tax avoidance schemes known as?",
+      "options": [
+        "IR35",
+        "RTI",
+        "DOTAS",
+        "MTD"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "DOTAS",
+        "HMRC",
+        "tax avoidance"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:05:32.681Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:05:32.681Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000532",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "What is the Rangers Tax Case blog's Twitter handle?",
+      "options": [
+        "@taxcaserangers",
+        "@ibroxtax",
+        "@rtcblog",
+        "@rangerstaxcase"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Rangers Tax Case blog",
+        "Twitter"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:03:29.904Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:03:29.904Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000531",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "What was the April 2011 financial report on Rangers prepared for Craig Whyte dated?",
+      "options": [
+        "6 June",
+        "30 June",
+        "1 April",
+        "18 May"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Craig Whyte",
+        "financial report",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:03:29.904Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:03:29.904Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000529",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "Which argument about the EBTs did the blog sum up as \"substance over\" what?",
+      "options": [
+        "Spirit",
+        "Form",
+        "Style",
+        "Letter"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "substance over form",
+        "EBT"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:02:53.176Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:02:53.176Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000526",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "owners",
+      "difficulty": 2,
+      "question": "With which country's revenue service did Dave King have a long-running tax dispute?",
+      "options": [
+        "USA",
+        "South Africa",
+        "Ireland",
+        "Australia"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Dave King",
+        "SARS",
+        "South Africa"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:02:27.224Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:02:27.224Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000519",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "Which philosopher did the blog quote: \"Be kind, for everyone you meet is fighting a harder battle\"?",
+      "options": [
+        "Aristotle",
+        "Seneca",
+        "Plato",
+        "Socrates"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Plato",
+        "Rangers Tax Case blog"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:01:23.856Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:01:23.856Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000518",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "How much tax did the blog say Rangers saved through the EBTs?",
+      "options": [
+        "£48m",
+        "£4m",
+        "£24m",
+        "£12m"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "EBT",
+        "tax saved",
+        "£24m"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:01:23.856Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:01:23.856Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000517",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "ebt",
+      "difficulty": 3,
+      "question": "How many Scottish Cups did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+      "options": [
+        "4",
+        "8",
+        "2",
+        "6"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "EBT",
+        "Scottish Cup",
+        "2001-2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:01:03.816Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:01:03.816Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000516",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "ebt",
+      "difficulty": 3,
+      "question": "How many Scottish League Cups did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "6"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "EBT",
+        "League Cup",
+        "2001-2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:01:03.816Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:01:03.816Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000515",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "ebt",
+      "difficulty": 2,
+      "question": "How many league titles did the blog count Rangers winning in the EBT years of 2001 to 2011?",
+      "options": [
+        "3",
+        "5",
+        "9",
+        "7"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "EBT",
+        "league titles",
+        "2001-2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.967Z",
+      "updatedAt": "2026-12-11T00:01:03.816Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:01:03.815Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000510",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "Which Telegraph writer said Rangers' appeal over the wee tax bill was lodged \"several months ago\"?",
+      "options": [
+        "Roddy Forsyth",
+        "Keith Jackson",
+        "Tom English",
+        "Graham Spiers"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Roddy Forsyth",
+        "Telegraph",
+        "wee tax case"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-11T00:00:17.612Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:00:17.612Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000509",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "In 2011 HMRC could normally open an enquiry within how many months of the end of an accounting period?",
+      "options": [
+        "36",
+        "12",
+        "24",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "HMRC",
+        "enquiry",
+        "time limits"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-11T00:00:02.723Z",
+      "review": {
+        "reviewedAt": "2026-12-11T00:00:02.723Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000508",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "What phrase did the blog use for the scraps journalists hoped to be fed from Ibrox?",
+      "options": [
+        "Succulent lamb",
+        "Bread and circuses",
+        "Free lunch",
+        "Fatted calf"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "succulent lamb",
+        "media"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:59:51.606Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:59:51.606Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000502",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "How many days does a company normally have to appeal a tax assessment, per the blog?",
+      "options": [
+        "7",
+        "60",
+        "30",
+        "90"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "HMRC",
+        "appeal",
+        "30 days"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:58:41.613Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:58:41.613Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000495",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "What settlement figure for the big tax case was rumoured in December 2011?",
+      "options": [
+        "£11m",
+        "£49m",
+        "£24m",
+        "£5m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "big tax case",
+        "HMRC",
+        "settlement rumour",
+        "December 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:53:58.105Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:53:58.105Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000482",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "Under the Share Purchase Agreement, who paid Rangers' legal costs in the big tax case appeal?",
+      "options": [
+        "HMRC",
+        "The seller, Murray MHL",
+        "Ticketus",
+        "Craig Whyte"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Share Purchase Agreement",
+        "MHL",
+        "legal costs"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:50:51.071Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:50:51.071Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000481",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "Who signed the Share Purchase Agreement for the Murray side alongside Craig Whyte?",
+      "options": [
+        "Michael McGill",
+        "Donald Muir",
+        "Alastair Johnston",
+        "Gordon Smith"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Share Purchase Agreement",
+        "Mike McGill",
+        "MHL"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:50:51.071Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:50:51.071Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000478",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "What was section 8 of the Share Purchase Agreement titled?",
+      "options": [
+        "Conduct of the Tax Case",
+        "Key Witnesses",
+        "Working Capital",
+        "Consequences of Breach"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Share Purchase Agreement",
+        "section 8",
+        "big tax case"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:51.250Z",
+      "updatedAt": "2026-12-10T23:49:48.176Z",
+      "review": {
+        "reviewedAt": "2026-12-10T23:49:48.174Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000473",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "For what price did Craig Whyte's company buy Sir David Murray's 85% of Rangers?",
+      "options": [
+        "£18m",
+        "£100",
+        "£33m",
+        "£1"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Craig Whyte",
+        "Sir David Murray",
+        "£1"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:16:09.958Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:16:09.958Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000472",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "administration",
+      "difficulty": 3,
+      "question": "Which bank was named on the MG05s as holder of Rangers' floating charge?",
+      "options": [
+        "Barclays",
+        "Bank of Scotland",
+        "Clydesdale Bank",
+        "Royal Bank of Scotland"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Bank of Scotland",
+        "Lloyds",
+        "floating charge"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:16:09.958Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:16:09.958Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000470",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "In which month and year did the big tax case tribunal resume after its first adjournment?",
+      "options": [
+        "January 2011",
+        "September 2011",
+        "March 2012",
+        "April 2011"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "First-tier Tribunal",
+        "April 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:16:09.958Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:16:09.958Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000466",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "To which firm were Rangers' catering revenues sold in 2011?",
+      "options": [
+        "Liberty Capital",
+        "Ticketus",
+        "Lloyds",
+        "Close Leasing"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Close Leasing",
+        "catering",
+        "September 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:15:50.892Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:15:50.892Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000467",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "By what percentage did Rangers' events and catering income rise in the 2010 annual report?",
+      "options": [
+        "2%",
+        "28%",
+        "18%",
+        "8%"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "catering",
+        "annual report",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:15:50.892Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:15:50.892Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000468",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "What did Rangers' 2011 interim results show as the wee tax case underpayment?",
+      "options": [
+        "£0.9m",
+        "£2.8m",
+        "£1.4m",
+        "£1.9m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "wee tax case",
+        "interim results",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:15:50.892Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:15:50.892Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000469",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "What interest did Rangers' 2011 interim results show for the wee tax case?",
+      "options": [
+        "£1.9m",
+        "£1.4m",
+        "£0.9m",
+        "£0.4m"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "wee tax case",
+        "interim results",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:15:50.892Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:15:50.892Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000458",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "Craig Whyte said his past wealth had been under what?",
+      "options": [
+        "The mattress",
+        "The radar",
+        "The counter",
+        "The table"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Craig Whyte",
+        "under the radar"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:15:29.124Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:15:29.124Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000453",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "What were the takeover's legal and PR costs reported to be in 2011?",
+      "options": [
+        "£1.5m",
+        "£7m",
+        "£70k",
+        "£700k"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Craig Whyte",
+        "takeover",
+        "costs"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:14:21.043Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:14:21.043Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000452",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "Who wholly owned The Rangers FC Group Ltd, according to Craig Whyte's 2011 circular?",
+      "options": [
+        "Ticketus",
+        "Close Brothers",
+        "MIH",
+        "Liberty Capital"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Liberty Capital",
+        "The Rangers FC Group",
+        "Craig Whyte"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:14:21.043Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:14:21.043Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000436",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "For how many years in a row had Rangers made a profit by May 2011?",
+      "options": [
+        "Five",
+        "Three",
+        "Ten",
+        "One"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "accounts",
+        "profit",
+        "May 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-10T00:09:54.770Z",
+      "review": {
+        "reviewedAt": "2026-12-10T00:09:54.768Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000431",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "Roughly how many other shareholders did the plc Rangers have in May 2011?",
+      "options": [
+        "6,000",
+        "60,000",
+        "26,000",
+        "2,600"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "shareholders",
+        "May 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-09T00:09:21.750Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:09:21.750Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000429",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "ebt",
+      "difficulty": 5,
+      "question": "Which judge struck out most of Paul Baxendale-Walker's claims against the Law Society and others?",
+      "options": [
+        "Lord Hodge",
+        "Mr Justice Supperstone",
+        "Mr Justice Eady",
+        "Lord Nimmo Smith"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Paul Baxendale-Walker",
+        "Supperstone"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.484Z",
+      "updatedAt": "2026-12-09T00:09:05.079Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:09:05.079Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000425",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "The big tax case tribunal began in October 2010 and adjourned after how many weeks?",
+      "options": [
+        "Two",
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "First-tier Tribunal",
+        "October 2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:08:44.526Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:08:44.526Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000422",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "On which date did the SFA hold the 2011 disciplinary meeting that Martin Bain hit out at?",
+      "options": [
+        "1 April 2011",
+        "12 April 2011",
+        "6 May 2011",
+        "30 June 2011"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Martin Bain",
+        "SFA",
+        "April 2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:08:26.206Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:08:26.206Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000411",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "In 2011 Rangers told Chick Young they expected what UEFA fine?",
+      "options": [
+        "£100,000",
+        "£10,000",
+        "£1m",
+        "£250,000"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "UEFA",
+        "fine",
+        "Chick Young",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:06:55.085Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:06:55.085Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000410",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "MIH's 85% plus Dave King's 5% would reach what share threshold for a compulsory sale?",
+      "options": [
+        "100%",
+        "90%",
+        "95%",
+        "75%"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "MIH",
+        "Dave King",
+        "compulsory sale"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:06:41.804Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:06:41.804Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000407",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "Related-party deals between Rangers and Murray's companies from 1997 to 2010 totalled what?",
+      "options": [
+        "£46m",
+        "£16m",
+        "£6m",
+        "£26m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "MIH",
+        "Sir David Murray",
+        "related party"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:06:00.198Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:06:00.198Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000417",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 4,
+      "question": "What bank debt did Rangers have at 30 June 2010, according to the blog?",
+      "options": [
+        "£20m",
+        "£5m",
+        "£83m",
+        "£50m"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Lloyds",
+        "bank debt",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-09T00:05:20.522Z",
+      "review": {
+        "reviewedAt": "2026-12-09T00:05:20.522Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000398",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "What did the blog give as MIH's equity in its accounts to 30 June 2010?",
+      "options": [
+        "£17.7m",
+        "£71.7m",
+        "£0.7m",
+        "£7.7m"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "MIH",
+        "accounts",
+        "2010"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T11:45:32.780Z",
+      "review": {
+        "reviewedAt": "2026-12-08T11:45:32.780Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000395",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "owners",
+      "difficulty": 2,
+      "question": "Which journalist conducted Sir David Murray's famous \"succulent lamb\" interview?",
+      "options": [
+        "James Traynor",
+        "Keith Jackson",
+        "Jim White",
+        "Chick Young"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "succulent lamb",
+        "James Traynor",
+        "Sir David Murray"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T11:45:10.587Z",
+      "review": {
+        "reviewedAt": "2026-12-08T11:45:10.587Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000389",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "The £18m penalty assessment was what percentage of the £24m underpayment?",
+      "options": [
+        "25%",
+        "100%",
+        "50%",
+        "75%"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "big tax case",
+        "penalty",
+        "£18m"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T11:43:47.112Z",
+      "review": {
+        "reviewedAt": "2026-12-08T11:43:47.112Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000380",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "owners",
+      "difficulty": 5,
+      "question": "Under PLUS Market rules, how soon after the period end must interim results be announced?",
+      "options": [
+        "Six months",
+        "Six weeks",
+        "One month",
+        "Three months"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "PLUS Market",
+        "interim results",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T11:42:51.777Z",
+      "review": {
+        "reviewedAt": "2026-12-08T11:42:51.777Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000387",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "What total did the blog put on the EBT tax assessments Rangers held in 2011, penalty included?",
+      "options": [
+        "About £94m",
+        "About £54m",
+        "About £24m",
+        "About £36m"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "big tax case",
+        "HMRC",
+        "£54m"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T11:42:11.627Z",
+      "review": {
+        "reviewedAt": "2026-12-08T11:42:11.627Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000376",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "tax-case",
+      "difficulty": 3,
+      "question": "What nickname did the blog give fans who took the chairman's soothing words to heart?",
+      "options": [
+        "The Bluenoses",
+        "The Teddy Bears",
+        "The Bears Den",
+        "The Laptop Loyal"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Laptop Loyal",
+        "Rangers Tax Case blog"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T07:13:15.590Z",
+      "review": {
+        "reviewedAt": "2026-12-08T07:13:15.590Z",
+        "rejectionReason": "Factually Incorrect",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000373",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "liquidation",
+      "category": "ebt",
+      "difficulty": 5,
+      "question": "What did Rangers' annual report show as the club's EBT contribution in 2010?",
+      "options": [
+        "£7.25m",
+        "£1.36m",
+        "£2.36m",
+        "£4.99m"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "EBT",
+        "2010",
+        "annual report"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T07:12:35.057Z",
+      "review": {
+        "reviewedAt": "2026-12-08T07:12:35.057Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000361",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "tax-case",
+      "difficulty": 4,
+      "question": "In which newspaper did Craig Whyte call the blog's claims \"99 per cent crap\"?",
+      "options": [
+        "The Sun",
+        "The Herald",
+        "Scotland on Sunday",
+        "Daily Record"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Craig Whyte",
+        "Scotland on Sunday",
+        "99 percent crap",
+        "2011"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-08T00:06:50.015Z",
+      "updatedAt": "2026-12-08T00:13:04.672Z",
+      "review": {
+        "reviewedAt": "2026-12-08T00:13:04.672Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000342",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "Bill Miller suspended his Rangers offer until which date in 2012 so other bidders could step forward?",
+      "options": [
+        "7 May",
+        "23 April",
+        "16 April",
+        "30 April"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Bill Miller",
+        "23 April 2012",
+        "deposit",
+        "put up or shut up"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-07T22:57:20.119Z",
+      "updatedAt": "2026-12-07T23:00:32.899Z",
+      "review": {
+        "reviewedAt": "2026-12-07T23:00:32.898Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000352",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "owners",
+      "difficulty": 1,
+      "question": "What kind of company did Bill Miller plan to put the \"heart\" of Rangers into in April 2012?",
+      "options": [
+        "A trust company",
+        "A holding company",
+        "A shell company",
+        "An incubator company"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Bill Miller",
+        "incubator",
+        "April 2012",
+        "bidders"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-07T22:57:20.119Z",
+      "updatedAt": "2026-12-07T22:58:06.511Z",
+      "review": {
+        "reviewedAt": "2026-12-07T22:58:06.511Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000274",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "ebt",
+      "difficulty": 4,
+      "question": "What EBT sum is shown on Steven Davis's card?",
+      "options": [
+        "£600k",
+        "£6m",
+        "£60k",
+        "£160k"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Steven Davis",
+        "EBT",
+        "cards"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-07T00:07:44.644Z",
+      "updatedAt": "2026-12-07T00:18:35.736Z",
+      "review": {
+        "reviewedAt": "2026-12-07T00:18:35.735Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000264",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "hector-calls",
+      "category": "ebt",
+      "difficulty": 3,
+      "question": "Which goalkeeper on the Tax Offender cards received £2m through the EBT scheme?",
+      "options": [
+        "Michael Mols",
+        "Jesper Christiansen",
+        "Ronald Waterreus",
+        "Stefan Klos"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Stefan Klos",
+        "EBT",
+        "cards"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-07T00:07:44.644Z",
+      "updatedAt": "2026-12-07T00:14:42.758Z",
+      "review": {
+        "reviewedAt": "2026-12-07T00:14:42.758Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000101",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "managers",
+      "difficulty": 1,
+      "question": "Who was the Rangers manager when they won the 2020-21 Scottish title?",
+      "options": [
+        "Ally McCoist",
+        "Pedro Caixinha",
+        "Mark Warburton",
+        "Steven Gerrard"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Steven Gerrard",
+        "2020-21",
+        "title"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:00:46.336Z",
+      "updatedAt": "2026-12-06T23:41:49.740Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:41:49.740Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000192",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "players",
+      "difficulty": 3,
+      "question": "Calvin Bassey was sold by Rangers to which club for a record fee in 2022?",
+      "options": [
+        "AZ Alkmaar",
+        "Ajax",
+        "PSV Eindhoven",
+        "Feyenoord"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Calvin Bassey",
+        "Ajax",
+        "2022"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:39.453Z",
+      "updatedAt": "2026-12-06T23:35:54.068Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:35:54.068Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000142",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "whyte-knight",
+      "category": "europe",
+      "difficulty": 4,
+      "question": "In 2005-06 Rangers became the first Scottish side to reach which stage of the Champions League in its current format?",
+      "options": [
+        "The final",
+        "The last 16",
+        "The semi-finals",
+        "The quarter-finals"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Champions League",
+        "2005-06"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:38.593Z",
+      "updatedAt": "2026-12-06T23:30:54.478Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:30:54.477Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000141",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "duff-phelps",
+      "category": "signings",
+      "difficulty": 4,
+      "question": "How much did Rangers pay Nantes for Mo Johnston in 1989?",
+      "options": [
+        "£3 million",
+        "£1.5 million",
+        "£500,000",
+        "£750,000"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Mo Johnston",
+        "Nantes",
+        "1989"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:38.593Z",
+      "updatedAt": "2026-12-06T23:30:46.398Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:30:46.398Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000138",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "owners",
+      "difficulty": 3,
+      "question": "How many league titles did Rangers win under Sir David Murray?",
+      "options": [
+        "12",
+        "20",
+        "15",
+        "9"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Sir David Murray",
+        "league titles"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:38.593Z",
+      "updatedAt": "2026-12-06T23:30:23.227Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:30:23.227Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000132",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "Rangers won nine successive league titles from 1989 to which year?",
+      "options": [
+        "1998",
+        "1999",
+        "1995",
+        "1997"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "nine-in-a-row",
+        "1989",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:38.593Z",
+      "updatedAt": "2026-12-06T23:29:39.053Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:29:39.053Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000130",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "signings",
+      "difficulty": 2,
+      "question": "Which striker did Sir David Murray and Graeme Souness sign from Nantes in 1989?",
+      "options": [
+        "Terry Butcher",
+        "Mo Johnston",
+        "Gary Stevens",
+        "Trevor Steven"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Mo Johnston",
+        "Nantes",
+        "1989"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:13:38.593Z",
+      "updatedAt": "2026-12-06T23:29:27.093Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:29:27.092Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000062",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "flo-ebts",
+      "category": "managers",
+      "difficulty": 3,
+      "question": "In which two seasons did Gerrard's Rangers fall short before winning the league?",
+      "options": [
+        "2016-17 and 2017-18",
+        "2017-18 and 2018-19",
+        "2019-20 and 2021-22",
+        "2018-19 and 2019-20"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Steven Gerrard",
+        "2018-19",
+        "2019-20"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:00:46.336Z",
+      "updatedAt": "2026-12-06T23:17:58.064Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:17:58.064Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000039",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "demolition-derby",
+      "category": "old-firm",
+      "difficulty": 2,
+      "question": "How many games did Rangers have to spare when they clinched the 2020-21 title?",
+      "options": [
+        "Four",
+        "Eight",
+        "Two",
+        "Six"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "2020-21",
+        "title",
+        "Steven Gerrard"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:00:46.336Z",
+      "updatedAt": "2026-12-06T23:14:35.664Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:14:35.664Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000020",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "advocaat-dutch",
+      "category": "old-firm",
+      "difficulty": 1,
+      "question": "Celtic's run of titles before Rangers won in 2020-21 was known as what?",
+      "options": [
+        "Eight-in-a-row",
+        "Ten-in-a-row",
+        "Nine-in-a-row",
+        "Seven-in-a-row"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Celtic",
+        "nine-in-a-row",
+        "2020-21"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:00:46.336Z",
+      "updatedAt": "2026-12-06T23:11:55.429Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:11:55.428Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000009",
+      "schemaVersion": 1,
+      "club": "sevco",
+      "stage": "wim-stops-ten",
+      "category": "old-firm",
+      "difficulty": 1,
+      "question": "Whose monopoly of the Scottish title did Rangers end in 2020-21?",
+      "options": [
+        "Hibernian",
+        "Aberdeen",
+        "Celtic",
+        "Hearts"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Celtic",
+        "2020-21",
+        "title"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-06T23:00:46.336Z",
+      "updatedAt": "2026-12-06T23:09:48.963Z",
+      "review": {
+        "reviewedAt": "2026-12-06T23:09:48.963Z",
+        "rejectionReason": "Poor Wording",
+        "rejectionNote": null
+      }
+    }
+  ]
+}

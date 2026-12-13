@@ -1,0 +1,446 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "administration",
+    "difficulty": 1,
+    "question": "Which Edinburgh club was owed £800,000 on the Rangers creditors list?",
+    "options": [
+      "Edinburgh City",
+      "Livingston",
+      "Hearts",
+      "Hibernian"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hearts",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "administration",
+    "difficulty": 1,
+    "question": "Which Glasgow rivals were owed £40,337 on the Rangers creditors list?",
+    "options": [
+      "Clyde",
+      "Queen's Park",
+      "Partick Thistle",
+      "Celtic"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Celtic",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "administration",
+    "difficulty": 1,
+    "question": "Which soft drinks giant was owed £10,133.91 on the Rangers creditors list?",
+    "options": [
+      "Britvic",
+      "Pepsi",
+      "Red Bull",
+      "Coca-Cola"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Coca-Cola",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Which creditor was owed the most on the Rangers creditors list?",
+    "options": [
+      "HMRC",
+      "Hearts",
+      "Debenture holders",
+      "Ticketus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ticketus",
+      "HMRC",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Which Austrian club was owed more than £1 million on the Rangers creditors list?",
+    "options": [
+      "Sturm Graz",
+      "Rapid Vienna",
+      "Red Bull Salzburg",
+      "Austria Vienna"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "SK Rapid",
+      "Rapid Vienna",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Which Italian club was owed £205,513.04 on the Rangers creditors list?",
+    "options": [
+      "Napoli",
+      "Lazio",
+      "Palermo",
+      "Fiorentina"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Palermo",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Which French club was owed £252,212.39 on the Rangers creditors list?",
+    "options": [
+      "Lyon",
+      "Marseille",
+      "St Etienne",
+      "Bordeaux"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "St Etienne",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Roughly how much did HMRC appear for on the Rangers creditors list?",
+    "options": [
+      "£4.4 million",
+      "£44.4 million",
+      "£24.4 million",
+      "£14.4 million"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "HMRC",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Which security company was owed £295,036.24 on the Rangers creditors list?",
+    "options": [
+      "G4S",
+      "Securitas",
+      "Serco",
+      "Mitie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "G4S",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Which police force was owed £51,882 on the Rangers creditors list?",
+    "options": [
+      "Central Scotland Police",
+      "City of London Police",
+      "Strathclyde Police",
+      "Lothian and Borders Police"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Strathclyde Police",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Which Fife club was owed £83,370.13 on the Rangers creditors list?",
+    "options": [
+      "Raith Rovers",
+      "Dunfermline Athletic",
+      "Cowdenbeath",
+      "East Fife"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dunfermline Athletic",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Which sports retailer was owed £19,390.59 on the Rangers creditors list?",
+    "options": [
+      "JJB Sports",
+      "JD Sports",
+      "Intersport",
+      "Sports Direct"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "JJB Sports",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Which English club was owed £328,248.71 on the Rangers creditors list?",
+    "options": [
+      "Manchester United",
+      "Arsenal",
+      "Manchester City",
+      "Chelsea"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Manchester City",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Which Swedish club was owed £150,000 on the Rangers creditors list?",
+    "options": [
+      "IFK Göteborg",
+      "Örebro SK",
+      "Malmö FF",
+      "AIK"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Orebro SK",
+      "Örebro",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Roughly how much were Rangers' debenture holders owed on the creditors list?",
+    "options": [
+      "£7.7 million",
+      "£27.7 million",
+      "£17.7 million",
+      "£1.7 million"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "debenture holders",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Which sports media company was owed £346,097.43 on the Rangers creditors list?",
+    "options": [
+      "Sky Sports",
+      "Setanta",
+      "Perform Group",
+      "Premier Sports"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Perform Group",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "Which football body was owed £22,500 on the Rangers creditors list?",
+    "options": [
+      "The Scottish Football League",
+      "UEFA",
+      "The SPL",
+      "The SFA"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "SPL",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 5,
+    "question": "Which Edinburgh holding company was owed £278,964.30 on the Rangers creditors list?",
+    "options": [
+      "Wavetower",
+      "Sevco Scotland",
+      "Murray Group Holdings",
+      "Liberty Capital"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Murray Group Holdings",
+      "David Murray",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 5,
+    "question": "How much was Arsenal owed on the Rangers creditors list?",
+    "options": [
+      "£36,560",
+      "£236,560",
+      "£136,560",
+      "£1,365,600"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Arsenal",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 5,
+    "question": "Which emergency service was owed £8,438.40 on the Rangers creditors list?",
+    "options": [
+      "Strathclyde Fire and Rescue",
+      "NHS 24",
+      "Scottish Fire and Rescue Service",
+      "Scottish Ambulance Service"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Scottish Ambulance Service",
+      "creditors",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  }
+]

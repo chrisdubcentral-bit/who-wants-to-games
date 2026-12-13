@@ -1,0 +1,118 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "administration",
+    "difficulty": 2,
+    "question": "Which club's veterans side, the Glorie, played Rangers Legends in a March 2012 charity match at Ibrox?",
+    "options": [
+      "AC Milan",
+      "Inter Milan",
+      "Juventus",
+      "Napoli"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "AC Milan Glorie",
+      "Rangers Legends",
+      "charity match",
+      "March 2012",
+      "Rangers Charity Foundation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "The Rangers Charity Foundation's share of the 2012 Milan Glorie match profit was cut from 60% to what?",
+    "options": [
+      "25%",
+      "30%",
+      "40%",
+      "10%"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rangers Charity Foundation",
+      "AC Milan Glorie",
+      "Duff and Phelps",
+      "2012",
+      "OSCR"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "administration",
+    "difficulty": 3,
+    "question": "Which administrators were handed control of the income from the 2012 Rangers v Milan Glorie charity match?",
+    "options": [
+      "KPMG",
+      "Duff and Phelps",
+      "Grant Thornton",
+      "BDO"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Duff and Phelps",
+      "AC Milan Glorie",
+      "Rangers Charity Foundation",
+      "administration",
+      "2012"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "administration",
+    "difficulty": 4,
+    "question": "How much profit did the Rangers Charity Foundation lose after the 2012 Milan Glorie match income went to the administrators?",
+    "options": [
+      "£191,430",
+      "£125,000",
+      "£63,288",
+      "£38,286"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rangers Charity Foundation",
+      "AC Milan Glorie",
+      "Duff and Phelps",
+      "£191,430",
+      "OSCR",
+      "2013"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "administration",
+    "difficulty": 5,
+    "question": "In 2013 the charity regulator said the decisions of the Rangers Charity Foundation trustees over the Milan Glorie match amounted to what?",
+    "options": [
+      "Misconduct",
+      "Fraud",
+      "Gross negligence",
+      "Theft"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OSCR",
+      "Rangers Charity Foundation",
+      "AC Milan Glorie",
+      "misconduct",
+      "August 2013"
+    ],
+    "source": "manual"
+  }
+]

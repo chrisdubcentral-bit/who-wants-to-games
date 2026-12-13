@@ -1,0 +1,212 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "old-firm",
+    "difficulty": 1,
+    "question": "Which club's fans poured on to the Hampden pitch after beating Rangers in the 2016 Scottish Cup final?",
+    "options": [
+      "Hearts",
+      "Dundee United",
+      "Hibs",
+      "Aberdeen"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Hibs",
+      "pitch invasion",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "wim-stops-ten",
+    "category": "old-firm",
+    "difficulty": 1,
+    "question": "Which animals did the police use to clear the pitch after Rangers lost the 2016 Scottish Cup final?",
+    "options": [
+      "Camels",
+      "Sheep",
+      "Horses",
+      "Llamas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "police horses",
+      "pitch invasion",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "demolition-derby",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "What were Hibs denied after beating Rangers in the 2016 Scottish Cup final because of the pitch invasion?",
+    "options": [
+      "An open-top bus parade",
+      "A trophy presentation",
+      "A place in Europe",
+      "A lap of honour"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "lap of honour",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "advocaat-dutch",
+    "category": "old-firm",
+    "difficulty": 2,
+    "question": "The SFA chief said Rangers' 2016 Scottish Cup final defeat by Hibs would be remembered for what?",
+    "options": [
+      "The singing of the fans",
+      "The quality of the football",
+      "The state of the pitch",
+      "All the wrong reasons"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stewart Regan",
+      "SFA",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "old-firm",
+    "difficulty": 3,
+    "question": "Which SFA chief executive was \"shocked and appalled\" by the scenes after Rangers lost the 2016 Scottish Cup final?",
+    "options": [
+      "Stewart Regan",
+      "Campbell Ogilvie",
+      "Gordon Smith",
+      "Neil Doncaster"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stewart Regan",
+      "SFA",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "hector-calls",
+    "category": "managers",
+    "difficulty": 3,
+    "question": "What did Hibs boss Alan Stubbs say he understood but didn't condone after beating Rangers in the 2016 final?",
+    "options": [
+      "The police response",
+      "The referee's decisions",
+      "The Rangers players' anger",
+      "The fans' euphoria"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Stubbs",
+      "pitch invasion",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "flo-ebts",
+    "category": "players",
+    "difficulty": 3,
+    "question": "What reason did Rangers give for their players not returning to the pitch for their 2016 Scottish Cup final medals?",
+    "options": [
+      "Their disgust at the referee",
+      "Their safety",
+      "Their flight home",
+      "Their injuries"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "runner-up medals",
+      "club statement",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "old-firm",
+    "difficulty": 4,
+    "question": "How many police and stewards were on duty when Rangers met Hibs in the 2016 Scottish Cup final?",
+    "options": [
+      "More than 5,000",
+      "More than 1,000",
+      "Just under 200",
+      "Around 400"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "police",
+      "stewards",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "whyte-knight",
+    "category": "old-firm",
+    "difficulty": 4,
+    "question": "Roughly how many Hibs fans did the SFA chief say were at the 2016 Scottish Cup final against Rangers?",
+    "options": [
+      "12,000",
+      "20,000",
+      "35,000",
+      "8,000"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stewart Regan",
+      "Hibs",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "sevco",
+    "stage": "duff-phelps",
+    "category": "old-firm",
+    "difficulty": 5,
+    "question": "Which chief superintendent called the pitch invasion after Rangers' 2016 cup final defeat \"inexcusable\"?",
+    "options": [
+      "Kenny MacDonald",
+      "Stephen House",
+      "Iain Livingstone",
+      "Phil Gormley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kenny MacDonald",
+      "Police Scotland",
+      "Scottish Cup final 2016"
+    ],
+    "source": "manual"
+  }
+]

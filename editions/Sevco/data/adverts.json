@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T12:32:52.364Z",
+  "order": "turns",
+  "adverts": [
+    {
+      "id": "rhebel-rhebel",
+      "name": "Rhebel Rhebel t-shirts",
+      "enabled": true,
+      "from": "2026-12-13",
+      "until": null,
+      "label": "Rhebel Rhebel",
+      "url": "https://rhebelrhebel.myspreadshop.co.uk/",
+      "linkText": "Shop Now",
+      "landscape": "../../media/ads/sevco-rhebel-rhebel-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/sevco-rhebel-rhebel-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "tangled-up-in-blue",
+      "name": "Tangled Up in Blue book",
+      "enabled": true,
+      "from": "2026-12-13",
+      "until": null,
+      "label": "Tangled Up in Blue",
+      "url": "https://link.amazon/B04xUKD2f",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/sevco-tangled-up-in-blue-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/sevco-tangled-up-in-blue-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "into-the-bear-pit",
+      "name": "Into the Bear Pit: The Craig Whyte Autobiography",
+      "enabled": true,
+      "from": "2026-12-13",
+      "until": null,
+      "label": "Into the Bear Pit",
+      "url": "https://link.amazon/B004tTODF",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/sevco-into-the-bear-pit-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/sevco-into-the-bear-pit-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "taxtopia",
+      "name": "Taxtopia book",
+      "enabled": true,
+      "from": "2026-12-13",
+      "until": null,
+      "label": "Taxtopia",
+      "url": "https://link.amazon/B0gsJGzZJ",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/sevco-taxtopia-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/sevco-taxtopia-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
+}
