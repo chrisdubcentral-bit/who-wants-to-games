@@ -186,6 +186,13 @@ body:has(.screen.home) .card-wall { display: block; }
 
 /* The "… done · Next up …" line in dark blue, not the engine's default green */
 .paper-sub { color: var(--navy); }
+/* The newspaper's picture is Sir David Murray's card, not the EBT Card prize (which the results and Top 40 still use) */
+.paper-photo { height: auto; padding: 0; border: 0; background: none; align-self: start; }
+.paper-photo img {
+  display: block; box-sizing: border-box; width: 100%; height: auto; aspect-ratio: 247 / 347;
+  content: url("assets/img/cards/murray.jpg"); border-radius: 3px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+.paper-cols i { height: 100%; }
 
 /* Phones: the bar holding the 50:50 under the answers fades into dark blue, not the engine's default dark green */
 @media (max-width: 640px) {
