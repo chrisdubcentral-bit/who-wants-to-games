@@ -63,6 +63,24 @@ function copyBrand() {
   }
 }
 
+/**
+ * Copies of the icon at the addresses browsers, phones and search engines try without reading the page.
+ * favicon.ico holds 16, 32 and 48 pixel versions of icon-512.png; remake it if the logo changes.
+ */
+const ROOT_ICONS = {
+  'favicon.ico': 'favicon.ico',
+  'apple-touch-icon.png': 'icon-180.png',
+  'apple-touch-icon-precomposed.png': 'icon-180.png',
+};
+
+function copyRootIcons() {
+  for (const [to, file] of Object.entries(ROOT_ICONS)) {
+    const from = path.join(ROOT, 'media/brand', file);
+    if (!fs.existsSync(from)) { warnings.push(`media/brand/${file} is missing, so /${to} is left out`); continue; }
+    fs.copyFileSync(from, path.join(DIST, to));
+  }
+}
+
 /** Copies one edition and returns what its carousel card shows. */
 function copyEdition(id) {
   const from = path.join(ROOT, 'editions', id);
@@ -127,14 +145,21 @@ function siteAddress() {
  * builds are not matched. An old short link takes two hops (netlify.app/celtic → domain/celtic → /editions/celtic/).
  */
 function writeRedirects(ids) {
+  // Netlify's redirects are case-sensitive, so list the ways people are likely to type each short address
+  const spellings = (id) => {
+    const lower = id.toLowerCase();
+    const first = lower[0].toUpperCase() + lower.slice(1); // Scottish-football
+    const each = lower.replace(/(^|-)[a-z]/g, (c) => c.toUpperCase()); // Scottish-Football
+    return [...new Set([id, lower, first, each])];
+  };
   const lines = [
     '# The old netlify.app address goes to the same page on the site\'s own domain, query string included',
     `${OLD_SITE}/*  ${LIVE_SITE}/:splat  301!`,
     '',
-    '# Short address for each edition',
-    ...ids.map((id) => `/${id}  /editions/${id}/  301`),
-    // and an all-lowercase one for folders with capitals (/oasis as well as /Oasis)
-    ...ids.filter((id) => id !== id.toLowerCase()).map((id) => `/${id.toLowerCase()}  /editions/${id}/  301`),
+    '# Short addresses for each edition, with and without capitals',
+    ...ids.flatMap((id) => spellings(id).map((from) => `/${from}  /editions/${id}/  301`)),
+    // Cut-off versions of /oasis that visitors have asked for (Netlify's "not found" list, December 2026)
+    ...ids.filter((id) => id === 'Oasis').flatMap((id) => ['oa', 'oas'].map((from) => `/${from}  /editions/${id}/  301`)),
   ];
   fs.writeFileSync(path.join(DIST, '_redirects'), `# Written by tools/build.js\n${lines.join('\n')}\n`);
 }
@@ -360,6 +385,7 @@ function build() {
   copyEngine();
   copyAdverts();
   copyBrand();
+  copyRootIcons();
 
   const editionsDir = path.join(ROOT, 'editions');
   const found = fs.readdirSync(editionsDir, { withFileTypes: true })

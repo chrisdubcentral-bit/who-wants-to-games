@@ -1,6 +1,36 @@
 {
   "schemaVersion": 1,
   "collection": "pending",
-  "updatedAt": "2026-12-13T13:25:53.257Z",
-  "questions": []
+  "updatedAt": "2026-12-13T13:29:25.611Z",
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "club": "sevco",
+      "tags": [
+        "Fans",
+        "Sons of Struth"
+      ],
+      "source": "manual",
+      "question": "What Rangers fan group formed in 2013 has been linked in media reporting to far-right protest coverage in Scotland?",
+      "options": [
+        "Sons of Struth",
+        "Blue Order",
+        "Liquidation No",
+        "The Deady Bears"
+      ],
+      "correctAnswer": 0,
+      "stage": "wim-stops-ten",
+      "category": "jansen-ten",
+      "difficulty": 1,
+      "id": "q_001124",
+      "status": "pending",
+      "createdAt": "2026-12-13T13:29:22.377Z",
+      "updatedAt": "2026-12-13T13:29:22.377Z",
+      "review": {
+        "reviewedAt": null,
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    }
+  ]
 }
