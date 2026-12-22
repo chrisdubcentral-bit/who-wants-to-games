@@ -1,0 +1,10 @@
+/* This edition's card in the About page carousel (about.html). Loaded by the About page, not by the game.
+   A plain starting look: black with hazard stripes, until the design is chosen. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+.front.factory .bg { background: repeating-linear-gradient(135deg, #f7d417 0 5cqi, #0b0b0c 5cqi 10cqi) 0 0 / 100% 5cqi no-repeat, #0b0b0c; }
+.front.factory .top { white-space: nowrap; font: 400 8.4cqi/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #fff; }
+.front.factory .accent { font: 400 13cqi/1.15 Anton, sans-serif; text-transform: uppercase; letter-spacing: .02em; color: #f7d417; }
+.front.factory .edition { padding-top: 3cqi; border-top: 1px solid rgba(247,212,23,.7); font: 400 4.4cqi/1 Anton, sans-serif; letter-spacing: .3em; color: #f7d417; }
+.front.factory .tagline { font: 400 4.2cqi/1.4 Anton, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #fff; }
+.front.factory .start { font: 400 4.8cqi/1 Anton, sans-serif; border-radius: 1.4cqi; color: #0b0b0c; background: #f7d417; }

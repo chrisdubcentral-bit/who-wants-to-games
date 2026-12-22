@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T23:30:55.391Z",
+  "order": "turns",
+  "adverts": [
+    {
+      "id": "graphic-album",
+      "name": "Factory Records: The Complete Graphic Album",
+      "enabled": true,
+      "from": "2026-12-22",
+      "until": null,
+      "label": "The Complete Graphic Album",
+      "url": "https://link.amazon/B03DeBaoq",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/factory-graphic-album-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/factory-graphic-album-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "ian-curtis-guitar",
+      "name": "Ian Curtis Miniature Guitar Replica (Axman)",
+      "enabled": true,
+      "from": "2026-12-22",
+      "until": null,
+      "label": "Ian Curtis Miniature Guitar",
+      "url": "https://link.amazon/B08aZ9GAT",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/factory-ian-curtis-guitar-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/factory-ian-curtis-guitar-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "without-a-trace",
+      "name": "Without a Trace: Manchester and Salford in the 1960s (Shirley Baker)",
+      "enabled": true,
+      "from": "2026-12-22",
+      "until": null,
+      "label": "Without a Trace",
+      "url": "https://link.amazon/B0fmaLkHM",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/factory-without-a-trace-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/factory-without-a-trace-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "joy-division-poster",
+      "name": "Joy Division Tribute Poster (AllStarMedia, limited edition)",
+      "enabled": true,
+      "from": "2026-12-22",
+      "until": null,
+      "label": "Joy Division Tribute Poster",
+      "url": "https://link.amazon/B0gdGhCpo",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/factory-joy-division-poster-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/factory-joy-division-poster-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    },
+    {
+      "id": "shadowplayers",
+      "name": "Shadowplayers: The Rise and Fall of Factory Records (James Nice)",
+      "enabled": true,
+      "from": "2026-12-22",
+      "until": null,
+      "label": "Shadowplayers",
+      "url": "https://link.amazon/B04Kizina",
+      "linkText": "Order Now",
+      "landscape": "../../media/ads/factory-shadowplayers-landscape-1280x720.mp4",
+      "portrait": "../../media/ads/factory-shadowplayers-portrait-720x1280.mp4",
+      "skipAfterMs": 5000
+    }
+  ]
+}

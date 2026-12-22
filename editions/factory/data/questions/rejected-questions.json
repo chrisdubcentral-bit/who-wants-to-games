@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": 1,
+  "collection": "rejected",
+  "updatedAt": "2026-12-22T23:48:31.983Z",
+  "questions": [
+    {
+      "id": "q_001401",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which track is said to be the first British-made acid house record?",
+      "options": [
+        "Blue Monday",
+        "Voodoo Ray",
+        "Pacific State",
+        "Step On"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Voodoo Ray",
+        "A Guy Called Gerald"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-22T23:48:26.751Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:48:26.751Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001404",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Why is Voodoo Ray not called \"Voodoo Rage\", as planned?",
+      "options": [
+        "The sampler ran out of memory",
+        "Another record had the name",
+        "The label misprinted it",
+        "The BBC objected"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Voodoo Ray",
+        "A Guy Called Gerald"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-22T23:48:23.390Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:48:23.390Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001232",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Which 808 State member left to become A Guy Called Gerald?",
+      "options": [
+        "Martin Price",
+        "Graham Massey",
+        "Gerald Simpson",
+        "Andy Barker"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "808 State",
+        "A Guy Called Gerald"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:01:23.978Z",
+      "updatedAt": "2026-12-22T23:48:14.449Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:48:14.449Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001402",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "What is the first name of the musician behind Voodoo Ray?",
+      "options": [
+        "Graham",
+        "Gary",
+        "Graeme",
+        "Gerald"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Voodoo Ray",
+        "A Guy Called Gerald"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-22T23:47:54.604Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:47:54.604Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001889",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which group was Gerald Simpson in before Voodoo Ray?",
+      "options": [
+        "Inspiral Carpets",
+        "Black Grape",
+        "M People",
+        "808 State"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "A Guy Called Gerald",
+        "808 State"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:13:48.177Z",
+      "updatedAt": "2026-12-22T23:47:50.463Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:47:50.463Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_000917",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Who recorded the Madchester dance classic Voodoo Ray?",
+      "options": [
+        "K-Klass",
+        "808 State",
+        "A Guy Called Gerald",
+        "Mike Pickering"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Voodoo Ray",
+        "A Guy Called Gerald"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-22T23:47:44.798Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:47:44.798Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002159",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "hacienda",
+      "category": "fac-numbers",
+      "difficulty": 5,
+      "question": "What was FAC 47?",
+      "options": [
+        "A Factory anvil logo",
+        "A Haçienda flyer",
+        "A Factory badge",
+        "A Joy Division poster"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "FAC 47",
+        "anvil logo"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T23:33:12.418Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:33:12.418Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002114",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "top-of-the-pops",
+      "category": "new-order",
+      "difficulty": 4,
+      "question": "Which New Order single was released on Factory Benelux as FBN 22?",
+      "options": [
+        "Murder",
+        "Thieves Like Us",
+        "Temptation",
+        "Procession"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Factory Benelux",
+        "FBN 22",
+        "Murder"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T23:30:08.731Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:30:08.731Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002105",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "top-of-the-pops",
+      "category": "fac-numbers",
+      "difficulty": 4,
+      "question": "How tall was FAC 473, the giant Les Paul guitar designed by Peter Saville?",
+      "options": [
+        "20 feet",
+        "51 feet",
+        "10 feet",
+        "6 feet"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "FAC 473",
+        "Les Paul",
+        "Peter Saville"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T23:30:08.731Z",
+      "review": {
+        "reviewedAt": "2026-12-22T23:30:08.731Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002045",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "fac-numbers",
+      "difficulty": 3,
+      "question": "What was FAC 8?",
+      "options": [
+        "An egg timer",
+        "A wall clock",
+        "A paperweight",
+        "A calendar"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "FAC 8",
+        "egg timer",
+        "Linder Sterling"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T17:26:01.835Z",
+      "review": {
+        "reviewedAt": "2026-12-22T17:26:01.835Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002043",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "label-history",
+      "difficulty": 2,
+      "question": "In which year did Factory Communications Limited, the original Factory, wind up?",
+      "options": [
+        "1994",
+        "1990",
+        "1992",
+        "1989"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Factory Communications Limited",
+        "1992"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T17:25:50.708Z",
+      "review": {
+        "reviewedAt": "2026-12-22T17:25:50.708Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_002042",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "hacienda",
+      "difficulty": 2,
+      "question": "In which month and year did The Haçienda close for good?",
+      "options": [
+        "July 2000",
+        "June 1997",
+        "May 1992",
+        "June 1995"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Haçienda",
+        "1997"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-22T01:27:59.210Z",
+      "updatedAt": "2026-12-22T17:25:35.143Z",
+      "review": {
+        "reviewedAt": "2026-12-22T17:25:35.143Z",
+        "rejectionReason": "Duplicate Question",
+        "rejectionNote": null
+      }
+    },
+    {
+      "id": "q_001991",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Which fast dance style did A Guy Called Gerald help to create in the 1990s?",
+      "options": [
+        "Jungle",
+        "Trance",
+        "Gabber",
+        "Ska"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "A Guy Called Gerald",
+        "jungle"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:15:13.114Z",
+      "updatedAt": "2026-12-22T00:33:47.614Z",
+      "review": {
+        "reviewedAt": "2026-12-22T00:33:47.614Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory related"
+      }
+    },
+    {
+      "id": "q_001942",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Which label signed Inspiral Carpets?",
+      "options": [
+        "Mute",
+        "Factory",
+        "Rough Trade",
+        "Creation"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Inspiral Carpets",
+        "Mute Records"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:14:00.938Z",
+      "updatedAt": "2026-12-22T00:33:33.888Z",
+      "review": {
+        "reviewedAt": "2026-12-22T00:33:33.888Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory related"
+      }
+    },
+    {
+      "id": "q_002000",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "so-it-goes",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "On which Merseyside record label did A Guy Called Gerald first release Voodoo Ray?",
+      "options": [
+        "Cow",
+        "Rham!",
+        "Deconstruction",
+        "Juice Box"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Voodoo Ray",
+        "Rham! Records"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:15:13.114Z",
+      "updatedAt": "2026-12-22T00:33:27.377Z",
+      "review": {
+        "reviewedAt": "2026-12-22T00:33:27.377Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory related"
+      }
+    },
+    {
+      "id": "q_001990",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "What was A Guy Called Gerald's own record label called?",
+      "options": [
+        "Cow",
+        "Rham!",
+        "Juice Box",
+        "Creed"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "A Guy Called Gerald",
+        "Juice Box Records"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:15:13.114Z",
+      "updatedAt": "2026-12-22T00:33:11.469Z",
+      "review": {
+        "reviewedAt": "2026-12-22T00:33:11.469Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory related"
+      }
+    },
+    {
+      "id": "q_001775",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Which London venue known as \"Ally Pally\" did the Stone Roses play in 1989?",
+      "options": [
+        "Earls Court",
+        "Wembley Arena",
+        "Alexandra Palace",
+        "Crystal Palace"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Stone Roses",
+        "Alexandra Palace"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001772",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "so-it-goes",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Which Saint Etienne member called the Stone Roses' first album the best debut he'd heard?",
+      "options": [
+        "Jarvis Cocker",
+        "Bob Stanley",
+        "Sarah Cracknell",
+        "Pete Wiggs"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Stone Roses",
+        "Bob Stanley"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001771",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "Who produced the Stone Roses' first album?",
+      "options": [
+        "Martin Hannett",
+        "Stephen Street",
+        "John Leckie",
+        "Paul Oakenfold"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Stone Roses",
+        "John Leckie"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001769",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "What did the Stone Roses say when they cancelled their 1990 US tour?",
+      "options": [
+        "We hate flying",
+        "See you next year",
+        "Blame the weather",
+        "America doesn't deserve us yet"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001768",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "so-it-goes",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "How high did the Stone Roses' Fools Gold get in the UK in 1989?",
+      "options": [
+        "Number 1",
+        "Number 30",
+        "Number 8",
+        "Number 2"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Fools Gold",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001762",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which town in Cheshire is near Spike Island, site of the Stone Roses' gig?",
+      "options": [
+        "Nantwich",
+        "Widnes",
+        "Crewe",
+        "Chester"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001761",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "In which year did the Stone Roses play Spike Island?",
+      "options": [
+        "1985",
+        "1999",
+        "1995",
+        "1990"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001758",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which band share their name with the title of their 1989 debut album?",
+      "options": [
+        "Inspiral Carpets",
+        "Happy Mondays",
+        "The Stone Roses",
+        "The Charlatans"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:08:11.532Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001497",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "lesser-free-trade",
+      "category": "madchester",
+      "difficulty": 1,
+      "question": "Which word completes the Stone Roses song title \"Fools…\"?",
+      "options": [
+        "Gold",
+        "Silver",
+        "Rush",
+        "Garden"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Fools Gold"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:05:29.860Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001459",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "lesser-free-trade",
+      "category": "madchester",
+      "difficulty": 1,
+      "question": "Which word completes the name of the Madchester band \"The Stone…\"?",
+      "options": [
+        "Daisies",
+        "Roses",
+        "Lilies",
+        "Tulips"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:05:29.860Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001414",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which nickname was used by Stone Roses bass player Gary Mounfield?",
+      "options": [
+        "Bonehead",
+        "Mani",
+        "Bez",
+        "Reni"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Stone Roses",
+        "Mani"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001413",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Who was the guitarist in the Stone Roses?",
+      "options": [
+        "Vini Reilly",
+        "Mark Day",
+        "John Squire",
+        "Johnny Marr"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Stone Roses",
+        "John Squire"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001412",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Who was the lead singer of the Stone Roses?",
+      "options": [
+        "Mani",
+        "Ian Brown",
+        "Reni",
+        "John Squire"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "The Stone Roses",
+        "Ian Brown"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001411",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "What did the Stone Roses throw over their record label boss's property in 1990?",
+      "options": [
+        "Eggs",
+        "Custard",
+        "Paint",
+        "Flour"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001410",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "hacienda",
+      "category": "madchester",
+      "difficulty": 5,
+      "question": "How did the Stone Roses end up getting to Spike Island?",
+      "options": [
+        "By minivan",
+        "By boat",
+        "By helicopter",
+        "By tractor"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001407",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "About how many people went to the Stone Roses' Spike Island concert?",
+      "options": [
+        "100,000",
+        "250,000",
+        "30,000",
+        "5,000"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001406",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which band played the Spike Island concert in 1990?",
+      "options": [
+        "Inspiral Carpets",
+        "The Stone Roses",
+        "Happy Mondays",
+        "James"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T19:04:53.023Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001041",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "top-of-the-pops",
+      "category": "madchester",
+      "difficulty": 5,
+      "question": "What was the biggest-selling indie single of 1989?",
+      "options": [
+        "Pacific State",
+        "Hallelujah",
+        "Move",
+        "Fools Gold"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Stone Roses",
+        "Fools Gold"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_001036",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "strawberry",
+      "category": "madchester",
+      "difficulty": 3,
+      "question": "What did Ian Brown shout when the power failed on BBC Two's Late Show?",
+      "options": [
+        "Cheats",
+        "Encore",
+        "Lights",
+        "Amateurs"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Stone Roses",
+        "The Late Show"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_000915",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "russell-club",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which hat was a Madchester favourite, as worn by Reni of the Stone Roses?",
+      "options": [
+        "A bowler hat",
+        "A top hat",
+        "A fishing hat",
+        "A beret"
+      ],
+      "correctAnswer": 2,
+      "tags": [
+        "Reni",
+        "Madchester fashion"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_000910",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which 1990 outdoor concert by the Stone Roses took place in Widnes?",
+      "options": [
+        "Spike Island",
+        "Live Aid",
+        "Knebworth",
+        "Heaton Park"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Spike Island",
+        "The Stone Roses"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_000908",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "factory-sample",
+      "category": "madchester",
+      "difficulty": 2,
+      "question": "Which Madchester band had a hit with The Only One I Know?",
+      "options": [
+        "James",
+        "The Stone Roses",
+        "Northside",
+        "The Charlatans"
+      ],
+      "correctAnswer": 3,
+      "tags": [
+        "The Charlatans"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:57:14.678Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    },
+    {
+      "id": "q_000252",
+      "schemaVersion": 1,
+      "club": "factory",
+      "stage": "blue-monday",
+      "category": "hannett-saville",
+      "difficulty": 4,
+      "question": "Which Manchester indie band recorded an album with Hannett that was shelved until 1996?",
+      "options": [
+        "The Stone Roses",
+        "Inspiral Carpets",
+        "The Smiths",
+        "James"
+      ],
+      "correctAnswer": 0,
+      "tags": [
+        "Martin Hannett",
+        "Garage Flower"
+      ],
+      "source": "manual",
+      "status": "rejected",
+      "createdAt": "2026-12-21T18:50:44.527Z",
+      "updatedAt": "2026-12-21T23:44:22.644Z",
+      "review": {
+        "reviewedAt": "2026-12-21T23:44:22.644Z",
+        "rejectionReason": "Other",
+        "rejectionNote": "Not Factory Records"
+      }
+    }
+  ]
+}

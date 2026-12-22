@@ -1,0 +1,2880 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which band, later famous for Sit Down, made their first records for Factory?",
+    "options": [
+      "Pulp",
+      "James",
+      "The Verve",
+      "Blur"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Who is the lead singer of James?",
+    "options": [
+      "Mark E. Smith",
+      "Tim Burgess",
+      "Tim Booth",
+      "Ian Brown"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "Tim Booth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "In which city were James formed?",
+    "options": [
+      "Liverpool",
+      "Birmingham",
+      "Leeds",
+      "Manchester"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which word completes the James song title \"Sit…\"?",
+    "options": [
+      "Back",
+      "Tight",
+      "Still",
+      "Down"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James",
+      "Sit Down"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which word completes the James song title \"Come…\"?",
+    "options": [
+      "Home",
+      "Back",
+      "Around",
+      "Together"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "James",
+      "Come Home"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which word completes the James song title \"She's a…\"?",
+    "options": [
+      "Saint",
+      "Queen",
+      "Rebel",
+      "Star"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James",
+      "She's a Star"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "After which member were the band James named?",
+    "options": [
+      "Larry Gott",
+      "Tim Booth",
+      "Jim Glennie",
+      "Gavan Whelan"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "Jim Glennie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "In which year were James formed?",
+    "options": [
+      "1991",
+      "1988",
+      "1976",
+      "1982"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was James's first EP on Factory called?",
+    "options": [
+      "Laid",
+      "Village Fire",
+      "Jimone",
+      "Stutter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "Jimone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which band took James on tour as support in 1985?",
+    "options": [
+      "The Smiths",
+      "Simple Minds",
+      "New Order",
+      "The Cure"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "James",
+      "The Smiths"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which James song did the Smiths cover on their 1985 tour?",
+    "options": [
+      "Laid",
+      "What's the World",
+      "Come Home",
+      "Sit Down"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James",
+      "The Smiths"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Tim Booth was first asked to join James to do what?",
+    "options": [
+      "Play trumpet",
+      "Dance",
+      "Play drums",
+      "Manage them"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James",
+      "Tim Booth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which label did James leave Factory for?",
+    "options": [
+      "Virgin",
+      "Sire",
+      "Island",
+      "Mute"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James",
+      "Sire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was James's first album, released in 1986?",
+    "options": [
+      "Strip-mine",
+      "Stutter",
+      "Gold Mother",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James",
+      "Stutter"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which James album of 1990 rode the Madchester wave?",
+    "options": [
+      "Whiplash",
+      "Laid",
+      "Millionaires",
+      "Gold Mother"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "James",
+      "Gold Mother"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which producer, once of Roxy Music, made James's album Laid?",
+    "options": [
+      "Trevor Horn",
+      "Steve Lillywhite",
+      "Brian Eno",
+      "Stephen Street"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "Brian Eno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "At which theme park did James play to 30,000 people in 1992?",
+    "options": [
+      "Alton Towers",
+      "Thorpe Park",
+      "Blackpool Pleasure Beach",
+      "Drayton Manor"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "James",
+      "Alton Towers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Twin Peaks composer made an album with Tim Booth?",
+    "options": [
+      "Angelo Badalamenti",
+      "Howard Shore",
+      "Hans Zimmer",
+      "Danny Elfman"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "James",
+      "Tim Booth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What name did Tim Booth and Angelo Badalamenti give their 1996 album?",
+    "options": [
+      "Wah Wah",
+      "Booth and the Bad Angel",
+      "Whiplash",
+      "Bone"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James",
+      "Tim Booth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which brass instrument does Andy Diagram play in James?",
+    "options": [
+      "French horn",
+      "Trombone",
+      "Trumpet",
+      "Tuba"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "Andy Diagram"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What name did James use for a time in the early days before settling on James?",
+    "options": [
+      "Model Team International",
+      "Stiff Kittens",
+      "Dislocation Dance",
+      "The Diagram Brothers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the title of Factory's video of James and others filmed at the Haçienda in 1982?",
+    "options": [
+      "A Factory Sample",
+      "A Factory Quartet",
+      "A Factory Outing",
+      "A Factory Video"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "James",
+      "The Haçienda",
+      "video"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What do the letters OMD stand for?",
+    "options": [
+      "Original Music Department",
+      "Overnight Machine Disco",
+      "Orchestral Manoeuvres in the Dark",
+      "Orchestral Music for Dancing"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "OMD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which synth-pop band released their first single on Factory in 1979?",
+    "options": [
+      "Duran Duran",
+      "Erasure",
+      "Spandau Ballet",
+      "Orchestral Manoeuvres in the Dark"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "Electricity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "What was OMD's first single, released by Factory?",
+    "options": [
+      "Locomotion",
+      "Electricity",
+      "Enola Gay",
+      "Souvenir"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "OMD",
+      "Electricity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which area of England do OMD come from?",
+    "options": [
+      "Merseyside",
+      "Kent",
+      "Cornwall",
+      "Tyneside"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which two men are the main partnership in OMD?",
+    "options": [
+      "Vince Clarke and Andy Bell",
+      "Marc Almond and Dave Ball",
+      "Andy McCluskey and Paul Humphreys",
+      "Neil Tennant and Chris Lowe"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "OMD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which OMD hit is named after an American bomber plane?",
+    "options": [
+      "Enola Gay",
+      "Souvenir",
+      "Maid of Orleans",
+      "Memphis Belle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Enola Gay"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "How many OMD singles came out on Factory before they moved label?",
+    "options": [
+      "Seven",
+      "One",
+      "Three",
+      "Five"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "OMD",
+      "Electricity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which German group inspired OMD's Electricity?",
+    "options": [
+      "Boney M.",
+      "Can",
+      "Scorpions",
+      "Kraftwerk"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "Kraftwerk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which Kraftwerk song inspired OMD's Electricity?",
+    "options": [
+      "Radioactivity",
+      "Computer Love",
+      "The Model",
+      "Autobahn"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Kraftwerk",
+      "Electricity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Whose tour gave OMD their big break in 1979?",
+    "options": [
+      "Gary Numan",
+      "David Bowie",
+      "The Police",
+      "Elvis Costello"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Gary Numan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Who persuaded Tony Wilson to release OMD's Electricity, though he wasn't impressed with it?",
+    "options": [
+      "His wife",
+      "Rob Gretton",
+      "Peter Saville",
+      "His mother"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "At which Liverpool club did OMD play their first gig, opening for Joy Division?",
+    "options": [
+      "Eric's",
+      "The Cavern",
+      "The Casbah",
+      "Cream"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Joy Division",
+      "Eric's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was the name of the tape recorder that OMD used on stage?",
+    "options": [
+      "Orwell",
+      "Julia",
+      "Winston",
+      "Hal"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "OMD",
+      "Winston"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "OMD's tape recorder Winston was named after the hero of which novel?",
+    "options": [
+      "Nineteen Eighty-Four",
+      "Animal Farm",
+      "Fahrenheit 451",
+      "Brave New World"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Winston"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which girl group did OMD's Andy McCluskey create?",
+    "options": [
+      "Girls Aloud",
+      "Sugababes",
+      "Eternal",
+      "Atomic Kitten"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "Andy McCluskey",
+      "Atomic Kitten"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which 1986 teen film featured OMD's If You Leave?",
+    "options": [
+      "Pretty in Pink",
+      "Ferris Bueller's Day Off",
+      "Weird Science",
+      "The Breakfast Club"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Pretty in Pink"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "What unusual printing did Peter Saville use on the sleeve of OMD's Electricity?",
+    "options": [
+      "Red ink on silver foil",
+      "Gold ink on clear plastic",
+      "White ink on sandpaper",
+      "Shiny black ink on black paper"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "Electricity",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "hannett-saville",
+    "difficulty": 5,
+    "question": "What went wrong at the printers when OMD's Electricity sleeve was made?",
+    "options": [
+      "The sleeves were stolen",
+      "The place caught fire",
+      "The ink washed off",
+      "The title was misspelt"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "OMD",
+      "Electricity",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the name of McCluskey and Humphreys' group before OMD?",
+    "options": [
+      "The Wake",
+      "The Names",
+      "The Ego",
+      "The Id"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "The Id"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What is the B-side of OMD's Factory single Electricity?",
+    "options": [
+      "Julia's Song",
+      "Messages",
+      "Almost",
+      "Red Frame/White Light"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "OMD",
+      "Electricity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which Erasure and Depeche Mode star says OMD's Electricity made him want to make electronic music?",
+    "options": [
+      "Dave Gahan",
+      "Andy Bell",
+      "Martin Gore",
+      "Vince Clarke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "OMD",
+      "Electricity",
+      "Vince Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which record label signed OMD to a seven-album deal after Electricity?",
+    "options": [
+      "Dindisc",
+      "Creation",
+      "Stiff",
+      "Mute"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Dindisc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "OMD's Red Frame/White Light is about what kind of object?",
+    "options": [
+      "A television",
+      "A phone box",
+      "A lighthouse",
+      "A traffic light"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "OMD"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which OMD album of 1980 was partly inspired by the death of Ian Curtis?",
+    "options": [
+      "Dazzle Ships",
+      "Organisation",
+      "Architecture & Morality",
+      "Junk Culture"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "OMD",
+      "Ian Curtis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which word completes the OMD album title \"Architecture &…\"?",
+    "options": [
+      "Morality",
+      "Madness",
+      "Melody",
+      "Mortality"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Architecture & Morality"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "madchester",
+    "difficulty": 1,
+    "question": "Which number comes before \"State\" in the name of a Manchester dance group?",
+    "options": [
+      "909",
+      "101",
+      "808",
+      "303"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "808 State"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "madchester",
+    "difficulty": 2,
+    "question": "808 State took their name from which piece of equipment?",
+    "options": [
+      "A microphone",
+      "A guitar amp",
+      "A record deck",
+      "A drum machine"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "808 State",
+      "Roland TR-808"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which company makes the TR-808 drum machine that gave 808 State their name?",
+    "options": [
+      "Yamaha",
+      "Moog",
+      "Roland",
+      "Korg"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "808 State",
+      "Roland TR-808"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "madchester",
+    "difficulty": 2,
+    "question": "In which city did 808 State form?",
+    "options": [
+      "Sheffield",
+      "Manchester",
+      "London",
+      "Bristol"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "808 State"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "What was 808 State's first album called?",
+    "options": [
+      "ex:el",
+      "Newbuild",
+      "Gorgeous",
+      "90"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "808 State",
+      "Newbuild"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which Manchester record shop did 808 State's Martin Price own?",
+    "options": [
+      "Probe",
+      "Piccadilly Records",
+      "Rough Trade",
+      "Eastern Bloc"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "808 State",
+      "Eastern Bloc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which 808 State member left to become A Guy Called Gerald?",
+    "options": [
+      "Martin Price",
+      "Graham Massey",
+      "Gerald Simpson",
+      "Andy Barker"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "808 State",
+      "A Guy Called Gerald"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which Icelandic singer appears on 808 State's album ex:el?",
+    "options": [
+      "Hafdís Huld",
+      "Jónsi",
+      "Björk",
+      "Emilíana Torrini"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "808 State",
+      "Björk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which New Order hit did 808 State remake as acid house for the Hot night?",
+    "options": [
+      "Blue Monday",
+      "True Faith",
+      "Fine Time",
+      "Regret"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "808 State",
+      "New Order",
+      "Blue Monday"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which Channel 4 youth show had a theme tune by 808 State?",
+    "options": [
+      "The Tube",
+      "The Big Breakfast",
+      "TFI Friday",
+      "The Word"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "808 State",
+      "The Word"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which rapper made The North at Its Heights with 808 State?",
+    "options": [
+      "MC Hammer",
+      "Roots Manuva",
+      "Kermit",
+      "MC Tunes"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "808 State",
+      "MC Tunes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "madchester",
+    "difficulty": 5,
+    "question": "How high did 808 State's Pacific State get in the UK singles chart?",
+    "options": [
+      "Number 10",
+      "Number 40",
+      "Number 1",
+      "Number 2"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "808 State",
+      "Pacific State"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "madchester",
+    "difficulty": 1,
+    "question": "Which dance group had hits with Moving On Up and One Night in Heaven?",
+    "options": [
+      "Black Box",
+      "M People",
+      "Snap!",
+      "N-Trance"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "M People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "What does the M in the name M People stand for?",
+    "options": [
+      "Monday",
+      "Music",
+      "Manchester",
+      "Mike"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "M People",
+      "Mike Pickering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "Who is the lead singer of M People?",
+    "options": [
+      "Lisa Stansfield",
+      "Rowetta",
+      "Heather Small",
+      "Gabrielle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "M People",
+      "Heather Small"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "Which Haçienda DJ formed M People?",
+    "options": [
+      "Jon DaSilva",
+      "Graeme Park",
+      "Mike Pickering",
+      "Dave Haslam"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "M People",
+      "Mike Pickering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which M People album won the 1994 Mercury Music Prize?",
+    "options": [
+      "Fresco",
+      "Northern Soul",
+      "Elegant Slumming",
+      "Bizarre Fruit"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "M People",
+      "Mercury Prize"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which M People song was used in Peugeot 406 adverts?",
+    "options": [
+      "Search for the Hero",
+      "Moving On Up",
+      "Renaissance",
+      "Excited"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "M People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which 1967 Small Faces hit did M People cover?",
+    "options": [
+      "Lazy Sunday",
+      "All or Nothing",
+      "Tin Soldier",
+      "Itchycoo Park"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "M People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "What is the nickname of M People's percussionist Andrew Lovell?",
+    "options": [
+      "Snake",
+      "Shovell",
+      "Bez",
+      "Mani"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "M People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which football team does DJ Mike Pickering support?",
+    "options": [
+      "Manchester City",
+      "Manchester United",
+      "Stockport County",
+      "Bolton Wanderers"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Mike Pickering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which of Factory's bands was signed by Haçienda DJ Mike Pickering?",
+    "options": [
+      "Joy Division",
+      "Happy Mondays",
+      "Section 25",
+      "The Durutti Column"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mike Pickering",
+      "Happy Mondays"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "after-factory",
+    "difficulty": 5,
+    "question": "Which Scottish dance star did Mike Pickering work with in his record company job at Columbia?",
+    "options": [
+      "Hudson Mohawke",
+      "Calvin Harris",
+      "Mylo",
+      "Sam Gellaitry"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mike Pickering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Which punk band invited the Sex Pistols to play in Manchester in 1976?",
+    "options": [
+      "The Clash",
+      "The Damned",
+      "The Jam",
+      "Buzzcocks"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Buzzcocks",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which two men founded Buzzcocks?",
+    "options": [
+      "Joe Strummer and Mick Jones",
+      "Ian Curtis and Terry Mason",
+      "Mark E. Smith and Marc Riley",
+      "Pete Shelley and Howard Devoto"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which Buzzcocks hit begins \"Ever Fallen in…\"?",
+    "options": [
+      "Line",
+      "Debt",
+      "Love",
+      "Step"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which TV pop quiz borrowed its name from Buzzcocks?",
+    "options": [
+      "Shooting Stars",
+      "Never Mind the Buzzcocks",
+      "Face the Music",
+      "Mock the Week"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which band did Howard Devoto form after leaving Buzzcocks?",
+    "options": [
+      "Visage",
+      "Magazine",
+      "Ultravox",
+      "The Fall"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Howard Devoto",
+      "Magazine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "In which town did Pete Shelley and Howard Devoto meet as students?",
+    "options": [
+      "Oldham",
+      "Bury",
+      "Wigan",
+      "Bolton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Buzzcocks",
+      "Bolton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "What was the name of Buzzcocks' own record label?",
+    "options": [
+      "Stiff",
+      "Factory",
+      "Rabid",
+      "New Hormones"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Buzzcocks",
+      "New Hormones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which magazine headline gave Buzzcocks their name?",
+    "options": [
+      "Cocks of the Buzz!",
+      "Buzz off, Cocks!",
+      "It's the Buzz, Cock!",
+      "What a Buzz, Cock!"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "The headline that gave Buzzcocks their name was a review of which TV series?",
+    "options": [
+      "Ready Steady Go!",
+      "Rock Follies",
+      "The Sweeney",
+      "Coronation Street"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which Velvet Underground song did Howard Devoto want to play when he advertised for musicians?",
+    "options": [
+      "Sweet Jane",
+      "Venus in Furs",
+      "Sister Ray",
+      "Heroin"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buzzcocks",
+      "Howard Devoto"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which 1979 compilation of Buzzcocks singles was first released in America?",
+    "options": [
+      "Singles Going Steady",
+      "Substance",
+      "Spiral Scratch",
+      "Love Bites"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Buzzcocks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "Spiral Scratch, produced by Martin Hannett, was the first record by which band?",
+    "options": [
+      "Slaughter & the Dogs",
+      "Magazine",
+      "Buzzcocks",
+      "The Fall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Buzzcocks",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which poet is known as the Bard of Salford?",
+    "options": [
+      "Simon Armitage",
+      "Benjamin Zephaniah",
+      "Roger McGough",
+      "John Cooper Clarke"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Cooper Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "after-factory",
+    "difficulty": 3,
+    "question": "Which band turned John Cooper Clarke's I Wanna Be Yours into a song?",
+    "options": [
+      "Kaiser Chiefs",
+      "Kasabian",
+      "Arctic Monkeys",
+      "The Libertines"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Cooper Clarke",
+      "Arctic Monkeys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "hannett-saville",
+    "difficulty": 5,
+    "question": "What was Martin Hannett's backing band for John Cooper Clarke called?",
+    "options": [
+      "The Curious Yellows",
+      "The Vendettas",
+      "The Invisible Girls",
+      "The Lovely Flowers"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "John Cooper Clarke",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which breakfast cereal did John Cooper Clarke advertise on television in 1988?",
+    "options": [
+      "Ready Brek",
+      "Frosties",
+      "Rice Krispies",
+      "Sugar Puffs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Cooper Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which Velvet Underground singer shared a flat with John Cooper Clarke?",
+    "options": [
+      "Nico",
+      "Moe Tucker",
+      "Lou Reed",
+      "Doug Yule"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Cooper Clarke",
+      "Nico"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "At which university, once a technical college, had John Cooper Clarke been a lab technician before it gave him a doctorate?",
+    "options": [
+      "Salford",
+      "Lancaster",
+      "Manchester",
+      "Bolton"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "John Cooper Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "hannett-saville",
+    "difficulty": 2,
+    "question": "Which one-hit wonder, about a girl called Julie and a boy called Gordon, was produced by Martin Hannett?",
+    "options": [
+      "Kung Fu Fighting",
+      "Jilted John",
+      "Jocko Homo",
+      "Turning Japanese"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jilted John",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "According to the 1978 hit Jilted John, who is a moron?",
+    "options": [
+      "Barry",
+      "Kevin",
+      "Nigel",
+      "Gordon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jilted John"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "Which comic actor was behind the hit single Jilted John?",
+    "options": [
+      "Chris Sievey",
+      "Steve Coogan",
+      "Graham Fellows",
+      "Craig Cash"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jilted John",
+      "Graham Fellows"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "hannett-saville",
+    "difficulty": 5,
+    "question": "Which comedy singer from Sheffield did Jilted John star Graham Fellows go on to play?",
+    "options": [
+      "Brian Potter",
+      "Frank Sidebottom",
+      "John Shuttleworth",
+      "Alan Partridge"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Graham Fellows"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "hacienda",
+    "difficulty": 5,
+    "question": "What did Jilted John star Graham Fellows call his 1985 album?",
+    "options": [
+      "True Love Stories",
+      "Nights at the Factory",
+      "Love at the Haçienda",
+      "Weird Town"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Graham Fellows",
+      "The Haçienda"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "The Lesser Free Trade Hall is famous for two 1976 gigs by which band?",
+    "options": [
+      "Ramones",
+      "The Clash",
+      "Sex Pistols",
+      "The Damned"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lesser Free Trade Hall",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "What is Manchester's Free Trade Hall now used as?",
+    "options": [
+      "A museum",
+      "A cinema",
+      "A supermarket",
+      "A hotel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Free Trade Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "How many times did the Sex Pistols play the Lesser Free Trade Hall in 1976?",
+    "options": [
+      "Twice",
+      "Four times",
+      "Six times",
+      "Once"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lesser Free Trade Hall",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which folk star was called \"Judas!\" at the Free Trade Hall in 1966?",
+    "options": [
+      "Donovan",
+      "Bob Dylan",
+      "Pete Seeger",
+      "Paul Simon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Free Trade Hall",
+      "Bob Dylan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which orchestra had its home at the Free Trade Hall?",
+    "options": [
+      "The Philharmonia",
+      "The Northern Sinfonia",
+      "The Hallé",
+      "The London Symphony"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Free Trade Hall",
+      "Hallé"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which concert hall took over from the Free Trade Hall in 1996?",
+    "options": [
+      "G-Mex",
+      "Apollo",
+      "Bridgewater Hall",
+      "Philharmonic Hall"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Free Trade Hall",
+      "Bridgewater Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "About how many people could fit in the Lesser Free Trade Hall?",
+    "options": [
+      "1,000",
+      "500",
+      "150",
+      "2,500"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lesser Free Trade Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "The Free Trade Hall was built to mark the end of which laws?",
+    "options": [
+      "The Poor Laws",
+      "The Factory Acts",
+      "The Game Laws",
+      "The Corn Laws"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Free Trade Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "The Free Trade Hall stands on the site of which 1819 tragedy?",
+    "options": [
+      "The Tolpuddle arrests",
+      "The Battle of Orgreave",
+      "The Luddite riots",
+      "The Peterloo Massacre"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Free Trade Hall",
+      "Peterloo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "In which town is Strawberry Studios, where Joy Division recorded?",
+    "options": [
+      "Bolton",
+      "Warrington",
+      "Stockport",
+      "Rochdale"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "hannett-saville",
+    "difficulty": 2,
+    "question": "Strawberry Studios was named after a song by which group?",
+    "options": [
+      "The Beatles",
+      "The Kinks",
+      "The Rolling Stones",
+      "The Hollies"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Studios",
+      "The Beatles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "hannett-saville",
+    "difficulty": 2,
+    "question": "Which Beatles song gave Strawberry Studios its name?",
+    "options": [
+      "Lucy in the Sky with Diamonds",
+      "Penny Lane",
+      "Yellow Submarine",
+      "Strawberry Fields Forever"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Strawberry Studios",
+      "The Beatles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "hannett-saville",
+    "difficulty": 2,
+    "question": "Which band, known for I'm Not in Love, had Strawberry Studios as their home studio?",
+    "options": [
+      "Sad Café",
+      "Smokie",
+      "Supertramp",
+      "10cc"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Strawberry Studios",
+      "10cc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "Which member of 10cc chose the name of Strawberry Studios?",
+    "options": [
+      "Eric Stewart",
+      "Kevin Godley",
+      "Graham Gouldman",
+      "Lol Creme"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Studios",
+      "10cc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "Which ex-Beatle worked at Strawberry Studios in the 1970s?",
+    "options": [
+      "Paul McCartney",
+      "John Lennon",
+      "George Harrison",
+      "Ringo Starr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Studios",
+      "Paul McCartney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "Which American singer of Solitaire recorded two albums at Strawberry Studios?",
+    "options": [
+      "Neil Sedaka",
+      "Andy Williams",
+      "Barry Manilow",
+      "Neil Diamond"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Studios",
+      "Neil Sedaka"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "What marks the front of the old Strawberry Studios building?",
+    "options": [
+      "A gold disc",
+      "A neon strawberry",
+      "A statue of 10cc",
+      "A blue plaque"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "hannett-saville",
+    "difficulty": 5,
+    "question": "On which Stockport road was Strawberry Studios?",
+    "options": [
+      "Victoria Road",
+      "Wellington Road",
+      "Trafalgar Road",
+      "Waterloo Road"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "joy-division",
+    "difficulty": 3,
+    "question": "In which town was Cargo Studios, where Joy Division recorded Atmosphere?",
+    "options": [
+      "Stockport",
+      "Burnley",
+      "Rochdale",
+      "Bury"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cargo Studios",
+      "Joy Division",
+      "Atmosphere"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "hannett-saville",
+    "difficulty": 5,
+    "question": "Who opened Cargo Studios in Rochdale in 1977?",
+    "options": [
+      "Chris Nagle",
+      "Peter Tattersall",
+      "Eric Stewart",
+      "John Brierley"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cargo Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "On which ITV company was So It Goes shown?",
+    "options": [
+      "Yorkshire",
+      "Thames",
+      "Granada",
+      "Tyne Tees"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "So It Goes",
+      "Granada"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "So It Goes was a television show about what?",
+    "options": [
+      "Football",
+      "Music",
+      "Cookery",
+      "Politics"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "So It Goes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "Which band made their first TV appearance on So It Goes?",
+    "options": [
+      "Joy Division",
+      "Sex Pistols",
+      "Duran Duran",
+      "The Smiths"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "So It Goes",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which song did the Sex Pistols play on So It Goes in 1976?",
+    "options": [
+      "Anarchy in the U.K.",
+      "God Save the Queen",
+      "Pretty Vacant",
+      "Holidays in the Sun"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "So It Goes",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which Kurt Vonnegut novel helped give So It Goes its name?",
+    "options": [
+      "Breakfast of Champions",
+      "Player Piano",
+      "Cat's Cradle",
+      "Slaughterhouse-Five"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "So It Goes",
+      "Kurt Vonnegut"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which Australian critic co-presented the first series of So It Goes?",
+    "options": [
+      "Clive James",
+      "Rolf Harris",
+      "Germaine Greer",
+      "Barry Humphries"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "So It Goes",
+      "Clive James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Whose sweary performance helped to end So It Goes?",
+    "options": [
+      "Lou Reed",
+      "Joe Strummer",
+      "Johnny Rotten",
+      "Iggy Pop"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "So It Goes",
+      "Iggy Pop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "How many series of So It Goes were made?",
+    "options": [
+      "Ten",
+      "Two",
+      "Five",
+      "One"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "So It Goes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which puppets helped Tony Wilson present an episode of So It Goes?",
+    "options": [
+      "Sooty and Sweep",
+      "Bill and Ben",
+      "Zig and Zag",
+      "Pinky and Perky"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "So It Goes",
+      "Sooty"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which TV Batman introduced an episode of So It Goes?",
+    "options": [
+      "Lou Ferrigno",
+      "Burt Ward",
+      "Adam West",
+      "Michael Keaton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "So It Goes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which comedian ran the \"Riff of the Month\" contest on So It Goes?",
+    "options": [
+      "Kenny Everett",
+      "Spike Milligan",
+      "Peter Cook",
+      "John Cleese"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "So It Goes",
+      "Peter Cook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Clive James called which singer \"a foul-mouthed ball of acne\" after So It Goes?",
+    "options": [
+      "Joe Strummer",
+      "Iggy Pop",
+      "Johnny Rotten",
+      "Mark E. Smith"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "So It Goes",
+      "Clive James",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "hacienda",
+    "difficulty": 2,
+    "question": "What was Ben Kelly's job?",
+    "options": [
+      "DJ",
+      "Record producer",
+      "Interior designer",
+      "Photographer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ben Kelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Who recommended Ben Kelly to design The Haçienda?",
+    "options": [
+      "Martin Hannett",
+      "Tony Wilson",
+      "Peter Saville",
+      "Peter Hook"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Ben Kelly",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which colour, also used on the Golden Gate Bridge, is a signature of designer Ben Kelly?",
+    "options": [
+      "International orange",
+      "Racing green",
+      "Royal blue",
+      "Battleship grey"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ben Kelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which football club wore a 2019 kit with Haçienda-style stripes?",
+    "options": [
+      "Manchester City",
+      "Oldham Athletic",
+      "Bolton Wanderers",
+      "Manchester United"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ben Kelly",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which trainer brand made a special FAC51-Y3 shoe in 2007?",
+    "options": [
+      "Reebok",
+      "Puma",
+      "Nike",
+      "Adidas"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Ben Kelly",
+      "Adidas"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "hacienda",
+    "difficulty": 5,
+    "question": "On which Sex Pistols trip was Ben Kelly arrested in 1977?",
+    "options": [
+      "The Silver Jubilee boat cruise",
+      "The American tour",
+      "The Anarchy tour bus",
+      "The Paris fashion show"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Ben Kelly",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "hacienda",
+    "difficulty": 5,
+    "question": "What was Ben Kelly's alter ego in the 1970s?",
+    "options": [
+      "The Orange Man",
+      "The Photo Kid",
+      "Captain Yellow",
+      "Mister Stripes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Ben Kelly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which duo had a hit with Breakout in 1986?",
+    "options": [
+      "Eurythmics",
+      "Yazoo",
+      "Swing Out Sister",
+      "Everything but the Girl"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Swing Out Sister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Who is the singer in Swing Out Sister?",
+    "options": [
+      "Tracey Thorn",
+      "Alison Moyet",
+      "Ann Quigley",
+      "Corinne Drewery"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Swing Out Sister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Swing Out Sister's number one album of 1987?",
+    "options": [
+      "Get in Touch with Yourself",
+      "Kaleidoscope World",
+      "The Living Return",
+      "It's Better to Travel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Swing Out Sister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What job had Swing Out Sister's Corinne Drewery trained for?",
+    "options": [
+      "Schoolteacher",
+      "Fashion designer",
+      "Nurse",
+      "Architect"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Swing Out Sister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "In which city were Cabaret Voltaire formed?",
+    "options": [
+      "Leeds",
+      "Nottingham",
+      "Sheffield",
+      "Hull"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cabaret Voltaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Cabaret Voltaire were named after a nightclub in which city?",
+    "options": [
+      "Vienna",
+      "Zürich",
+      "Berlin",
+      "Paris"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cabaret Voltaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which art movement was born at the club that Cabaret Voltaire were named after?",
+    "options": [
+      "Cubism",
+      "Dada",
+      "Pop Art",
+      "Impressionism"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cabaret Voltaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was Cabaret Voltaire's 1979 single, a favourite of the post-punk era?",
+    "options": [
+      "Yashar",
+      "Warm Leatherette",
+      "Sensoria",
+      "Nag Nag Nag"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Cabaret Voltaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Cabaret Voltaire track was released on Factory in 1983?",
+    "options": [
+      "Kino",
+      "Nag Nag Nag",
+      "Yashar",
+      "Sensoria"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cabaret Voltaire"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which nation was home to the label Les Disques du Crépuscule?",
+    "options": [
+      "Belgium",
+      "Canada",
+      "Switzerland",
+      "France"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Les Disques du Crépuscule"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What does Crépuscule mean in the name Les Disques du Crépuscule?",
+    "options": [
+      "Thunder",
+      "Rainbow",
+      "Butterfly",
+      "Twilight"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Les Disques du Crépuscule"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the first name of the band Kalima, when they were on Factory?",
+    "options": [
+      "Crispy Ambulance",
+      "Swamp Children",
+      "Minny Pops",
+      "Thick Pigeon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kalima",
+      "Swamp Children"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "fac-numbers",
+    "difficulty": 3,
+    "question": "Which letters mark a Factory catalogue number as an album?",
+    "options": [
+      "FACA",
+      "FACL",
+      "FACX",
+      "FACT"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FAC numbers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "fac-numbers",
+    "difficulty": 3,
+    "question": "Which album has the catalogue number FACT 10?",
+    "options": [
+      "Still",
+      "Closer",
+      "Movement",
+      "Unknown Pleasures"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "FAC numbers",
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  }
+]

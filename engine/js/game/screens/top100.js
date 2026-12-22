@@ -102,7 +102,7 @@ export function render(root, app) {
         ${canCarryOn
           ? `<button class="btn btn-primary" data-action="season">${esc(seasonButton((state.season ?? 1) + 1))}</button>`
           : `<button class="btn btn-primary" data-go="play">${esc(ed('vars.start'))}</button>`}
-        <button class="btn btn-ghost btn-plate-phone" data-go="home">Home</button>
+        <button class="btn" data-go="home">Home</button>
       </div>
       ${pastChartsHtml()}
     </section>`);

@@ -1,0 +1,502 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Joy Division's Transmission is a song about listening to what?",
+    "options": [
+      "The radio",
+      "A telephone",
+      "A seashell",
+      "The sea"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Transmission",
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "On which BBC programme did Joy Division play Transmission?",
+    "options": [
+      "Something Else",
+      "The Old Grey Whistle Test",
+      "Blue Peter",
+      "Top of the Pops"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Transmission",
+      "Something Else"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What kind of disc was Joy Division's Komakino given away on?",
+    "options": [
+      "A picture disc",
+      "A CD",
+      "A flexi disc",
+      "A MiniDisc"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Komakino",
+      "flexi disc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "How many copies of Joy Division's Komakino flexi disc were given out in all?",
+    "options": [
+      "500",
+      "500,000",
+      "50,000",
+      "5,000"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Komakino",
+      "flexi disc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "With which album was Joy Division's Komakino meant to be a free extra?",
+    "options": [
+      "Closer",
+      "Still",
+      "Substance",
+      "Unknown Pleasures"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Komakino",
+      "Closer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "How high did New Order's Confusion get in the UK in 1983?",
+    "options": [
+      "Number 62",
+      "Number 12",
+      "Number 2",
+      "Number 32"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Confusion",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "In which American city was the nightlife in New Order's Confusion video filmed?",
+    "options": [
+      "Seattle",
+      "New York",
+      "Miami",
+      "Las Vegas"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Confusion",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "What had happened to Stephen Morris's car to give New Order's Fine Time its title?",
+    "options": [
+      "It was painted green",
+      "It was sold",
+      "It was towed away",
+      "It broke down in Spain"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Fine Time",
+      "Stephen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What was New Order's next proper single after Spooky in 1993?",
+    "options": [
+      "60 Miles an Hour",
+      "Jetstream",
+      "Krafty",
+      "Crystal"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Spooky",
+      "Crystal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which band's Groovy Train made Happy Mondays change the title of Kinky Afro?",
+    "options": [
+      "The Charlatans",
+      "Northside",
+      "Flowered Up",
+      "The Farm"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Kinky Afro",
+      "The Farm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "How high did John Kongos's original version of Step On get in the UK in 1971?",
+    "options": [
+      "Number 24",
+      "Number 1",
+      "Number 4",
+      "Number 40"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Step On",
+      "John Kongos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What did a tape loop on John Kongos's first version of Step On play?",
+    "options": [
+      "Birdsong",
+      "African drumming",
+      "Train noises",
+      "A church choir"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Step On",
+      "John Kongos"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which La Roux singer is on New Order's Tutti Frutti?",
+    "options": [
+      "Elly Jackson",
+      "Ellie Goulding",
+      "Florence Welch",
+      "Jessie Ware"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tutti Frutti",
+      "La Roux"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "In which language are phrases spoken on New Order's Tutti Frutti?",
+    "options": [
+      "Italian",
+      "Spanish",
+      "French",
+      "Portuguese"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tutti Frutti",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Which New Order member makes a last appearance on their 2013 album Lost Sirens?",
+    "options": [
+      "Peter Hook",
+      "Stephen Morris",
+      "Gillian Gilbert",
+      "Bernard Sumner"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lost Sirens",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "From the making of which earlier New Order album do the songs on Lost Sirens come?",
+    "options": [
+      "Get Ready",
+      "Technique",
+      "Waiting for the Sirens' Call",
+      "Republic"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Lost Sirens",
+      "Waiting for the Sirens' Call"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many CDs would have been in Rob Gretton's planned New Order box set?",
+    "options": [
+      "20",
+      "50",
+      "5",
+      "10"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Recycle",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "The four CDs of New Order's Retro box set are called Pop, Fan, Live and what?",
+    "options": [
+      "Club",
+      "Dance",
+      "Dub",
+      "Rare"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Retro",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Which shop's UK branches sold New Order's Retro with a limited fifth CD?",
+    "options": [
+      "Virgin Megastores",
+      "Our Price",
+      "HMV",
+      "Woolworths"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Retro",
+      "HMV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "In which country was New Order's 2002 hits album International not released?",
+    "options": [
+      "The United Kingdom",
+      "France",
+      "The United States",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "International",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which producer remixed New Order's World for a version called the Perfecto mix?",
+    "options": [
+      "Paul Oakenfold",
+      "Fluke",
+      "Shep Pettibone",
+      "Arthur Baker"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "World",
+      "Paul Oakenfold"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "How many times did Joy Division play Transmission on television?",
+    "options": [
+      "Five times",
+      "Every week",
+      "Never",
+      "Once"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Transmission",
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What part of Joy Division's Dead Souls is unusually long?",
+    "options": [
+      "The guitar solo",
+      "The title",
+      "The introduction",
+      "The ending"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Dead Souls",
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which Low-Life track followed The Perfect Kiss as a New Order single in 1985?",
+    "options": [
+      "Elegia",
+      "Sub-culture",
+      "Sunrise",
+      "Love Vigilantes"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Sub-culture",
+      "Low-Life"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "How long is the extended 12-inch version of New Order's Shellshock, roughly?",
+    "options": [
+      "Thirty minutes",
+      "Three minutes",
+      "Ten minutes",
+      "Twenty minutes"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Shellshock",
+      "New Order"
+    ],
+    "source": "manual"
+  }
+]

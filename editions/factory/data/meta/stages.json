@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    {"order":1,"key":"lesser-free-trade","label":"Lesser Free Trade Hall","short":"LFTH","difficulty":[1,1]},
+    {"order":2,"key":"russell-club","label":"The Russell Club","short":"CLUB","difficulty":[1,2]},
+    {"order":3,"key":"factory-sample","label":"A Factory Sample","short":"FAC 2","difficulty":[2,2]},
+    {"order":4,"key":"strawberry","label":"Strawberry Studios","short":"STUDIO","difficulty":[2,3]},
+    {"order":5,"key":"so-it-goes","label":"So It Goes","short":"TV","difficulty":[3,3]},
+    {"order":6,"key":"blue-monday","label":"Blue Monday 12-inch","short":"12IN","difficulty":[3,4]},
+    {"order":7,"key":"top-of-the-pops","label":"Top of the Pops","short":"TOTP","difficulty":[4,5]},
+    {"order":8,"key":"hacienda","label":"The Haçienda","short":"FAC 51","difficulty":[5,5]}
+  ]
+}

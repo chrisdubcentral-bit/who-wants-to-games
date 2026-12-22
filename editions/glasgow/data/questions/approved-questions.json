@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
   "collection": "approved",
-  "updatedAt": "2026-11-29T01:04:17.145Z",
+  "updatedAt": "2026-12-22T08:52:21.603Z",
   "questions": [
+    {
+      "id": "q_000565",
+      "schemaVersion": 1,
+      "club": "glasgow",
+      "stage": "king-tuts",
+      "category": "history",
+      "difficulty": 2,
+      "question": "How did the unidentified suspect known as Bible John get his nickname?",
+      "options": [
+        "He carried a Bible",
+        "He quoted from the Bible",
+        "He looked like John the Baptist",
+        "He was a church minister"
+      ],
+      "correctAnswer": 1,
+      "tags": [
+        "Bible John"
+      ],
+      "source": "manual",
+      "status": "approved",
+      "createdAt": "2026-11-23T16:18:29.528Z",
+      "updatedAt": "2026-12-22T08:52:18.974Z",
+      "review": {
+        "reviewedAt": "2026-12-22T08:52:18.974Z",
+        "rejectionReason": null,
+        "rejectionNote": null
+      }
+    },
     {
       "id": "q_001085",
       "schemaVersion": 1,
@@ -40845,34 +40873,6 @@
         "1968 and 1969",
         "1964 and 1965",
         "1958 and 1959"
-      ],
-      "correctAnswer": 1,
-      "tags": [
-        "Bible John"
-      ],
-      "source": "manual",
-      "status": "approved",
-      "createdAt": "2026-11-23T16:18:29.528Z",
-      "updatedAt": "2026-11-24T07:53:06.776Z",
-      "review": {
-        "reviewedAt": "2026-11-24T07:53:06.776Z",
-        "rejectionReason": null,
-        "rejectionNote": null
-      }
-    },
-    {
-      "id": "q_000565",
-      "schemaVersion": 1,
-      "club": "glasgow",
-      "stage": "king-tuts",
-      "category": "history",
-      "difficulty": 2,
-      "question": "How did the unidentified suspect known as Bible John get his nickname?",
-      "options": [
-        "He carried a Bible",
-        "He quoted from the Bible",
-        "He left Bible verses",
-        "He was a church minister"
       ],
       "correctAnswer": 1,
       "tags": [

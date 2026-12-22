@@ -8,7 +8,9 @@ const soundLabel = (on) => (on ? 'Sound On' : 'Sound Off');
 export function render(root, app) {
   const on = isSoundOn();
   const stages = app.meta.stages.map((s) => s.label);
-  const stageList = stages.length > 1 ? `${stages.slice(0, -1).join(', ')} and the ${stages.at(-1)}` : stages.join('');
+  // "and the Final", but not "and the The Haçienda" when the last stage already starts with "The"
+  const last = stages.at(-1) || '';
+  const stageList = stages.length > 1 ? `${stages.slice(0, -1).join(', ')} and ${/^the\s/i.test(last) ? '' : 'the '}${last}` : stages.join('');
   const restart = app.meta.stageLabel(ed('seasons.restartStage'));
   const clockSecs = Math.round((app.ctrl?.answerMs ?? 0) / 1000);
   mount(root, `

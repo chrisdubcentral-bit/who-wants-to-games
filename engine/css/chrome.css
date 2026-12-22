@@ -228,18 +228,3 @@ body::after { right: 32vw; transform: rotate(-24deg); }
 @media (max-width: 899px) {
   .quiz .strip { display: none; }
 }
-
-/* Phone: Home on the results and Top 100 pages is a plate button instead of a plain link */
-@media (max-width: 640px) {
-  .results-row .btn.btn-ghost,
-  .btn.btn-ghost.btn-plate-phone {
-    --btn-color: var(--white);
-    border: 2px solid transparent;
-    background: var(--plate) padding-box, var(--chrome) border-box;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 8px 22px rgba(0, 0, 0, 0.45);
-  }
-  .results-row .btn.btn-ghost:hover:not(:disabled),
-  .btn.btn-ghost.btn-plate-phone:hover:not(:disabled) {
-    background: var(--plate-hover) padding-box, var(--chrome) border-box;
-  }
-}

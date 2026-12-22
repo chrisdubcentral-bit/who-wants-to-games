@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="A steel plate stamped with your own FAC catalogue number">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f0"/><stop offset=".5" stop-color="#b9bab8"/><stop offset="1" stop-color="#7d7e7e"/></linearGradient>
+    <pattern id="haz" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="40" height="40" fill="#f7d417"/><rect width="20" height="40" fill="#0b0b0c"/></pattern>
+  </defs>
+  <rect x="4" y="4" width="292" height="292" rx="10" fill="url(#haz)" stroke="#0b0b0c" stroke-width="4"/>
+  <rect x="34" y="34" width="232" height="232" rx="5" fill="url(#steel)" stroke="#0b0b0c" stroke-width="3"/>
+  <g fill="#55565a"><circle cx="52" cy="52" r="6"/><circle cx="248" cy="52" r="6"/><circle cx="52" cy="248" r="6"/><circle cx="248" cy="248" r="6"/></g>
+  <g font-family="Anton, Impact, 'Arial Narrow', sans-serif" text-anchor="middle" fill="#0b0b0c">
+    <text x="150" y="150" font-size="86" letter-spacing="4">FAC</text>
+    <text x="150" y="212" font-size="46" letter-spacing="2">No. 1</text>
+  </g>
+</svg>

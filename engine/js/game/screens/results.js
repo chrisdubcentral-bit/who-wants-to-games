@@ -99,7 +99,7 @@ export function render(root, app) {
         <div class="results-row">
           <button class="btn" data-go="top100">Top ${LIMIT}</button>
           <button class="btn" data-go="stats">Stats</button>
-          <button class="btn btn-ghost" data-go="home">Home</button>
+          <button class="btn" data-go="home">Home</button>
           ${won ? '' : '<a class="btn results-more" href="https://whowantstowin.co.uk">Try More Quiz Games</a>'}
         </div>
       </div>

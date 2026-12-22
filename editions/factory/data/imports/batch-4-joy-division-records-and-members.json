@@ -1,0 +1,3236 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Unknown Pleasures is by which band?",
+    "options": [
+      "The Cure",
+      "New Order",
+      "The Fall",
+      "Joy Division"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "What does the famous Unknown Pleasures sleeve show?",
+    "options": [
+      "A bunch of roses",
+      "A yellow submarine",
+      "A prism",
+      "White wavy lines on black"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures",
+      "sleeve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Which Joy Division album came first?",
+    "options": [
+      "Closer",
+      "Unknown Pleasures",
+      "Substance",
+      "Still"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "albums",
+    "difficulty": 1,
+    "question": "Which label released Unknown Pleasures?",
+    "options": [
+      "EMI",
+      "Factory",
+      "Creation",
+      "Virgin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "Factory Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "singles",
+    "difficulty": 1,
+    "question": "Which is Joy Division's best-known single?",
+    "options": [
+      "Just Like Heaven",
+      "Blue Monday",
+      "Step On",
+      "Love Will Tear Us Apart"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Love Will Tear Us Apart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "singles",
+    "difficulty": 1,
+    "question": "Which word completes the Joy Division title \"Love Will Tear Us…\"?",
+    "options": [
+      "Down",
+      "Away",
+      "Apart",
+      "Up"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Love Will Tear Us Apart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "Who became New Order's lead singer?",
+    "options": [
+      "Stephen Morris",
+      "Johnny Marr",
+      "Peter Hook",
+      "Bernard Sumner"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bernard Sumner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "Which instrument is Peter Hook famous for?",
+    "options": [
+      "Saxophone",
+      "Piano",
+      "Bass guitar",
+      "Drums"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "What is Peter Hook's nickname?",
+    "options": [
+      "Hooky",
+      "Fish",
+      "Captain",
+      "Crooky"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "Who is New Order's drummer?",
+    "options": [
+      "Stephen Morris",
+      "Alan Wren",
+      "Peter Hook",
+      "Gary Whelan"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stephen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "Which woman joined New Order on keyboards and guitar in 1980?",
+    "options": [
+      "Alison Moyet",
+      "Gillian Gilbert",
+      "Rowetta",
+      "Cath Carroll"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Gillian Gilbert"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "side-projects",
+    "difficulty": 1,
+    "question": "Bernard Sumner formed Electronic with which Smiths guitarist?",
+    "options": [
+      "Johnny Marr",
+      "Andy Rourke",
+      "Mike Joyce",
+      "Craig Gannon"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Electronic",
+      "Johnny Marr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "In which year was Unknown Pleasures released?",
+    "options": [
+      "1983",
+      "1979",
+      "1981",
+      "1977"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "In which year was Closer released?",
+    "options": [
+      "1984",
+      "1980",
+      "1982",
+      "1978"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "The Unknown Pleasures sleeve shows signals from what?",
+    "options": [
+      "A lighthouse",
+      "A pulsar",
+      "A heart monitor",
+      "A submarine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "pulsar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Who designed the Unknown Pleasures sleeve?",
+    "options": [
+      "Peter Saville",
+      "Storm Thorgerson",
+      "Ben Kelly",
+      "Jamie Reid"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Unknown Pleasures",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Who produced Joy Division's Closer?",
+    "options": [
+      "Brian Eno",
+      "John Leckie",
+      "Martin Hannett",
+      "Arthur Baker"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Closer",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "At which Stockport studio was Unknown Pleasures recorded?",
+    "options": [
+      "Trident",
+      "Abbey Road",
+      "Strawberry Studios",
+      "Rockfield"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "What does the sleeve of Closer show?",
+    "options": [
+      "A factory",
+      "A tomb",
+      "A forest",
+      "A castle"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "sleeve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "albums",
+    "difficulty": 2,
+    "question": "Joy Division and New Order both released a compilation with which title?",
+    "options": [
+      "Substance",
+      "Retro",
+      "Singles",
+      "Still"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Substance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "How long after Ian Curtis's death was Love Will Tear Us Apart released?",
+    "options": [
+      "One month",
+      "One week",
+      "Six months",
+      "One year"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "In which year was Love Will Tear Us Apart released?",
+    "options": [
+      "1983",
+      "1978",
+      "1980",
+      "1987"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Love Will Tear Us Apart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Which music paper named Love Will Tear Us Apart the greatest single of all time in 2002?",
+    "options": [
+      "Record Mirror",
+      "NME",
+      "Sounds",
+      "The Beano"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "NME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Which Joy Division song's video was directed by Anton Corbijn in 1988?",
+    "options": [
+      "Transmission",
+      "Digital",
+      "Atmosphere",
+      "Isolation"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Atmosphere",
+      "Anton Corbijn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "singles",
+    "difficulty": 2,
+    "question": "Which Joy Division song is about a young woman with epilepsy?",
+    "options": [
+      "Interzone",
+      "Disorder",
+      "Transmission",
+      "She's Lost Control"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "She's Lost Control"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "new-order",
+    "difficulty": 2,
+    "question": "Which Salford school did Bernard Sumner and Peter Hook both attend?",
+    "options": [
+      "St Ambrose College",
+      "Salford Grammar School",
+      "The King's School",
+      "Eton College"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bernard Sumner",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "new-order",
+    "difficulty": 2,
+    "question": "Which two members of New Order are married to each other?",
+    "options": [
+      "Peter Hook and Gillian Gilbert",
+      "Stephen Morris and Gillian Gilbert",
+      "Bernard Sumner and Gillian Gilbert",
+      "Phil Cunningham and Gillian Gilbert"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen Morris",
+      "Gillian Gilbert"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "What did Stephen Morris and Gillian Gilbert call their duo?",
+    "options": [
+      "Two Plus Two",
+      "The Married Couple",
+      "The Other Two",
+      "Second Half"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Other Two"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "Peter Hook's band performs Joy Division and New Order albums under what name?",
+    "options": [
+      "Peter Hook and the Dark",
+      "Hook's Army",
+      "Peter Hook and the Light",
+      "The Hooks"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Hook and the Light"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "side-projects",
+    "difficulty": 2,
+    "question": "Which band did Bernard Sumner form while New Order were split in 2009?",
+    "options": [
+      "Major Tom",
+      "Bad Lieutenant",
+      "The Corporals",
+      "Good Cop"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Bad Lieutenant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Over how many weekends was Unknown Pleasures recorded?",
+    "options": [
+      "One",
+      "Three",
+      "Six",
+      "Ten"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "Unknown Pleasures' sleeve image came from which kind of book?",
+    "options": [
+      "A medical textbook",
+      "A sewing manual",
+      "An encyclopaedia of astronomy",
+      "A school atlas"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "Cambridge Encyclopaedia of Astronomy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Who discovered the pulsar on the Unknown Pleasures sleeve in 1967?",
+    "options": [
+      "Jocelyn Bell Burnell",
+      "Patrick Moore",
+      "Fred Hoyle",
+      "Stephen Hawking"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Unknown Pleasures",
+      "CP 1919"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What is the name of the pulsar on the Unknown Pleasures sleeve?",
+    "options": [
+      "CP 1919",
+      "HAL 9000",
+      "NGC 224",
+      "FAC 1979"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Unknown Pleasures",
+      "CP 1919"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "At which observatory was the Unknown Pleasures image originally made?",
+    "options": [
+      "Arecibo",
+      "Palomar",
+      "Jodrell Bank",
+      "Parkes"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Unknown Pleasures",
+      "Arecibo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which astronomer created the plot used on the Unknown Pleasures sleeve?",
+    "options": [
+      "Antony Hewish",
+      "Harold Craft",
+      "Bernard Lovell",
+      "Carl Sagan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "Harold Craft"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What change did Peter Saville make to the Unknown Pleasures image?",
+    "options": [
+      "He cut it in half",
+      "He turned it upside down",
+      "He coloured it red",
+      "He made it white on black"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Who took the photograph of a door on the Unknown Pleasures inner sleeve?",
+    "options": [
+      "Man Ray",
+      "Kevin Cummins",
+      "Anton Corbijn",
+      "Ralph Gibson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures",
+      "Ralph Gibson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which cartoon character appeared on a Disney T-shirt using the Unknown Pleasures design?",
+    "options": [
+      "Donald Duck",
+      "Mickey Mouse",
+      "Bambi",
+      "Goofy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "Disney"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Vince Staples album sleeve is based on Unknown Pleasures?",
+    "options": [
+      "Summertime '06",
+      "FM!",
+      "Big Fish Theory",
+      "Prima Donna"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Unknown Pleasures",
+      "Vince Staples"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which snack can be heard being eaten on Unknown Pleasures?",
+    "options": [
+      "Popcorn",
+      "Peanuts",
+      "Crisps",
+      "Celery"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Hannett recorded which piece of Strawberry Studios for Unknown Pleasures?",
+    "options": [
+      "The central heating",
+      "The front door bell",
+      "The lift",
+      "The kettle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How did Hannett record Ian Curtis's vocals for Insight?",
+    "options": [
+      "In a swimming pool",
+      "Through a wall",
+      "Down a telephone line",
+      "In a car park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Insight",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Unknown Pleasures song has Peter Hook on lead vocals?",
+    "options": [
+      "Insight",
+      "Interzone",
+      "Disorder",
+      "Wilderness"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Interzone",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What did Rob Gretton smash for the sound of I Remember Nothing?",
+    "options": [
+      "A guitar",
+      "Bottles",
+      "Plates",
+      "Light bulbs"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "I Remember Nothing",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Peter Hook complained at first that Unknown Pleasures sounded like which band?",
+    "options": [
+      "Genesis",
+      "The Beatles",
+      "Pink Floyd",
+      "Slade"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How many copies of Unknown Pleasures were in the first pressing?",
+    "options": [
+      "50,000",
+      "100,000",
+      "500",
+      "10,000"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Where in the UK Albums Chart did the 40th anniversary Unknown Pleasures reissue reach?",
+    "options": [
+      "Number 1",
+      "Number 71",
+      "Number 20",
+      "Number 5"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures",
+      "2019"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What colour vinyl was the 40th anniversary edition of Unknown Pleasures?",
+    "options": [
+      "Green",
+      "Ruby red",
+      "Gold",
+      "Sky blue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "2019"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "How many singles did Factory release from Unknown Pleasures?",
+    "options": [
+      "Four",
+      "Two",
+      "One",
+      "None"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which book of stories was based on the songs of Unknown Pleasures?",
+    "options": [
+      "Touching from a Distance",
+      "Dead Souls",
+      "Atrocity Exhibition",
+      "We Were Strangers"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures",
+      "We Were Strangers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "How much did Peter Hook say Genetic Records offered Joy Division?",
+    "options": [
+      "£70,000",
+      "£500,000",
+      "£10,000",
+      "£1,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Genetic Records",
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "How did Factory and Joy Division split the profits from Unknown Pleasures?",
+    "options": [
+      "They tossed a coin",
+      "80/20 to the band",
+      "50/50",
+      "90/10 to Factory"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Unknown Pleasures",
+      "contract"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "In which city was Closer recorded?",
+    "options": [
+      "Manchester",
+      "London",
+      "New York",
+      "Paris"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "Britannia Row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "At which London studio was Closer recorded?",
+    "options": [
+      "Britannia Row",
+      "Olympic",
+      "Townhouse",
+      "Abbey Road"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Closer",
+      "Britannia Row"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which track opens Closer?",
+    "options": [
+      "Isolation",
+      "Atrocity Exhibition",
+      "Colony",
+      "Passover"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "Atrocity Exhibition"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What position did Closer reach on the UK Albums Chart in 1980?",
+    "options": [
+      "Number 1",
+      "Number 40",
+      "Number 13",
+      "Number 6"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Closer",
+      "chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "The tomb on the sleeve of Closer is in which Italian city?",
+    "options": [
+      "Venice",
+      "Rome",
+      "Genoa",
+      "Naples"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Closer",
+      "Staglieno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which family's tomb is on the sleeve of Closer?",
+    "options": [
+      "Medici",
+      "Appiani",
+      "Borgia",
+      "Ribaudo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "Staglieno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which French photographer took the tomb picture on Closer?",
+    "options": [
+      "Robert Doisneau",
+      "Bernard Pierre Wolff",
+      "Jean-Loup Sieff",
+      "Henri Cartier-Bresson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "Bernard Pierre Wolff"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Who designed the Closer sleeve with Peter Saville?",
+    "options": [
+      "Brett Wickens",
+      "Trevor Johnson",
+      "Martyn Atkins",
+      "Malcolm Garrett"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Closer",
+      "Martyn Atkins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Closer was named Album of the Year for 1980 by which paper?",
+    "options": [
+      "Smash Hits",
+      "NME",
+      "Kerrang!",
+      "The Times"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Closer",
+      "NME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which former Wham! star praised Closer?",
+    "options": [
+      "George Michael",
+      "Pepsi DeMacque",
+      "Shirlie Holliman",
+      "Andrew Ridgeley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Closer",
+      "George Michael"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Tony Wilson told Bernard Sumner he'd soon be sitting by a pool where, thanks to Closer?",
+    "options": [
+      "Los Angeles",
+      "Ibiza",
+      "Monaco",
+      "Blackpool"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Closer",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was the 1981 Joy Division compilation of rarities and live tracks called?",
+    "options": [
+      "Closer",
+      "Substance",
+      "Permanent",
+      "Still"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Still"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Velvet Underground song do Joy Division cover on Still?",
+    "options": [
+      "Heroin",
+      "Venus in Furs",
+      "Sister Ray",
+      "Femme Fatale"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Still",
+      "Sister Ray"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Where was the version of Sister Ray on Still recorded?",
+    "options": [
+      "The Lyceum",
+      "The Moonlight Club",
+      "The Haçienda",
+      "The Electric Ballroom"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Still",
+      "Moonlight Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "What position did Still reach on the UK Albums Chart?",
+    "options": [
+      "Number 5",
+      "Number 60",
+      "Number 25",
+      "Number 1"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Still",
+      "chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "In which year did Factory release Joy Division's Substance?",
+    "options": [
+      "1988",
+      "1985",
+      "1981",
+      "1995"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Substance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Whose New Alphabet typeface is on Joy Division's Substance?",
+    "options": [
+      "Eric Gill",
+      "Adrian Frutiger",
+      "Jan Tschichold",
+      "Wim Crouwel"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Substance",
+      "Wim Crouwel"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What does the lettering on Joy Division's Substance actually spell?",
+    "options": [
+      "Substence",
+      "Subztance",
+      "Sub5tance",
+      "Subst1mce"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Substance",
+      "typeface"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "Which non-album Joy Division single was left off the vinyl version of Substance?",
+    "options": [
+      "Komakino",
+      "Atmosphere",
+      "Transmission",
+      "Love Will Tear Us Apart"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Substance",
+      "Komakino"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "albums",
+    "difficulty": 3,
+    "question": "What was Joy Division's first record, an EP, called?",
+    "options": [
+      "Spiral Scratch",
+      "Do the Du",
+      "An Ideal for Living",
+      "A Factory Sample"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "An Ideal for Living"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Joy Division member drew the cover of An Ideal for Living?",
+    "options": [
+      "Bernard Sumner",
+      "Ian Curtis",
+      "Peter Hook",
+      "Stephen Morris"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "An Ideal for Living",
+      "Bernard Sumner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which surname did Bernard Sumner use on An Ideal for Living?",
+    "options": [
+      "Schmidt",
+      "Dicken",
+      "Barney",
+      "Albrecht"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bernard Sumner",
+      "Bernard Albrecht"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What was the budget for An Ideal for Living?",
+    "options": [
+      "£4,000",
+      "£10,000",
+      "£400",
+      "£40"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "An Ideal for Living"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What was the name of the band's own label for the 7-inch An Ideal for Living?",
+    "options": [
+      "Enigma",
+      "Anonymous",
+      "Warsaw",
+      "Rabid"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "An Ideal for Living",
+      "Enigma"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "albums",
+    "difficulty": 5,
+    "question": "What replaced the original artwork on the 12-inch An Ideal for Living?",
+    "options": [
+      "A tomb",
+      "Scaffolding",
+      "A cooling tower",
+      "A pulsar"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "An Ideal for Living",
+      "Steve McGarry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "Which Manic Street Preachers hit took its title from Joy Division's first EP?",
+    "options": [
+      "Motorcycle Emptiness",
+      "Faster",
+      "A Design for Life",
+      "Everything Must Go"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "An Ideal for Living",
+      "Manic Street Preachers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "albums",
+    "difficulty": 4,
+    "question": "For which label did the band record the scrapped 1978 album known as Warsaw?",
+    "options": [
+      "Factory",
+      "Polydor",
+      "EMI",
+      "RCA"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Warsaw",
+      "RCA"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "How high did Love Will Tear Us Apart get in the UK in 1980?",
+    "options": [
+      "Number 38",
+      "Number 13",
+      "Number 4",
+      "Number 1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "chart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "In which country did Love Will Tear Us Apart reach number one?",
+    "options": [
+      "New Zealand",
+      "Japan",
+      "France",
+      "United States"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "New Zealand"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which singer did Tony Wilson suggest Ian Curtis copy on Love Will Tear Us Apart?",
+    "options": [
+      "Scott Walker",
+      "Elvis Presley",
+      "Tony Bennett",
+      "Frank Sinatra"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Frank Sinatra"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Love Will Tear Us Apart may be a reply to which 1975 hit title?",
+    "options": [
+      "Love Will Keep Us Together",
+      "Love Is the Drug",
+      "All You Need Is Love",
+      "Love Is All Around"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Captain & Tennille"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Who sang the 1975 hit Love Will Keep Us Together?",
+    "options": [
+      "Peters and Lee",
+      "The Carpenters",
+      "Sonny & Cher",
+      "Captain & Tennille"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Captain & Tennille"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which studio had recorded Neil Sedaka's Love Will Keep Us Together before Joy Division's hit?",
+    "options": [
+      "Abbey Road",
+      "Cargo",
+      "Strawberry",
+      "Pennine"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Strawberry Studios",
+      "Neil Sedaka"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which band were in the studio to meet Hannett while Love Will Tear Us Apart was being recorded?",
+    "options": [
+      "The Cure",
+      "U2",
+      "The Police",
+      "Simple Minds"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "U2",
+      "Love Will Tear Us Apart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What time did Hannett have Stephen Morris called back to redo his Love Will Tear Us Apart snare?",
+    "options": [
+      "Nine at night",
+      "Four in the morning",
+      "Midday",
+      "Teatime"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Stephen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which soul-pop singer had a European hit with Love Will Tear Us Apart in 1984?",
+    "options": [
+      "Paul Young",
+      "Simply Red",
+      "Rick Astley",
+      "Alison Moyet"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Paul Young"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "On which Paul Young album is his version of Love Will Tear Us Apart?",
+    "options": [
+      "No Parlez",
+      "The Secret of Association",
+      "Other Voices",
+      "Between Two Fires"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Paul Young",
+      "No Parlez"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which rock singer covered Love Will Tear Us Apart for the TV series Bad Sisters in 2024?",
+    "options": [
+      "Björk",
+      "Kate Bush",
+      "PJ Harvey",
+      "Florence Welch"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "PJ Harvey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which New York band named an EP after their cover of Love Will Tear Us Apart?",
+    "options": [
+      "Suicide",
+      "Swans",
+      "Interpol",
+      "Sonic Youth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Swans"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which Britpop star's band released a demo cover of Love Will Tear Us Apart at Christmas 2023?",
+    "options": [
+      "Jarvis Cocker",
+      "Noel Gallagher",
+      "Damon Albarn",
+      "Brett Anderson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which Pet Shop Boy called Love Will Tear Us Apart his favourite pop song?",
+    "options": [
+      "Marc Almond",
+      "Neil Tennant",
+      "Chris Lowe",
+      "Trevor Horn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Neil Tennant"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Who made the original cover photo for the Love Will Tear Us Apart single?",
+    "options": [
+      "Trevor Key",
+      "Kevin Cummins",
+      "Anton Corbijn",
+      "Pennie Smith"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Trevor Key"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What appears on the 12-inch sleeve of Love Will Tear Us Apart?",
+    "options": [
+      "A pulsar",
+      "A grieving angel",
+      "A red rose",
+      "A slab of metal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Staglieno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What was etched with the title for the Love Will Tear Us Apart sleeve?",
+    "options": [
+      "A sheet of metal",
+      "A mirror",
+      "A gravestone",
+      "A school desk"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "sleeve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Where did Joy Division film the Love Will Tear Us Apart video?",
+    "options": [
+      "T. J. Davidson's rehearsal studio",
+      "Strawberry Studios",
+      "The Haçienda",
+      "Macclesfield Town Hall"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "T. J. Davidson's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which make of 12-string guitar is heard on Love Will Tear Us Apart?",
+    "options": [
+      "Gibson",
+      "Martin",
+      "Eko",
+      "Rickenbacker"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Eko"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which song is the B-side of Love Will Tear Us Apart?",
+    "options": [
+      "Dead Souls",
+      "Incubation",
+      "Novelty",
+      "These Days"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "These Days"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which poll did Love Will Tear Us Apart top in 1989 and 1990?",
+    "options": [
+      "Smash Hits Poll",
+      "Festive Fifty",
+      "Triple J Hottest 100",
+      "Brit Awards"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "Triple J"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What was the name of the 2013 video game based on Love Will Tear Us Apart?",
+    "options": [
+      "Will Love Tear Us Apart?",
+      "Lost Control",
+      "Unknown Treasures",
+      "Disorder"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Love Will Tear Us Apart",
+      "video game"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What was Joy Division's first single on Factory?",
+    "options": [
+      "Komakino",
+      "Digital",
+      "Transmission",
+      "Atmosphere"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Transmission"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which song is the B-side of Transmission?",
+    "options": [
+      "Novelty",
+      "Dead Souls",
+      "These Days",
+      "Glass"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Transmission",
+      "Novelty"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "At which Manchester venue did Peter Hook realise Transmission was a great song?",
+    "options": [
+      "Rafters",
+      "The Mayflower",
+      "The Ritz",
+      "Pip's"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Transmission",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which American band played Transmission live for up to 25 minutes in 1998?",
+    "options": [
+      "R.E.M.",
+      "Pixies",
+      "The Smashing Pumpkins",
+      "Nirvana"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Transmission",
+      "The Smashing Pumpkins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which Minnesota band covered Transmission on an EP of the same name?",
+    "options": [
+      "Low",
+      "Hüsker Dü",
+      "Soul Asylum",
+      "The Replacements"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Transmission",
+      "Low"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "In which country was Atmosphere first released?",
+    "options": [
+      "Belgium",
+      "France",
+      "Italy",
+      "Germany"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Atmosphere",
+      "Sordide Sentimental"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What does 'Licht und Blindheit', the first title of the Atmosphere single, mean?",
+    "options": [
+      "Fire and Ice",
+      "Love and Hate",
+      "Night and Day",
+      "Light and Blindness"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Atmosphere",
+      "Licht und Blindheit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "What was the original title of Joy Division's Atmosphere?",
+    "options": [
+      "Walk",
+      "Shadows",
+      "Silence",
+      "Chance"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Atmosphere",
+      "Chance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "How many copies were made of the original French Atmosphere single?",
+    "options": [
+      "1578",
+      "5000",
+      "1979",
+      "100"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Atmosphere",
+      "Sordide Sentimental"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Stephen Morris made Atmosphere's shimmer with a tambourine balanced on what?",
+    "options": [
+      "A pair of scissors",
+      "A bucket",
+      "A broom handle",
+      "A milk bottle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Atmosphere",
+      "Stephen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which shop's own-brand organ can be heard on Atmosphere?",
+    "options": [
+      "Littlewoods",
+      "Woolworth's",
+      "Boots",
+      "Argos"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Atmosphere",
+      "Woolworths Winfield organ"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "Which Joy Division song is heard at the end of the film Control?",
+    "options": [
+      "Digital",
+      "Atmosphere",
+      "Isolation",
+      "Transmission"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Atmosphere",
+      "Control"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which OMD singer wants Atmosphere played at his funeral?",
+    "options": [
+      "Malcolm Holmes",
+      "Andy McCluskey",
+      "Paul Humphreys",
+      "Martin Cooper"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Atmosphere",
+      "Andy McCluskey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "What do the figures carrying pictures wear in the Atmosphere video?",
+    "options": [
+      "Hooded cloaks",
+      "Suits of armour",
+      "Space suits",
+      "Football kits"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Atmosphere",
+      "video"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which Factory boss had Atmosphere played at his funeral?",
+    "options": [
+      "Tony Wilson",
+      "Martin Hannett",
+      "Rob Gretton",
+      "Alan Erasmus"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Atmosphere",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Which Jamaican star covered She's Lost Control?",
+    "options": [
+      "Shaggy",
+      "Grace Jones",
+      "Bob Marley",
+      "Jimmy Cliff"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "She's Lost Control",
+      "Grace Jones"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "Which Manchester band sampled the bass riff of She's Lost Control in 1993?",
+    "options": [
+      "M People",
+      "Inspiral Carpets",
+      "Sub Sub",
+      "808 State"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "She's Lost Control",
+      "808 State"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "singles",
+    "difficulty": 5,
+    "question": "In Control, what does Stephen Morris use as percussion on She's Lost Control?",
+    "options": [
+      "A fire extinguisher",
+      "A bicycle pump",
+      "A spray can sprayed into a microphone",
+      "A hairdryer"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "She's Lost Control",
+      "Stephen Morris"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "singles",
+    "difficulty": 4,
+    "question": "Where are Ian Curtis's handwritten lyrics for She's Lost Control kept?",
+    "options": [
+      "The Science Museum",
+      "John Rylands Library",
+      "Salford Museum",
+      "The British Library"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "She's Lost Control",
+      "British Pop Archive"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "singles",
+    "difficulty": 3,
+    "question": "In 24 Hour Party People, where is Stephen Morris made to drum during a recording?",
+    "options": [
+      "In the toilets",
+      "On a bus",
+      "In the car park",
+      "On the studio roof"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "She's Lost Control",
+      "24 Hour Party People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "In which country did Peter Hook spend part of his childhood?",
+    "options": [
+      "Jamaica",
+      "Australia",
+      "Kenya",
+      "Malta"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "Jamaica"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "What was Peter Hook's surname at birth?",
+    "options": [
+      "Acton",
+      "Woodhead",
+      "Chapman",
+      "Potts"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "Where did Peter Hook buy his first bass guitar?",
+    "options": [
+      "Woolworths",
+      "A1 Music",
+      "Dawsons",
+      "Mazel's"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peter Hook",
+      "Mazel's"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "From whom did Peter Hook buy his first amplifier?",
+    "options": [
+      "Rob Gretton",
+      "His uncle",
+      "Pete Shelley",
+      "His former art teacher"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peter Hook",
+      "amplifier"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Why did Peter Hook start playing high notes on his bass?",
+    "options": [
+      "His amp was poor and he couldn't hear low ones",
+      "He had small hands",
+      "Hannett made him",
+      "His bass had two strings"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "playing style"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "new-order",
+    "difficulty": 3,
+    "question": "Which comedian from The Royle Family was once married to Peter Hook?",
+    "options": [
+      "Caroline Aherne",
+      "Dawn French",
+      "Victoria Wood",
+      "Jo Brand"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "Caroline Aherne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Peter Hook's son Jack has played bass on tour with which American band?",
+    "options": [
+      "Foo Fighters",
+      "The Killers",
+      "The Smashing Pumpkins",
+      "Pearl Jam"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Jack Bates",
+      "The Smashing Pumpkins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "On which Gorillaz song does Peter Hook play?",
+    "options": [
+      "Aries",
+      "Dare",
+      "Feel Good Inc.",
+      "Stylo"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "Gorillaz"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "Which New Order song from Movement has Peter Hook on lead vocals?",
+    "options": [
+      "Senses",
+      "The Him",
+      "Truth",
+      "Dreams Never End"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Peter Hook",
+      "Dreams Never End"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "In which year did Peter Hook announce that he and Bernard Sumner no longer worked together?",
+    "options": [
+      "2007",
+      "2015",
+      "1998",
+      "1993"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "split"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Over what did Peter Hook sue his former bandmates in 2015?",
+    "options": [
+      "The use of the New Order name",
+      "A book",
+      "A stolen bass",
+      "The Haçienda"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "lawsuit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "What is Peter Hook's 2016 book about New Order called?",
+    "options": [
+      "Substance: Inside New Order",
+      "Record Play Pause",
+      "Low-Life",
+      "Chapter and Verse"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "Substance: Inside New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "new-order",
+    "difficulty": 3,
+    "question": "What is Bernard Sumner's 2014 memoir called?",
+    "options": [
+      "True Faith",
+      "Fast Forward",
+      "Chapter and Verse",
+      "Confusion"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bernard Sumner",
+      "Chapter and Verse"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "What is the first volume of Stephen Morris's memoirs called?",
+    "options": [
+      "Record Play Pause",
+      "Fast Forward",
+      "Stop Rewind",
+      "Chapter and Verse"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stephen Morris",
+      "Record Play Pause"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "What is the second volume of Stephen Morris's memoirs called?",
+    "options": [
+      "Rewind",
+      "Fast Forward",
+      "Play Loud",
+      "Eject"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen Morris",
+      "Fast Forward"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "At which cartoon company did Bernard Sumner work before music?",
+    "options": [
+      "Cosgrove Hall",
+      "Halas and Batchelor",
+      "Aardman",
+      "Hanna-Barbera"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bernard Sumner",
+      "Cosgrove Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Which Doctor Who monster does Stephen Morris have a full-size replica of?",
+    "options": [
+      "A Cyberman",
+      "A Dalek",
+      "A Weeping Angel",
+      "A Sontaran"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen Morris",
+      "Dalek"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "What large vehicles does Stephen Morris collect?",
+    "options": [
+      "Double-decker buses",
+      "Steam engines",
+      "Fire engines",
+      "Military vehicles"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stephen Morris",
+      "tanks"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "Which town were Stephen Morris and Ian Curtis both at school in?",
+    "options": [
+      "Salford",
+      "Bury",
+      "Stockport",
+      "Macclesfield"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stephen Morris",
+      "The King's School"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Which krautrock drummer from Neu! influenced Stephen Morris?",
+    "options": [
+      "Wolfgang Flür",
+      "Klaus Dinger",
+      "Mani Neumeier",
+      "Karl Bartos"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen Morris",
+      "Klaus Dinger"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "Which band did Stephen Morris guest-drum for on a 1986 version of Soul Kitchen?",
+    "options": [
+      "The Teardrop Explodes",
+      "Echo & the Bunnymen",
+      "Simple Minds",
+      "The Cure"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stephen Morris",
+      "Echo & the Bunnymen"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Which punk band had Gillian Gilbert been in before New Order?",
+    "options": [
+      "The Inadequates",
+      "The Slits",
+      "The Adverts",
+      "Penetration"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gillian Gilbert",
+      "The Inadequates"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Which band's TV appearance changed Gillian Gilbert's life as a teenager?",
+    "options": [
+      "Siouxsie and the Banshees",
+      "X-Ray Spex",
+      "Blondie",
+      "The Pretenders"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gillian Gilbert",
+      "Siouxsie and the Banshees"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "At which Manchester venue did Gillian Gilbert first play with New Order in October 1980?",
+    "options": [
+      "Rafters",
+      "The Haçienda",
+      "The Squat",
+      "The Ritz"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Gillian Gilbert",
+      "The Squat"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Who suggested that Gillian Gilbert should join New Order?",
+    "options": [
+      "Peter Saville",
+      "Martin Hannett",
+      "Tony Wilson",
+      "Rob Gretton"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Gillian Gilbert",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "Which guitarist replaced Gillian Gilbert after Get Ready?",
+    "options": [
+      "David Potts",
+      "Tom Chapman",
+      "Jake Evans",
+      "Phil Cunningham"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Phil Cunningham",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "new-order",
+    "difficulty": 4,
+    "question": "In which year did Gillian Gilbert return to New Order?",
+    "options": [
+      "2011",
+      "1998",
+      "2015",
+      "2005"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Gillian Gilbert",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "new-order",
+    "difficulty": 5,
+    "question": "Which industrial band's songs did Stephen Morris and Gillian Gilbert remix in 2007?",
+    "options": [
+      "Ministry",
+      "Rammstein",
+      "Nine Inch Nails",
+      "Skinny Puppy"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Other Two",
+      "Nine Inch Nails"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "side-projects",
+    "difficulty": 4,
+    "question": "On which Chemical Brothers song does Bernard Sumner sing?",
+    "options": [
+      "Setting Sun",
+      "Galvanize",
+      "Hey Boy Hey Girl",
+      "Out of Control"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bernard Sumner",
+      "The Chemical Brothers"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "On which Primal Scream track does Bernard Sumner play guitar?",
+    "options": [
+      "Kowalski",
+      "Rocks",
+      "Swastika Eyes",
+      "Shoot Speed Kill Light"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bernard Sumner",
+      "Primal Scream"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "On which Sub Sub single does Bernard Sumner sing?",
+    "options": [
+      "This Time I'm Not Wrong",
+      "Respect",
+      "Ain't No Love",
+      "Southern Trees"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bernard Sumner",
+      "Sub Sub"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "Which 808 State track features Bernard Sumner?",
+    "options": [
+      "Cubik",
+      "Pacific",
+      "In Yer Face",
+      "Spanish Heart"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Bernard Sumner",
+      "808 State"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "side-projects",
+    "difficulty": 4,
+    "question": "How many bass players formed Freebass?",
+    "options": [
+      "Two",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Freebass",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which Stone Roses bassist was in Freebass with Peter Hook?",
+    "options": [
+      "Mani",
+      "John Squire",
+      "Reni",
+      "Pete Garner"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Freebass",
+      "Mani"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which Smiths bassist was in Freebass with Peter Hook?",
+    "options": [
+      "Mike Joyce",
+      "Andy Rourke",
+      "Craig Gannon",
+      "Dale Hibbert"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Freebass",
+      "Andy Rourke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "What was the name of Freebass's only album?",
+    "options": [
+      "Low Notes",
+      "One True Passion",
+      "It's a Beautiful Life",
+      "Four Strings"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Freebass",
+      "It's a Beautiful Life"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "side-projects",
+    "difficulty": 4,
+    "question": "Which Blur member played on Bad Lieutenant's debut album?",
+    "options": [
+      "Dave Rowntree",
+      "Graham Coxon",
+      "Alex James",
+      "Damon Albarn"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Bad Lieutenant",
+      "Alex James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "Which university awarded Peter Hook an honorary fellowship in 2012?",
+    "options": [
+      "Manchester",
+      "Leeds",
+      "Central Lancashire",
+      "Salford"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Hook",
+      "UCLan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "side-projects",
+    "difficulty": 4,
+    "question": "Which Rochdale studio did Peter Hook buy in 1984 and rename Suite Sixteen?",
+    "options": [
+      "Cargo",
+      "Amazon",
+      "Strawberry",
+      "Pennine"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Peter Hook",
+      "Suite Sixteen",
+      "Cargo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "side-projects",
+    "difficulty": 4,
+    "question": "Which Happy Mondays singer appears on Peter Hook and the Light's 1102 2011 EP?",
+    "options": [
+      "Paul Leveridge",
+      "Rowetta",
+      "Shaun Ryder",
+      "Bez"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rowetta",
+      "Peter Hook and the Light"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "side-projects",
+    "difficulty": 5,
+    "question": "Which unfinished Joy Division song did Peter Hook and the Light complete in 2011?",
+    "options": [
+      "The Kill",
+      "Ceremony",
+      "Pictures in My Mind",
+      "In a Lonely Place"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Peter Hook and the Light",
+      "Pictures in My Mind"
+    ],
+    "source": "manual"
+  }
+]

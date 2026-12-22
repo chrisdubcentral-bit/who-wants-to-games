@@ -88,6 +88,16 @@ Use the compressed 720p copies, not the 1080p masters:
 | `sevco-into-the-bear-pit-portrait-720x1280.mp4` | 9:16 | phone held upright |
 | `sevco-taxtopia-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
 | `sevco-taxtopia-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `factory-graphic-album-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `factory-graphic-album-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `factory-ian-curtis-guitar-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `factory-ian-curtis-guitar-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `factory-without-a-trace-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `factory-without-a-trace-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `factory-joy-division-poster-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `factory-joy-division-poster-portrait-720x1280.mp4` | 9:16 | phone held upright |
+| `factory-shadowplayers-landscape-1280x720.mp4` | 16:9 | browser / phone held sideways |
+| `factory-shadowplayers-portrait-720x1280.mp4` | 9:16 | phone held upright |
 
 Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celtic Pools) and
 `…/editions/celtic/Adverts/` (everything else):
@@ -191,5 +201,19 @@ Sources, in `Who Wants To Games - Marketing/editions/CelticPools/Adverts/` (Celt
 - Taxtopia by The Rebel Accountant (Sevco edition): `…/editions/Sevco/Adverts/taxtopia/output/`
   (9 seconds, links to the Kindle edition on Amazon UK via https://link.amazon/B0gsJGzZJ, which carries the whowantstowin-21
   affiliate tag).
+- Factory Records: The Complete Graphic Album by Matthew Robertson (Factory edition):
+  `…/editions/factory/Adverts/graphic-album/output/` (9 seconds, Thames & Hudson paperback, links to Amazon UK via
+  https://link.amazon/B03DeBaoq, which carries the whowantstowin-21 affiliate tag).
+- Ian Curtis Miniature Guitar Replica by Axman (Factory edition): `…/editions/factory/Adverts/ian-curtis-guitar/output/`
+  (9 seconds, 1/4 scale handmade replica, links to Amazon UK via https://link.amazon/B08aZ9GAT, which carries the
+  whowantstowin-21 affiliate tag).
+- Without a Trace by Shirley Baker (Factory edition): `…/editions/factory/Adverts/without-a-trace/output/` (9 seconds,
+  hardback book of 1960s Manchester and Salford street photographs, links to Amazon UK via https://link.amazon/B0fmaLkHM,
+  which carries the whowantstowin-21 affiliate tag).
+- Joy Division tribute poster by AllStarMedia (Factory edition): `…/editions/factory/Adverts/joy-division-poster/output/`
+  (9 seconds, limited edition of 999, unofficial, links to Amazon UK via https://link.amazon/B0gdGhCpo, which carries the
+  whowantstowin-21 affiliate tag).
+- Shadowplayers by James Nice (Factory edition): `…/editions/factory/Adverts/shadowplayers/output/` (9 seconds, new
+  edition paperback, links to Amazon UK via https://link.amazon/B04Kizina, which carries the whowantstowin-21 affiliate tag).
 - The Oasis edition also shows two of the Britpop videos: `britpop-definitely-maybe-*` and
   `britpop-while-we-were-getting-high-*` (same files and links, no separate copies).

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {"key":"label-history","label":"The Factory Records Story","club":"factory","active":true},
+    {"key":"tony-wilson","label":"Tony Wilson & the Directors","club":"factory","active":true},
+    {"key":"joy-division","label":"Joy Division","club":"factory","active":true},
+    {"key":"ian-curtis","label":"Ian Curtis & His Legacy","club":"factory","active":true},
+    {"key":"new-order","label":"New Order","club":"factory","active":true},
+    {"key":"happy-mondays","label":"Happy Mondays","club":"factory","active":true},
+    {"key":"hacienda","label":"The Haçienda","club":"factory","active":true},
+    {"key":"party-people","label":"24 Hour Party People & Films","club":"factory","active":true},
+    {"key":"hannett-saville","label":"Hannett, Saville & Design","club":"factory","active":true},
+    {"key":"factory-bands","label":"The Factory Roster","club":"factory","active":true},
+    {"key":"albums","label":"Albums","club":"factory","active":true},
+    {"key":"singles","label":"Singles & Songs","club":"factory","active":true},
+    {"key":"side-projects","label":"Side Projects & Solo","club":"factory","active":true},
+    {"key":"madchester","label":"Madchester & the City","club":"factory","active":true},
+    {"key":"fac-numbers","label":"FAC Numbers & Stories","club":"factory","active":true},
+    {"key":"after-factory","label":"After Factory","club":"factory","active":true}
+  ]
+}

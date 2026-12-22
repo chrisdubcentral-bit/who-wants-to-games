@@ -1,0 +1,811 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "hacienda",
+    "difficulty": 2,
+    "question": "Whitworth Street, near The Haçienda, is named after a man with which job?",
+    "options": [
+      "Admiral",
+      "Bishop",
+      "Engineer",
+      "Painter"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Whitworth Street",
+      "Joseph Whitworth"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which canal runs beside Whitworth Street West, where The Haçienda stood?",
+    "options": [
+      "The Rochdale Canal",
+      "The Ashton Canal",
+      "The Macclesfield Canal",
+      "The Leeds and Liverpool Canal"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Whitworth Street",
+      "Rochdale Canal"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which famous dance hall is on the same Manchester street as The Haçienda's site?",
+    "options": [
+      "The Ritz",
+      "The Palais",
+      "The Locarno",
+      "The Plaza"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Whitworth Street West",
+      "The Ritz"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hacienda",
+    "difficulty": 3,
+    "question": "Which northern soul club had a home at 6 Whitworth Street West, near The Haçienda's site?",
+    "options": [
+      "The Golden Torch",
+      "Wigan Casino",
+      "The Twisted Wheel",
+      "Blackpool Mecca"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Whitworth Street West",
+      "Twisted Wheel"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "happy-mondays",
+    "difficulty": 2,
+    "question": "Which river separates Salford, home of the Ryder brothers, from Manchester city centre?",
+    "options": [
+      "The Irwell",
+      "The Ribble",
+      "The Mersey",
+      "The Tame"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Salford",
+      "River Irwell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "happy-mondays",
+    "difficulty": 2,
+    "question": "What are people from Salford called?",
+    "options": [
+      "Salforders",
+      "Mancunians",
+      "Salfonians",
+      "Salfordians"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Salford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "ian-curtis",
+    "difficulty": 2,
+    "question": "Which cloth made Ian Curtis's home town of Macclesfield famous?",
+    "options": [
+      "Denim",
+      "Tweed",
+      "Silk",
+      "Velvet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Macclesfield",
+      "silk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "ian-curtis",
+    "difficulty": 2,
+    "question": "What sticky nickname does Ian Curtis's home town of Macclesfield have?",
+    "options": [
+      "Honey Town",
+      "Toffee Town",
+      "Treacle Town",
+      "Jam Town"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Macclesfield",
+      "Treacle Town"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "ian-curtis",
+    "difficulty": 2,
+    "question": "Which bread brand employed people in Ian Curtis's home town of Macclesfield?",
+    "options": [
+      "Warburtons",
+      "Mother's Pride",
+      "Kingsmill",
+      "Hovis"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Macclesfield",
+      "Hovis"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "ian-curtis",
+    "difficulty": 3,
+    "question": "What is a person from Macclesfield called?",
+    "options": [
+      "A Maxonian",
+      "A Silkman",
+      "A Macclesfieldian",
+      "A Maccler"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Macclesfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "ian-curtis",
+    "difficulty": 3,
+    "question": "About how far south of Manchester is Macclesfield, Ian Curtis's home town?",
+    "options": [
+      "16 miles",
+      "40 miles",
+      "5 miles",
+      "75 miles"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Macclesfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "On which Manchester street is the Free Trade Hall?",
+    "options": [
+      "Peter Street",
+      "Market Street",
+      "Quay Street",
+      "Portland Street"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Free Trade Hall",
+      "Peter Street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "What were the walls of the first Strawberry Studios lined with to keep the sound in?",
+    "options": [
+      "Carpets",
+      "Cork",
+      "Egg boxes",
+      "Mattresses"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "What was Strawberry Studios first called?",
+    "options": [
+      "Inter-City Studios",
+      "Pennine Studios",
+      "Stockport Sound",
+      "Waterloo Studios"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Strawberry Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "hannett-saville",
+    "difficulty": 3,
+    "question": "How high did Jilted John, produced by Martin Hannett, get in the UK?",
+    "options": [
+      "Number 30",
+      "Number 4",
+      "Number 14",
+      "Number 1"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Jilted John"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "joy-division",
+    "difficulty": 2,
+    "question": "What is a pulsar, whose signal is shown on Joy Division's Unknown Pleasures sleeve?",
+    "options": [
+      "A heart monitor",
+      "A spinning star",
+      "A submarine",
+      "A radio station"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "pulsar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "joy-division",
+    "difficulty": 3,
+    "question": "Which joke name was given to the signal later shown on the Unknown Pleasures sleeve?",
+    "options": [
+      "Space Morse",
+      "The Martian clock",
+      "ET's phone",
+      "Little green men"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "CP 1919",
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "joy-division",
+    "difficulty": 3,
+    "question": "What did the C and P stand for in CP 1919, the star on the Unknown Pleasures sleeve?",
+    "options": [
+      "Cosmic Pulse",
+      "Celestial Point",
+      "Central Planet",
+      "Cambridge Pulsar"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "CP 1919",
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "joy-division",
+    "difficulty": 3,
+    "question": "About how often does the pulsar on the Unknown Pleasures sleeve send out a pulse?",
+    "options": [
+      "Every minute",
+      "Every 13 seconds",
+      "Every hour",
+      "Every 1.3 seconds"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "CP 1919",
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "What sort of performer was John Cooper Clarke, who shared stages with Joy Division?",
+    "options": [
+      "A magician",
+      "An opera singer",
+      "A ventriloquist",
+      "A punk poet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "John Cooper Clarke"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which Nirvana singer gave Jon Savage a famous interview in 1993?",
+    "options": [
+      "Eddie Vedder",
+      "Dave Grohl",
+      "Krist Novoselic",
+      "Kurt Cobain"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Jon Savage",
+      "Kurt Cobain"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which Lancashire town is 24 Hour Party People director Michael Winterbottom from?",
+    "options": [
+      "Burnley",
+      "Blackburn",
+      "Accrington",
+      "Preston"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Michael Winterbottom",
+      "Blackburn"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which flying-car children's story did 24 Hour Party People's writer add new books to?",
+    "options": [
+      "Brum",
+      "Thunderbirds",
+      "Herbie",
+      "Chitty Chitty Bang Bang"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Frank Cottrell-Boyce"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which children's book about sudden wealth won Frank Cottrell-Boyce the Carnegie Medal?",
+    "options": [
+      "Holes",
+      "Millions",
+      "Cosmic",
+      "Framed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Frank Cottrell-Boyce",
+      "Millions"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "party-people",
+    "difficulty": 2,
+    "question": "Which Game of Thrones prequel stars 24 Hour Party People's Paddy Considine as a king?",
+    "options": [
+      "The Witcher",
+      "Vikings",
+      "The Rings of Power",
+      "House of the Dragon"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Paddy Considine",
+      "House of the Dragon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which Victorian detective did 24 Hour Party People's Paddy Considine play on television?",
+    "options": [
+      "Sergeant Cribb",
+      "Sherlock Holmes",
+      "Mr Whicher",
+      "Inspector Bucket"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paddy Considine",
+      "The Suspicions of Mr Whicher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which hard-hitting 2011 film was written and directed by 24 Hour Party People's Paddy Considine?",
+    "options": [
+      "This Is England",
+      "Kill List",
+      "Tyrannosaur",
+      "Fish Tank"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Paddy Considine",
+      "Tyrannosaur"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which Tom Cruise film of 2002 features Samantha Morton, later in Control?",
+    "options": [
+      "War of the Worlds",
+      "Collateral",
+      "Minority Report",
+      "Vanilla Sky"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Samantha Morton",
+      "Minority Report"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "Which giant ape film features Control's Toby Kebbell?",
+    "options": [
+      "Congo",
+      "Rampage",
+      "Kong: Skull Island",
+      "Mighty Joe Young"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Toby Kebbell",
+      "Kong: Skull Island"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "party-people",
+    "difficulty": 3,
+    "question": "In which Shane Meadows film did Control's Toby Kebbell make his debut?",
+    "options": [
+      "Somers Town",
+      "A Room for Romeo Brass",
+      "This Is England",
+      "Dead Man's Shoes"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Toby Kebbell",
+      "Dead Man's Shoes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "madchester",
+    "difficulty": 3,
+    "question": "Which label signed Inspiral Carpets?",
+    "options": [
+      "Mute",
+      "Factory",
+      "Rough Trade",
+      "Creation"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Inspiral Carpets",
+      "Mute Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "madchester",
+    "difficulty": 2,
+    "question": "Which cheerful symbol was seen everywhere in the Second Summer of Love?",
+    "options": [
+      "The smiley face",
+      "The peace dove",
+      "The rainbow",
+      "The shamrock"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Second Summer of Love",
+      "smiley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "madchester",
+    "difficulty": 2,
+    "question": "Which American city's first Summer of Love, in 1967, gave the 1988 version its name?",
+    "options": [
+      "Miami",
+      "Chicago",
+      "San Francisco",
+      "New York"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Second Summer of Love"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "new-order",
+    "difficulty": 2,
+    "question": "Which hip-hop pioneer did New Order's American producer Arthur Baker also work with?",
+    "options": [
+      "Eminem",
+      "Afrika Bambaataa",
+      "Jay-Z",
+      "Dr. Dre"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Arthur Baker"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "new-order",
+    "difficulty": 3,
+    "question": "Which BBC fashion show used an Arthur Baker remix as its theme tune?",
+    "options": [
+      "Looks Familiar",
+      "The Clothes Show",
+      "Style Challenge",
+      "How Do I Look?"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Arthur Baker",
+      "Pet Shop Boys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "hacienda",
+    "difficulty": 1,
+    "question": "What did the DJs play at The Haçienda?",
+    "options": [
+      "Chess",
+      "Football",
+      "Trumpets",
+      "Records"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Haçienda",
+      "DJs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "hacienda",
+    "difficulty": 1,
+    "question": "What squiggle sits under the \"c\" in Haçienda?",
+    "options": [
+      "A tilde",
+      "A cedilla",
+      "An umlaut",
+      "A comma"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Haçienda",
+      "spelling"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "hacienda",
+    "difficulty": 1,
+    "question": "Which two colours were painted in stripes on the pillars of The Haçienda?",
+    "options": [
+      "Blue and green",
+      "Yellow and black",
+      "Pink and purple",
+      "Red and white"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Haçienda",
+      "hazard stripes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "joy-division",
+    "difficulty": 1,
+    "question": "What colour is the background on the Unknown Pleasures sleeve?",
+    "options": [
+      "Orange",
+      "Black",
+      "Green",
+      "Pink"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Unknown Pleasures",
+      "sleeve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "new-order",
+    "difficulty": 1,
+    "question": "Which band sang with the England football team in 1990?",
+    "options": [
+      "Madness",
+      "Blur",
+      "Take That",
+      "New Order"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "World in Motion",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "party-people",
+    "difficulty": 1,
+    "question": "What colours was the Ian Curtis film Control shown in?",
+    "options": [
+      "Red and gold",
+      "Black and white",
+      "Full colour",
+      "Blue only"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Control"
+    ],
+    "source": "manual"
+  }
+]

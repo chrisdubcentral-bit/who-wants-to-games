@@ -1,0 +1,2639 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Factory Records was based in which English city?",
+    "options": [
+      "Liverpool",
+      "Sheffield",
+      "Manchester",
+      "Leeds"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Factory Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "In which year was Factory Records founded?",
+    "options": [
+      "1968",
+      "1984",
+      "1990",
+      "1978"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "founding"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "What kind of record label was Factory Records?",
+    "options": [
+      "Classical only",
+      "Major",
+      "Independent",
+      "State-owned"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "independent label"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Which nightclub did Factory Records run?",
+    "options": [
+      "The Marquee",
+      "The Cavern",
+      "Cream",
+      "The Haçienda"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Haçienda"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Which band were on Factory Records?",
+    "options": [
+      "The Beatles",
+      "Oasis",
+      "Joy Division",
+      "The Jam"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Which of the label's bands was led by Shaun Ryder?",
+    "options": [
+      "New Order",
+      "Section 25",
+      "Happy Mondays",
+      "Joy Division"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Happy Mondays",
+      "Shaun Ryder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "label-history",
+    "difficulty": 1,
+    "question": "Who founded Factory Records with Alan Erasmus?",
+    "options": [
+      "Alan McGee",
+      "Richard Branson",
+      "Geoff Travis",
+      "Tony Wilson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Alan Erasmus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which actor co-founded Factory Records with Tony Wilson?",
+    "options": [
+      "Craig Cash",
+      "Steve Coogan",
+      "Warren Clarke",
+      "Alan Erasmus"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Erasmus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which band co-owned The Haçienda with Factory Records?",
+    "options": [
+      "New Order",
+      "Happy Mondays",
+      "A Certain Ratio",
+      "James"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "New Order",
+      "The Haçienda"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "What was the first Factory Records LP?",
+    "options": [
+      "Bummed",
+      "Closer",
+      "Movement",
+      "Unknown Pleasures"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Unknown Pleasures"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "In which year did Factory Communications Ltd declare bankruptcy?",
+    "options": [
+      "1987",
+      "2001",
+      "1992",
+      "1997"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "bankruptcy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which label nearly bought Factory Records in 1992?",
+    "options": [
+      "Rough Trade",
+      "Island Records",
+      "Creation Records",
+      "London Records"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "London Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which island were Happy Mondays sent to to record Yes Please!?",
+    "options": [
+      "Ibiza",
+      "Jamaica",
+      "Malta",
+      "Barbados"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Yes Please!",
+      "Barbados"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Which 1983 single famously lost Factory money on every copy sold?",
+    "options": [
+      "Blue Monday",
+      "Step On",
+      "True Faith",
+      "Transmission"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Blue Monday",
+      "sleeve"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Whose flat was Factory Records' first office?",
+    "options": [
+      "Rob Gretton's",
+      "Peter Saville's",
+      "Alan Erasmus's",
+      "Tony Wilson's"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "86 Palatine Road"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "On which road was Factory's first office?",
+    "options": [
+      "Palatine Road",
+      "Deansgate",
+      "Wilmslow Road",
+      "Oxford Road"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "86 Palatine Road"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "What was the number of Factory's first office on Palatine Road?",
+    "options": [
+      "86",
+      "51",
+      "73",
+      "251"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "86 Palatine Road"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Factory's 1990 headquarters stood on which Manchester street?",
+    "options": [
+      "Oldham Street",
+      "Whitworth Street West",
+      "Charles Street",
+      "Princess Street"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "FAC 251"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Factory's Charles Street headquarters opened in which month of 1990?",
+    "options": [
+      "December",
+      "September",
+      "January",
+      "May"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "FAC 251"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "In which month of 1992 did Factory Communications Ltd declare bankruptcy?",
+    "options": [
+      "March",
+      "November",
+      "June",
+      "August"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "bankruptcy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "In which year was Factory Communications Ltd formed?",
+    "options": [
+      "1985",
+      "1990",
+      "1981",
+      "1978"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Factory Communications Ltd"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Who sued Factory over money in the early 1980s?",
+    "options": [
+      "Ben Kelly",
+      "Peter Saville",
+      "Martin Hannett",
+      "Vini Reilly"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin Hannett",
+      "lawsuit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "In which year was Martin Hannett's case against Factory settled out of court?",
+    "options": [
+      "1984",
+      "1991",
+      "1987",
+      "1982"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin Hannett",
+      "lawsuit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "How much did New Order reportedly spend recording Republic?",
+    "options": [
+      "£400,000",
+      "£40,000",
+      "£1 million",
+      "£150,000"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Republic",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Why did the 1992 sale of Factory fall through?",
+    "options": [
+      "Tony Wilson refused to sign",
+      "London Records went bust",
+      "New Order owned their own back catalogue",
+      "The Haçienda had burned down"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "London Records",
+      "contracts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Factory's early habit of avoiding what helped to wreck its sale in 1992?",
+    "options": [
+      "Receipts",
+      "Interviews",
+      "Contracts",
+      "Adverts"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "contracts"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "What name did Tony Wilson give his 1994 revival of the label?",
+    "options": [
+      "Factory Floor",
+      "New Factory",
+      "Factory Plus",
+      "Factory Too"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory Too"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which label backed the revived Factory Too in 1994?",
+    "options": [
+      "Virgin Records",
+      "London Records",
+      "Mute",
+      "Sony"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Factory Too",
+      "London Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Whose release came first on Factory Too?",
+    "options": [
+      "The Durutti Column",
+      "Hopper",
+      "Space Monkeys",
+      "A Certain Ratio"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Factory Too",
+      "The Durutti Column"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which band signed to Factory Too alongside Hopper?",
+    "options": [
+      "World of Twist",
+      "Northside",
+      "The Wake",
+      "Space Monkeys"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory Too",
+      "Space Monkeys"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which Stephin Merritt side project had its first album released in the UK by Factory Too?",
+    "options": [
+      "Future Bible Heroes",
+      "The 6ths",
+      "The Magnetic Fields",
+      "The Gothic Archies"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Factory Too",
+      "The 6ths"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "What was the first album by the 6ths, released in the UK by Factory Too?",
+    "options": [
+      "Wasps' Nests",
+      "69 Love Songs",
+      "Hyacinths and Thistles",
+      "Holiday"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The 6ths",
+      "Factory Too"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "What was the name of Tony Wilson's fourth version of Factory in the early 2000s?",
+    "options": [
+      "Factory Four",
+      "F4 Records",
+      "Fourth Floor",
+      "FAC IV"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "F4 Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Factory offshoot handled reissues of old Factory material in the 1990s?",
+    "options": [
+      "Factory Again",
+      "Factory Once",
+      "Factory Back",
+      "Factory Vault"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Factory Once"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "What was the label's classical music arm, launched in 1989, called?",
+    "options": [
+      "Factory Orchestral",
+      "Factory Baroque",
+      "Factory Strings",
+      "Factory Classical"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory Classical"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "In which year was Factory Classical launched?",
+    "options": [
+      "1986",
+      "1983",
+      "1991",
+      "1989"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory Classical"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "How many albums launched Factory Classical in 1989?",
+    "options": [
+      "Two",
+      "Eight",
+      "Ten",
+      "Five"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory Classical"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which composer was among the first releases on Factory Classical?",
+    "options": [
+      "Harrison Birtwistle",
+      "Steve Martland",
+      "John Tavener",
+      "Michael Nyman"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Factory Classical",
+      "Steve Martland"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which quartet featuring Durutti Column viola player John Metcalfe recorded for Factory Classical?",
+    "options": [
+      "The Duke String Quartet",
+      "The Kronos Quartet",
+      "The Brodsky Quartet",
+      "The Balanescu Quartet"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Factory Classical",
+      "John Metcalfe"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "What instrument did Factory Classical artist Rolf Hind play?",
+    "options": [
+      "Piano",
+      "Cello",
+      "Trumpet",
+      "Oboe"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Factory Classical",
+      "Rolf Hind"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "What instrument did Factory Classical's Robin Williams play?",
+    "options": [
+      "Piano",
+      "Harp",
+      "Oboe",
+      "Violin"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Factory Classical",
+      "Robin Williams"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which offshoot was run from Belgium alongside Les Disques du Crépuscule?",
+    "options": [
+      "Factory Europa",
+      "Factory Continental",
+      "Factory Benelux",
+      "Factory Brussels"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Factory Benelux"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which offshoot looked after Factory's releases in America?",
+    "options": [
+      "Factory NYC",
+      "Factory West",
+      "Factory Atlantic",
+      "Factory US"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Factory US"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Who wrote the 2010 Factory history Shadowplayers?",
+    "options": [
+      "Mick Middles",
+      "James Nice",
+      "Paul Morley",
+      "Dave Haslam"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Shadowplayers",
+      "James Nice"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "James Nice, author of Shadowplayers, owned which record company?",
+    "options": [
+      "Cherry Red",
+      "LTM Recordings",
+      "Les Temps",
+      "Mute"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "James Nice",
+      "LTM Recordings"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "What was the 2012 exhibition of Colin Gibbins' Factory collection called?",
+    "options": [
+      "FACSIMILE",
+      "FACTVM",
+      "FACTORIUM",
+      "FAC 20"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "exhibition",
+      "Colin Gibbins"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Manchester museum hosted 'Use Hearing Protection: The early years of Factory Records'?",
+    "options": [
+      "Manchester Museum",
+      "National Football Museum",
+      "Science and Industry Museum",
+      "People's History Museum"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Use Hearing Protection",
+      "exhibition"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "'Use Hearing Protection', a 2021 exhibition, covered what part of Factory's story?",
+    "options": [
+      "The early years",
+      "The Madchester years",
+      "The film",
+      "The bankruptcy"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Use Hearing Protection",
+      "exhibition"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which company marked Factory's 40th anniversary with an exhibition and box set in 2019?",
+    "options": [
+      "Beggars Group",
+      "Sony Music",
+      "Universal Music",
+      "Warner Music Group"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "40th anniversary",
+      "box set"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which album was the only release by the Factory Records Ltd company formed in 2012?",
+    "options": [
+      "Always Now",
+      "LC",
+      "From the Hip",
+      "Sextet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "From the Hip"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Who formed Factory Records Ltd with James Nice in 2012?",
+    "options": [
+      "Bruce Mitchell",
+      "Peter Saville",
+      "Ben Kelly",
+      "Peter Hook"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Peter Saville",
+      "James Nice"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Factory musician was murdered in his Burnage flat in 1991?",
+    "options": [
+      "Dave Rowbotham",
+      "Colin Sharp",
+      "Larry Cassidy",
+      "Vini Reilly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Dave Rowbotham",
+      "The Durutti Column"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which former Factory producer died in 1991, months after working with the label again?",
+    "options": [
+      "Martin Hannett",
+      "Stephen Hague",
+      "Mike Pickering",
+      "Arthur Baker"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Factory shop, FAC 281, opened in Manchester's Northern Quarter?",
+    "options": [
+      "The Depot",
+      "The Area",
+      "The Store",
+      "The Factory Shop"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Area",
+      "FAC 281"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Factory opened which bar in Manchester's Northern Quarter?",
+    "options": [
+      "The Gay Traitor",
+      "Dry Bar",
+      "The Roadhouse",
+      "Night & Day"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Dry Bar"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "Which fringe punk folk group joined Factory in 1989?",
+    "options": [
+      "The Levellers",
+      "To Hell With Burgundy",
+      "The Oyster Band",
+      "The Men They Couldn't Hang"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "To Hell With Burgundy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which punk label did Tosh Ryan run in Manchester before Factory?",
+    "options": [
+      "New Hormones",
+      "Rough Trade",
+      "Rabid Records",
+      "Step Forward"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rabid Records",
+      "Tosh Ryan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which band recorded for Rabid Records and had Rob Gretton as tour manager?",
+    "options": [
+      "The Drones",
+      "Buzzcocks",
+      "Magazine",
+      "Slaughter & the Dogs"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rabid Records",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which festival's new wave afternoon did Tony Wilson compere in 1978?",
+    "options": [
+      "Deeply Vale",
+      "Reading",
+      "Glastonbury",
+      "Bickershaw"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Deeply Vale",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "Where did Factory's first club nights take place in 1978?",
+    "options": [
+      "The Haçienda",
+      "The Ritz",
+      "The Russell Club",
+      "The Apollo"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Russell Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "In which part of Manchester was the Russell Club?",
+    "options": [
+      "Ancoats",
+      "Chorlton",
+      "Didsbury",
+      "Hulme"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Russell Club",
+      "Hulme"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "The Russell Club was first a social club for which workers?",
+    "options": [
+      "Miners",
+      "Bus drivers",
+      "Dockers",
+      "Postmen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Russell Club",
+      "PSV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "What did the initials stand for when the Russell Club was known as the PSV?",
+    "options": [
+      "Post Street Village",
+      "Public Service Vehicles",
+      "Punk Sound Venue",
+      "Private Social Venue"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Russell Club",
+      "PSV"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "On which date in May 1978 was the first Factory club night held?",
+    "options": [
+      "12 May",
+      "1 May",
+      "31 May",
+      "26 May"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Russell Club",
+      "1978"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which promoter helped Wilson and Erasmus with the Factory nights at the Russell Club?",
+    "options": [
+      "John Giddings",
+      "Alan Wise",
+      "Simon Moran",
+      "Harvey Goldsmith"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Alan Wise",
+      "The Russell Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "In which year was the Russell Club building demolished?",
+    "options": [
+      "1992",
+      "2001",
+      "2010",
+      "1985"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Russell Club"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Factory producer had come from Rabid Records?",
+    "options": [
+      "Stephen Street",
+      "Mike Pickering",
+      "Ian Broudie",
+      "Martin Hannett"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Rabid Records",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "label-history",
+    "difficulty": 3,
+    "question": "OMD left Factory for which label?",
+    "options": [
+      "Virgin",
+      "EMI",
+      "Polydor",
+      "Island"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "OMD",
+      "Dindisc"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "label-history",
+    "difficulty": 5,
+    "question": "Which 1986 book by Mick Middles was later reprinted as Factory?",
+    "options": [
+      "From Joy Division to Madchester",
+      "Shadowplayers",
+      "Joy Division to New Order",
+      "Manchester, So Much to Answer For"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mick Middles"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "label-history",
+    "difficulty": 2,
+    "question": "What scene grew out of Factory's mix of acid house and guitar music?",
+    "options": [
+      "Grebo",
+      "Britpop",
+      "Merseybeat",
+      "Madchester"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Madchester"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "label-history",
+    "difficulty": 4,
+    "question": "Which Section 25 singer and bassist died in February 2010?",
+    "options": [
+      "Vin Cassidy",
+      "Colin Sharp",
+      "Larry Cassidy",
+      "Paul Wiggin"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Larry Cassidy",
+      "Section 25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "after-factory",
+    "difficulty": 2,
+    "question": "What is FAC 251 on Charles Street now used as?",
+    "options": [
+      "A supermarket",
+      "A nightclub",
+      "A hotel",
+      "A library"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "FAC 251"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "after-factory",
+    "difficulty": 3,
+    "question": "Which New Order member helped reopen FAC 251 as a nightclub in 2010?",
+    "options": [
+      "Bernard Sumner",
+      "Peter Hook",
+      "Stephen Morris",
+      "Gillian Gilbert"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "FAC 251",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "after-factory",
+    "difficulty": 4,
+    "question": "Which audio firm worked with Peter Hook on the FAC 251 nightclub?",
+    "options": [
+      "Funktion-One",
+      "Bose",
+      "Turbosound",
+      "Marshall"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "FAC 251",
+      "Funktion-One"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "after-factory",
+    "difficulty": 4,
+    "question": "What was FAC 251 before it became a nightclub?",
+    "options": [
+      "A police station",
+      "A cinema",
+      "Factory's headquarters",
+      "A record shop"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "FAC 251"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "tony-wilson",
+    "difficulty": 1,
+    "question": "Tony Wilson was well known on television with which ITV company?",
+    "options": [
+      "Thames",
+      "Anglia",
+      "Granada",
+      "Tyne Tees"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Granada",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "tony-wilson",
+    "difficulty": 1,
+    "question": "What nickname was Tony Wilson given for promoting his city?",
+    "options": [
+      "Mr Music",
+      "Mr Manchester",
+      "The Mayor of Madchester",
+      "The King of Salford"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "tony-wilson",
+    "difficulty": 1,
+    "question": "Tony Wilson ran which record label?",
+    "options": [
+      "Motown",
+      "Creation",
+      "Stiff",
+      "Factory"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "tony-wilson",
+    "difficulty": 1,
+    "question": "Which comedian played Tony Wilson in 24 Hour Party People?",
+    "options": [
+      "Lee Evans",
+      "Peter Kay",
+      "Jack Dee",
+      "Steve Coogan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Steve Coogan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "Which TV music show did Tony Wilson present in the 1970s?",
+    "options": [
+      "The Word",
+      "Rapido",
+      "So It Goes",
+      "Ready Steady Go!"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "So It Goes"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "Tony Wilson was a main anchor on which regional news programme?",
+    "options": [
+      "Midlands Today",
+      "Granada Reports",
+      "Calendar",
+      "Look North"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Granada Reports"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "Which punk band did Tony Wilson see at the Lesser Free Trade Hall in June 1976?",
+    "options": [
+      "The Damned",
+      "The Stranglers",
+      "The Clash",
+      "Sex Pistols"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sex Pistols",
+      "Lesser Free Trade Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Tony Wilson said seeing which band was 'nothing short of an epiphany'?",
+    "options": [
+      "Joy Division",
+      "Happy Mondays",
+      "Kraftwerk",
+      "Sex Pistols"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Sex Pistols",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "In which city was Tony Wilson born?",
+    "options": [
+      "Salford",
+      "Leeds",
+      "Liverpool",
+      "Preston"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "At which university did Tony Wilson study English?",
+    "options": [
+      "Durham",
+      "Oxford",
+      "Manchester",
+      "Cambridge"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Jesus College"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Tony Wilson went to which Cambridge college?",
+    "options": [
+      "Jesus",
+      "Trinity",
+      "St John's",
+      "King's"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "Jesus College"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which student newspaper did Tony Wilson edit at Cambridge?",
+    "options": [
+      "The Mancunion",
+      "Cherwell",
+      "Varsity",
+      "Isis"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tony Wilson",
+      "Varsity"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which subject did Tony Wilson teach before going to university?",
+    "options": [
+      "Music",
+      "Art",
+      "History",
+      "English and Drama"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Blue Coat School"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "At which Oldham school did a teenage Tony Wilson teach?",
+    "options": [
+      "Grange School",
+      "Blue Coat School",
+      "Counthill",
+      "Hulme Grammar"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Oldham"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which Shakespeare play at Stratford sparked Tony Wilson's love of literature?",
+    "options": [
+      "King Lear",
+      "Hamlet",
+      "Othello",
+      "Macbeth"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Hamlet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which news organisation did Tony Wilson join as a trainee in 1971?",
+    "options": [
+      "Sky News",
+      "ITN",
+      "Reuters",
+      "BBC News"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "ITN"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "In which year did Tony Wilson join Granada Television?",
+    "options": [
+      "1978",
+      "1981",
+      "1968",
+      "1973"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Granada"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which open-ended late-night chat show did Tony Wilson sometimes host?",
+    "options": [
+      "The Word",
+      "After Dark",
+      "Newsnight",
+      "Wogan"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "After Dark"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "What was Tony Wilson's Granada arts show launched in 1988?",
+    "options": [
+      "The Other Side of Midnight",
+      "Night Network",
+      "The Old Grey Whistle Test",
+      "The Late Shift"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "The Other Side of Midnight"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Who co-presented the BBC's Freddie Mercury Tribute Concert coverage with Tony Wilson?",
+    "options": [
+      "Annie Nightingale",
+      "Jo Whiley",
+      "Lisa I'Anson",
+      "Paula Yates"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tony Wilson",
+      "Freddie Mercury Tribute Concert"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which Channel 4 quiz show did Tony Wilson host in the 1990s?",
+    "options": [
+      "The Crystal Maze",
+      "Never Mind the Buzzcocks",
+      "Remote Control",
+      "Fifteen to One"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tony Wilson",
+      "Remote Control"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Masterfan, hosted by Tony Wilson on MUTV, was a quiz about which club?",
+    "options": [
+      "Salford City",
+      "Manchester United",
+      "Liverpool",
+      "Manchester City"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Masterfan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which Blur member joined Tony Wilson to present The Tube on Channel 4 Radio?",
+    "options": [
+      "Dave Rowntree",
+      "Alex James",
+      "Graham Coxon",
+      "Damon Albarn"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "The Tube"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "What was Tony Wilson's weekly Xfm Manchester radio show called?",
+    "options": [
+      "Sunday Service",
+      "Sunday Roast",
+      "The Factory Hour",
+      "Breakfast in Bed"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Xfm"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "What was Tony Wilson's early digital music store, launched in 2000?",
+    "options": [
+      "Napster",
+      "Music33",
+      "iFac",
+      "FactoryNet"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Music33"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which annual Manchester music conference did Tony Wilson help run?",
+    "options": [
+      "MIDEM",
+      "Sound City",
+      "The Great Escape",
+      "In the City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "In the City",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Whose tribute fund included Richard Madeley and Judy Finnigan?",
+    "options": [
+      "Rob Gretton's",
+      "Tony Wilson's",
+      "Paul Ryder's",
+      "Martin Hannett's"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Sutent"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which actor played Tony Wilson in the film Control?",
+    "options": [
+      "Toby Kebbell",
+      "Sean Harris",
+      "Craig Parkinson",
+      "Paddy Considine"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Control",
+      "Craig Parkinson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which 2005 Michael Winterbottom film had Tony Wilson as himself interviewing Steve Coogan?",
+    "options": [
+      "9 Songs",
+      "A Cock and Bull Story",
+      "Code 46",
+      "The Trip"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "A Cock and Bull Story"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Tony Wilson campaigned for what for North West England?",
+    "options": [
+      "A regional assembly",
+      "A second Olympics",
+      "Independence",
+      "A new airport"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "regionalism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "What was Tony Wilson's campaign group for a regional assembly called?",
+    "options": [
+      "The Haçienda Party",
+      "The Necessary Group",
+      "The Red Rose Party",
+      "The Northern League"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "Necessary Group"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which radical movement's ideas did Tony Wilson often use?",
+    "options": [
+      "The Situationists",
+      "The Suffragettes",
+      "The Luddites",
+      "The Futurists"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "Situationism"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Who was Tony Wilson's first wife?",
+    "options": [
+      "Yvette Livesey",
+      "Lindsay Reade",
+      "Deborah Woodruff",
+      "Hilary Sherlock"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Lindsay Reade",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which former Miss England was Tony Wilson's partner from 1990?",
+    "options": [
+      "Lindsay Reade",
+      "Hilary Sherlock",
+      "Yvette Livesey",
+      "Rowetta Satchell"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Yvette Livesey",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "What is the name of Tony Wilson's son?",
+    "options": [
+      "Bernard",
+      "Oliver",
+      "Vincent",
+      "Ian"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Oliver Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "In which year did Tony Wilson die?",
+    "options": [
+      "1999",
+      "2007",
+      "2002",
+      "2010"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Who wrote the Tony Wilson biography You're Entitled to an Opinion?",
+    "options": [
+      "Jon Savage",
+      "Mick Middles",
+      "Paul Morley",
+      "David Nolan"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "David Nolan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Who wrote From Manchester with Love, about the life of Tony Wilson?",
+    "options": [
+      "Peter Hook",
+      "David Nolan",
+      "Dave Haslam",
+      "Paul Morley"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson",
+      "Paul Morley"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Which Happy Mondays song was among the music at Tony Wilson's funeral?",
+    "options": [
+      "Bob's Yer Uncle",
+      "Step On",
+      "Hallelujah",
+      "Kinky Afro"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "Bob's Yer Uncle"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Tony Wilson's funeral was held at which Manchester church, known as the Hidden Gem?",
+    "options": [
+      "St Ann's",
+      "St Mary's",
+      "Manchester Cathedral",
+      "Holy Name"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "The Hidden Gem"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Who designed Tony Wilson's headstone with Ben Kelly?",
+    "options": [
+      "Damien Hirst",
+      "Peter Saville",
+      "Trevor Johnson",
+      "Malcolm Garrett"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "headstone"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Tony Wilson's headstone quotes which 1876 novel?",
+    "options": [
+      "North and South",
+      "The Manchester Man",
+      "Mary Barton",
+      "Hard Times"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Tony Wilson",
+      "The Manchester Man"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "In which cemetery is Tony Wilson buried?",
+    "options": [
+      "Macclesfield Cemetery",
+      "Weaste Cemetery",
+      "Southern Cemetery",
+      "Philips Park"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Tony Wilson",
+      "Southern Cemetery"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Tony Wilson Place is the main square outside which Manchester arts centre?",
+    "options": [
+      "Aviva Studios",
+      "The Lowry",
+      "The Royal Exchange",
+      "HOME"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Tony Wilson Place",
+      "HOME"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which poet wrote a poem in memory of Tony Wilson that was broadcast on the BBC?",
+    "options": [
+      "Mike Garry",
+      "Tony Walsh",
+      "Lemn Sissay",
+      "Simon Armitage"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Tony Wilson",
+      "Mike Garry"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Alan Erasmus appeared in Hard Labour, a TV film by which director?",
+    "options": [
+      "Ken Loach",
+      "Alan Clarke",
+      "Mike Leigh",
+      "Danny Boyle"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Alan Erasmus",
+      "Mike Leigh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which band did Alan Erasmus manage before Factory, besides the Durutti Column?",
+    "options": [
+      "The Drones",
+      "The Panik",
+      "Warsaw",
+      "Fast Breeder"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Erasmus",
+      "Fast Breeder"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Who played Alan Erasmus in 24 Hour Party People?",
+    "options": [
+      "Colin Salmon",
+      "Adrian Lester",
+      "David Harewood",
+      "Lennie James"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Alan Erasmus",
+      "Lennie James"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "tony-wilson",
+    "difficulty": 1,
+    "question": "Rob Gretton managed Joy Division and which other band?",
+    "options": [
+      "New Order",
+      "Oasis",
+      "Simply Red",
+      "The Smiths"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rob Gretton",
+      "New Order"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "tony-wilson",
+    "difficulty": 2,
+    "question": "Who managed both Joy Division and New Order?",
+    "options": [
+      "Alan Wise",
+      "Rob Gretton",
+      "Nathan McGough",
+      "Tony Wilson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "Which football club did Rob Gretton support?",
+    "options": [
+      "Bolton Wanderers",
+      "Stockport County",
+      "Manchester City",
+      "Manchester United"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rob Gretton",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "tony-wilson",
+    "difficulty": 3,
+    "question": "At which Manchester club was Rob Gretton a DJ?",
+    "options": [
+      "Legends",
+      "Rafters",
+      "The Ritz",
+      "Pips"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rob Gretton",
+      "Rafters"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "What was the name of Rob Gretton's own label?",
+    "options": [
+      "Rob's Records",
+      "City Records",
+      "Wythenshawe Records",
+      "Gretton Discs"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rob Gretton",
+      "Rob's Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Rob Gretton helped to pay for which band's first single, with a £200 contribution?",
+    "options": [
+      "The Fall",
+      "Slaughter & the Dogs",
+      "Warsaw",
+      "Buzzcocks"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rob Gretton",
+      "Cranked Up Really High"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Where did Rob Gretton ask Bernard Sumner to let him manage Joy Division?",
+    "options": [
+      "A phone box",
+      "A chip shop",
+      "A bus stop",
+      "A taxi"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rob Gretton",
+      "Bernard Sumner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Who played Rob Gretton in 24 Hour Party People?",
+    "options": [
+      "John Simm",
+      "Toby Kebbell",
+      "Paddy Considine",
+      "Andy Serkis"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Rob Gretton",
+      "Paddy Considine"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "tony-wilson",
+    "difficulty": 4,
+    "question": "Who played Rob Gretton in the film Control?",
+    "options": [
+      "Toby Kebbell",
+      "Paddy Considine",
+      "Joe Anderson",
+      "Craig Parkinson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Rob Gretton",
+      "Toby Kebbell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "In which year did Rob Gretton die?",
+    "options": [
+      "1991",
+      "1999",
+      "2002",
+      "2007"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "tony-wilson",
+    "difficulty": 5,
+    "question": "Which band did Rob Gretton manage before Joy Division?",
+    "options": [
+      "Crispy Ambulance",
+      "The Panik",
+      "The Worst",
+      "Magazine"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Rob Gretton",
+      "The Panik"
+    ],
+    "source": "manual"
+  }
+]

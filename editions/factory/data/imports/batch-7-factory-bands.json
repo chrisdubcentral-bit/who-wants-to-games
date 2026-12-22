@@ -1,0 +1,2640 @@
+[
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which Factory band is known by the initials ACR?",
+    "options": [
+      "A Clean Room",
+      "All Change Records",
+      "Another Cold Rain",
+      "A Certain Ratio"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which band did Factory star Vini Reilly lead?",
+    "options": [
+      "The Fall",
+      "James",
+      "The Durutti Column",
+      "Happy Mondays"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Vini Reilly",
+      "The Durutti Column"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which instrument is Vini Reilly of the Durutti Column famous for?",
+    "options": [
+      "Trumpet",
+      "Guitar",
+      "Drums",
+      "Violin"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Vini Reilly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which number completes the name of the Factory band \"Section…\"?",
+    "options": [
+      "25",
+      "51",
+      "7",
+      "99"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Section 25"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which word completes the name of the Factory band \"Crispy…\"?",
+    "options": [
+      "Taxi",
+      "Ambulance",
+      "Pancake",
+      "Bacon"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Crispy Ambulance"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which Scandinavian city is in the name of the Factory band with Monsters?",
+    "options": [
+      "Stockholm",
+      "Copenhagen",
+      "Oslo",
+      "Helsinki"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stockholm Monsters"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which classic children's story shares its name with a Factory band from Wigan?",
+    "options": [
+      "The Borrowers",
+      "The Railway Children",
+      "The Secret Garden",
+      "Swallows and Amazons"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Railway Children"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "lesser-free-trade",
+    "category": "factory-bands",
+    "difficulty": 1,
+    "question": "Which New York street number gave its name to a Manchester soul band on Factory?",
+    "options": [
+      "110th Street",
+      "34th Street",
+      "52nd Street",
+      "5th Avenue"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "52nd Street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which style of music did A Certain Ratio mix with post-punk?",
+    "options": [
+      "Folk",
+      "Funk",
+      "Country",
+      "Opera"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Certain Ratio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which country's civil war inspired the Durutti Column's name?",
+    "options": [
+      "Russia",
+      "Greece",
+      "England",
+      "Spain"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Durutti Column",
+      "name"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "What unusual material covered the first Durutti Column album?",
+    "options": [
+      "Velvet",
+      "Sandpaper",
+      "Tin foil",
+      "Bubble wrap"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Return of the Durutti Column",
+      "sandpaper"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Why was sandpaper a mischievous choice for a record sleeve?",
+    "options": [
+      "It was hard to post",
+      "It would melt",
+      "It smelled bad",
+      "It would damage the records next to it"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Return of the Durutti Column",
+      "sandpaper"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which former Smiths singer did Vini Reilly work with on Viva Hate?",
+    "options": [
+      "Morrissey",
+      "Robert Smith",
+      "Edwyn Collins",
+      "Ian McCulloch"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Vini Reilly",
+      "Morrissey",
+      "Viva Hate"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Near which seaside resort did Section 25 form?",
+    "options": [
+      "Skegness",
+      "Brighton",
+      "Blackpool",
+      "Margate"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Blackpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which rapper sampled Section 25 on The Life of Pablo?",
+    "options": [
+      "Jay-Z",
+      "Kanye West",
+      "Drake",
+      "Eminem"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Section 25",
+      "Kanye West"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which Haçienda DJ was in the Factory group Quando Quango?",
+    "options": [
+      "Dave Haslam",
+      "Graeme Park",
+      "Mike Pickering",
+      "Hewan Clarke"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Quando Quango",
+      "Mike Pickering"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which hit 1990s dance group did Quando Quango's Mike Pickering go on to form?",
+    "options": [
+      "D:Ream",
+      "K-Klass",
+      "Snap!",
+      "M People"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Mike Pickering",
+      "M People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which future Primal Scream singer played bass in the Factory band the Wake?",
+    "options": [
+      "Bobby Gillespie",
+      "Jim Reid",
+      "Edwyn Collins",
+      "Justin Currie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Wake",
+      "Bobby Gillespie"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which Scottish city did Factory band the Wake come from?",
+    "options": [
+      "Aberdeen",
+      "Edinburgh",
+      "Glasgow",
+      "Dundee"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Wake",
+      "Glasgow"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which town, famous for its pier in George Orwell's book, did the Railway Children come from?",
+    "options": [
+      "Bolton",
+      "Wigan",
+      "Warrington",
+      "Oldham"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Railway Children",
+      "Wigan"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which Oasis star was inspired by his neighbours the Stockholm Monsters?",
+    "options": [
+      "Andy Bell",
+      "Gem Archer",
+      "Noel Gallagher",
+      "Alan White"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Stockholm Monsters",
+      "Noel Gallagher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which New Order member produced the Stockholm Monsters?",
+    "options": [
+      "Phil Cunningham",
+      "Gillian Gilbert",
+      "Tom Chapman",
+      "Peter Hook"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stockholm Monsters",
+      "Peter Hook"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which chart-topping duo was formed by A Certain Ratio's Andy Connell?",
+    "options": [
+      "Swing Out Sister",
+      "Everything but the Girl",
+      "Yazoo",
+      "Eurythmics"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Andy Connell",
+      "Swing Out Sister"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "In 24 Hour Party People, ACR are said to have the energy of Joy Division but better what?",
+    "options": [
+      "Shoes",
+      "Clothes",
+      "Lyrics",
+      "Hair"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Certain Ratio",
+      "24 Hour Party People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which Factory singer and NME writer led the band Miaow?",
+    "options": [
+      "Cath Carroll",
+      "Gillian Gilbert",
+      "Rowetta",
+      "Martha Tilson"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Miaow",
+      "Cath Carroll"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which was the last band signed by Factory before it went bust?",
+    "options": [
+      "The Wendys",
+      "Happy Mondays",
+      "The Adventure Babies",
+      "Northside"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Adventure Babies"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "What kind of music did composer Steve Martland help Factory to release?",
+    "options": [
+      "Classical",
+      "Reggae",
+      "Heavy metal",
+      "Country"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Steve Martland",
+      "Factory Classical"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which German city did Factory's representative Mark Reeder move to in 1978?",
+    "options": [
+      "Cologne",
+      "Hamburg",
+      "Berlin",
+      "Munich"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Mark Reeder",
+      "Berlin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "factory-sample",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "In which decade did the Durutti Column release their first album?",
+    "options": [
+      "1960s",
+      "2000s",
+      "1980s",
+      "1990s"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Durutti Column"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "russell-club",
+    "category": "factory-bands",
+    "difficulty": 2,
+    "question": "Which Factory producer worked with A Certain Ratio, the Durutti Column and Section 25?",
+    "options": [
+      "George Martin",
+      "Trevor Horn",
+      "Brian Eno",
+      "Martin Hannett"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "A Certain Ratio took their name from a song by which artist?",
+    "options": [
+      "Brian Eno",
+      "Lou Reed",
+      "Bryan Ferry",
+      "David Bowie"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Brian Eno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was A Certain Ratio's debut single, from 1979?",
+    "options": [
+      "Waterline",
+      "Shack Up",
+      "All Night Party",
+      "Flight"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "A Certain Ratio",
+      "All Night Party"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which Banbarra funk song did A Certain Ratio cover in 1980?",
+    "options": [
+      "Shack Up",
+      "Lucinda",
+      "Do the Du",
+      "Flight"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Shack Up"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which big American band did A Certain Ratio support on a 1979 UK tour?",
+    "options": [
+      "Ramones",
+      "Television",
+      "Blondie",
+      "Talking Heads"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "Talking Heads"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Who played drums in A Certain Ratio?",
+    "options": [
+      "Jez Kerr",
+      "Simon Topping",
+      "Donald Johnson",
+      "Martin Moscrop"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "A Certain Ratio",
+      "Donald Johnson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which A Certain Ratio member was their first lead singer?",
+    "options": [
+      "Andy Connell",
+      "Donald Johnson",
+      "Simon Topping",
+      "Tony Quigley"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "A Certain Ratio",
+      "Simon Topping"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which brass instrument is heard in A Certain Ratio, thanks to Topping and Moscrop?",
+    "options": [
+      "Tuba",
+      "French horn",
+      "Trombone",
+      "Trumpet"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "trumpet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which A Certain Ratio member was musical supervisor on 24 Hour Party People?",
+    "options": [
+      "Jez Kerr",
+      "Peter Terrell",
+      "Martin Moscrop",
+      "Simon Topping"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Martin Moscrop",
+      "24 Hour Party People"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which Factory boss also managed A Certain Ratio?",
+    "options": [
+      "Tony Wilson",
+      "Rob Gretton",
+      "Peter Saville",
+      "Martin Hannett"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Tony Wilson boasted that A Certain Ratio were the new what?",
+    "options": [
+      "Sex Pistols",
+      "Kraftwerk",
+      "Beatles",
+      "Rolling Stones"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "On which format alone did A Certain Ratio's The Graveyard and the Ballroom first appear?",
+    "options": [
+      "7-inch single",
+      "Cassette",
+      "CD",
+      "Vinyl LP"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Certain Ratio",
+      "The Graveyard and the Ballroom"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "At which studio was one side of A Certain Ratio's The Graveyard and the Ballroom made?",
+    "options": [
+      "Graveyard Studios, Prestwich",
+      "Revolution Studios, Cheadle",
+      "Strawberry Studios, Stockport",
+      "Cargo Studios, Rochdale"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Graveyard Studios"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "How much did A Certain Ratio's Shack Up cost to record?",
+    "options": [
+      "£5,000",
+      "£500",
+      "£50",
+      "£5"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "A Certain Ratio",
+      "Shack Up"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "In which US state did A Certain Ratio record To Each...?",
+    "options": [
+      "Florida",
+      "California",
+      "Texas",
+      "New Jersey"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "To Each..."
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was the first A Certain Ratio album not produced by Martin Hannett?",
+    "options": [
+      "Good Together",
+      "Sextet",
+      "Force",
+      "To Each..."
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Certain Ratio",
+      "Sextet"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which vocalist joined A Certain Ratio to make them a six-piece?",
+    "options": [
+      "Denise Johnson",
+      "Corinne Drewery",
+      "Carol McKenzie",
+      "Martha Tilson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "Martha Tilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Under which name did A Certain Ratio release the dub single Abracadubra?",
+    "options": [
+      "Lord Ratio",
+      "The Dub Brothers",
+      "Swamp Children",
+      "Sir Horatio"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "Sir Horatio"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was A Certain Ratio's last studio album for Factory?",
+    "options": [
+      "Up in Downsville",
+      "acr:mcr",
+      "Force",
+      "Sextet"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "A Certain Ratio",
+      "Force"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which major label signed A Certain Ratio in 1989?",
+    "options": [
+      "Virgin",
+      "A&M",
+      "CBS",
+      "EMI"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "A Certain Ratio",
+      "A&M Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Whose own label did A Certain Ratio join in 1991?",
+    "options": [
+      "Rob Gretton's",
+      "Alan McGee's",
+      "Peter Hook's",
+      "Tony Wilson's"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Robs Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "A Certain Ratio's Wild Party was used in which 1985 film?",
+    "options": [
+      "Rita, Sue and Bob Too",
+      "Brazil",
+      "My Beautiful Laundrette",
+      "Letter to Brezhnev"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "Letter to Brezhnev"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "A Certain Ratio's Dirty Boy features a recording of which man's voice?",
+    "options": [
+      "Ian Curtis",
+      "Rob Gretton",
+      "John Peel",
+      "Tony Wilson"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "Dirty Boy",
+      "Tony Wilson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "From which part of Greater Manchester did A Certain Ratio come?",
+    "options": [
+      "Flixton",
+      "Cheadle",
+      "Didsbury",
+      "Bury"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "A Certain Ratio",
+      "Flixton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which album did A Certain Ratio release in 2020, their first for 12 years?",
+    "options": [
+      "1982",
+      "It All Comes Down to This",
+      "Mind Made Up",
+      "ACR Loco"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "A Certain Ratio",
+      "ACR Loco"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which punk band were Vini Reilly and Morrissey both members of at different times?",
+    "options": [
+      "The Drones",
+      "Slaughter & the Dogs",
+      "Buzzcocks",
+      "The Nosebleeds"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Vini Reilly",
+      "Morrissey",
+      "The Nosebleeds"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Who put the Durutti Column together in 1978 with Tony Wilson?",
+    "options": [
+      "Martin Hannett",
+      "Peter Saville",
+      "Alan Erasmus",
+      "Rob Gretton"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Durutti Column",
+      "Alan Erasmus"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which labelmates helped glue the sandpaper sleeves for the Durutti Column?",
+    "options": [
+      "Happy Mondays",
+      "Joy Division",
+      "OMD",
+      "New Order"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Return of the Durutti Column",
+      "Joy Division"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which drummer was Vini Reilly's long-time partner in the Durutti Column?",
+    "options": [
+      "Stephen Morris",
+      "Gary Whelan",
+      "Bruce Mitchell",
+      "Donald Johnson"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Durutti Column",
+      "Bruce Mitchell"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which comedy rock band did the Durutti Column's Bruce Mitchell drum for?",
+    "options": [
+      "Alberto y Lost Trios Paranoias",
+      "Bonzo Dog Doo-Dah Band",
+      "The Macc Lads",
+      "The Barron Knights"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Bruce Mitchell",
+      "Alberto y Lost Trios Paranoias"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Buenaventura Durruti, behind the Durutti Column's name, was a member of which movement?",
+    "options": [
+      "Fascists",
+      "Suffragettes",
+      "Anarchists",
+      "Monarchists"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Durutti Column",
+      "Buenaventura Durruti"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which radical art movement inspired the Durutti Column's sandpaper sleeve?",
+    "options": [
+      "The Futurists",
+      "The Cubists",
+      "The Situationists",
+      "The Surrealists"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Return of the Durutti Column",
+      "Situationists"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What sound from nature did Hannett add to the Durutti Column's Sketch for Summer?",
+    "options": [
+      "Birdsong",
+      "Wind",
+      "Thunder",
+      "Waves"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sketch for Summer",
+      "Martin Hannett"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Durutti Column album did Brian Eno name as his all-time favourite?",
+    "options": [
+      "Another Setting",
+      "LC",
+      "Vini Reilly",
+      "Without Mercy"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Durutti Column",
+      "LC",
+      "Brian Eno"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which guitarist called Vini Reilly the best guitarist in the world?",
+    "options": [
+      "John Frusciante",
+      "The Edge",
+      "Eric Clapton",
+      "Johnny Marr"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Vini Reilly",
+      "John Frusciante"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "For which football club was the young Vini Reilly offered a trial?",
+    "options": [
+      "Bolton Wanderers",
+      "Manchester United",
+      "Stockport County",
+      "Manchester City"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Vini Reilly",
+      "Manchester City"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "In which city was the Durutti Column live album Domo Arigato recorded?",
+    "options": [
+      "Lisbon",
+      "Tokyo",
+      "Osaka",
+      "New York"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Durutti Column",
+      "Domo Arigato"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Keats poem inspired the Durutti Column's Without Mercy?",
+    "options": [
+      "To Autumn",
+      "Ode to a Nightingale",
+      "La Belle Dame sans Merci",
+      "Lamia"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Durutti Column",
+      "Without Mercy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "The Durutti Column's Sex and Death was the first release on which label?",
+    "options": [
+      "Factory Too",
+      "Factory Benelux",
+      "Factory Once",
+      "F4"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Durutti Column",
+      "Factory Too"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which chart-topping band did early Durutti Column men Chris Joyce and Tony Bowers join?",
+    "options": [
+      "Simply Red",
+      "The Smiths",
+      "Lisa Stansfield's band",
+      "The Stone Roses"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Durutti Column",
+      "Simply Red"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Section 25's best-known single of 1984?",
+    "options": [
+      "Bad News Week",
+      "Girls Don't Count",
+      "Looking from a Hilltop",
+      "Crazy Wisdom"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Looking from a Hilltop"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which New Order member produced Section 25's Looking from a Hilltop?",
+    "options": [
+      "Bernard Sumner",
+      "Gillian Gilbert",
+      "Peter Hook",
+      "Stephen Morris"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Section 25",
+      "Bernard Sumner"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Who produced Section 25's debut Girls Don't Count with Rob Gretton?",
+    "options": [
+      "Bernard Sumner",
+      "Ian Curtis",
+      "Martin Hannett",
+      "Tony Wilson"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Section 25",
+      "Ian Curtis",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Section 25's debut album called?",
+    "options": [
+      "Always Now",
+      "Love & Hate",
+      "The Key of Dreams",
+      "From the Hip"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Section 25",
+      "Always Now"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Section 25 were led by brothers with which surname?",
+    "options": [
+      "Johnson",
+      "Ryder",
+      "Cassidy",
+      "Gallagher"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Larry Cassidy",
+      "Vin Cassidy"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which future Smith did Tony Wilson try to recruit for Section 25?",
+    "options": [
+      "Morrissey",
+      "Mike Joyce",
+      "Johnny Marr",
+      "Andy Rourke"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Johnny Marr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Why did guitarist Paul Wiggin miss Section 25's Helsinki concert flight?",
+    "options": [
+      "He lost his passport",
+      "He broke his arm",
+      "He was afraid of flying",
+      "He overslept"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Paul Wiggin"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which indie dance band took their name from a Section 25 song?",
+    "options": [
+      "Klaxons",
+      "Foals",
+      "Friendly Fires",
+      "Hot Chip"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Section 25",
+      "Friendly Fires"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which rock giants owned Britannia Row, where Section 25 made Always Now?",
+    "options": [
+      "Genesis",
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Queen"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Section 25",
+      "Britannia Row",
+      "Pink Floyd"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What striking pattern lined the sleeve of Section 25's Always Now?",
+    "options": [
+      "Polka dots",
+      "Marbling",
+      "Tartan",
+      "Leopard print"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Section 25",
+      "Always Now",
+      "Peter Saville"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What objects carried the colour code on the sleeve of Section 25's From the Hip?",
+    "options": [
+      "Beach huts",
+      "Climbing poles",
+      "Traffic lights",
+      "Paint tins"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Section 25",
+      "From the Hip"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which Crispy Ambulance singer stood in for Ian Curtis at Bury in 1980?",
+    "options": [
+      "Larry Cassidy",
+      "Simon Topping",
+      "Kevin Hewick",
+      "Alan Hempsall"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Crispy Ambulance",
+      "Alan Hempsall",
+      "Derby Hall"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which band's gig at the Lesser Free Trade Hall inspired Crispy Ambulance to form?",
+    "options": [
+      "The Damned",
+      "Sex Pistols",
+      "The Clash",
+      "Buzzcocks"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Crispy Ambulance",
+      "Sex Pistols"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Half Man Half Biscuit song mentions Crispy Ambulance?",
+    "options": [
+      "Dickie Davies Eyes",
+      "The Trumpton Riots",
+      "Joy Division Oven Gloves",
+      "Running Order Squabble Fest"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Crispy Ambulance",
+      "Half Man Half Biscuit"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was Crispy Ambulance's 1982 album called?",
+    "options": [
+      "Frozen Blood",
+      "Scissorgun",
+      "Fin",
+      "The Plateau Phase"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Crispy Ambulance",
+      "The Plateau Phase"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which 808 State member produced Crispy Ambulance's comeback albums?",
+    "options": [
+      "Andrew Barker",
+      "Graham Massey",
+      "Gerald Simpson",
+      "Martin Price"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Crispy Ambulance",
+      "Graham Massey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "In which Dutch city was Quando Quango formed?",
+    "options": [
+      "Utrecht",
+      "Eindhoven",
+      "Amsterdam",
+      "Rotterdam"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Quando Quango",
+      "Rotterdam"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Quando Quango's best-known dance single?",
+    "options": [
+      "Go Slow",
+      "Love Tempo",
+      "Voodoo Ray",
+      "Blue Tempo"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Quando Quango",
+      "Love Tempo"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was Quando Quango's only album called?",
+    "options": [
+      "Love Tempo",
+      "Cats + Submarines",
+      "Atom Rock",
+      "Pigs + Battleships"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Quando Quango",
+      "Pigs + Battleships"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which future solo star sang on Quando Quango demos in 1986?",
+    "options": [
+      "Lisa Stansfield",
+      "Alison Moyet",
+      "Beverley Craven",
+      "Gabrielle"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Quando Quango",
+      "Lisa Stansfield"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Smiths guitarist played on Quando Quango's album?",
+    "options": [
+      "Johnny Marr",
+      "John Squire",
+      "Craig Gannon",
+      "Vini Reilly"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Quando Quango",
+      "Johnny Marr"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which subject did Quando Quango's Gonnie Rietveld become a professor in?",
+    "options": [
+      "Law",
+      "Sonic culture",
+      "Architecture",
+      "Marine biology"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Quando Quango",
+      "Hillegonda Rietveld"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the dance duo of Mike Pickering and Simon Topping called?",
+    "options": [
+      "T-Coy",
+      "S'Express",
+      "K-Klass",
+      "Sub Sub"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "T-Coy",
+      "Mike Pickering",
+      "Simon Topping"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What kind of music did 52nd Street play?",
+    "options": [
+      "Ska",
+      "Jazz-funk and R&B",
+      "Folk rock",
+      "Heavy metal"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "52nd Street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which 52nd Street single was a US dance hit in 1983?",
+    "options": [
+      "Warm as Toast",
+      "Cold Feet",
+      "Cool as Ice",
+      "Hot Property"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "52nd Street",
+      "Cool as Ice"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Tony Wilson's ex-wife Lindsay Reade managed which Factory group?",
+    "options": [
+      "52nd Street",
+      "Section 25",
+      "Happy Mondays",
+      "The Wake"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Lindsay Reade",
+      "52nd Street"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which 52nd Street singer later fronted Urban Cookie Collective?",
+    "options": [
+      "Beverley McDonald",
+      "Jennifer McCloud",
+      "Rose Williams",
+      "Diane Charlemagne"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "52nd Street",
+      "Diane Charlemagne"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "52nd Street's bass player was the brother of which band's drummer?",
+    "options": [
+      "Happy Mondays",
+      "A Certain Ratio",
+      "The Durutti Column",
+      "New Order"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "52nd Street",
+      "Derrick Johnson",
+      "Donald Johnson"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which chart band had the Wake's singer Caesar been in first?",
+    "options": [
+      "Altered Images",
+      "Orange Juice",
+      "Simple Minds",
+      "Aztec Camera"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Wake",
+      "Altered Images"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the Wake's first Factory album called?",
+    "options": [
+      "Here Comes Everybody",
+      "Harmony",
+      "Make It Loud",
+      "Tidal Wave of Hype"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "The Wake",
+      "Harmony"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Bristol label did the Wake join after leaving Factory?",
+    "options": [
+      "Sarah",
+      "Creation",
+      "Postcard",
+      "Cherry Red"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Wake",
+      "Sarah Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which suburb of Manchester did the Stockholm Monsters come from?",
+    "options": [
+      "Salford",
+      "Burnage",
+      "Hulme",
+      "Chorlton"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stockholm Monsters",
+      "Burnage"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was the Stockholm Monsters' only studio album?",
+    "options": [
+      "Alma Mater",
+      "Always Now",
+      "Fairy Tales",
+      "Partyline"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stockholm Monsters",
+      "Alma Mater"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which record company did the Stockholm Monsters attack in a 1984 song title?",
+    "options": [
+      "Virgin",
+      "Rough Trade",
+      "EMI",
+      "Factory"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stockholm Monsters",
+      "How Corrupt Is Rough Trade?"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the Stockholm Monsters' debut single?",
+    "options": [
+      "Happy Ever After",
+      "Miss Moonlight",
+      "All at Once",
+      "Fairy Tales"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Stockholm Monsters",
+      "Fairy Tales"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was the Railway Children's Factory album called?",
+    "options": [
+      "Native Place",
+      "Dream Arcade",
+      "Reunion Wilderness",
+      "Recurrence"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Railway Children",
+      "Reunion Wilderness"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which label did the Railway Children join after Factory?",
+    "options": [
+      "Mute",
+      "Creation",
+      "Island",
+      "Virgin"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Railway Children",
+      "Virgin Records"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the Railway Children's only UK top 40 hit?",
+    "options": [
+      "Every Beat of the Heart",
+      "A Gentle Sound",
+      "Somewhere South",
+      "Brighter"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Railway Children",
+      "Every Beat of the Heart"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Who was the singer and songwriter in the Railway Children?",
+    "options": [
+      "Brian Bateman",
+      "Stephen Hull",
+      "Guy Keegan",
+      "Gary Newby"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "The Railway Children",
+      "Gary Newby"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which famous NME cassette of 1986 featured the band Miaow?",
+    "options": [
+      "C81",
+      "Mad Mix",
+      "NME Gold",
+      "C86"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Miaow",
+      "C86"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Prime Minister is the subject of Miaow's Grocer's Devil Daughter?",
+    "options": [
+      "Margaret Thatcher",
+      "Harold Wilson",
+      "Edward Heath",
+      "John Major"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Miaow",
+      "Margaret Thatcher"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Cath Carroll's 1991 solo album on Factory called?",
+    "options": [
+      "True Crime Motel",
+      "Miaow",
+      "England Made Me",
+      "Moves Like You"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Cath Carroll",
+      "England Made Me"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Cath Carroll's England Made Me is named after a book by which novelist?",
+    "options": [
+      "Evelyn Waugh",
+      "Graham Greene",
+      "D. H. Lawrence",
+      "George Orwell"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Cath Carroll",
+      "Graham Greene"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which fanzine did Cath Carroll and Liz Naylor produce?",
+    "options": [
+      "City Fun",
+      "Sniffin' Glue",
+      "Shy Talk",
+      "Debris"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Cath Carroll",
+      "Liz Naylor",
+      "City Fun"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which city is singer-songwriter Kevin Hewick from?",
+    "options": [
+      "Coventry",
+      "Leicester",
+      "Leeds",
+      "Derby"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Kevin Hewick",
+      "Leicester"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was Kevin Hewick's 1982 Factory single?",
+    "options": [
+      "Ophelia's Drinking Song",
+      "Juliet's Lullaby",
+      "Macbeth's Milkshake",
+      "Hamlet's Hangover"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Kevin Hewick",
+      "Ophelia's Drinking Song"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which 808 State member was in Factory band Biting Tongues?",
+    "options": [
+      "Gerald Simpson",
+      "Graham Massey",
+      "Darren Partington",
+      "Martin Price"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Biting Tongues",
+      "Graham Massey"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the title of Biting Tongues' film with a Factory soundtrack album?",
+    "options": [
+      "Libreville",
+      "Live It",
+      "Feverhouse",
+      "Wall of Surf"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Biting Tongues",
+      "Feverhouse"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Under which name did New York artist Stanton Miranda record for Factory?",
+    "options": [
+      "Fat Robin",
+      "Thick Pigeon",
+      "Slim Sparrow",
+      "Wild Goose"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Thick Pigeon",
+      "Stanton Miranda"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Oscar-winning film did Factory artist Stanton Miranda act in?",
+    "options": [
+      "Rain Man",
+      "The Silence of the Lambs",
+      "Platoon",
+      "Gandhi"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Stanton Miranda",
+      "The Silence of the Lambs"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Sonic Youth member was in Stanton Miranda's first band?",
+    "options": [
+      "Kim Gordon",
+      "Lee Ranaldo",
+      "Thurston Moore",
+      "Steve Shelley"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Stanton Miranda",
+      "Kim Gordon"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which 1974 number one was sung by Marcel King, later a Factory artist?",
+    "options": [
+      "Kung Fu Fighting",
+      "Rock Your Baby",
+      "Sad Sweet Dreamer",
+      "Gonna Make You a Star"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Marcel King",
+      "Sweet Sensation"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Marcel King's 1984 single on Factory?",
+    "options": [
+      "Love Tempo",
+      "Cool as Ice",
+      "Sad Sweet Dreamer",
+      "Reach for Love"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Marcel King",
+      "Reach for Love"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which superstar's voice did Rob Gretton compare Marcel King's with?",
+    "options": [
+      "Stevie Wonder",
+      "Michael Jackson",
+      "Marvin Gaye",
+      "Al Green"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Marcel King",
+      "Rob Gretton"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "With which future Simply Red singer did Mark Reeder form the Frantic Elevators?",
+    "options": [
+      "Lisa Stansfield",
+      "Mick Hucknall",
+      "Paul Young",
+      "Rick Astley"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mark Reeder",
+      "Mick Hucknall",
+      "The Frantic Elevators"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "What was the Factory single by Mark Reeder's band Shark Vegas?",
+    "options": [
+      "You Hurt Me",
+      "Shark Attack",
+      "Love Habit",
+      "Berlin Wall"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Shark Vegas",
+      "You Hurt Me"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which superstar DJ did Mark Reeder discover as a teenager?",
+    "options": [
+      "Tiësto",
+      "Paul van Dyk",
+      "Sven Väth",
+      "David Guetta"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Mark Reeder",
+      "Paul van Dyk"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "top-of-the-pops",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which Midlands town were the Adventure Babies from?",
+    "options": [
+      "Nuneaton",
+      "Walsall",
+      "Stafford",
+      "Rugby"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "The Adventure Babies",
+      "Stafford"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was the title of the Adventure Babies' 1992 album?",
+    "options": [
+      "Laugh",
+      "Shout",
+      "Cry",
+      "Smile"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "The Adventure Babies",
+      "Laugh"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "hacienda",
+    "category": "factory-bands",
+    "difficulty": 5,
+    "question": "Which city was composer Steve Martland born in?",
+    "options": [
+      "Bristol",
+      "Leeds",
+      "Manchester",
+      "Liverpool"
+    ],
+    "correctAnswer": 3,
+    "tags": [
+      "Steve Martland",
+      "Liverpool"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "so-it-goes",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "What was Factory's label for modern composers called?",
+    "options": [
+      "Factory Strings",
+      "Factory Classical",
+      "Factory Once",
+      "Factory Too"
+    ],
+    "correctAnswer": 1,
+    "tags": [
+      "Factory Classical"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "blue-monday",
+    "category": "side-projects",
+    "difficulty": 3,
+    "question": "Which sport did Vini Reilly turn down to concentrate on music?",
+    "options": [
+      "Boxing",
+      "Tennis",
+      "Football",
+      "Cricket"
+    ],
+    "correctAnswer": 2,
+    "tags": [
+      "Vini Reilly"
+    ],
+    "source": "manual"
+  },
+  {
+    "schemaVersion": 1,
+    "club": "factory",
+    "stage": "strawberry",
+    "category": "factory-bands",
+    "difficulty": 3,
+    "question": "Which track opens the Durutti Column's first album?",
+    "options": [
+      "Sketch for Summer",
+      "Sketch for Rain",
+      "Sketch for Spring",
+      "Sketch for Autumn"
+    ],
+    "correctAnswer": 0,
+    "tags": [
+      "Sketch for Summer"
+    ],
+    "source": "manual"
+  }
+]
