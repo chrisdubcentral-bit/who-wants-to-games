@@ -38,7 +38,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
     <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
       <div style="font-size:58px;letter-spacing:3px;line-height:1;color:#141414">WHO WANTS TO BE A</div>
       <div style="font-size:126px;letter-spacing:3px;line-height:1.1;color:#c3202a;-webkit-text-stroke:2px #141414;text-shadow:6px 6px 0 #141414">BRITPOP STAR</div>
-      <div style="margin-top:10px;font-size:30px;letter-spacing:9px;color:#17639c">BRITPOP EDITION</div>
+      <div style="margin-top:10px;font-size:30px;letter-spacing:9px;color:#17639c">BRITPOP QUIZ</div>
       <div style="margin-top:22px;font-size:24px;letter-spacing:2px;color:#2b2b2b">EIGHT STAGES. ONE WRONG ANSWER AND THE BAND SPLITS UP.</div>
     </div>
   </div></div>`);

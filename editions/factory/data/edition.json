@@ -26,7 +26,7 @@
     "home": {
       "titleTop": "Who Wants To Play",
       "titleAccent": "The Haçienda",
-      "edition": "Factory Records Edition",
+      "edition": "Factory Records Quiz",
       "tagline": "From the Lesser Free Trade Hall to The Haçienda, 8 stages. One wrong answer and you're out the door."
     },
     "how": {
@@ -70,7 +70,7 @@
       }
     },
     "results": {
-      "edition": "Factory Records Edition",
+      "edition": "Factory Records Quiz",
       "champion": "You Played The Haçienda",
       "wonOnce": "You Have Won A {prize}",
       "wonMany": "You Have Won {n} {prizes}",
@@ -93,12 +93,12 @@
       "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Play The Haçienda (Factory Records Edition)",
+      "game": "Who Wants To Play The Haçienda (Factory Records Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Play",
       "cardTitle": "The Haçienda",
-      "cardEdition": "Factory Records Edition",
+      "cardEdition": "Factory Records Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

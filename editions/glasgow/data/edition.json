@@ -71,7 +71,7 @@
       }
     },
     "results": {
-      "edition": "Glasgow Edition",
+      "edition": "Glasgow Quiz",
       "champion": "You Played The Barras",
       "wonOnce": "You Have Won A {prize}",
       "wonMany": "You Have Won {n} {prizes}",
@@ -94,12 +94,12 @@
       "rules": "Most {prizes} first, then the furthest venue reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Play The Barras (Glasgow Edition)",
+      "game": "Who Wants To Play The Barras (Glasgow Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} ⭐ {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Play",
       "cardTitle": "The Barras",
-      "cardEdition": "Glasgow Edition",
+      "cardEdition": "Glasgow Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

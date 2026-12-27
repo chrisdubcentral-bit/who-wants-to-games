@@ -34,7 +34,7 @@
     "home": {
       "titleTop": "Who Wants To Win",
       "titleAccent": "The {prize}",
-      "edition": "{team} Edition",
+      "edition": "{team} Quiz",
       "tagline": "Guide {team} through a European {game}. Eight ties. One wrong answer and you're out."
     },
     "how": {
@@ -78,7 +78,7 @@
       }
     },
     "results": {
-      "edition": "{team} Edition",
+      "edition": "{team} Quiz",
       "champion": "Champion",
       "wonOnce": "You Have Won The {prize}",
       "wonMany": "You Have Won The {prize} {n} Times",
@@ -102,12 +102,12 @@
       "pastIntro": "Looking for the old chart?"
     },
     "share": {
-      "game": "Who Wants To Win The {prize} ({team} Edition)",
+      "game": "Who Wants To Win The {prize} ({team} Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached the {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Win",
       "cardTitle": "The {prize}",
-      "cardEdition": "{team} Edition",
+      "cardEdition": "{team} Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

@@ -30,7 +30,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
   <div style="position:absolute;inset:0;background:linear-gradient(90deg, rgba(11,11,12,0.86) 0%, rgba(11,11,12,0.6) 55%, rgba(11,11,12,0.35) 100%), url('${BACKDROP}') 50% 50% / cover no-repeat"></div>
   <img src="${SIGN}" style="position:absolute;right:70px;top:135px;width:360px;filter:drop-shadow(0 14px 18px rgba(0,0,0,0.8))">
   <div style="position:absolute;left:64px;top:104px">
-    <div style="font-size:26px;letter-spacing:6px;color:#f7d417">FACTORY RECORDS EDITION</div>
+    <div style="font-size:26px;letter-spacing:6px;color:#f7d417">FACTORY RECORDS QUIZ</div>
     <div style="margin-top:22px;font-size:62px;line-height:1.1;white-space:nowrap">WHO WANTS TO PLAY</div>
     <div style="font-size:124px;line-height:1.25;white-space:nowrap;color:#f7d417">THE HA\u00C7IENDA</div>
     <div style="margin-top:14px;font-size:28px;letter-spacing:2px;line-height:1.35">EIGHT STAGES. ONE WRONG ANSWER<br>AND YOU\u2019RE OUT THE DOOR.</div>

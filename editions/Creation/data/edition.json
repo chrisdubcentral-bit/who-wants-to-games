@@ -26,7 +26,7 @@
     "home": {
       "titleTop": "Who Wants To Sign To",
       "titleAccent": "Creation",
-      "edition": "Creation Records Edition",
+      "edition": "Creation Records Quiz",
       "tagline": "From The Living Room to a Number One album, 8 stages. One wrong answer and you're dropped."
     },
     "how": {
@@ -70,7 +70,7 @@
       }
     },
     "results": {
-      "edition": "Creation Records Edition",
+      "edition": "Creation Records Quiz",
       "champion": "You Hit Number One",
       "wonOnce": "You Have Won A {prize}",
       "wonMany": "You Have Won {n} {prizes}",
@@ -93,12 +93,12 @@
       "rules": "Most {prizes} first, then the furthest stage reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Sign To Creation (Creation Records Edition)",
+      "game": "Who Wants To Sign To Creation (Creation Records Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Sign To",
       "cardTitle": "Creation",
-      "cardEdition": "Creation Records Edition",
+      "cardEdition": "Creation Records Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

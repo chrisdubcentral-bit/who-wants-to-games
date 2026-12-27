@@ -31,7 +31,7 @@ const icon = (s) => {
 const share = page(1200, 630, `<div style="position:relative;width:1200px;height:630px;font-family:Anton,Impact,sans-serif;
   background:url('${PAINTING}') 50% 22% / cover no-repeat, #e9a91f">
   <div style="position:absolute;left:46px;top:58px;width:380px">
-    <div style="display:inline-block;padding:9px 13px;background:#0d1f5c;color:#e9a91f;font-size:20px;letter-spacing:5px">CREATION RECORDS EDITION</div>
+    <div style="display:inline-block;padding:9px 13px;background:#0d1f5c;color:#e9a91f;font-size:20px;letter-spacing:5px">CREATION RECORDS QUIZ</div>
     <div style="margin-top:20px;font-size:41px;letter-spacing:1px;line-height:1;white-space:nowrap;color:#0d1f5c">WHO WANTS TO SIGN TO</div>
     <div style="font-size:104px;letter-spacing:1px;line-height:1.02;color:#1f3fa6;text-shadow:4px 4px 0 rgba(13,31,92,.25)">CREATION</div>
     <div style="margin-top:14px;font-size:24px;letter-spacing:2px;line-height:1.3;color:#0d1f5c">EIGHT STAGES.<br>ONE WRONG ANSWER<br>AND YOU\u2019RE DROPPED.</div>

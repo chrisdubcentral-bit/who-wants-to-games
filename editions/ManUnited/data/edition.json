@@ -27,7 +27,7 @@
     "home": {
       "titleTop": "Who Wants To Win",
       "titleAccent": "The {prize}",
-      "edition": "Manchester United Edition",
+      "edition": "Manchester United Quiz",
       "tagline": "From relegation fodder to champions of the world. Eight steps. One wrong answer and the season's over."
     },
     "how": {
@@ -72,7 +72,7 @@
       }
     },
     "results": {
-      "edition": "Manchester United Edition",
+      "edition": "Manchester United Quiz",
       "champion": "Champions of the World",
       "wonOnce": "You Have Won The {prize}",
       "wonMany": "You Have Won The {prize} {n} Times",
@@ -94,12 +94,12 @@
       "rules": "Most {prizes} first, then the furthest step reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Win The {prize} (Manchester United Edition)",
+      "game": "Who Wants To Win The {prize} (Manchester United Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Win",
       "cardTitle": "The {prize}",
-      "cardEdition": "Manchester United Edition",
+      "cardEdition": "Manchester United Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

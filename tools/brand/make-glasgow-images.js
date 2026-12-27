@@ -86,7 +86,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
   <div style="position:absolute;left:520px;right:50px;top:56px">
     <span style="display:inline-block;background:${BLACK};padding:6px 16px;font-size:54px;letter-spacing:4px;color:${BONE}">WHO WANTS TO PLAY</span>
     <div style="font-size:150px;line-height:.88;color:${BONE};text-shadow:-6px 4px 0 ${RED};margin-top:12px">THE BARRAS</div>
-    <span style="display:inline-block;margin-top:22px;background:${RED};padding:8px 18px;font:bold 34px 'Courier New',monospace;letter-spacing:6px;color:#fff">GLASGOW EDITION</span>
+    <span style="display:inline-block;margin-top:22px;background:${RED};padding:8px 18px;font:bold 34px 'Courier New',monospace;letter-spacing:6px;color:#fff">GLASGOW QUIZ</span>
     <div style="margin-top:26px;font:bold 22px 'Courier New',monospace;color:#e6dcd0;white-space:nowrap">Eight venues. One wrong answer and it\u2019s over.</div>
   </div></div>`, BLACK);
 

@@ -41,7 +41,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
       </div>
       <div style="margin-top:22px;font-size:54px;letter-spacing:3px;line-height:1;color:#13192e">WHO WANTS TO PLAY</div>
       <div style="font-size:118px;letter-spacing:3px;line-height:1.08;color:#5f9fd0;-webkit-text-stroke:2px #1f3d8c;text-shadow:6px 6px 0 #1f3d8c">KNEBWORTH</div>
-      <div style="margin-top:6px;font-size:28px;letter-spacing:9px;color:#12224f">OASIS EDITION</div>
+      <div style="margin-top:6px;font-size:28px;letter-spacing:9px;color:#12224f">OASIS QUIZ</div>
     </div>
   </div></div>`);
 

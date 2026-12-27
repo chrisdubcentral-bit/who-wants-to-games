@@ -174,8 +174,9 @@ const OLD_SITE = 'https://whowantstowin.netlify.app';
  * admin pages and the contact form's thank-you page out of search results.
  */
 function writeSearchFiles(ids) {
+  // Lower case, because Netlify redirects /editions/Oasis/ to /editions/oasis/ and a sitemap should list final addresses
   const site = siteAddress() || LIVE_SITE;
-  const pages = ['/', '/about.html', '/contact.html', ...ids.map((id) => `/editions/${encodeURIComponent(id)}/`)];
+  const pages = ['/', '/about.html', '/contact.html', ...ids.map((id) => `/editions/${encodeURIComponent(id.toLowerCase())}/`)];
   const urls = pages.map((p) => `  <url><loc>${esc(site + p)}</loc></url>`).join('\n');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
@@ -308,9 +309,9 @@ function carousel(editions) {
   return fillCarousel(part[1], editions);
 }
 
-/** Plain text links to each hosted edition, under the front page's carousel ("Celtic Edition" from "… · Celtic Edition", or "Christmas Edition" from its accent word). */
+/** Plain text links to each hosted edition, under the front page's carousel ("Celtic Quiz" from "… · Celtic Quiz", or "Christmas Quiz" from its accent word). */
 function editionLinks(editions) {
-  const name = (e) => (e.title.includes(' · ') ? e.title.split(' · ').pop() : `${e.home.accent} Edition`);
+  const name = (e) => (e.title.includes(' · ') ? e.title.split(' · ').pop() : `${e.home.accent} Quiz`);
   return `    <nav class="edition-links" aria-label="All quizzes">${editions.map((e) => `<a href="editions/${encodeURIComponent(e.id)}/index.html">${esc(name(e))}</a>`).join('')}</nav>\n`;
 }
 

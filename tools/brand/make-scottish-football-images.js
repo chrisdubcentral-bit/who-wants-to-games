@@ -43,7 +43,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
     <div style="font-size:100px;letter-spacing:4px;line-height:1;color:#ffffff;text-shadow:0 0 30px rgba(120,180,255,.5),0 5px 0 rgba(0,0,0,.6)">WHO WANTS TO WIN</div>
     <div style="font-size:150px;letter-spacing:3px;line-height:1.2;white-space:nowrap;background:linear-gradient(180deg,#fff3b8 0%,#f5c518 55%,#d9a400 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(245,197,24,.5)) drop-shadow(0 5px 0 rgba(0,0,0,.7))">THE SCOTTISH CUP</div>
     <div style="height:3px;margin:14px 220px 20px;background:linear-gradient(90deg, transparent, #f5c518 25%, #f5c518 75%, transparent)"></div>
-    <div style="font-size:40px;letter-spacing:10px;line-height:1.2;color:#ffffff;text-shadow:0 2px 8px #000">SCOTTISH FOOTBALL EDITION</div>
+    <div style="font-size:40px;letter-spacing:10px;line-height:1.2;color:#ffffff;text-shadow:0 2px 8px #000">SCOTTISH FOOTBALL QUIZ</div>
     <div style="margin-top:16px;font-size:32px;letter-spacing:2px;line-height:1.2;white-space:nowrap;color:#f5c518;text-shadow:0 2px 8px #000">EIGHT ROUNDS TO HAMPDEN. ONE WRONG ANSWER AND YOU’RE OUT.</div>
   </div></div>`);
 

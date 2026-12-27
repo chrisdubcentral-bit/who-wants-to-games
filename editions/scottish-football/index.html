@@ -12,18 +12,18 @@
   <meta name="apple-mobile-web-app-title" content="Scottish Football">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-  <title>Who Wants To Win The Scottish Cup · Scottish Football Edition</title>
-  <meta name="description" content="153 years of Scottish football in one quiz: eight rounds to the Scottish Cup Final at Hampden.">
+  <title>Who Wants To Win The Scottish Cup · Scottish Football Quiz</title>
+  <meta name="description" content="A free Scottish football quiz with more than 2,900 questions on the clubs, players, managers, grounds, the Scottish Cup and the national team.">
   <!-- Link preview on Facebook, WhatsApp, X, iMessage... The build (tools/build.js) turns og:image into a full
        address and adds og:url. The picture and home-screen icons come from tools/brand/make-scottish-football-images.js. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Who Wants To Win The Scottish Cup">
-  <meta property="og:title" content="Who Wants To Win The Scottish Cup · Scottish Football Edition">
+  <meta property="og:title" content="Who Wants To Win The Scottish Cup · Scottish Football Quiz">
   <meta property="og:description" content="Eight rounds to Hampden. One wrong answer and you're out. Can you make the Top 40?">
   <meta property="og:image" content="assets/img/share-hampden.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Who Wants To Win The Scottish Cup, Scottish Football Edition: a packed Hampden under the lights in saltire blue">
+  <meta property="og:image:alt" content="Who Wants To Win The Scottish Cup, Scottish Football Quiz: a packed Hampden under the lights in saltire blue">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
@@ -43,6 +43,13 @@
   <main id="app" class="container" tabindex="-1">
     <p class="muted" style="text-align:center;padding:64px 0">Warming up…</p>
   </main>
+
+  <!-- Below the home screen, for visitors and search engines; engine/css/game.css hides it on the other screens. -->
+  <section class="about-quiz" aria-labelledby="about-quiz-title">
+    <h2 id="about-quiz-title">About this Scottish Football quiz</h2>
+    <p>A free Scottish football quiz with more than 2,900 questions on the clubs, players, managers, grounds, the Scottish Cup and the national team.</p>
+    <p>Get through eight rounds to the final at Hampden. One wrong answer and it's over. Can you make the Top 40?</p>
+  </section>
 
   <div id="live" class="sr-only" aria-live="assertive"></div>
   <noscript><p style="text-align:center;color:#C8D0CA">This game needs JavaScript turned on.</p></noscript>

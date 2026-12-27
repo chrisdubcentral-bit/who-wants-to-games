@@ -35,7 +35,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
     <div style="font-size:50px;letter-spacing:4px;line-height:1;white-space:nowrap;color:#ffffff">WHO WANTS TO WIN</div>
     <div style="font-size:68px;letter-spacing:2px;line-height:1.08;white-space:nowrap;background:linear-gradient(180deg,#fff3c4 0%,#f2c230 45%,#b88a10 55%,#f7d867 100%);-webkit-background-clip:text;background-clip:text;color:transparent">THE CLUB WORLD CUP</div>
     <div style="height:3px;margin:22px 30px;background:linear-gradient(90deg, transparent, #da291c 25%, #f2c230 75%, transparent)"></div>
-    <div style="font-size:34px;letter-spacing:6px;color:#f0473a">MANCHESTER UNITED EDITION</div>
+    <div style="font-size:34px;letter-spacing:6px;color:#f0473a">MANCHESTER UNITED QUIZ</div>
     <div style="margin-top:30px;font-size:24px;letter-spacing:3px;white-space:nowrap;color:#f0e4e2">FROM RELEGATION FODDER TO WORLD CHAMPIONS.</div>
   </div></div>`);
 

@@ -62,7 +62,7 @@ const share = page(1200, 630, `<div style="position:relative;width:1200px;height
     <div class="chrome" style="font-size:58px;letter-spacing:6px;line-height:1">WHO WANTS TO PLAY</div>
     <div class="chrome" style="font-size:112px;letter-spacing:4px;line-height:1.08">SHEA STADIUM</div>
     <div style="height:3px;margin:22px 30px;background:linear-gradient(90deg, transparent, #fff 25%, #fff 75%, transparent)"></div>
-    <div style="font-size:34px;letter-spacing:14px;color:#e0c27a">BEATLES EDITION</div>
+    <div style="font-size:34px;letter-spacing:14px;color:#e0c27a">BEATLES QUIZ</div>
     <div style="margin-top:30px;font-size:24px;letter-spacing:3px;white-space:nowrap;color:#d9d9d9">EIGHT VENUES. ONE WRONG ANSWER AND IT\u2019S OVER.</div>
   </div></div>`);
 

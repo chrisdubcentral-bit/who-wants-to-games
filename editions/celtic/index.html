@@ -12,18 +12,18 @@
   <meta name="apple-mobile-web-app-title" content="European Cup">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-  <title>Who Wants To Win The European Cup · Celtic Edition</title>
-  <meta name="description" content="Guide Celtic through a European campaign in this football knowledge tournament.">
+  <title>Who Wants To Win The European Cup · Celtic Quiz</title>
+  <meta name="description" content="A free Celtic quiz with more than 2,500 questions on the players, managers, cup finals, European nights, Celtic Park and the history of the club.">
   <!-- Link preview on Facebook, WhatsApp, X, iMessage... The build (tools/build.js) turns og:image into a full
        address and adds og:url, using the site address Netlify gives it. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Who Wants To Win The European Cup">
-  <meta property="og:title" content="Who Wants To Win The European Cup · Celtic Edition">
+  <meta property="og:title" content="Who Wants To Win The European Cup · Celtic Quiz">
   <meta property="og:description" content="Eight ties. One wrong answer and you're out. Can you make the Top 40?">
   <meta property="og:image" content="assets/img/share-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Who Wants To Win The European Cup, Celtic Edition: a silver European Cup trophy on green">
+  <meta property="og:image:alt" content="Who Wants To Win The European Cup, Celtic Quiz: a silver European Cup trophy on green">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
@@ -42,6 +42,13 @@
   <main id="app" class="container" tabindex="-1">
     <p class="muted" style="text-align:center;padding:64px 0">Floodlights warming up…</p>
   </main>
+
+  <!-- Below the home screen, for visitors and search engines; engine/css/game.css hides it on the other screens. -->
+  <section class="about-quiz" aria-labelledby="about-quiz-title">
+    <h2 id="about-quiz-title">About this Celtic quiz</h2>
+    <p>A free Celtic quiz with more than 2,500 questions on the players, managers, cup finals, European nights, Celtic Park and the history of the club.</p>
+    <p>Guide Celtic through eight European ties to the final. One wrong answer and it's over. Can you make the Top 40?</p>
+  </section>
 
   <div id="live" class="sr-only" aria-live="assertive"></div>
   <noscript><p style="text-align:center;color:#C8D0CA">This game needs JavaScript turned on.</p></noscript>

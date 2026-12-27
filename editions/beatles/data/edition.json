@@ -27,7 +27,7 @@
     "home": {
       "titleTop": "Who Wants To Play",
       "titleAccent": "Shea Stadium",
-      "edition": "Beatles Edition",
+      "edition": "Beatles Quiz",
       "tagline": "Take {team} from Hamburg to Shea Stadium. Eight venues. One wrong answer and it's over."
     },
     "how": {
@@ -71,7 +71,7 @@
       }
     },
     "results": {
-      "edition": "Beatles Edition",
+      "edition": "Beatles Quiz",
       "champion": "You Played Shea Stadium",
       "wonOnce": "You Have Won A {prize}",
       "wonMany": "You Have Won {n} {prizes}",
@@ -94,12 +94,12 @@
       "rules": "Most {prizes} first, then the furthest venue reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Play Shea Stadium (Beatles Edition)",
+      "game": "Who Wants To Play Shea Stadium (Beatles Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Play",
       "cardTitle": "Shea Stadium",
-      "cardEdition": "Beatles Edition",
+      "cardEdition": "Beatles Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {

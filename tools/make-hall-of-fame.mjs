@@ -73,7 +73,7 @@ const html = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#06100B">
   <title>${esc(title)}</title>
-  <meta name="description" content="The Celtic Edition's original Top 40, as it stood on ${esc(longDate(frozen))}.">
+  <meta name="description" content="The Celtic Quiz's original Top 40, as it stood on ${esc(longDate(frozen))}.">
   <link rel="icon" href="${esc(ed)}/assets/img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

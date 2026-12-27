@@ -25,7 +25,7 @@ const icon = (s) => page(s, s, `<div style="width:${s}px;height:${s}px;display:g
 // Link preview, 1200 x 630: the painted shop sign over the card wall.
 const share = page(1200, 630, `<div style="width:1200px;height:630px;display:grid;place-items:center;background:url('${WALL}') 50% 50% / cover no-repeat">
   <div style="width:860px;padding:40px 30px 42px;text-align:center;background:#0f2a5e;border-radius:26px;box-shadow:0 0 0 7px #fff,0 0 0 14px #1d4fa3,0 0 0 19px #d22d2f,0 26px 50px rgba(0,0,0,.6)">
-    <div style="display:inline-block;padding:11px 18px 11px 26px;border-radius:30px;background:#6cace4;color:#0f2a5e;font:700 22px/1 Inter,sans-serif;letter-spacing:.3em">SEVCO EDITION</div>
+    <div style="display:inline-block;padding:11px 18px 11px 26px;border-radius:30px;background:#6cace4;color:#0f2a5e;font:700 22px/1 Inter,sans-serif;letter-spacing:.3em">SEVCO QUIZ</div>
     <div style="margin-top:24px;font:400 42px/1.1 'Alfa Slab One',serif;letter-spacing:.08em;color:#6cace4">WHO WANTS TO WIN</div>
     <div style="margin-top:12px;font:400 80px/1 Shrikhand,serif;color:#fff;white-space:nowrap;text-shadow:3px 3px 0 #6cace4,6px 6px 0 #d22d2f">The Banter Years?</div>
     <div style="margin-top:26px;font:700 26px/1.3 Inter,sans-serif;color:#dce9f7">8 steps from glory to liquidation</div></div></div>`);

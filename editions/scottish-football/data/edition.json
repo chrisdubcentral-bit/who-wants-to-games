@@ -27,7 +27,7 @@
     "home": {
       "titleTop": "Who Wants To Win",
       "titleAccent": "The {prize}",
-      "edition": "Scottish Football Edition",
+      "edition": "Scottish Football Quiz",
       "tagline": "Eight rounds to Hampden. One wrong answer and you're out of the Cup."
     },
     "how": {
@@ -71,7 +71,7 @@
       }
     },
     "results": {
-      "edition": "Scottish Football Edition",
+      "edition": "Scottish Football Quiz",
       "champion": "Cup Winners",
       "wonOnce": "You Have Won The {prize}",
       "wonMany": "You Have Won The {prize} {n} Times",
@@ -93,12 +93,12 @@
       "rules": "Most {prizes} first, then the furthest round reached. After that, players who didn't use the 50:50 rank higher, then the fastest time. One board for players everywhere."
     },
     "share": {
-      "game": "Who Wants To Win The {prize} (Scottish Football Edition)",
+      "game": "Who Wants To Win The {prize} (Scottish Football Quiz)",
       "withCups": "I'm number {rank} in the Top 40 on {game} 🏆 {count} won. Can you beat me?",
       "noCups": "I'm number {rank} in the Top 40 on {game}. I reached the {stage}. Can you beat me?",
       "cardTitleTop": "Who Wants To Win",
       "cardTitle": "The {prize}",
-      "cardEdition": "Scottish Football Edition",
+      "cardEdition": "Scottish Football Quiz",
       "cardCta": "Can you beat me?"
     },
     "stats": {
