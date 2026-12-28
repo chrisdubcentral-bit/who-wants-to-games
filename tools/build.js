@@ -7,6 +7,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { loadQuestionPage, questionPageHtml, linkFromGame } = require('./question-pages.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -173,10 +174,11 @@ const OLD_SITE = 'https://whowantstowin.netlify.app';
  * Search engines: robots.txt and sitemap.xml list the public pages, and _headers (read by Netlify) keeps the
  * admin pages and the contact form's thank-you page out of search results.
  */
-function writeSearchFiles(ids) {
+function writeSearchFiles(ids, questionPages) {
   // Lower case, because Netlify redirects /editions/Oasis/ to /editions/oasis/ and a sitemap should list final addresses
   const site = siteAddress() || LIVE_SITE;
-  const pages = ['/', '/about.html', '/contact.html', ...ids.map((id) => `/editions/${encodeURIComponent(id.toLowerCase())}/`)];
+  const pages = ['/', '/about.html', '/contact.html', ...ids.map((id) => `/editions/${encodeURIComponent(id.toLowerCase())}/`),
+    ...questionPages.map((p) => `/${p.slug}/`)];
   const urls = pages.map((p) => `  <url><loc>${esc(site + p)}</loc></url>`).join('\n');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
@@ -184,6 +186,21 @@ function writeSearchFiles(ids) {
     `User-agent: *\nDisallow: /admin/\n\nSitemap: ${site}/sitemap.xml\n`);
   fs.writeFileSync(path.join(DIST, '_headers'),
     '/admin/*\n  X-Robots-Tag: noindex, nofollow\n\n/thanks.html\n  X-Robots-Tag: noindex\n');
+}
+
+/** The "questions and answers" pages (tools/question-pages.js), each linked from its game's home page. */
+function writeQuestionPages(pages) {
+  for (const page of pages) {
+    const gameFile = path.join(DIST, 'editions', page.id, 'index.html');
+    const game = fs.readFileSync(gameFile, 'utf8');
+    const image = game.match(/property="og:image" content="[^"]*?(assets\/[^"]+)"/)?.[1] || 'assets/img/share-preview.png';
+    const others = pages.filter((p) => p !== page);
+    fs.mkdirSync(path.join(DIST, page.slug), { recursive: true });
+    fs.writeFileSync(path.join(DIST, page.slug, 'index.html'), questionPageHtml(page, { site: siteAddress(), image, others, esc }));
+    const linked = linkFromGame(game, page, esc);
+    if (linked) fs.writeFileSync(gameFile, linked);
+    else warnings.push(`${page.id}: no "About this quiz" panel, so the game doesn't link to its question page`);
+  }
 }
 
 /**
@@ -315,8 +332,14 @@ function editionLinks(editions) {
   return `    <nav class="edition-links" aria-label="All quizzes">${editions.map((e) => `<a href="editions/${encodeURIComponent(e.id)}/index.html">${esc(name(e))}</a>`).join('')}</nav>\n`;
 }
 
+/** The line under those links to the "questions and answers" pages, for the editions that have one. */
+function questionLinks(pages) {
+  if (!pages.length) return '';
+  return `    <p class="question-links">Quiz questions and answers: ${pages.map((p) => `<a href="${p.slug}/">${esc(p.name)}</a>`).join(' · ')}</p>\n`;
+}
+
 /** The site's front page: the carousel with two or more editions, or straight to the game with only one. */
-function writeLandingPage(editions) {
+function writeLandingPage(editions, questionPages) {
   const link = (e) => `editions/${encodeURIComponent(e.id)}/index.html`;
   const head = `<!doctype html>
 <html lang="en-GB">
@@ -357,7 +380,7 @@ ${editionStyles(editions)}</head>
     <img class="logo home-logo" src="media/brand/logo.svg" alt="Who Wants To Win" width="1000" height="204">
     <h1>Choose your quiz</h1>
     <p class="lead">One wrong answer and you're out. How far can you go?</p>
-${carousel(editions)}${editionLinks(editions)}    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
+${carousel(editions)}${editionLinks(editions)}${questionLinks(questionPages)}    <p class="foot"><a href="about.html">About</a> · <a href="contact.html">Contact us</a> · <a href="https://x.com/WhoWants2Win" target="_blank" rel="noopener">@WhoWants2Win</a> · <a href="https://www.instagram.com/whowantstowingames/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597127965129" target="_blank" rel="noopener">Facebook</a></p>
   </main>
   <script src="about.js"></script>
 </body>
@@ -412,11 +435,13 @@ function build() {
   // Top 100 moderation page (password-protected by TOP100_ADMIN_KEY, not linked from the game).
   copy(path.join(ROOT, 'admin/top100.html'), path.join(DIST, 'admin/top100.html'));
   copy(path.join(ROOT, 'admin/stats.html'), path.join(DIST, 'admin/stats.html'));
-  writeLandingPage(editions);
+  const questionPages = ids.map((id) => loadQuestionPage(path.join(ROOT, 'editions', id), id, warnings)).filter(Boolean)
+    .sort((a, b) => a.name.localeCompare(b.name));
+  writeLandingPage(editions, questionPages);
   writeSitePages(editions);
   writeRedirects(ids);
-
-  writeSearchFiles(ids);
+  writeQuestionPages(questionPages);
+  writeSearchFiles(ids, questionPages);
 
   const files = listFiles(DIST);
   const bytes = files.reduce((sum, f) => sum + fs.statSync(f).size, 0);

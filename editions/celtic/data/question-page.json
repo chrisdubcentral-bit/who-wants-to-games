@@ -1,0 +1,197 @@
+{
+  "slug": "celtic-quiz-questions",
+  "name": "Celtic",
+  "title": "{count} Celtic Quiz Questions and Answers",
+  "description": "{count} free Celtic quiz questions with answers, on Celtic Park, the Lisbon Lions, European nights, cup finals, managers and record goalscorers. Good for a pub quiz.",
+  "intro": [
+    "From the Lisbon Lions to the Invincibles: {count} questions for a pub quiz, a supporters' bus or an argument with your mates.",
+    "Have a go before you open the answers. The early ones in each round are the easier ones."
+  ],
+  "colours": {
+    "bg": "#06100b",
+    "glow": "#14503a",
+    "card": "#0f2219",
+    "accent": "#e0c27a"
+  },
+  "sections": [
+    {
+      "heading": "The club and Celtic Park",
+      "questions": [
+        {
+          "id": "q_000340"
+        },
+        {
+          "id": "q_000626",
+          "note": "The club was formally founded in a church hall in Calton in November 1887, but the first match wasn't until May 1888: a 5-2 friendly win over Rangers."
+        },
+        {
+          "id": "q_000341",
+          "note": "It dates from 1995 and was introduced by the captain of the time, Tony Mowbray."
+        },
+        {
+          "id": "q_001071",
+          "note": "It started in August 1965 as a four-page newspaper."
+        },
+        {
+          "id": "q_001070",
+          "note": "A journalist wrote that the 1892 move was like \"leaving the graveyard to enter paradise\"."
+        },
+        {
+          "id": "q_000690",
+          "note": "It was first known as the Hayshed. Its last match was a friendly between veteran Celtic and Manchester United players."
+        },
+        {
+          "id": "q_001670"
+        },
+        {
+          "id": "q_000696",
+          "note": "The landlord put it up from £50 a year to £450."
+        }
+      ]
+    },
+    {
+      "heading": "Lisbon, 1967",
+      "questions": [
+        {
+          "id": "q_000011",
+          "note": "The final was played at the Estádio Nacional on 25 May 1967."
+        },
+        {
+          "id": "q_000006",
+          "note": "He is honoured with a stand at Celtic Park and a statue outside it."
+        },
+        {
+          "id": "q_000007",
+          "note": "Inter led after seven minutes through a Sandro Mazzola penalty, and Celtic came back to win 2-1."
+        },
+        {
+          "id": "q_000013",
+          "note": "Tommy Gemmell equalised in the 63rd minute and Chalmers got the winner in the 84th."
+        },
+        {
+          "id": "q_001084",
+          "note": "Shankly was Liverpool manager at the time."
+        },
+        {
+          "id": "q_000031",
+          "note": "His side were famous for catenaccio, a defensive style that won a lot of matches by a single goal."
+        },
+        {
+          "id": "q_000828",
+          "note": "Celtic had just become the first British club to win the European Cup."
+        },
+        {
+          "id": "q_000838"
+        }
+      ]
+    },
+    {
+      "heading": "European nights",
+      "questions": [
+        {
+          "id": "q_000016",
+          "note": "Around 80,000 Celtic fans are thought to have travelled to the city."
+        },
+        {
+          "id": "q_001083",
+          "note": "Porto won 3-2 in extra time, with Derlei scoring the winner."
+        },
+        {
+          "id": "q_002855",
+          "note": "The first of them was his 200th goal for Celtic."
+        },
+        {
+          "id": "q_000021"
+        },
+        {
+          "id": "q_000020"
+        },
+        {
+          "id": "q_000307"
+        },
+        {
+          "id": "q_001111"
+        },
+        {
+          "id": "q_000973",
+          "note": "Feyenoord won 2-1 at the San Siro in Milan."
+        }
+      ]
+    },
+    {
+      "heading": "Cup finals and trophies",
+      "questions": [
+        {
+          "id": "q_001098",
+          "note": "It was a seventh league title in a row."
+        },
+        {
+          "id": "q_001086",
+          "note": "It beat Aberdeen 2-1 and meant Celtic had gone the whole domestic season unbeaten."
+        },
+        {
+          "id": "q_000312",
+          "note": "It was Celtic's biggest win over Rangers since the 1957 League Cup final."
+        },
+        {
+          "id": "q_000835"
+        },
+        {
+          "id": "q_001118",
+          "note": "The 1-0 win stopped Rangers completing a treble."
+        },
+        {
+          "id": "q_000860",
+          "note": "George McCluskey had scored the only goal in extra time. The trouble led to alcohol being banned at Scottish sports grounds."
+        },
+        {
+          "id": "q_000965"
+        },
+        {
+          "id": "q_000830",
+          "note": "They won the European Cup and the Glasgow Cup that season too."
+        }
+      ]
+    },
+    {
+      "heading": "Managers",
+      "questions": [
+        {
+          "id": "q_000348"
+        },
+        {
+          "id": "q_000538"
+        },
+        {
+          "id": "q_001073",
+          "note": "He had also signed Henrik Larsson the summer before."
+        },
+        {
+          "id": "q_001079",
+          "note": "He had been the captain in Lisbon."
+        }
+      ]
+    },
+    {
+      "heading": "Goalscorers",
+      "questions": [
+        {
+          "id": "q_000489"
+        },
+        {
+          "id": "q_000014",
+          "note": "McGrory scored 522 goals in 501 games for the club."
+        },
+        {
+          "id": "q_000486"
+        },
+        {
+          "id": "q_001104",
+          "note": "They came in 313 games, after he joined from Feyenoord for £650,000 in 1997."
+        }
+      ]
+    }
+  ],
+  "endHeading": "Think you know your Celtic?",
+  "endText": "These are the warm-up. In the full game there are more than 2,500 questions, eight European ties to get through and a Top 40 to aim for. One wrong answer and you're out."
+}

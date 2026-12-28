@@ -37,6 +37,7 @@ body { overflow-x: clip; }
 .edition-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; margin: 22px 0 0; font-size: .95rem; }
 .edition-links a { color: var(--accent); text-decoration: none; }
 .edition-links a:hover, .edition-links a:focus-visible { text-decoration: underline; }
+.question-links { margin: 14px 0 0; text-align: center; color: var(--muted); font-size: .92rem; }
 .about-title { margin-top: 44px; }
 .home-logo { margin-bottom: 20px; }
 .foot { margin: 36px 0 0; text-align: center; color: var(--muted); font-size: .92rem; }
@@ -75,6 +76,25 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .recaptcha:empty { display: none; }
 form .btn { justify-self: start; }
 .note { color: var(--muted); font-size: .88rem; margin: 0; }
+
+/* "Questions and answers" pages (tools/question-pages.js). Each sets its own colours in the page. */
+.qa-page { background: radial-gradient(ellipse 120% 700px at top, var(--glow) 0%, var(--bg) 100%) var(--bg); }
+.qa-page .lead { margin-bottom: 12px; }
+.qa-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 22px 0 0; }
+.qa-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; counter-reset: none; }
+.qa { position: relative; padding: 18px 20px 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--card); }
+.qa h3 { margin: 0 0 10px; font-size: 1.05rem; line-height: 1.4; }
+.qa h3::before { content: counter(list-item) ". "; color: var(--accent); }
+.qa-options { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; margin: 0 0 12px; padding: 0; list-style: none; color: #cfd6d2; counter-reset: option; }
+.qa-options li { counter-increment: option; font-size: .95rem; }
+.qa-options li::before { content: counter(option, upper-alpha) ") "; color: var(--muted); }
+.qa summary { width: fit-content; padding: 6px 0; color: var(--accent); font-weight: 700; cursor: pointer; }
+.qa summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.qa details[open] summary { margin-bottom: 4px; }
+.qa details p { margin: 0 0 6px; }
+.qa-end { margin-top: 40px; text-align: center; }
+.qa-end h2 { margin-top: 0; }
+@media (max-width: 420px) { .qa-options { grid-template-columns: 1fr; } }
 
 @media (prefers-reduced-motion: reduce) {
   .btn, .stage .card, .stage .card .front, .stage .arrow, .dots button { transition: none; }
